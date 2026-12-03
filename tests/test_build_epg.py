@@ -263,7 +263,12 @@ http://playlist.invalid/live/demo-user/s3cret-password/7.ts
     def test_workflow_contract(self):
         root = pathlib.Path(__file__).resolve().parents[1]
         yml = (root / ".github" / "workflows" / "epg.yml").read_text(encoding="utf-8")
-        self.assertIn('cron: "0 9 * * *"', yml)
+        self.assertIn('cron: "17 9 * * *"', yml)
+        self.assertIn('cron: "17 13 * * *"', yml)
+        self.assertIn('cron: "17 19 * * *"', yml)
+        self.assertIn("72000", yml)
+        self.assertIn("--days 4", yml)
+        self.assertNotIn('cron: "0 9 * * *"', yml)
         self.assertIn("workflow_dispatch", yml)
         self.assertIn("contents: write", yml)
         self.assertIn("secrets.STRONG8K_SERVER", yml)

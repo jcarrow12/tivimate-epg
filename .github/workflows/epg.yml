@@ -2,9 +2,19 @@ name: Build EPG
 
 on:
   schedule:
-    # Nightly at 09:00 UTC.
-    - cron: "0 9 * * *"
+    # Minute 17, not the top of the hour, when GitHub is most likely to drop
+    # scheduled runs. The later two are backups: they rebuild only if the
+    # guide commit is at least 20 hours old.
+    - cron: "17 9 * * *"
+    - cron: "17 13 * * *"
+    - cron: "17 19 * * *"
   workflow_dispatch:
+  # This push starts the rebuild. A later commit removes it; GITHUB_TOKEN
+  # pushes of epg.xml.gz do not start another run.
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/epg.yml
 
 permissions:
   contents: write
@@ -20,13 +30,38 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Skip if the guide is fresh
+        id: freshness
+        if: github.event_name == 'schedule'
+        run: |
+          last=$(git log -1 --format=%ct -- epg.xml.gz || true)
+          if [ -z "$last" ]; then
+            echo "No epg.xml.gz commit yet."
+            echo "fresh=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          now=$(date +%s)
+          age=$((now - last))
+          echo "Last epg.xml.gz commit was $((age / 3600))h $(((age % 3600) / 60))m ago."
+          if [ "$age" -lt 72000 ]; then
+            echo "Guide is under 20 hours old. Skipping rebuild."
+            echo "fresh=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Guide is stale. Rebuilding."
+            echo "fresh=false" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Set up Python
+        if: steps.freshness.outputs.fresh != 'true'
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
       - name: Mask credentials
+        if: steps.freshness.outputs.fresh != 'true'
         env:
           STRONG8K_SERVER: ${{ secrets.STRONG8K_SERVER }}
           STRONG8K_USERNAME: ${{ secrets.STRONG8K_USERNAME }}
@@ -34,14 +69,16 @@ jobs:
         run: python3 mask_secrets.py
 
       - name: Build merged EPG
+        if: steps.freshness.outputs.fresh != 'true'
         env:
           STRONG8K_SERVER: ${{ secrets.STRONG8K_SERVER }}
           STRONG8K_USERNAME: ${{ secrets.STRONG8K_USERNAME }}
           STRONG8K_PASSWORD: ${{ secrets.STRONG8K_PASSWORD }}
           PYTHONUNBUFFERED: "1"
-        run: python3 build_epg.py --out epg.xml.gz --coverage coverage.md
+        run: python3 build_epg.py --out epg.xml.gz --coverage coverage.md --days 4
 
       - name: Commit EPG if changed
+        if: steps.freshness.outputs.fresh != 'true'
         run: |
           rm -rf work report.json playlist.m3u provider.xml
           git config user.name "github-actions[bot]"
