@@ -220,6 +220,39 @@ http://playlist.invalid/live/demo-user/s3cret-password/7.ts
             self.assertIn("### Odd (1)", text)
             self.assertNotIn("ESPN", text.split("## Still uncovered")[1])
 
+    def test_player_api_channels_drop_urls(self):
+        categories = [{"category_id": "5", "category_name": "US Sports"}]
+        streams = [
+            {
+                "name": "ESPN HD",
+                "stream_type": "live",
+                "stream_id": 7,
+                "epg_channel_id": "ESPN.HD.us2",
+                "category_id": "5",
+                "stream_icon": "http://playlist.invalid/demo-user/s3cret-password/logo.png",
+                "direct_source": "http://playlist.invalid/live/demo-user/s3cret-password/7.ts",
+            },
+            {"name": "Movie", "stream_type": "movie", "epg_channel_id": "x", "category_id": "5"},
+            {"name": "No EPG", "stream_type": "live", "epg_channel_id": None, "category_id": "9"},
+        ]
+        rows = b.channels_from_api(categories, streams)
+        self.assertEqual(len(rows), 2)
+        self.assertEqual(rows[0]["tvg_id"], "ESPN.HD.us2")
+        self.assertEqual(rows[0]["group"], "US Sports")
+        blob = str(rows)
+        self.assertNotIn("playlist.invalid", blob)
+        self.assertNotIn("s3cret-password", blob)
+        self.assertNotIn("stream_icon", blob)
+        self.assertEqual(rows[1]["tvg_id"], "")
+        auth = {"user_info": {"auth": 1, "status": "Active"}}
+        import json, tempfile, pathlib
+        with tempfile.TemporaryDirectory() as td:
+            path = pathlib.Path(td) / "auth.json"
+            path.write_text(json.dumps(auth), encoding="utf-8")
+            self.assertTrue(b.api_is_authorized(str(path)))
+            path.write_text(json.dumps({"user_info": {"auth": 0, "status": "Disabled"}}), encoding="utf-8")
+            self.assertFalse(b.api_is_authorized(str(path)))
+
     def test_secret_scan_rejects_a_leaky_file(self):
         with tempfile.TemporaryDirectory() as td:
             path = pathlib.Path(td) / "leak.xml.gz"

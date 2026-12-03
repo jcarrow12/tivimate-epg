@@ -10,8 +10,10 @@ import collections
 import datetime as dt
 import gzip
 import io
+import json
 import os
 import re
+import socket
 import sys
 import tempfile
 import urllib.error
@@ -21,6 +23,10 @@ import xml.parsers.expat
 import xml.sax.saxutils as sax
 
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"}
+PLAYER_UAS = (
+    UA,
+    {"User-Agent": "TiviMate/5.1.0 (Linux; Android 12)"},
+)
 FREE_SOURCES = [
     "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
 ]
@@ -304,8 +310,31 @@ def _base_from_parts(scheme, host, port):
     return f"{scheme}://{netloc}"
 
 
-def fetch(url, dest, timeout, limit):
-    req = ur.Request(url, headers=UA)
+def prefer_ipv4():
+    """Skip IPv6. A hanging AAAA lookup otherwise doubles every failed connect."""
+    if getattr(socket, "_epg_ipv4", False):
+        return
+    orig = socket.getaddrinfo
+
+    def wrapped(host, port, family=0, typ=0, proto=0, flags=0):
+        if family == socket.AF_UNSPEC:
+            family = socket.AF_INET
+        return orig(host, port, family, typ, proto, flags)
+
+    socket.getaddrinfo = wrapped
+    socket._epg_ipv4 = True
+
+
+def _unlink(path):
+    try:
+        os.remove(path)
+    except OSError:
+        pass
+
+
+def fetch(url, dest, timeout, limit, headers=None):
+    prefer_ipv4()
+    req = ur.Request(url, headers=headers or UA)
     try:
         resp = ur.urlopen(req, timeout=timeout)
     except ur.HTTPError as e:
@@ -331,8 +360,10 @@ def fetch(url, dest, timeout, limit):
                         raise FetchError("too-large")
                     f.write(buf)
         except FetchError:
+            _unlink(dest)
             raise
         except Exception:
+            _unlink(dest)
             raise FetchError("network") from None
         # Keep scheme://host[:port] only. netloc can be user:pass@host, so rebuild it.
         p = up.urlparse(resp.geturl())
@@ -343,26 +374,165 @@ def fetch(url, dest, timeout, limit):
         resp.close()
 
 
-def fetch_playlist(dest):
+def _cred_query(user, pw):
+    return f"username={up.quote(user, safe='')}&password={up.quote(pw, safe='')}"
+
+
+def _read_json(path):
+    with open(path, encoding="utf-8", errors="replace") as f:
+        return json.load(f)
+
+
+def _as_list(data):
+    if isinstance(data, list):
+        return data
+    if isinstance(data, dict):
+        for key in ("streams", "data", "categories"):
+            if isinstance(data.get(key), list):
+                return data[key]
+    return []
+
+
+def api_is_authorized(path):
+    """True when player_api.php accepted the account. Never logs the body."""
+    try:
+        data = _read_json(path)
+    except (OSError, json.JSONDecodeError, UnicodeError):
+        return False
+    if not isinstance(data, dict):
+        return False
+    info = data.get("user_info")
+    if not isinstance(info, dict):
+        return False
+    auth = info.get("auth")
+    status = str(info.get("status") or "").strip().lower()
+    if auth in (0, "0", False) or status in {"disabled", "banned", "expired"}:
+        return False
+    return auth in (1, "1", True) or status == "active"
+
+
+def channels_from_api(categories, streams):
+    """Live channels from Xtream player_api JSON. Drops icons and stream URLs."""
+    groups = {}
+    for cat in _as_list(categories):
+        if not isinstance(cat, dict):
+            continue
+        cid = str(cat.get("category_id", "")).strip()
+        name = str(cat.get("category_name") or "").strip()
+        if cid and name:
+            groups[cid] = name
+    out = []
+    for row in _as_list(streams):
+        if not isinstance(row, dict):
+            continue
+        kind = str(row.get("stream_type") or "live").strip().lower()
+        if kind and kind != "live":
+            continue
+        name = str(row.get("name") or "").strip()
+        tvg = str(row.get("epg_channel_id") or "").strip()
+        if tvg.lower() in {"0", "none", "null"}:
+            tvg = ""
+        if not name and not tvg:
+            continue
+        out.append({
+            "tvg_id": tvg,
+            "tvg_name": name,
+            "group": groups.get(str(row.get("category_id", "")).strip(), ""),
+            "name": name,
+        })
+    return out
+
+
+def _api_get(base, query, dest, headers, timeout, limit):
+    # The URL embeds credentials. Callers must not log it.
+    return fetch(f"{base}/player_api.php?{query}", dest, timeout, limit, headers=headers)
+
+
+def load_live_catalog(work):
+    """Return (provider_base, live channels) from player_api.php or an M3U playlist.
+
+    Strong-style panels often refuse get.php with HTTP 884 and still answer
+    player_api.php, which is how TiviMate itself loads the lineup.
+    """
     server = os.environ.get("STRONG8K_SERVER", "")
     user = os.environ.get("STRONG8K_USERNAME", "")
     pw = os.environ.get("STRONG8K_PASSWORD", "")
     cands = candidate_targets(server, user, pw)
     if not cands:
         raise SystemExit("missing STRONG8K_SERVER, STRONG8K_USERNAME, or STRONG8K_PASSWORD")
+    bases = []
+    for base, _url in cands:
+        if base not in bases:
+            bases.append(base)
+    query = _cred_query(user, pw)
     failures = []
-    for i, (base, url) in enumerate(cands):
-        try:
-            got = fetch(url, dest, timeout=60, limit=80 << 20)
-        except FetchError as e:
-            failures.append(e.kind)
-            log(f"playlist candidate {i}: {e.kind}")
+    for i, base in enumerate(bases):
+        authed_headers = None
+        unreachable = False
+        for headers in PLAYER_UAS:
+            dest = os.path.join(work, "api-auth.json")
+            try:
+                _api_get(base, query, dest, headers, timeout=20, limit=4 << 20)
+            except FetchError as e:
+                failures.append(f"api:{e.kind}")
+                log(f"player api base {i}: {e.kind}")
+                _unlink(dest)
+                # HTTP 884 is the panel refusing this client. One other user agent is worth trying.
+                if e.kind == "http-884":
+                    continue
+                if e.kind in {"network", "timeout"}:
+                    unreachable = True
+                break
+            if api_is_authorized(dest):
+                authed_headers = headers
+                _unlink(dest)
+                break
+            failures.append("api:rejected")
+            log(f"player api base {i}: rejected")
+            _unlink(dest)
+            break
+        if unreachable and authed_headers is None:
             continue
-        if _looks_like_m3u(dest):
-            log(f"playlist fetched with candidate {i} ({len(failures)} earlier misses)")
-            return got or base
-        failures.append("not-m3u")
-        log(f"playlist candidate {i}: not-m3u")
+        if authed_headers is not None:
+            channels = []
+            try:
+                cat_path = os.path.join(work, "api-cats.json")
+                stream_path = os.path.join(work, "api-live.json")
+                _api_get(base, query + "&action=get_live_categories", cat_path, authed_headers, 120, 20 << 20)
+                _api_get(base, query + "&action=get_live_streams", stream_path, authed_headers, 300, 120 << 20)
+                channels = channels_from_api(_read_json(cat_path), _read_json(stream_path))
+            except (FetchError, OSError, json.JSONDecodeError, UnicodeError) as e:
+                kind = e.kind if isinstance(e, FetchError) else "unreadable"
+                failures.append(f"api:{kind}")
+                log(f"player api base {i}: {kind}")
+            finally:
+                _unlink(os.path.join(work, "api-cats.json"))
+                _unlink(os.path.join(work, "api-live.json"))
+                _unlink(os.path.join(work, "api-auth.json"))
+            if channels:
+                log(f"live lineup loaded from player api base {i} ({len(channels)} channels)")
+                return base, channels
+            failures.append("api:empty")
+            log(f"player api base {i}: empty")
+        # get.php is often locked (HTTP 884). Try it only after the API misses.
+        m3u_path = os.path.join(work, "playlist.m3u")
+        for url in [u for b, u in cands if b == base][:1]:
+            try:
+                got = fetch(url, m3u_path, timeout=60, limit=80 << 20, headers=PLAYER_UAS[0])
+            except FetchError as e:
+                failures.append(f"m3u:{e.kind}")
+                log(f"playlist base {i}: {e.kind}")
+                _unlink(m3u_path)
+                break
+            if _looks_like_m3u(m3u_path):
+                log(f"playlist fetched from base {i}")
+                live = live_channels(parse_m3u(m3u_path))
+                _unlink(m3u_path)
+                if live:
+                    return got or base, live
+            failures.append("m3u:not-m3u")
+            log(f"playlist base {i}: not-m3u")
+            _unlink(m3u_path)
     counts = collections.Counter(failures)
     summary = ", ".join(f"{k} x{v}" for k, v in sorted(counts.items()))
     raise SystemExit(f"no playlist candidate worked ({summary})")
@@ -962,16 +1132,18 @@ def build(m3u_path, out_path, coverage_path, provider_path=None, free_paths=None
     free_failed = False
     try:
         if m3u_path is None:
-            m3u_path = os.path.join(work, "playlist.m3u")
-            provider_base = fetch_playlist(m3u_path)
+            provider_base, live = load_live_catalog(work)
+            log(f"playlist: {len(live)} live channels")
         else:
             provider_base = None
-        chans = parse_m3u(m3u_path)
-        live = live_channels(chans)
+            chans = parse_m3u(m3u_path)
+            live = live_channels(chans)
+            if not live:
+                raise SystemExit("no live channels parsed")
+            log(f"playlist: {len(chans)} entries, {len(live)} live, {len(chans) - len(live)} vod/series")
+            del chans
         if not live:
             raise SystemExit("no live channels parsed")
-        log(f"playlist: {len(chans)} entries, {len(live)} live, {len(chans) - len(live)} vod/series")
-        del chans
 
         index, emit_display, hints = build_index(live)
         provider_assigned = {}
