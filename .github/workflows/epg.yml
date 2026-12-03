@@ -1,0 +1,55 @@
+name: Build EPG
+
+on:
+  schedule:
+    # Nightly at 09:00 UTC.
+    - cron: "0 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-epg
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Mask credentials
+        env:
+          STRONG8K_SERVER: ${{ secrets.STRONG8K_SERVER }}
+          STRONG8K_USERNAME: ${{ secrets.STRONG8K_USERNAME }}
+          STRONG8K_PASSWORD: ${{ secrets.STRONG8K_PASSWORD }}
+        run: python3 mask_secrets.py
+
+      - name: Build merged EPG
+        env:
+          STRONG8K_SERVER: ${{ secrets.STRONG8K_SERVER }}
+          STRONG8K_USERNAME: ${{ secrets.STRONG8K_USERNAME }}
+          STRONG8K_PASSWORD: ${{ secrets.STRONG8K_PASSWORD }}
+          PYTHONUNBUFFERED: "1"
+        run: python3 build_epg.py --out epg.xml.gz --coverage coverage.md
+
+      - name: Commit EPG if changed
+        run: |
+          rm -rf work report.json playlist.m3u provider.xml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- epg.xml.gz coverage.md
+          if git diff --cached --quiet; then
+            echo "EPG unchanged"
+            exit 0
+          fi
+          git commit -m "Update merged EPG"
+          git push origin HEAD:main

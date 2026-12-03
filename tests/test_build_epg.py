@@ -1,0 +1,248 @@
+#!/usr/bin/env python3
+"""Credential-safe unit tests for the EPG builder. Uses a fake playlist only."""
+import datetime as dt
+import gzip
+import os
+import pathlib
+import sys
+import tempfile
+import unittest
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
+import build_epg as b
+
+FAKE_SERVER = "http://playlist.invalid"
+FAKE_USER = "demo-user"
+FAKE_PASS = "s3cret-password"
+
+
+def xmltv_time(when):
+    return when.strftime("%Y%m%d%H%M%S") + " +0000"
+
+
+def programme(channel, start, stop, title, desc="Hello", icon=None):
+    icon_xml = f'<icon src="{icon}"/>' if icon else ""
+    return (
+        f'<programme start="{xmltv_time(start)}" stop="{xmltv_time(stop)}" channel="{channel}">'
+        f"<title>{title}</title><desc>{desc}</desc>{icon_xml}"
+        f'<url>http://playlist.invalid/live/demo-user/s3cret-password/1.ts</url>'
+        f"</programme>"
+    )
+
+
+class KeyTests(unittest.TestCase):
+    def keys(self, text, id_mode=False):
+        return [k for _p, k in b.name_keys(text, id_mode=id_mode)]
+
+    def test_espn_variants_meet(self):
+        self.assertIn("espn", self.keys("US: ESPN HD"))
+        self.assertIn("espn", self.keys("ESPN.HD.us2", id_mode=True))
+        self.assertIn("espn", self.keys("ESPN FHD"))
+
+    def test_espn2_stays_distinct(self):
+        self.assertIn("espn2", self.keys("ESPN2 HD"))
+        self.assertIn("espn2", self.keys("ESPN 2"))
+        self.assertNotIn("espn", self.keys("ESPN2 HD"))
+        self.assertIn("espn2", self.keys("ESPN2.HD.us2", id_mode=True))
+
+    def test_fox_news_and_hbo_east(self):
+        self.assertIn("foxnews", self.keys("Fox.News.Channel.HD.us2", id_mode=True))
+        self.assertIn("foxnews", self.keys("Fox News"))
+        self.assertIn("hboeast", self.keys("HBO East"))
+        self.assertIn("hbo", self.keys("HBO East"))
+        self.assertIn("hbo", self.keys("HBO.East.us2", id_mode=True))
+
+    def test_aliases_and_callsign(self):
+        self.assertIn("hgtv", self.keys("HGTV"))
+        self.assertIn("hgtv", self.keys("Home.and.Garden.Television.HD.us2", id_mode=True))
+        self.assertIn("aande", self.keys("A&E"))
+        self.assertIn("aande", self.keys("A.and.E.HD.East.us2", id_mode=True))
+        self.assertIn("bbc1", self.keys("BBC One HD"))
+        self.assertIn("bbc1", self.keys("BBC.One.Lon.HD.uk", id_mode=True))
+        self.assertIn("bbcamerica", self.keys("BBC America"))
+        self.assertNotIn("bbc1", self.keys("BBC America"))
+        self.assertIn("wabc", self.keys("WABC-DT.us_locals1", id_mode=True))
+        self.assertIn("mtv", self.keys("MTV.-.Music.Television.HD.us2", id_mode=True))
+        self.assertIn("investigationdiscovery", self.keys("ID"))
+        self.assertIn("eentertainment", self.keys("E!"))
+        self.assertIn("itv1", self.keys("ITV"))
+        self.assertIn("channel4", self.keys("Channel 4"))
+        self.assertIn("nationalgeographicwild", self.keys("Nat Geo Wild"))
+        self.assertIn("5starplus1", self.keys("5STAR+1"))
+        self.assertIn("5star", self.keys("5STAR"))
+        self.assertNotIn("5star", self.keys("5STAR+1"))
+
+    def test_country_hint_prefers_matching_feed(self):
+        us = {"tvg_id": "", "tvg_name": "MTV", "name": "MTV", "group": "US Music"}
+        uk = {"tvg_id": "", "tvg_name": "MTV", "name": "MTV", "group": "UK Music"}
+        self.assertEqual(b.country_hint(us), "us")
+        self.assertEqual(b.country_hint(uk), "uk")
+        self.assertEqual(b.country_hint({"group": "Entertainment", "tvg_name": "MTV", "name": "MTV"}), "")
+        index, _disp, hints = b.build_index([us])
+        best = {}
+        b.match_channel("MTV.HD.uk", ["MTV HD"], index, best, hints)
+        b.match_channel("MTV.-.Music.Television.HD.us2", ["MTV HD"], index, best, hints)
+        self.assertTrue(best["MTV"][2].endswith(".us2"))
+        # A lone UK source is still used when nothing else matches.
+        best = {}
+        b.match_channel("MTV.HD.uk", ["MTV HD"], index, best, hints)
+        self.assertEqual(best["MTV"][2], "MTV.HD.uk")
+
+    def test_source_rank_prefers_east_and_london(self):
+        self.assertLess(b.source_rank("HBO.East.us2"), b.source_rank("HBO.West.us2"))
+        self.assertLess(b.source_rank("TNT.HD.us2"), b.source_rank("TNT.HD.(Pacific).us2"))
+        self.assertLess(b.source_rank("BBC.One.Lon.HD.uk"), b.source_rank("BBC.One.ScotHD.uk"))
+
+    def test_live_detection(self):
+        self.assertTrue(b.is_live("http://h/live/u/p/1.ts", "US | Sports"))
+        self.assertTrue(b.is_live("http://h/live/u/p/1.ts", "Cinema"))
+        self.assertFalse(b.is_live("http://h/movie/u/p/1.mp4", "VOD Movies"))
+        self.assertFalse(b.is_live("http://h/series/u/p/1.mkv", "Series"))
+        self.assertFalse(b.is_live("http://h/u/p/1.mp4", "Live"))
+        self.assertFalse(b.is_live("http://h/u/p/9", "VOD MOVIES"))
+        self.assertTrue(b.is_live("http://h/u/p/9.ts", "US News"))
+
+
+class BuildTests(unittest.TestCase):
+    def setUp(self):
+        os.environ["STRONG8K_SERVER"] = FAKE_SERVER
+        os.environ["STRONG8K_USERNAME"] = FAKE_USER
+        os.environ["STRONG8K_PASSWORD"] = FAKE_PASS
+        b.install_scrubber()
+
+    def test_scrubber_hides_credentials(self):
+        raw = "http://playlist.invalid/live/demo-user/s3cret-password/1.ts"
+        cleaned = b.scrub(raw)
+        self.assertNotIn("playlist.invalid", cleaned)
+        self.assertNotIn("demo-user", cleaned)
+        self.assertNotIn("s3cret-password", cleaned)
+        self.assertNotIn(FAKE_PASS, b.scrub(f"password={FAKE_PASS}"))
+
+    def test_candidates_are_http_and_not_logged(self):
+        cands = b.candidate_targets(FAKE_SERVER, FAKE_USER, FAKE_PASS)
+        self.assertGreaterEqual(len(cands), 3)
+        bases = {base for base, _url in cands}
+        self.assertIn("http://playlist.invalid", bases)
+        self.assertIn("http://playlist.invalid:8080", bases)
+        self.assertTrue(all(url.startswith("http://") for _b, url in cands))
+        self.assertTrue(all("https://" not in url for _b, url in cands))
+        # A server secret that already names a port is not expanded.
+        fixed = b.candidate_targets("http://playlist.invalid:8080", FAKE_USER, FAKE_PASS)
+        self.assertTrue(all(base == "http://playlist.invalid:8080" for base, _u in fixed))
+
+    def test_end_to_end_merge_strips_secrets(self):
+        now = dt.datetime(2026, 12, 3, 12, 0, tzinfo=dt.timezone.utc)
+        soon_a, soon_b = now - dt.timedelta(minutes=20), now + dt.timedelta(hours=1)
+        later_a, later_b = now + dt.timedelta(hours=36), now + dt.timedelta(hours=37)
+        m3u = """#EXTM3U
+#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN HD" group-title="US Sports",ESPN HD
+http://playlist.invalid/live/demo-user/s3cret-password/1.ts
+#EXTINF:-1 tvg-id="999" tvg-name="Food Network HD" group-title="US Entertainment",Food Network
+http://playlist.invalid/live/demo-user/s3cret-password/2.ts
+#EXTINF:-1 tvg-id="" tvg-name="HBO" group-title="US Movies",HBO
+http://playlist.invalid/live/demo-user/s3cret-password/3.ts
+#EXTINF:-1 tvg-id="CNN.HD.us2" tvg-name="CNN" group-title="US News",CNN
+http://playlist.invalid/live/demo-user/s3cret-password/4.ts
+#EXTINF:-1 tvg-id="nope" tvg-name="Totally Unknown" group-title="Odd",Totally Unknown
+http://playlist.invalid/live/demo-user/s3cret-password/5.ts
+#EXTINF:-1 tvg-id="vod1" tvg-name="Some Movie" group-title="VOD Movies",Some Movie
+http://playlist.invalid/movie/demo-user/s3cret-password/9.mp4
+#EXTINF:-1 tvg-id="cinema1" tvg-name="Cinema Live" group-title="Cinema",Cinema Live
+http://playlist.invalid/live/demo-user/s3cret-password/6.ts
+#EXTINF:-1 tvg-id="WABC-DT.us_locals1" tvg-name="WABC" group-title="US Locals",WABC
+http://playlist.invalid/live/demo-user/s3cret-password/7.ts
+"""
+        provider = f"""<?xml version="1.0" encoding="UTF-8"?>
+<tv>
+<channel id="ESPN.HD.us2"><display-name>ESPN HD</display-name>
+<icon src="http://playlist.invalid/demo-user/s3cret-password/logo.png"/></channel>
+<channel id="CNN.HD.us2"><display-name>CNN</display-name></channel>
+{programme("ESPN.HD.us2", soon_a, soon_b, "Game", desc="Watch now s3cret-password",
+           icon="http://playlist.invalid/pic/s3cret-password.png")}
+{programme("CNN.HD.us2", later_a, later_b, "Late CNN")}
+</tv>
+"""
+        free = f"""<?xml version="1.0" encoding="UTF-8"?>
+<tv>
+<channel id="Food.Network.HD.us2"><display-name>Food Network</display-name></channel>
+<channel id="HBO.East.us2"><display-name>HBO East</display-name></channel>
+<channel id="HBO.West.us2"><display-name>HBO West</display-name></channel>
+<channel id="CNN.HD.us2"><display-name>CNN HD</display-name></channel>
+<channel id="WABC-DT.us_locals1"><display-name>WABC-DT</display-name></channel>
+{programme("Food.Network.HD.us2", soon_a, soon_b, "Chopped")}
+{programme("HBO.East.us2", soon_a, soon_b, "East Movie")}
+{programme("HBO.West.us2", soon_a, soon_b, "West Movie")}
+{programme("CNN.HD.us2", soon_a, soon_b, "CNN Now")}
+{programme("WABC-DT.us_locals1", soon_a, soon_b, "Local News")}
+</tv>
+"""
+        with tempfile.TemporaryDirectory() as td:
+            td = pathlib.Path(td)
+            (td / "playlist.m3u").write_text(m3u, encoding="utf-8")
+            (td / "provider.xml").write_text(provider, encoding="utf-8")
+            (td / "free.xml").write_text(free, encoding="utf-8")
+            out = td / "epg.xml.gz"
+            cov = td / "coverage.md"
+            stats = b.build(
+                str(td / "playlist.m3u"), str(out), str(cov),
+                provider_path=str(td / "provider.xml"),
+                free_paths=[str(td / "free.xml")],
+                now=now, days=3, work=str(td / "work"),
+            )
+            # VOD row is skipped. Cinema with a /live/ URL stays. ESPN is the
+            # only provider hit inside 24h; Food, HBO, CNN, and WABC come from
+            # the public file. Unknown and Cinema Live stay uncovered.
+            self.assertEqual(stats["live_total"], 7)
+            self.assertEqual(stats["covered_by_provider"], 1)
+            self.assertEqual(stats["newly_covered"], 4)
+            self.assertEqual(stats["uncovered"], 2)
+            blob = gzip.open(out, "rt", encoding="utf-8").read()
+            for secret in ("playlist.invalid", "demo-user", "s3cret-password", "/live/"):
+                self.assertNotIn(secret, blob)
+                self.assertNotIn(secret, cov.read_text(encoding="utf-8"))
+            self.assertNotIn("<icon", blob)
+            self.assertNotIn("<url", blob)
+            self.assertIn('channel id="ESPN.HD.us2"', blob)
+            self.assertIn(">Game<", blob)
+            self.assertNotIn("s3cret-password", blob)
+            self.assertIn('channel id="999"', blob)
+            self.assertIn(">Chopped<", blob)
+            self.assertIn('channel id="HBO"', blob)
+            self.assertIn(">East Movie<", blob)
+            self.assertNotIn("West Movie", blob)
+            self.assertIn(">CNN Now<", blob)
+            self.assertNotIn("Late CNN", blob)
+            self.assertIn(">Local News<", blob)
+            self.assertNotIn("Some Movie", blob)
+            text = cov.read_text(encoding="utf-8")
+            self.assertIn("Totally Unknown", text)
+            self.assertIn("Cinema Live", text)
+            self.assertIn("### Odd (1)", text)
+            self.assertNotIn("ESPN", text.split("## Still uncovered")[1])
+
+    def test_secret_scan_rejects_a_leaky_file(self):
+        with tempfile.TemporaryDirectory() as td:
+            path = pathlib.Path(td) / "leak.xml.gz"
+            with gzip.open(path, "wt", encoding="utf-8") as f:
+                f.write("<tv>http://playlist.invalid/x</tv>")
+            self.assertTrue(b.file_has_secret(str(path)))
+
+    def test_workflow_contract(self):
+        root = pathlib.Path(__file__).resolve().parents[1]
+        yml = (root / ".github" / "workflows" / "epg.yml").read_text(encoding="utf-8")
+        self.assertIn('cron: "0 9 * * *"', yml)
+        self.assertIn("workflow_dispatch", yml)
+        self.assertIn("contents: write", yml)
+        self.assertIn("secrets.STRONG8K_SERVER", yml)
+        self.assertIn("secrets.STRONG8K_USERNAME", yml)
+        self.assertIn("secrets.STRONG8K_PASSWORD", yml)
+        self.assertIn("mask_secrets.py", yml)
+        self.assertIn("epg.xml.gz", yml)
+        self.assertIn("coverage.md", yml)
+        self.assertNotIn("set -x", yml)
+        readme = (root / "README.md").read_text(encoding="utf-8")
+        self.assertIn("https://raw.githubusercontent.com/jcarrow12/tivimate-epg/main/epg.xml.gz", readme)
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,0 +1,7 @@
+work/
+report.json
+playlist.m3u
+provider.xml
+__pycache__/
+*.pyc
+*.tmp
