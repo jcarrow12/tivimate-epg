@@ -5,14 +5,6 @@ on:
     # Nightly at 09:00 UTC.
     - cron: "0 9 * * *"
   workflow_dispatch:
-  # A push of the builder itself runs the job once. Commits that only update
-  # epg.xml.gz and coverage.md do not match these paths, so the job does not loop.
-  push:
-    branches: [main]
-    paths:
-      - build_epg.py
-      - mask_secrets.py
-      - .github/workflows/epg.yml
 
 permissions:
   contents: write
