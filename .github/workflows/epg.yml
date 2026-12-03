@@ -9,12 +9,6 @@ on:
     - cron: "17 13 * * *"
     - cron: "17 19 * * *"
   workflow_dispatch:
-  # This push starts the rebuild. A later commit removes it; GITHUB_TOKEN
-  # pushes of epg.xml.gz do not start another run.
-  push:
-    branches: [main]
-    paths:
-      - .github/workflows/epg.yml
 
 permissions:
   contents: write
