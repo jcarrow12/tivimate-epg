@@ -9,6 +9,12 @@ on:
     - cron: "17 13 * * *"
     - cron: "17 19 * * *"
   workflow_dispatch:
+  # Temporary, so this push rebuilds the guide. Removed after the run.
+  # A GITHUB_TOKEN commit of epg.xml.gz does not start another run.
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/epg.yml
 
 permissions:
   contents: write
