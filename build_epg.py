@@ -695,9 +695,10 @@ def name_keys(text, *, id_mode=False):
 def station_keys(text):
     """Call sign or normalized station name used to share listings across copies.
 
-    Parentheses keep the call sign ("US: CBS (WCBS)" -> wcbs). A bare name such
-    as "FOX 5" or "ABC 7" maps to the New York station. A different call sign
-    in the name ("ABC 7 (WLS)") wins, so Chicago is not given New York listings.
+    Any standalone US call sign (W/K plus 2 or 3 letters) is the station, even
+    inside a long playlist name: "TV: A3 NEW YORK 02 WCBS CBS" -> wcbs.
+    "ABC7 NEW YORK" and "FOX 5 NEW YORK" map to WABC and WNYW. A different
+    call sign wins, so "ABC7 (WLS)" and "WLS ABC7 CHICAGO" stay WLS.
     """
     raw = text or ""
     signs, seen = [], set()
@@ -708,18 +709,20 @@ def station_keys(text):
             seen.add(sig)
             signs.append(sig)
 
-    for m in re.finditer(r"\(([KWkw][A-Za-z]{2,3})\)", raw):
+    for m in re.finditer(r"(?<![A-Za-z])([KWkw][A-Za-z]{2,3})(?![A-Za-z])", raw):
         add(m.group(1))
-    for m in re.finditer(
-        r"(?:^|[^A-Za-z])([KWkw][A-Za-z]{2,3})(?:-(?:DT|LD|CD|TV))?(?:\.[A-Za-z0-9])",
-        raw,
-    ):
-        add(m.group(1))
-    compact = re.sub(r"[^A-Za-z0-9]+", "", raw).lower()
-    if re.fullmatch(r"[kw][a-z]{2,3}", compact):
-        add(compact)
     if signs:
         return signs
+    low = raw.lower()
+    nyc = re.search(r"new\s*york", low) is not None
+    if nyc and re.search(r"fox\s*5(?!\d)", low):
+        return ["wnyw"]
+    if nyc and re.search(r"abc\s*7(?!\d)", low):
+        return ["wabc"]
+    if re.search(r"\bms\s*now\b", low) or re.search(r"\bsny\b", low):
+        return ["msnbc" if re.search(r"\bms\s*now\b", low) else "sny"]
+    if re.search(r"sports\s*net\s*new\s*york", low):
+        return ["sny"]
     tokens = tokenize(raw, id_mode=True)
     if re.search(r"backup|ᵇᵏ", raw, re.I):
         while tokens and tokens[-1].isdigit():
@@ -822,15 +825,22 @@ def copy_shared_listings(live, provider_24, provider_assigned, free_assigned):
             available[eid] = plist
     donors = {}
 
+    blobs = {}
+
     def rank(eid, key):
+        low = blobs.get(eid, "").lower()
+        # Prefer the New York feed when several stations share a call sign.
+        nyc = 0 if key in {"wcbs", "wnbc", "wnyw", "wabc"} and "new york" in low else 1
         flat = re.sub(r"[^a-z0-9]+", "", eid.lower())
-        return (0 if flat.startswith(key) else 1, len(eid), -len(available[eid]))
+        starts = 0 if flat.startswith(key) else 1
+        return (nyc, starts, len(eid), -len(available[eid]))
 
     for ch in live:
         eid = emit_id_for(ch)
         if eid not in available:
             continue
         texts = (ch.get("tvg_id"), ch.get("tvg_name"), ch.get("name"))
+        blobs[eid] = " ".join(t for t in texts if t)
         keys = []
         for text in texts:
             keys.extend(station_keys(text or ""))
