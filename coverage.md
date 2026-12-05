@@ -2,23 +2,23 @@
 
 Guide: https://raw.githubusercontent.com/jcarrow12/tivimate-epg/main/epg.xml.gz
 
-Generated: 2026-12-05 03:07 UTC
+Generated: 2026-12-05 03:27 UTC
 
 | | |
 | --- | ---: |
 | Live channels | 57612 |
-| Covered by provider EPG | 6603 |
-| Added in this file | 5398 |
-| Still uncovered | 45611 |
-| Channels in published file | 4735 |
-| Programmes in published file | 339911 |
-| Compressed size | 3.1 MB |
+| Covered by provider EPG | 6601 |
+| Added in this file | 6381 |
+| Still uncovered | 44630 |
+| Channels in published file | 5705 |
+| Programmes in published file | 413462 |
+| Compressed size | 3.8 MB |
 
 The published file is a supplement. It contains only channels the provider guide does not already cover, and only channels that have programmes. Add it in TiviMate next to the provider XMLTV URL.
 
 ## Still uncovered
 
-### MX| MEXICO ⱽᴵᴾ (1232)
+### MX| MEXICO ⱽᴵᴾ (1225)
 
 - ####### MEXICO ⱽᴵᴾ #######
 - VIP: 11 TV (CAMARGO)
@@ -737,13 +737,6 @@ The published file is a supplement. It contains only channels the provider guide
 - VIP: JUSTICIA TV
 - VIP: JUSTICIA TV (SAN JUAN DEL RIO)
 - VIP: JUSTICIA TV (TEHUACAN)
-- VIP: KPBS (CIUDAD JUAREZ)
-- VIP: KPBS (ENSENADA)
-- VIP: KPBS (TIJUANA)
-- VIP: KPBS HD (CIUDAD JUAREZ)
-- VIP: KPBS HD (ENSENADA)
-- VIP: KPBS HD (TIJUANA)
-- VIP: KSCE HD (CIUDAD JUAREZ)
 - VIP: LAS ESTRELLAS
 - VIP: LAS ESTRELLAS (AGUASCALIENTES)
 - VIP: LAS ESTRELLAS (ALTAMIRA)
@@ -2008,13 +2001,19 @@ The published file is a supplement. It contains only channels the provider guide
 - ENDED | #5 NORTH CAROLINA VS. #4 TENNESSEE (SECOND ROUND) | Fri 04 Dec 18:30
 - ENDED | #6 NORTHEASTERN VS. BOSTON COLLEGE | Fri 04 Dec 14:00 EST (US) | 8K
 - ENDED | #6 OREGON STATE VS. #1 INDIANA (QUARTERFINAL) | Fri 04 Dec 19:00 EST
+- ENDED | #6 UCLA VS. #3 ARIZONA STATE (SECOND ROUND) | Fri 04 Dec 20:00 EST (US)
+- ENDED | #7 CREIGHTON VS. #2 WISCONSIN (SECOND ROUND) | Fri 04 Dec 20:00 EST
 - ENDED | #7 UCONN VS. BOSTON UNIVERSITY | Fri 04 Dec 18:00 EST (US) | 8K
 - ENDED | #8 MARQUETTE VS. #1 LOUISVILLE (SECOND ROUND) | Fri 04 Dec 19:00 EST
+- ENDED | #8 MIAMI VS. #1 NEBRASKA (SECOND ROUND) | Fri 04 Dec 20:00 EST (US) |
 - ENDED | #8 MICHIGAN STATE VS. #1 PITTSBURGH (SECOND ROUND) | Fri 04 Dec 19:00
 - ENDED | #8 WASHINGTON VS. #1 KENTUCKY (SECOND ROUND) | Fri 04 Dec 19:00 EST
 - ENDED | #9 QUINNIPIAC VS. DARTMOUTH | Fri 04 Dec 18:00 EST (US) | 8K EXCLUSIVE
 - ENDED | AMERICAN UNIVERSITY VS. #4 PURDUE (FIRST ROUND) | Fri 04 Dec 19:00 EST
+- ENDED | AUGUSTANA COLLEGE VS. LOYOLA CHICAGO | Fri 04 Dec 20:00 EST (US) | 8K
 - ENDED | BALL STATE VS. CINCINNATI | Fri 04 Dec 18:30 EST (US) | 8K EXCLUSIVE |
+- ENDED | BELMONT VS. #3 VANDERBILT (FIRST ROUND) | Fri 04 Dec 20:00 EST (US) |
+- ENDED | BRADLEY VS. NORTH TEXAS | Fri 04 Dec 20:00 EST (US) | 8K EXCLUSIVE |
 - ENDED | BROWN VS. BRYANT | Fri 04 Dec 18:00 EST (US) | 8K EXCLUSIVE | US: ESPN+
 - ENDED | BRYANT VS. BROWN (DIVING) | Fri 04 Dec 17:00 EST (US) | 8K EXCLUSIVE |
 - ENDED | BRYANT VS. BROWN (SWIMMING) | Fri 04 Dec 17:00 EST (US) | 8K EXCLUSIVE
@@ -2032,12 +2031,15 @@ The published file is a supplement. It contains only channels the provider guide
 - ENDED | GEORGIA SOUTHERN VS. #7 STANFORD (FIRST ROUND) | Fri 04 Dec 16:30 EST
 - ENDED | GEORGIA VS. #5 MINNESOTA (FIRST ROUND) | Fri 04 Dec 17:00 EST (US) | 8K
 - ENDED | GRAND SLAM OF CURLING: OPEN | Fri 04 Dec 11:30 EST (US) | 8K EXCLUSIVE
+- ENDED | GRAND SLAM OF CURLING: OPEN | Fri 04 Dec 19:30 EST (US) | 8K EXCLUSIVE
 - ENDED | HARVARD VS. #23 WEST VIRGINIA | Fri 04 Dec 19:00 EST (US) | 8K
 - ENDED | HARVARD VS. RPI | Fri 04 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+
+- ENDED | INCARNATE WORD VS. #2 SMU (FIRST ROUND) | Fri 04 Dec 20:00 EST (US) |
 - ENDED | JAI ALAI (SEMIFINAL) | Fri 04 Dec 15:00 EST (US) | 8K EXCLUSIVE | US:
 - ENDED | JAY HILL INTRODUCTORY PRESS CONFERENCE | Fri 04 Dec 16:00 EST (US) | 8K
 - ENDED | JOHN CARROLL, OHIO NORTHERN, BOWLING GREEN | Fri 04 Dec 18:01 EST (US)
 - ENDED | LIPSCOMB VS. #6 INDIANA (FIRST ROUND) | Fri 04 Dec 17:00 EST (US) | 8K
+- ENDED | LYNN UNIVERSITY VS. FERRIS STATE (SEMIFINAL #2) | Fri 04 Dec 20:00 EST
 - ENDED | MAINE VS. NEW HAMPSHIRE | Fri 04 Dec 19:00 EST (US) | 8K EXCLUSIVE |
 - ENDED | MANHATTAN VS. FAIRFIELD | Fri 04 Dec 19:00 EST (US) | 8K EXCLUSIVE |
 - ENDED | MARQUETTE VS. XAVIER | Fri 04 Dec 11:00 EST (US) | 8K EXCLUSIVE | US:
@@ -2046,6 +2048,7 @@ The published file is a supplement. It contains only channels the provider guide
 - ENDED | MORGAN STATE VS. SOUTH FLORIDA | Fri 04 Dec 19:00 EST (US) | 8K
 - ENDED | MOUNT ST. MARY'S VS. NIAGARA | Fri 04 Dec 18:30 EST (US) | 8K EXCLUSIVE
 - ENDED | NEW HAMPSHIRE VS. MAINE | Fri 04 Dec 18:30 EST (US) | 8K EXCLUSIVE |
+- ENDED | PAPILLION LA VISTA (MO) VS. LIBERTY (MO) | Fri 04 Dec 20:00 EST (US) |
 - ENDED | PEPPERDINE VS. #5 TEXAS (FIRST ROUND) | Fri 04 Dec 17:30 EST (US) | 8K
 - ENDED | PROVIDENCE VS. MERRIMACK | Fri 04 Dec 17:05 EST (US) | 8K EXCLUSIVE |
 - ENDED | PROVIDENCE VS. ST. JOHN'S | Fri 04 Dec 14:00 EST (US) | 8K EXCLUSIVE |
@@ -2055,6 +2058,8 @@ The published file is a supplement. It contains only channels the provider guide
 - ENDED | RIT VS. COLGATE | Fri 04 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+
 - ENDED | RPI VS. #12 YALE | Fri 04 Dec 18:00 EST (US) | 8K EXCLUSIVE | US: ESPN+
 - ENDED | SACRED HEART VS. MARIST | Fri 04 Dec 19:00 EST (US) | 8K EXCLUSIVE |
+- ENDED | SAM HOUSTON VS. RICE | Fri 04 Dec 20:00 EST (US) | 8K EXCLUSIVE | US:
+- ENDED | SCHREINER VS. TARLETON STATE | Fri 04 Dec 20:00 EST (US) | 8K EXCLUSIVE
 - ENDED | SETON HALL VS. BUTLER | Fri 04 Dec 19:00 EST (US) | 8K EXCLUSIVE | US:
 - ENDED | SKECHERS WORLD CHAMPIONS CUP SUPPORTING SHRINERS CHILDREN'S (DAY TWO) |
 - ENDED | SOUTH ALABAMA VS. NORTH FLORIDA | Fri 04 Dec 19:00 EST (US) | 8K
@@ -2062,34 +2067,23 @@ The published file is a supplement. It contains only channels the provider guide
 - ENDED | ST. LAWRENCE VS. #11 QUINNIPIAC | Fri 04 Dec 19:00 EST (US) | 8K
 - ENDED | THE GOLICS | Fri 04 Dec 10:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 2
 - ENDED | THE PAT MCAFEE SHOW | Fri 04 Dec 12:00 EST (US) | 8K EXCLUSIVE | US:
+- ENDED | TOWSON VS. #4 TCU (FIRST ROUND) | Fri 04 Dec 20:00 EST (US) | 8K
 - ENDED | TULSA VS. #4 KANSAS (FIRST ROUND) | Fri 04 Dec 19:30 EST (US) | 8K
 - ENDED | UMASS LOWELL VS. BOSTON COLLEGE | Fri 04 Dec 19:00 EST (US) | 8K
 - ENDED | UNION VS. BROWN | Fri 04 Dec 17:59 EST (US) | 8K EXCLUSIVE | US: ESPN+
 - ENDED | VERMONT VS. HOLY CROSS | Fri 04 Dec 18:00 EST (US) | 8K EXCLUSIVE | US:
 - ENDED | WAGNER VS. HIGH POINT | Fri 04 Dec 19:00 EST (US) | 8K EXCLUSIVE | US:
 - ENDED | WARRIORS VS. CHARGERS (SEMIFINAL) | Fri 04 Dec 19:00 EST (US) | 8K
+- ENDED | WARTBURG VS. NORTHERN IOWA | Fri 04 Dec 20:00 EST (US) | 8K EXCLUSIVE |
 - ENDED | WIMBORNE TOWN FC VS. BRADFORD CITY (ROUND 2) | Fri 04 Dec 14:20 EST
 - ENDED | YALE VS. #7 WESTERN KENTUCKY (FIRST ROUND) | Fri 04 Dec 17:00 EST (US)
 - LIVE | #6 MISSOURI VS. #3 OREGON (SECOND ROUND) | Fri 04 Dec 21:00 EST (US) |
 - LIVE | #6 TEXAS A&M VS. #3 BYU (SECOND ROUND) | Fri 04 Dec 21:00 EST (US) | 8K
-- LIVE | #6 UCLA VS. #3 ARIZONA STATE (SECOND ROUND) | Fri 04 Dec 20:00 EST (US)
-- LIVE | #7 CREIGHTON VS. #2 WISCONSIN (SECOND ROUND) | Fri 04 Dec 20:00 EST (US)
-- LIVE | #8 MIAMI VS. #1 NEBRASKA (SECOND ROUND) | Fri 04 Dec 20:00 EST (US) | 8K
-- LIVE | AUGUSTANA COLLEGE VS. LOYOLA CHICAGO | Fri 04 Dec 20:00 EST (US) | 8K
-- LIVE | BELMONT VS. #3 VANDERBILT (FIRST ROUND) | Fri 04 Dec 20:00 EST (US) | 8K
 - LIVE | BOISE STATE VS. SAN FRANCISCO | Fri 04 Dec 21:00 EST (US) | 8K EXCLUSIVE
-- LIVE | BRADLEY VS. NORTH TEXAS | Fri 04 Dec 20:00 EST (US) | 8K EXCLUSIVE | US:
 - LIVE | BUFFALO SABRES VS. VANCOUVER CANUCKS | Fri 04 Dec 20:30 EST (US) | 8K
-- LIVE | GRAND SLAM OF CURLING: OPEN | Fri 04 Dec 19:30 EST (US) | 8K EXCLUSIVE |
-- LIVE | INCARNATE WORD VS. #2 SMU (FIRST ROUND) | Fri 04 Dec 20:00 EST (US) | 8K
-- LIVE | LYNN UNIVERSITY VS. FERRIS STATE (SEMIFINAL #2) | Fri 04 Dec 20:00 EST
-- LIVE | PAPILLION LA VISTA (MO) VS. LIBERTY (MO) | Fri 04 Dec 20:00 EST (US) |
-- LIVE | SAM HOUSTON VS. RICE | Fri 04 Dec 20:00 EST (US) | 8K EXCLUSIVE | US:
+- LIVE | HAWAI'I VS. LOYOLA MARYMOUNT | Fri 04 Dec 22:00 EST (US) | 8K EXCLUSIVE
 - LIVE | SAN JOSE SHARKS VS. NEW YORK ISLANDERS | Fri 04 Dec 18:30 EST (US) | 8K
-- LIVE | SCHREINER VS. TARLETON STATE | Fri 04 Dec 20:00 EST (US) | 8K EXCLUSIVE
 - LIVE | SEATTLE KRAKEN VS. ANAHEIM DUCKS | Fri 04 Dec 21:30 EST (US) | 8K
-- LIVE | TOWSON VS. #4 TCU (FIRST ROUND) | Fri 04 Dec 20:00 EST (US) | 8K
-- LIVE | WARTBURG VS. NORTHERN IOWA | Fri 04 Dec 20:00 EST (US) | 8K EXCLUSIVE |
 - NEXT | #10 CORNELL VS. ST. LAWRENCE | Sat 05 Dec 14:00 EST (US) | 8K EXCLUSIVE
 - NEXT | #13 COLGATE VS. #5 CLARKSON | Sat 05 Dec 14:50 EST (US) | 8K EXCLUSIVE |
 - NEXT | #14 BOSTON UNIVERSITY VS. COLGATE | Sat 05 Dec 17:00 EST (US) | 8K
@@ -2158,7 +2152,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NEXT | HARDIN-SIMMONS VS. WISCONSIN-PLATTEVILLE (THIRD ROUND) | Sat 05 Dec
 - NEXT | HARVARD VS. MONTANA STATE (SECOND ROUND) | Sat 05 Dec 15:00 EST (US) |
 - NEXT | HARVARD VS. UNION | Sat 05 Dec 17:00 EST (US) | 8K EXCLUSIVE | US: ESPN+
-- NEXT | HAWAI'I VS. LOYOLA MARYMOUNT | Fri 04 Dec 22:00 EST (US) | 8K EXCLUSIVE
 - NEXT | HBCU & NEW ENGLAND CHALLENGE | Sat 05 Dec 12:00 EST (US) | 8K EXCLUSIVE
 - NEXT | HOUSTON CHRISTIAN VS. MCNEESE | Sat 05 Dec 14:00 EST (US) | 8K EXCLUSIVE
 - NEXT | IDAHO VS. PORTLAND STATE | Sat 05 Dec 17:00 EST (US) | 8K EXCLUSIVE |
@@ -2257,7 +2250,7 @@ The published file is a supplement. It contains only channels the provider guide
 - NEXT | YALE VS. DELAWARE | Sat 05 Dec 14:00 EST (US) | 8K EXCLUSIVE | US: ESPN+
 - NEXT | YOUNGSTOWN STATE VS. ROBERT MORRIS | Sat 05 Dec 13:00 EST (US) | 8K
 
-### US| FLO ⱽᴵᴾ PPV (1001)
+### US| FLO ⱽᴵᴾ PPV (957)
 
 - ####### FLO ⱽᴵᴾ PPV #######
 - (FLSP 001) | Bangladesh vs South Africa _ Cricket (Bangladesh vs South Africa)
@@ -2265,15 +2258,6 @@ The published file is a supplement. It contains only channels the provider guide
 - (FLSP 003) | wrestling: Clash of Titans (Mat 1) (2026-12-04 09:00:05)
 - (FLSP 004) | wrestling: Clash of Titans (Mat 2) (2026-12-04 09:00:10)
 - (FLSP 005) | wrestling: Clash of Titans (Mat 3) (2026-12-04 09:00:15)
-- (FLSP 006) | wrestling: CPM Border Wars XIV (GO1) (2026-12-04 09:00:20)
-- (FLSP 007) | wrestling: CPM Border Wars XIV (Blue) (2026-12-04 09:00:25)
-- (FLSP 008) | wrestling: CPM Border Wars XIV (Green (Cafe)) (2026-12-04 09:00:30)
-- (FLSP 009) | wrestling: CPM Border Wars XIV (MBH (Cafe)) (2026-12-04 09:00:35)
-- (FLSP 010) | wrestling: CPM Border Wars XIV (GO2) (2026-12-04 09:00:40)
-- (FLSP 011) | wrestling: CPM Border Wars XIV (Green/white Cafe) (2026-12-04
-- (FLSP 012) | wrestling: CPM Border Wars XIV (Red) (2026-12-04 09:00:50)
-- (FLSP 013) | wrestling: CPM Border Wars XIV (Green Cafeteria) (2026-12-04
-- (FLSP 014) | wrestling: CPM Border Wars XIV (Green/White (Cafe)) (2026-12-04
 - (FLSP 015) | wrestling: Messiah Petrofes Invitational (Mat 4) (2026-12-04
 - (FLSP 016) | wrestling: Messiah Petrofes Invitational (Mat 5) (2026-12-04
 - (FLSP 017) | wrestling: Messiah Petrofes Invitational (Mat 6) (2026-12-04
@@ -2282,12 +2266,6 @@ The published file is a supplement. It contains only channels the provider guide
 - (FLSP 020) | wrestling: Messiah Petrofes Invitational (Mat 3) (2026-12-04
 - (FLSP 021) | Desert Vipers vs Sharjah Warriorz _ Cricket (Vipers vs Warriorz)
 - (FLSP 022) | racing: Snowbird Outlaw Nationals at Bradenton Motorsports Park
-- (FLSP 023) | wrestling: Jay Border Wars (2025 Jay Border Wars) (2026-12-04
-- (FLSP 024) | wrestling: Jay Border Wars (Mat 2) (2026-12-04 10:00:10)
-- (FLSP 025) | wrestling: Jay Border Wars (Mat 1) (2026-12-04 10:00:15)
-- (FLSP 026) | wrestling: Jay Border Wars (Mat 3) (2026-12-04 10:00:20)
-- (FLSP 027) | wrestling: Jay Border Wars (Mat 5) (2026-12-04 10:00:25)
-- (FLSP 028) | wrestling: Jay Border Wars (Mat 4) (2026-12-04 10:00:30)
 - (FLSP 029) | wrestling: Top of Oklahoma (Ponca City Girls) (2026-12-04 10:00:35)
 - (FLSP 030) | wrestling: Top of Oklahoma (Mat 1) (2026-12-04 10:00:40)
 - (FLSP 031) | wrestling: Top of Oklahoma (Mat 2) (2026-12-04 10:00:45)
@@ -2342,17 +2320,6 @@ The published file is a supplement. It contains only channels the provider guide
 - (FLSP 080) | wrestling: 5th Annual Walnut Girls Invitational (Mat 7)
 - (FLSP 081) | wrestling: Enterprise Kick Off _Boys & Girls (Mat 2) (2026-12-04
 - (FLSP 082) | wrestling: Enterprise Kick Off _Boys & Girls (Mat 1) (2026-12-04
-- (FLSP 083) | wrestling: Cliff Keen Las Vegas Invitational (Mat 2) (2026-12-04
-- (FLSP 084) | wrestling: Cliff Keen Las Vegas Invitational (Mat 1) (2026-12-04
-- (FLSP 085) | wrestling: Cliff Keen Las Vegas Invitational (Mat 9) (2026-12-04
-- (FLSP 086) | wrestling: Cliff Keen Las Vegas Invitational (Mat 3) (2026-12-04
-- (FLSP 087) | wrestling: Cliff Keen Las Vegas Invitational (Mat 4) (2026-12-04
-- (FLSP 088) | wrestling: Cliff Keen Las Vegas Invitational (Mat 6) (2026-12-04
-- (FLSP 089) | wrestling: Cliff Keen Las Vegas Invitational (Mat 8) (2026-12-04
-- (FLSP 090) | wrestling: Cliff Keen Las Vegas Invitational (Mat 7) (2026-12-04
-- (FLSP 091) | wrestling: Cliff Keen Las Vegas Invitational (Mat 10) (2026-12-04
-- (FLSP 092) | wrestling: Cliff Keen Las Vegas Invitational (Mat 5) (2026-12-04
-- (FLSP 093) | wrestling: Cliff Keen Las Vegas Invitational (Boutboard)
 - (FLSP 094) | wrestling: Dan Gable Donnybrook (Mat 4) (2026-12-04 12:30:00)
 - (FLSP 095) | wrestling: Dan Gable Donnybrook (Mat 5) (2026-12-04 12:30:05)
 - (FLSP 096) | wrestling: Dan Gable Donnybrook (Mat 6) (2026-12-04 12:30:10)
@@ -2386,15 +2353,6 @@ The published file is a supplement. It contains only channels the provider guide
 - (FLSP 124) | wrestling: 10th annual R.M. PARKS (MAT1) (2026-12-04 15:01:10)
 - (FLSP 125) | wrestling: 10th annual R.M. PARKS (MAT 2) (2026-12-04 15:01:15)
 - (FLSP 126) | wrestling: 10th annual R.M. PARKS (MAT3) (2026-12-04 15:01:20)
-- (FLSP 127) | wrestling: Cliff Keen Independence Invitational (Bout Board)
-- (FLSP 128) | wrestling: Cliff Keen Independence Invitational (Mat 1)
-- (FLSP 129) | wrestling: Cliff Keen Independence Invitational (Mat 2)
-- (FLSP 130) | wrestling: Cliff Keen Independence Invitational (Mat 3)
-- (FLSP 131) | wrestling: Cliff Keen Independence Invitational (Mat 4)
-- (FLSP 132) | wrestling: Cliff Keen Independence Invitational (Mat 5)
-- (FLSP 133) | wrestling: Cliff Keen Independence Invitational (Mat 6)
-- (FLSP 134) | wrestling: Cliff Keen Independence Invitational (Mat 7)
-- (FLSP 135) | wrestling: Cliff Keen Independence Invitational (Mat 8)
 - (FLSP 136) | hockey: Albright vs Wilkes _ Men`s (Albright vs Wilkes)
 - (FLSP 137) | hockey: North Shore U17 vs BWC Academy U17 (Home) (2026-12-04
 - (FLSP 138) | hockey: N. Alberta U18 Fem. Prep vs Edge School U18 Fem. Prep
@@ -2437,7 +2395,6 @@ The published file is a supplement. It contains only channels the provider guide
 - (FLSP 175) | wrestling: Hilltopper Havoc Duals (Mat 2) (2026-12-04 17:00:40)
 - (FLSP 176) | wrestling: Hilltopper Havoc Duals (Mat 3) (2026-12-04 17:00:45)
 - (FLSP 177) | wrestling: Hilltopper Havoc Duals (Mat 4) (2026-12-04 17:00:50)
-- (FLSP 178) | grappling: Fight to Win 331 (Fight to Win 331) (2026-12-04
 - (FLSP 179) | hockey: New England College vs Plymouth State _ Women`s (NEC vs
 - (FLSP 180) | hockey: OHA Edmonton U17 vs Pilot Mound Hockey Academy U17 (Home)
 - (FLSP 181) | hoops: CCNY vs Brooklyn College _ Women`s (CCNY vs Brooklyn
@@ -2845,12 +2802,6 @@ The published file is a supplement. It contains only channels the provider guide
 - (FLSP 584) | rugby: Castres vs Lyon (Castres vs Lyon) (2026-12-05 10:35:05)
 - (FLSP 585) | rugby: Perpignan vs Clermont (Perpignan vs Clermont) (2026-12-05
 - (FLSP 586) | rugby: RC Vannes vs Bayonne (RC Vannes vs Bayonne) (2026-12-05
-- (FLSP 587) | wrestling: War Games (Independence) (2026-12-05 11:00:00)
-- (FLSP 588) | wrestling: War Games (Gold Memorial) (2026-12-05 11:00:05)
-- (FLSP 589) | wrestling: War Games (Grey Memorial) (2026-12-05 11:00:10)
-- (FLSP 590) | wrestling: War Games (Black Memorial) (2026-12-05 11:00:15)
-- (FLSP 591) | wrestling: War Games (Panther Creek) (2026-12-05 11:00:20)
-- (FLSP 592) | wrestling: War Games (Lone Star) (2026-12-05 11:00:25)
 - (FLSP 593) | wrestling: Forged in the North (Mat 2) (2026-12-05 11:00:30)
 - (FLSP 594) | wrestling: Forged in the North (Mat 3) (2026-12-05 11:00:35)
 - (FLSP 595) | wrestling: Forged in the North (Mat 4) (2026-12-05 11:00:40)
@@ -3218,7 +3169,6 @@ The published file is a supplement. It contains only channels the provider guide
 - (FLSP 958) | wrestling: Campbell vs Appalachian State _ Men`s (Campbell vs App
 - (FLSP 959) | wrestling: Southern Virginia vs Shenandoah University (Southern
 - (FLSP 960) | wrestling: Central (St. Joseph)_ MO @ Liberty_ MO (Mat 1)
-- (FLSP 961) | wrestling: Wis._Oshkosh_ WI @ Saint John`s (MN)_ MN (Mat 1)
 - (FLSP 962) | wrestling: Spring Grove Area Hs_ PA @ Chambersburg Area Hs_ PA
 - (FLSP 963) | wrestling: American Fork_ UT @ Riverton_ UT (Mat 1) (2026-12-10
 - (FLSP 964) | New Zealand vs Australia _ Cricket (New Zealand vs Australia)
@@ -3227,7 +3177,6 @@ The published file is a supplement. It contains only channels the provider guide
 - (FLSP 967) | Indonesia U19 vs India U19 _ Women`s Cricket (Indonesia U19 vs
 - (FLSP 968) | racing: Lucas Oil Late Model Dirt Series Banquet (Lucas Oil Late
 - (FLSP 969) | varsity: Pro Cheer League: The Greatest Show (Pro Cheer League:
-- (FLSP 970) | track: Nobody Asked Us with Des & Kara _ Brooks XC Edition (Nobody
 - (FLSP 971) | wrestling: Penn Manor Holiday Tournament (Mat 3) (2026-12-11
 - (FLSP 972) | wrestling: Penn Manor Holiday Tournament (Mat 4) (2026-12-11
 - (FLSP 973) | wrestling: Penn Manor Holiday Tournament (Mat 5) (2026-12-11
@@ -3261,7 +3210,7 @@ The published file is a supplement. It contains only channels the provider guide
 - US (Flo 481) | [Hockey|2025 Sherbrooke Phoenix vs Chicoutimi Sagueneens Home]
 - US (Flo 920) | [FC|2025 UAH vs Spring Hill College _ Women`s] (2025-11-02
 
-### US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ (838)
+### US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ (829)
 
 - ##### AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ #####
 - AT&T: 123 GO! ᴿᴬᵂ
@@ -3435,7 +3384,6 @@ The published file is a supplement. It contains only channels the provider guide
 - AT&T: CINEVAULT ᴿᴬᵂ
 - AT&T: CIRCLE ᴿᴬᵂ
 - AT&T: CLASSIC CAR AUCTIONS BY HISTORY ᴿᴬᵂ
-- AT&T: CLASSIC DOCTOR WHO ᴿᴬᵂ
 - AT&T: CLEVELAND CAVALIERS ᴿᴬᵂ
 - AT&T: CLEVELAND GUARDIANS ᴿᴬᵂ
 - AT&T: CMT ᴿᴬᵂ
@@ -3443,7 +3391,6 @@ The published file is a supplement. It contains only channels the provider guide
 - AT&T: CNN ᴿᴬᵂ
 - AT&T: COLD CASE FILES ᴿᴬᵂ
 - AT&T: COLORADO ROCKIES ᴿᴬᵂ
-- AT&T: COMBAT WAR CHANNEL ᴿᴬᵂ
 - AT&T: COMEDY CENTRAL PLUTO TV ᴿᴬᵂ
 - AT&T: COMEDY CENTRAL ᴿᴬᵂ
 - AT&T: COMEDY DYNAMICS ᴿᴬᵂ
@@ -3567,7 +3514,6 @@ The published file is a supplement. It contains only channels the provider guide
 - AT&T: FOX 35 LOCAL ORLANDO ᴿᴬᵂ
 - AT&T: FOX 4 LOCAL DALLAS | FORT WORTH ᴿᴬᵂ
 - AT&T: FOX 5 LOCAL ATLANTA ᴿᴬᵂ
-- AT&T: FOX 5 LOCAL NEW YORK ᴿᴬᵂ
 - AT&T: FOX 5 LOCAL WASHINGTON DC ᴿᴬᵂ
 - AT&T: FOX 6 LOCAL MILWAUKEE ᴿᴬᵂ
 - AT&T: FOX 7 LOCAL AUSTIN ᴿᴬᵂ
@@ -3643,7 +3589,6 @@ The published file is a supplement. It contains only channels the provider guide
 - AT&T: HLN ᴿᴬᵂ
 - AT&T: HOME.MADE.NATION ᴿᴬᵂ
 - AT&T: HOMEFUL ᴿᴬᵂ
-- AT&T: HONG KONG FIGHT CLUB ᴿᴬᵂ
 - AT&T: HORROR BY ALTER ᴿᴬᵂ
 - AT&T: HORROR MACHINE ᴿᴬᵂ
 - AT&T: HORROR PLUS ᴿᴬᵂ
@@ -3684,7 +3629,6 @@ The published file is a supplement. It contains only channels the provider guide
 - AT&T: JUS ONE ᴿᴬᵂ
 - AT&T: JUS PUNJABI CANADA ᴿᴬᵂ
 - AT&T: KANSAS CITY ROYALS ᴿᴬᵂ
-- AT&T: KIM’S CONVENIENCE ᴿᴬᵂ
 - AT&T: KNOCK BHAKTI ᴿᴬᵂ
 - AT&T: KNOCK NEWS ᴿᴬᵂ
 - AT&T: KNOCK TV ᴿᴬᵂ
@@ -3757,7 +3701,6 @@ The published file is a supplement. It contains only channels the provider guide
 - AT&T: MOVIESPHERE BY LIONSGATE ᴿᴬᵂ
 - AT&T: MOVIESPHERE GOLD ᴿᴬᵂ
 - AT&T: MR BEAN LIVE ACTION ᴿᴬᵂ
-- AT&T: MS NOW ᴿᴬᵂ
 - AT&T: MSG SPORTSZONE ᴿᴬᵂ
 - AT&T: MTV BIGGEST POP PLUTO TV ᴿᴬᵂ
 - AT&T: MTV PLUTO TV ᴿᴬᵂ
@@ -3926,7 +3869,6 @@ The published file is a supplement. It contains only channels the provider guide
 - AT&T: SNL VAULT ᴿᴬᵂ
 - AT&T: SONIC ᴿᴬᵂ
 - AT&T: SONY CINE ᴿᴬᵂ
-- AT&T: SONY KAL ᴿᴬᵂ
 - AT&T: SPARKTV: LIGHT & LOVE ᴿᴬᵂ
 - AT&T: SPEEDVISION ᴿᴬᵂ
 - AT&T: SPORTSGRID ᴿᴬᵂ
@@ -4071,8 +4013,6 @@ The published file is a supplement. It contains only channels the provider guide
 - AT&T: VIX DEPORTES 22 ᴿᴬᵂ
 - AT&T: VIX DEPORTES 23 ᴿᴬᵂ
 - AT&T: WANTED: DEAD OR ALIVE ᴿᴬᵂ
-- AT&T: WAPA AMERICA ᴿᴬᵂ
-- AT&T: WAPA+ ᴿᴬᵂ
 - AT&T: WASHINGTON MYSTICS ᴿᴬᵂ
 - AT&T: WASHINGTON NATIONALS ᴿᴬᵂ
 - AT&T: WASHINGTON WIZARDS ᴿᴬᵂ
@@ -4102,7 +4042,7 @@ The published file is a supplement. It contains only channels the provider guide
 - AT&T: ZONA TUDN ᴿᴬᵂ
 - AT&T: ¡HOLA! TV ᴿᴬᵂ
 
-### TR| RADIO MIX (711)
+### TR| RADIO MIX (707)
 
 - ####### RADIO MIX #######
 - TR: 74 Bartin FM
@@ -4324,7 +4264,6 @@ The published file is a supplement. It contains only channels the provider guide
 - TR: Kesmeşeker Fm
 - TR: Kilis Sultan Radyo
 - TR: Kiss FM
-- TR: Klas Radio
 - TR: Kolej FM
 - TR: Konya FM
 - TR: Kordon FM
@@ -4489,7 +4428,6 @@ The published file is a supplement. It contains only channels the provider guide
 - TR: Radyo Danger
 - TR: Radyo Dejavu
 - TR: Radyo Denge
-- TR: Radyo Dengê Kurdî
 - TR: Radyo Deniz
 - TR: Radyo Derman
 - TR: Radyo Deva
@@ -4568,7 +4506,6 @@ The published file is a supplement. It contains only channels the provider guide
 - TR: Radyo Kadirga
 - TR: Radyo Kafe Türk
 - TR: Radyo Kafses
-- TR: Radyo Kara Kutu
 - TR: Radyo Karamürsel
 - TR: Radyo Kent Polatli
 - TR: Radyo Kilim
@@ -4761,7 +4698,6 @@ The published file is a supplement. It contains only channels the provider guide
 - TR: Tozlu Frekans
 - TR: TR Radyo
 - TR: TRD – Türk Radyo Dünyası
-- TR: TRT Kurdî Radyo
 - TR: TRT Radyo 1
 - TR: Tur FM
 - TR: Turk Rap FM
@@ -4779,8 +4715,8 @@ The published file is a supplement. It contains only channels the provider guide
 - TR: Türkü FM
 - TR: Türkü Radyo
 - TR: Uludag FM
-- TR: Umut FM
 - TR: Umut Fm
+- TR: Umut FM
 - TR: UzmanFM
 - TR: Uşak Radyo Keyf
 - TR: Vav Radyo
@@ -4791,8 +4727,8 @@ The published file is a supplement. It contains only channels the provider guide
 - TR: X Nostalji
 - TR: X Radio
 - TR: Yeni Radyo " Her An Yeni "
-- TR: Yildiz Fm
 - TR: Yildiz FM
+- TR: Yildiz Fm
 - TR: Yildiz Radyo
 - TR: Yol Arkadaşım
 - TR: Yozgat FM
@@ -4816,7 +4752,7 @@ The published file is a supplement. It contains only channels the provider guide
 - TR: Şafak Radyo
 - TR: Şarkışla FM
 
-### US| ROKU ᴿᴬᵂ ⁶⁰ᶠᵖˢ (653)
+### US| ROKU ᴿᴬᵂ ⁶⁰ᶠᵖˢ (629)
 
 - ###### ROKU ᴿᴬᵂ ⁶⁰ᶠᵖˢ ######
 - RK: 48 HOURS ᴿᴬᵂ
@@ -4826,7 +4762,6 @@ The published file is a supplement. It contains only channels the provider guide
 - RK: ABC 20/20 ᴿᴬᵂ
 - RK: ABC LOCALISH ᴿᴬᵂ
 - RK: ABC NEWS LIVE ᴿᴬᵂ
-- RK: ABC7 WWSB ᴿᴬᵂ
 - RK: ABOUT K-CONTENT BY CJ ENM ᴿᴬᵂ
 - RK: ACC DIGITAL NETWORK ᴿᴬᵂ
 - RK: ACCORDING TO JIM ᴿᴬᵂ
@@ -4936,7 +4871,6 @@ The published file is a supplement. It contains only channels the provider guide
 - RK: CINEVAULT: WESTERNS ᴿᴬᵂ
 - RK: CIRCLE COUNTRY ᴿᴬᵂ
 - RK: CLASSIC CAR AUCTIONS BY HISTORY ᴿᴬᵂ
-- RK: CLASSIC DOCTOR WHO ᴿᴬᵂ
 - RK: CLASSIC MOVIE WESTERNS ᴿᴬᵂ
 - RK: CLEVELAND 19 NEWS PLUS ᴿᴬᵂ
 - RK: CMT PLUTO TV ᴿᴬᵂ
@@ -5026,14 +4960,12 @@ The published file is a supplement. It contains only channels the provider guide
 - RK: FOX 13 SEATTLE ᴿᴬᵂ
 - RK: FOX 13 TAMPA BAY ᴿᴬᵂ
 - RK: FOX 2 DETROIT ᴿᴬᵂ
-- RK: FOX 2 KTVU (BAY AREA) ᴿᴬᵂ
 - RK: FOX 26 HOUSTON ᴿᴬᵂ
 - RK: FOX 29 PHILADELPHIA ᴿᴬᵂ
 - RK: FOX 32 CHICAGO ᴿᴬᵂ
 - RK: FOX 35 ORLANDO ᴿᴬᵂ
 - RK: FOX 4 DALLAS/FT. WORTH ᴿᴬᵂ
 - RK: FOX 5 ATLANTA ᴿᴬᵂ
-- RK: FOX 5 NEW YORK ᴿᴬᵂ
 - RK: FOX 5 WASHINGTON D.C. ᴿᴬᵂ
 - RK: FOX 6 MILWAUKEE ᴿᴬᵂ
 - RK: FOX 7 AUSTIN ᴿᴬᵂ
@@ -5061,7 +4993,6 @@ The published file is a supplement. It contains only channels the provider guide
 - RK: GREAT AMERICAN ADVENTURES ᴿᴬᵂ
 - RK: GREAT BRITISH BAKING SHOW ᴿᴬᵂ
 - RK: GRIT XTRA ᴿᴬᵂ
-- RK: GROWING UP HIP HOP WETV ᴿᴬᵂ
 - RK: GUNSMOKE ᴿᴬᵂ
 - RK: HALLMARK EN ESPAÑOL ᴿᴬᵂ
 - RK: HALLMARK MOVIES & MORE ᴿᴬᵂ
@@ -5116,12 +5047,6 @@ The published file is a supplement. It contains only channels the provider guide
 - RK: JOHNNY CARSON TV ᴿᴬᵂ
 - RK: JUDGE NOSEY ᴿᴬᵂ
 - RK: JUST FOR LAUGHS GAGS ᴿᴬᵂ
-- RK: KABC ABC7 LOS ANGELES ᴿᴬᵂ
-- RK: KFSN ABC30 FRESNO ᴿᴬᵂ
-- RK: KGO ABC7 BAY AREA ᴿᴬᵂ
-- RK: KIRO 7 SEATTLE ᴿᴬᵂ
-- RK: KPTV FOX 12 OREGON NEWS ᴿᴬᵂ
-- RK: KTRK ABC13 HOUSTON ᴿᴬᵂ
 - RK: LA SAGA ᴿᴬᵂ
 - RK: LAFF MORE ᴿᴬᵂ
 - RK: LASSIE ᴿᴬᵂ
@@ -5214,7 +5139,6 @@ The published file is a supplement. It contains only channels the provider guide
 - RK: NFL CHANNEL ᴿᴬᵂ
 - RK: NHL ᴿᴬᵂ
 - RK: NHRA TV ᴿᴬᵂ
-- RK: NINJA KIDZ TV ᴿᴬᵂ
 - RK: NO RESERVATIONS ᴿᴬᵂ
 - RK: NOSEY ᴿᴬᵂ
 - RK: NOTICIAS TELEMUNDO AHORA ᴿᴬᵂ
@@ -5305,7 +5229,6 @@ The published file is a supplement. It contains only channels the provider guide
 - RK: STAR TREK ᴿᴬᵂ
 - RK: STARZ ENCORE ᴿᴬᵂ
 - RK: STARZ ᴿᴬᵂ
-- RK: STORAGE WARS BY A&E ᴿᴬᵂ
 - RK: STORIES BY AMC ᴿᴬᵂ
 - RK: STRAWBERRY SHORTCAKE ᴿᴬᵂ
 - RK: SUPER MARIO BROTHERS ᴿᴬᵂ
@@ -5443,25 +5366,14 @@ The published file is a supplement. It contains only channels the provider guide
 - RK: VIX PREMIUM DEPORTES 20 ᴿᴬᵂ
 - RK: VIX VILLANOS DE NOVELA ᴿᴬᵂ
 - RK: VR+ ᴿᴬᵂ
-- RK: WABC ABC7 NEW YORK ᴿᴬᵂ
-- RK: WAPA+ ᴿᴬᵂ
 - RK: WATCHLIST ᴿᴬᵂ
-- RK: WBTV NEWS 3 ᴿᴬᵂ
 - RK: WEATHERNATION ᴿᴬᵂ
 - RK: WELCOME HOME ᴿᴬᵂ
-- RK: WFTV 9 ORLANDO ᴿᴬᵂ
 - RK: WICKED TUNA ᴿᴬᵂ
 - RK: WILD 'N OUT ᴿᴬᵂ
 - RK: WILD WEST TV ᴿᴬᵂ
 - RK: WILDEARTH ᴿᴬᵂ
-- RK: WLS ABC7 CHICAGO ᴿᴬᵂ
 - RK: WOMEN'S SPORTS NETWORK ᴿᴬᵂ
-- RK: WPVI ABC6 PHILADELPHIA ᴿᴬᵂ
-- RK: WPXI PITTSBURGH ᴿᴬᵂ
-- RK: WSB ATLANTA ᴿᴬᵂ
-- RK: WSMV 4 NEWS ᴿᴬᵂ
-- RK: WSOC CHARLOTTE ᴿᴬᵂ
-- RK: WTVD ABC11 NORTH CAROLINA ᴿᴬᵂ
 - RK: X GAMES TV ᴿᴬᵂ
 - RK: XPLORE ᴿᴬᵂ
 - RK: XTREME OUTDOOR PRESENTED BY HISTORY ᴿᴬᵂ
@@ -5472,7 +5384,7 @@ The published file is a supplement. It contains only channels the provider guide
 - RK: Z NATION ᴿᴬᵂ
 - RK: ÚN TV ᴿᴬᵂ
 
-### US| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ (617)
+### US| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ (602)
 
 - PRIME: 20/20 ᴿᴬᵂ
 - PRIME: 24/7 LAUGHS ᴿᴬᵂ
@@ -5493,7 +5405,6 @@ The published file is a supplement. It contains only channels the provider guide
 - PRIME: ABC7 BAY AREA ᴿᴬᵂ
 - PRIME: ABC7 CHICAGO ᴿᴬᵂ
 - PRIME: ABC7 LOS ANGELES ᴿᴬᵂ
-- PRIME: ABC7 NEW YORK ᴿᴬᵂ
 - PRIME: ACC DIGITAL NETWORK ᴿᴬᵂ
 - PRIME: ACCORDING TO JIM ᴿᴬᵂ
 - PRIME: ACCUWEATHER NOW ᴿᴬᵂ
@@ -5568,7 +5479,6 @@ The published file is a supplement. It contains only channels the provider guide
 - PRIME: CARTOON REWIND ᴿᴬᵂ
 - PRIME: CASO CERRADO ᴿᴬᵂ
 - PRIME: CBC NEWS ᴿᴬᵂ
-- PRIME: CBS HOUSTON NEWS (KHOU 11) ᴿᴬᵂ
 - PRIME: CBS NEWS 24/7 ᴿᴬᵂ
 - PRIME: CBS NEWS BAY AREA ᴿᴬᵂ
 - PRIME: CBS NEWS BOSTON ᴿᴬᵂ
@@ -5582,7 +5492,6 @@ The published file is a supplement. It contains only channels the provider guide
 - PRIME: CBS NEWS PITTSBURGH ᴿᴬᵂ
 - PRIME: CBS NEWS TEXAS ᴿᴬᵂ
 - PRIME: CBS SPORTS GOLAZO NETWORK ᴿᴬᵂ
-- PRIME: CBS WASHINGTON DC NEWS (WUSA 9) ᴿᴬᵂ
 - PRIME: CELEBRITY NAME GAME ᴿᴬᵂ
 - PRIME: CHAOS ON CAM BY A&E ᴿᴬᵂ
 - PRIME: CHASING CRIMINALS ᴿᴬᵂ
@@ -5600,12 +5509,10 @@ The published file is a supplement. It contains only channels the provider guide
 - PRIME: CIRQUE DU SOLEIL ᴿᴬᵂ
 - PRIME: CLASSIC CAR AUCTIONS ᴿᴬᵂ
 - PRIME: CLASSIC CINEMA ᴿᴬᵂ
-- PRIME: CLASSIC DOCTOR WHO ᴿᴬᵂ
 - PRIME: CNN HEADLINES ᴿᴬᵂ
 - PRIME: CNN ORIGINALS ᴿᴬᵂ
 - PRIME: CNÑ XPRESS ᴿᴬᵂ
 - PRIME: COLD CASE FILES ᴿᴬᵂ
-- PRIME: COMBAT WAR CHANNEL ᴿᴬᵂ
 - PRIME: COME DINE WITH ME ᴿᴬᵂ
 - PRIME: COMEDY DYNAMICS ᴿᴬᵂ
 - PRIME: COMO DICE EL DICHO ᴿᴬᵂ
@@ -5688,7 +5595,6 @@ The published file is a supplement. It contains only channels the provider guide
 - PRIME: FOX 35 ORLANDO ᴿᴬᵂ
 - PRIME: FOX 4 DALLAS FORT WORTH ᴿᴬᵂ
 - PRIME: FOX 5 ATLANTA ᴿᴬᵂ
-- PRIME: FOX 5 NEW YORK ᴿᴬᵂ
 - PRIME: FOX 5 WASHINGTON DC ᴿᴬᵂ
 - PRIME: FOX 6 MILWAUKEE ᴿᴬᵂ
 - PRIME: FOX 7 AUSTIN ᴿᴬᵂ
@@ -5770,8 +5676,6 @@ The published file is a supplement. It contains only channels the provider guide
 - PRIME: KARAMO PRESENTED BY NOSEY ᴿᴬᵂ
 - PRIME: KIDS & FAMILY FUN ᴿᴬᵂ
 - PRIME: KIDS IN THE HALL ᴿᴬᵂ
-- PRIME: KIM'S CONVENIENCE ᴿᴬᵂ
-- PRIME: KIRO SEATTLE (CBS) ᴿᴬᵂ
 - PRIME: LAFF MORE ᴿᴬᵂ
 - PRIME: LAS 3 MARIAS ᴿᴬᵂ
 - PRIME: LASSIE ᴿᴬᵂ
@@ -5851,7 +5755,6 @@ The published file is a supplement. It contains only channels the provider guide
 - PRIME: NBC 5 DALLAS-FORT WORTH NEWS ᴿᴬᵂ
 - PRIME: NBC 6 SOUTH FLORIDA NEWS ᴿᴬᵂ
 - PRIME: NBC 7 SAN DIEGO NEWS ᴿᴬᵂ
-- PRIME: NBC ATLANTA NEWS (11ALIVE WXIA) ᴿᴬᵂ
 - PRIME: NBC BAY AREA NEWS ᴿᴬᵂ
 - PRIME: NBC COMEDY VAULT ᴿᴬᵂ
 - PRIME: NBC CONNECTICUT NEWS ᴿᴬᵂ
@@ -5950,7 +5853,6 @@ The published file is a supplement. It contains only channels the provider guide
 - PRIME: STAR TREK ᴿᴬᵂ
 - PRIME: STARGATE ᴿᴬᵂ
 - PRIME: STARTALK ᴿᴬᵂ
-- PRIME: STORAGE WARS ᴿᴬᵂ
 - PRIME: SUNDANCE TV ᴿᴬᵂ
 - PRIME: SUPERMARKET SWEEP ᴿᴬᵂ
 - PRIME: SUPERNANNY ᴿᴬᵂ
@@ -6064,14 +5966,9 @@ The published file is a supplement. It contains only channels the provider guide
 - PRIME: WELCOME HOME ᴿᴬᵂ
 - PRIME: WENDY WILLIAMS ᴿᴬᵂ
 - PRIME: WESTERN BOUND WRANGLED BY INSP ᴿᴬᵂ
-- PRIME: WFTV ORLANDO (ABC) ᴿᴬᵂ
-- PRIME: WHIO DAYTON (CBS) ᴿᴬᵂ
 - PRIME: WIPEOUT ᴿᴬᵂ
 - PRIME: WORLD POKER TOUR ᴿᴬᵂ
 - PRIME: WORLD'S MOST EVIL KILLERS ᴿᴬᵂ
-- PRIME: WPXI PITTSBURGH (NBC) ᴿᴬᵂ
-- PRIME: WSB ATLANTA (ABC) ᴿᴬᵂ
-- PRIME: WSOC CHARLOTTE (ABC) ᴿᴬᵂ
 - PRIME: XENA WARRIOR PRINCESS ᴿᴬᵂ
 - PRIME: XITE 60S & 70S GROOVE ᴿᴬᵂ
 - PRIME: XITE 80S FLASHBACK ᴿᴬᵂ
@@ -6092,7 +5989,7 @@ The published file is a supplement. It contains only channels the provider guide
 - PRIME: YAHOO FINANCE LIVE ᴿᴬᵂ
 - PRIME: ZENLIFE BY STINGRAY ᴿᴬᵂ
 
-### US| ESPN+ PPV (601)
+### US| ESPN+ PPV (590)
 
 - ####### ESPN+ PPV #######
 - US (ESPN+ 001) | Football: NFL Football: Prime Vision 2026 Week 13 Kansas City
@@ -6317,13 +6214,11 @@ The published file is a supplement. It contains only channels the provider guide
 - US (ESPN+ 220) | Hockey: Red Wings vs. Bruins (Red Wings Broadcast) (2026-12-05
 - US (ESPN+ 221) | NHL: FLA vs. MTL • DET vs. BOS (FLA vs. MTL ) (2026-12-05
 - US (ESPN+ 222) | Football: #2 Kutztown (PA) vs. #1 Slippery Rock (#2 Kutztown
-- US (ESPN+ 223) | Football: Mary Hardin vs. Wisc_Whitewater (Mary Hardin vs.
 - US (ESPN+ 224) | Football: #3 Michigan Tech vs. #1 Ferris St (#3 Michigan Tech
 - US (ESPN+ 225) | Football: SEC Nation (SEC Nation) (2026-12-05 13:00:15)
 - US (ESPN+ 226) | Football: DePauw vs. Saint John`s (DePauw vs. Saint John`s)
 - US (ESPN+ 227) | Football: Louisburg vs. DuPage (Louisburg vs. DuPage)
 - US (ESPN+ 228) | Football: Carson_Newmn vs. UNC Pembroke (Carson_Newmn vs. UNC
-- US (ESPN+ 229) | Football: Hardin_Simmons vs. Wis._Platteville (Hardin_Simmons
 - US (ESPN+ 230) | Football: Chrstphr Nwprt vs. Wheaton (Chrstphr Nwprt vs.
 - US (ESPN+ 231) | NCAA Football: Utica vs. Baldwin Wallace • Springfield vs.
 - US (ESPN+ 232) | NCAA Football: Merchant Marine vs. Cortland • HSU vs. UWP
@@ -6439,11 +6334,8 @@ The published file is a supplement. It contains only channels the provider guide
 - US (ESPN+ 342) | NCAA Football: MAC Championship Trophy Presentation (MAC
 - US (ESPN+ 343) | NCAA Football: ACC Championship Trophy Presentation (ACC
 - US (ESPN+ 344) | NCAA Football: DPU vs. STJM • CNU vs. WCIL • WTBG vs. LINF
-- US (ESPN+ 345) | NCAA Football: APSU vs. LAM • WEB vs. SDST (APSU vs. LAM )
 - US (ESPN+ 346) | NCAA Football: LEH vs. SFA • HARV vs. MTST (LEH vs. SFA )
-- US (ESPN+ 347) | NCAA Football: APSU vs. LAM • LEH vs. SFA • WEB vs. SDST (APSU
 - US (ESPN+ 348) | NCAA Football: CN vs. UNCP • #2 HARD vs. #1 CSUP (CN vs. UNCP
-- US (ESPN+ 349) | NCAA Football: LEH vs. SFA • HARV vs. MTST • WEB vs. SDST (LEH
 - US (ESPN+ 350) | NCAA Football: DPU vs. STJM • CNU vs. WCIL • MHB vs. UWW •
 - US (ESPN+ 351) | NCAA Football: APSU vs. LAM • LEH vs. SFA • HARV vs. MTST
 - US (ESPN+ 352) | NCAA Football: CNU vs. WCIL • WTBG vs. LINF (CNU vs. WCIL )
@@ -6453,15 +6345,11 @@ The published file is a supplement. It contains only channels the provider guide
 - US (ESPN+ 356) | NCAA Football: DPU vs. STJM • WTBG vs. LINF (DPU vs. STJM )
 - US (ESPN+ 357) | NCAA Football: CNU vs. WCIL • MHB vs. UWW • WTBG vs. LINF (CNU
 - US (ESPN+ 358) | NCAA Football: #3 MTU vs. #1 FRST • CN vs. UNCP • #2 HARD vs.
-- US (ESPN+ 359) | NCAA Football: APSU vs. LAM • HARV vs. MTST • WEB vs. SDST
 - US (ESPN+ 360) | NCAA Football: #3 MTU vs. #1 FRST • #2 HARD vs. #1 CSUP (#3
-- US (ESPN+ 361) | NCAA Football: APSU vs. LAM • LEH vs. SFA • HARV vs. MTST •
 - US (ESPN+ 362) | NCAA Football: CN vs. UNCP • #2 KUTZ vs. #1 SRU • #2 HARD vs.
 - US (ESPN+ 363) | NCAA Football: #3 MTU vs. #1 FRST • #2 KUTZ vs. #1 SRU • #2
 - US (ESPN+ 364) | NCAA Football: MHB vs. UWW • WTBG vs. LINF (MHB vs. UWW )
 - US (ESPN+ 365) | NCAA Football: #2 KUTZ vs. #1 SRU • #2 HARD vs. #1 CSUP (#2
-- US (ESPN+ 366) | NCAA Football: LEH vs. SFA • WEB vs. SDST (LEH vs. SFA )
-- US (ESPN+ 367) | NCAA Football: HARV vs. MTST • WEB vs. SDST (HARV vs. MTST )
 - US (ESPN+ 368) | NCAA Women`s Basketball: W Illinois vs. Bradley (W Illinois
 - US (ESPN+ 369) | NCAA Women`s Basketball: Utah Valley vs. Sacramento St (Utah
 - US (ESPN+ 370) | NCAA Women`s Basketball: C Connecticut vs. Fordham (C
@@ -6492,8 +6380,6 @@ The published file is a supplement. It contains only channels the provider guide
 - US (ESPN+ 395) | ESPN+: Alfred St. vs. Binghamton (Alfred St. vs. Binghamton)
 - US (ESPN+ 396) | NCAA Football: SkyCast _ #3 Texas vs #1 Georgia (Champ)
 - US (ESPN+ 397) | NCAA Football: MONT vs. TAR • HARV vs. MTST (MONT vs. TAR )
-- US (ESPN+ 398) | NCAA Football: MONT vs. TAR • WEB vs. SDST (MONT vs. TAR )
-- US (ESPN+ 399) | NCAA Football: MONT vs. TAR • WEB vs. SDST • HARV vs. MTST
 - US (ESPN+ 400) | NCAA Women`s Basketball: Princeton vs. Rice (Princeton vs.
 - US (ESPN+ 401) | NCAA Women`s Basketball: Milwaukee vs. Robert Morris
 - US (ESPN+ 402) | NCAA Women`s Basketball: N Arizona vs. Montana St (N Arizona
@@ -7118,7 +7004,7 @@ The published file is a supplement. It contains only channels the provider guide
 - 24/7: YOUR PRETTY FACE IS GOING TO HELL
 - 24/7: ZEKE AND LUTHER
 
-### AFR| AFRICA VIP HD/4K (401)
+### AFR| AFRICA VIP HD/4K (399)
 
 - ##### AFRICA VIP HD #####
 - AFR: 3TV
@@ -7197,7 +7083,6 @@ The published file is a supplement. It contains only channels the provider guide
 - AFR: JOLIBA TV NEWS
 - AFR: KABACK TV
 - AFR: KC2 HD
-- AFR: KTN
 - AFR: LA GUINEE FE
 - AFR: LABARI
 - AFR: LERAL TV
@@ -7461,7 +7346,6 @@ The published file is a supplement. It contains only channels the provider guide
 - TZ: IBN
 - TZ: IBN TV
 - TZ: ITV
-- TZ: KTN
 - TZ: KWANZA
 - UGA: ADOM TV
 - UGA: AFRICA MAGIC FAMILY
@@ -7522,7 +7406,7 @@ The published file is a supplement. It contains only channels the provider guide
 - UGA: WAN LUO
 - UGA: ZEE WORLD
 
-### NL| TELE2 VERMAAK ᴿᴬᵂ ᴳᴼᴸᴰ (350)
+### NL| TELE2 VERMAAK ᴿᴬᵂ ᴳᴼᴸᴰ (345)
 
 - ### TELE2 VERMAAK ᴿᴬᵂ ᴳᴼᴸᴰ ###
 - T2: 100% NL ᴿᴬᵂ
@@ -7625,7 +7509,6 @@ The published file is a supplement. It contains only channels the provider guide
 - T2: JOE ᴿᴬᵂ
 - T2: KAAG EN BRAASSEM TV ᴿᴬᵂ
 - T2: KETNET ᴿᴬᵂ
-- T2: KIKA ᴿᴬᵂ
 - T2: KINK ᴿᴬᵂ
 - T2: L.O.V.E. TV ᴿᴬᵂ
 - T2: L1 TV ᴿᴬᵂ
@@ -7860,10 +7743,6 @@ The published file is a supplement. It contains only channels the provider guide
 - T2: VRT1 ᴿᴬᵂ
 - T2: VUGHTSE OMROEP ᴿᴬᵂ
 - T2: WATERSTAD FM ᴿᴬᵂ
-- T2: WDR 2 ᴿᴬᵂ
-- T2: WDR 3 ᴿᴬᵂ
-- T2: WDR 4 ᴿᴬᵂ
-- T2: WDR ᴿᴬᵂ
 - T2: WEERTFM ᴿᴬᵂ
 - T2: WESTSTELLINGWERF TV ᴿᴬᵂ
 - T2: WORLD OF JAZZ ᴿᴬᵂ
@@ -8185,310 +8064,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NL: ZAP! FM
 - NL: ZEEUWSFM
 - NL: ZEILSTEEN RADIO
-
-### AL| ALBANIA ᴳᴼᴸᴰ ᴿᴬᵂ (301)
-
-- ### ALBANIA ᴳᴼᴸᴰ ᴿᴬᵂ ###
-- GOLD: 360 TUNE BOX
-- GOLD: A2 CNN
-- GOLD: ABC NEWS ᴿᴬᵂ
-- GOLD: ADRIANET
-- GOLD: AL JAZEERA BALLKAN
-- GOLD: ALB MUSIC
-- GOLD: ALB UK
-- GOLD: ALB USA
-- GOLD: ALBTV USA
-- GOLD: AMOL TV
-- GOLD: ANIMAL PLANET ᴿᴬᵂ
-- GOLD: APOLLON NEWS TV
-- GOLD: ARTA NEWS
-- GOLD: ARTA NEWS ᴿᴬᵂ
-- GOLD: ARTI
-- GOLD: ATV
-- GOLD: ATV ᴴᴰ
-- GOLD: BABYTV
-- GOLD: BALKANIKA MUSIC
-- GOLD: BANG BANG
-- GOLD: BBC WORLD NEWS
-- GOLD: BBF MUSIC
-- GOLD: BEAT TV
-- GOLD: BOOMERANG
-- GOLD: BUBBLE
-- GOLD: CARTON NETWORK
-- GOLD: CHANNEL 7
-- GOLD: CINE 1
-- GOLD: CINE 2
-- GOLD: CINE 3
-- GOLD: CINE 4
-- GOLD: CINEMA 1 ᴴᴰ
-- GOLD: CINEMA 2 ᴴᴰ
-- GOLD: CINEMAX 2 ᴿᴬᵂ
-- GOLD: CINESTAR ACTION
-- GOLD: CINESTAR COMEDY
-- GOLD: CINESTAR FANTASY
-- GOLD: CINESTAR PREMIERE 1 ᴴᴰ
-- GOLD: CINESTAR PREMIERE 2 ᴴᴰ
-- GOLD: CINESTAR TV 1 ᴴᴰ
-- GOLD: CINESTAR TV 2 ᴴᴰ
-- GOLD: CLIK
-- GOLD: CLUB TV
-- GOLD: CNA TV
-- GOLD: CUFO
-- GOLD: D TV ᴴᴰ
-- GOLD: DEUTSCHE WELLE DEUTSCH
-- GOLD: DEUTSCHE WELLE ENGLISH
-- GOLD: DIASPORA TV
-- GOLD: DIGI GOLD
-- GOLD: DIGI GOLD 1
-- GOLD: DIGI GOLD 2
-- GOLD: DIGI GOLD 3
-- GOLD: DIGI GOLD 4
-- GOLD: DISCOVERY SCIENCE ᴿᴬᵂ
-- GOLD: DISCOVERY ᴿᴬᵂ
-- GOLD: DISNEP CHANNEL
-- GOLD: DOKU 1
-- GOLD: DOKU 2
-- GOLD: DOKU BOX
-- GOLD: DTX
-- GOLD: DUCK TV
-- GOLD: E 2XL
-- GOLD: E ACTION ᴴᴰ
-- GOLD: E CA KA SHPIJA
-- GOLD: E CIFTELI ᴴᴰ
-- GOLD: E COMEDY ᴴᴰ
-- GOLD: E DARK ᴴᴰ
-- GOLD: E DRAMA ᴴᴰ
-- GOLD: E FAMILY ᴴᴰ
-- GOLD: E FILMA24
-- GOLD: E GJURMET SHQIPTARE
-- GOLD: E HISTORI ᴴᴰ
-- GOLD: E HUMOR ᴴᴰ
-- GOLD: E KAFENEJA JONE
-- GOLD: E KIDS
-- GOLD: E MUSIC HITS ᴴᴰ
-- GOLD: E NATYRA ᴴᴰ
-- GOLD: E OSA MIRE
-- GOLD: E POPULLORE ᴴᴰ
-- GOLD: E PREMIERE 1 ᴴᴰ
-- GOLD: E PREMIERE 2 ᴴᴰ
-- GOLD: E PREMIERE 3 ᴴᴰ
-- GOLD: E PREMIERE 4 ᴴᴰ
-- GOLD: E ROMANCE ᴴᴰ
-- GOLD: E SCI-FI ᴴᴰ
-- GOLD: E SHKENCA ᴴᴰ
-- GOLD: E STUPCAT
-- GOLD: E THRILLER ᴴᴰ
-- GOLD: E TOM & JERRY
-- GOLD: E WESTERN ᴴᴰ
-- GOLD: E XHAMIA E TABAKEVE
-- GOLD: EARTH TV
-- GOLD: ELRODI
-- GOLD: ELRODI TV
-- GOLD: ENGLISH CLUB
-- GOLD: EURO AL
-- GOLD: EURO CHANNEL
-- GOLD: EURO FILM
-- GOLD: EURONEWS DEUTSCH
-- GOLD: EXP HISTORY
-- GOLD: EXP NATYRA
-- GOLD: EXP SHKENCE
-- GOLD: FAMILY ᴴᴰ
-- GOLD: FAMILY ᴿᴬᵂ
-- GOLD: FASHION BOX
-- GOLD: FASHION TV EUROPE
-- GOLD: FAST & FUN BOX
-- GOLD: FAX NEWS
-- GOLD: FAX NEWS ᴴᴰ
-- GOLD: FIGHT BOX
-- GOLD: FILM AUTOR
-- GOLD: FILM BOX EXTRA
-- GOLD: FILM BOX PLUS
-- GOLD: FILM BOX PREMIUM ᴴᴰ
-- GOLD: FILM BOX STARS
-- GOLD: FILM GOLD
-- GOLD: FILM GOLD ᴿᴬᵂ
-- GOLD: FILM HITS
-- GOLD: FILM HITS ᴿᴬᵂ
-- GOLD: FILM MAX
-- GOLD: FILM MAX ᴿᴬᵂ
-- GOLD: FILM STINET
-- GOLD: FIRST CHANEL ᴿᴬᵂ
-- GOLD: FIRST CHANNEL
-- GOLD: FOLK +
-- GOLD: FOOD NETWORK
-- GOLD: FOX MOVIES
-- GOLD: FRANCE 24 ENGLISH
-- GOLD: FRANCE 24 FRANÇAIS
-- GOLD: GALAXY ᴴᴰ
-- GOLD: GAME TOON
-- GOLD: GEO ᴴᴰ
-- GOLD: HISTORY CHANNEL
-- GOLD: HISTORY2 CHANNEL
-- GOLD: ID XTRA
-- GOLD: IN TV
-- GOLD: INFO24
-- GOLD: ISTOGU CHANNEL ᴿᴬᵂ
-- GOLD: JIM JAM
-- GOLD: JUNIOR
-- GOLD: KANAL D ᴿᴬᵂ
-- GOLD: KANALI 10 ᴴᴰ
-- GOLD: KANALI 10 ᴿᴬᵂ
-- GOLD: KANALI 20
-- GOLD: KITCHEN24
-- GOLD: KLAN MK
-- GOLD: KLAN MUSIC
-- GOLD: KLAN PLUS ᴴᴰ
-- GOLD: KLAN PLUS ᴿᴬᵂ
-- GOLD: KOHA TV MK
-- GOLD: LEZHA TV
-- GOLD: LIFE ᴴᴰ
-- GOLD: LIVING ᴴᴰ
-- GOLD: LIVING ᴿᴬᵂ
-- GOLD: LUXE TV
-- GOLD: MCN TV
-- GOLD: MCN24
-- GOLD: MEDINA LIVE
-- GOLD: MEKKA LIVE
-- GOLD: MELODY TV
-- GOLD: MRTV 2 SAT
-- GOLD: MRTV 2 ᴿᴬᵂ
-- GOLD: MTV 00S
-- GOLD: MTV 80S
-- GOLD: MTV HITS
-- GOLD: MTV KOSOVA
-- GOLD: MTV LIVE ᴴᴰ
-- GOLD: MY MUSIC
-- GOLD: NASA LIVE
-- GOLD: NATIONAL GEOGRAPHIC WILD ᴴᴰ
-- GOLD: NATIONAL GEOGRAPHIC ᴿᴬᵂ
-- GOLD: NEWS 24
-- GOLD: NEWS 24 ᴿᴬᵂ
-- GOLD: NICKELODON
-- GOLD: NTV ALBANIA
-- GOLD: ON TV
-- GOLD: ORA NEWS
-- GOLD: ORA NEWS ᴿᴬᵂ
-- GOLD: PANORAMA TV
-- GOLD: PEACE TV SD
-- GOLD: PEACE TV ᴿᴬᵂ
-- GOLD: PIKABOO
-- GOLD: PLUS TV
-- GOLD: POLLOGU
-- GOLD: PREMIUM CHANNEL
-- GOLD: PREMIUM TRAVEL
-- GOLD: PREMUM CHANNEL
-- GOLD: PRINCE KIDS
-- GOLD: PRIVAT CHANNEL
-- GOLD: PRO1
-- GOLD: REPORT TV
-- GOLD: RT ENGLISH
-- GOLD: RT FRANÇAIS
-- GOLD: RTI
-- GOLD: RTK 3 ᴿᴬᵂ
-- GOLD: RTSH 2
-- GOLD: RTSH FEMIJE
-- GOLD: RTSH FILM
-- GOLD: RTSH GJIROKASTRA
-- GOLD: RTSH KORCA
-- GOLD: RTSH KUKESI
-- GOLD: RTSH KUVEND
-- GOLD: RTSH MUSIC
-- GOLD: RTSH PLUS
-- GOLD: RTSH SHKODRA
-- GOLD: RTSH SHKOLLË
-- GOLD: RTV 21 JUNIOR
-- GOLD: RTV 21 PLUS
-- GOLD: RTV 21 PLUS ᴿᴬᵂ
-- GOLD: RTV FONTANA
-- GOLD: RTV ISLAM
-- GOLD: RTV ORA ᴴᴰ
-- GOLD: RTV PENDIMI
-- GOLD: SARANDA TV
-- GOLD: SCAN TV
-- GOLD: SHOTA TV
-- GOLD: SKY 7
-- GOLD: SKY AKSION
-- GOLD: SKY DRAME
-- GOLD: SKY KOMEDI
-- GOLD: SKY MAX
-- GOLD: SKY NEWS
-- GOLD: SKY NOVELA
-- GOLD: SKY PLANET
-- GOLD: SKY SHQIP
-- GOLD: SOFIA ᴴᴰ
-- GOLD: SPIN TV
-- GOLD: STAR CRIME
-- GOLD: STAR LIFE
-- GOLD: STAR PLUS
-- GOLD: STAR PLUS ᴿᴬᵂ
-- GOLD: STV FOLK
-- GOLD: SUPER SONIC
-- GOLD: SYRI BLUE
-- GOLD: SYRI TV
-- GOLD: SYRI VISION
-- GOLD: T ᴴᴰ
-- GOLD: T ᴿᴬᵂ
-- GOLD: TAO TAO ᴴᴰ
-- GOLD: TDC
-- GOLD: TDC ᴿᴬᵂ
-- GOLD: TERRA ᴴᴰ
-- GOLD: TEVE1 ᴴᴰ
-- GOLD: TIP TV
-- GOLD: TIRANA 1
-- GOLD: TLC
-- GOLD: TRAVEL CHANNEL
-- GOLD: TRAVEL CHANNEL ᴿᴬᵂ
-- GOLD: TRING 3+
-- GOLD: TRING AKSION
-- GOLD: TRING AKSION ᴿᴬᵂ
-- GOLD: TRING CLASSIC ᴴᴰ
-- GOLD: TRING FAMILY ᴿᴬᵂ
-- GOLD: TRING FANTASY
-- GOLD: TRING HISTORY
-- GOLD: TRING INTERNATIONAL
-- GOLD: TRING MUSE
-- GOLD: TRING NOVELAS
-- GOLD: TRING ORIGINAL ᴴᴰ
-- GOLD: TRING SERIES ᴴᴰ
-- GOLD: TRING SERIES ᴿᴬᵂ
-- GOLD: TRING SHQIP
-- GOLD: TRING SMILE
-- GOLD: TRING TURKISH STORIES
-- GOLD: TURBO CHANNEL
-- GOLD: TV 1 CHANNEL SHKODER ᴿᴬᵂ
-- GOLD: TV 7 CHANNEL
-- GOLD: TV BESA
-- GOLD: TV DIELLI
-- GOLD: TV ERA
-- GOLD: TV GLOBI
-- GOLD: TV KOPLIKU
-- GOLD: TV KOPLIKU ᴿᴬᵂ
-- GOLD: TV LIRIA - RTV ILIRIDA
-- GOLD: TV LLAPI
-- GOLD: TV MITROVICA
-- GOLD: TV OPOJA
-- GOLD: TV PRIZRENI
-- GOLD: TV SHARRI
-- GOLD: TV SHENJA
-- GOLD: TV SHENJA ᴿᴬᵂ
-- GOLD: TV SOLE
-- GOLD: TV TEMA
-- GOLD: TV USKANA
-- GOLD: TV VALI
-- GOLD: TV ZICO
-- GOLD: TV2 MK
-- GOLD: TËVË AKSION
-- GOLD: TËVË COMEDY
-- GOLD: TËVË DOKU 1
-- GOLD: TËVË DOKU 2
-- GOLD: TËVË DRAME
-- GOLD: TËVË FANTASY
-- GOLD: TËVË NOVELA
-- GOLD: TËVË SHQIP
-- GOLD: ULQINITV TEUTATV
-- GOLD: ZERI TV ᴿᴬᵂ
-- GOLD: ZJARR TV
-- GOLD: ZJARR TV ᴿᴬᵂ
 
 ### US| DISNEY+ PPV VIP (301)
 
@@ -9098,7 +8673,306 @@ The published file is a supplement. It contains only channels the provider guide
 - Flo (FLSP) 99: 2025 Southern Connecticut vs Adelphi - Mens - 22/10 19:00
 - Flo (FLSP) 9: 2025 U23 World Championships Mat C
 
-### US| CINEMA TV SHOWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ (294)
+### AL| ALBANIA ᴳᴼᴸᴰ ᴿᴬᵂ (296)
+
+- ### ALBANIA ᴳᴼᴸᴰ ᴿᴬᵂ ###
+- GOLD: 360 TUNE BOX
+- GOLD: A2 CNN
+- GOLD: ABC NEWS ᴿᴬᵂ
+- GOLD: ADRIANET
+- GOLD: AL JAZEERA BALLKAN
+- GOLD: ALB MUSIC
+- GOLD: ALB UK
+- GOLD: ALB USA
+- GOLD: ALBTV USA
+- GOLD: AMOL TV
+- GOLD: ANIMAL PLANET ᴿᴬᵂ
+- GOLD: APOLLON NEWS TV
+- GOLD: ARTA NEWS
+- GOLD: ARTA NEWS ᴿᴬᵂ
+- GOLD: ARTI
+- GOLD: ATV
+- GOLD: ATV ᴴᴰ
+- GOLD: BABYTV
+- GOLD: BALKANIKA MUSIC
+- GOLD: BANG BANG
+- GOLD: BBC WORLD NEWS
+- GOLD: BBF MUSIC
+- GOLD: BEAT TV
+- GOLD: BOOMERANG
+- GOLD: BUBBLE
+- GOLD: CARTON NETWORK
+- GOLD: CHANNEL 7
+- GOLD: CINE 1
+- GOLD: CINE 2
+- GOLD: CINE 3
+- GOLD: CINE 4
+- GOLD: CINEMA 1 ᴴᴰ
+- GOLD: CINEMA 2 ᴴᴰ
+- GOLD: CINEMAX 2 ᴿᴬᵂ
+- GOLD: CINESTAR ACTION
+- GOLD: CINESTAR COMEDY
+- GOLD: CINESTAR FANTASY
+- GOLD: CINESTAR PREMIERE 1 ᴴᴰ
+- GOLD: CINESTAR PREMIERE 2 ᴴᴰ
+- GOLD: CINESTAR TV 1 ᴴᴰ
+- GOLD: CINESTAR TV 2 ᴴᴰ
+- GOLD: CLIK
+- GOLD: CLUB TV
+- GOLD: CNA TV
+- GOLD: CUFO
+- GOLD: D TV ᴴᴰ
+- GOLD: DEUTSCHE WELLE DEUTSCH
+- GOLD: DEUTSCHE WELLE ENGLISH
+- GOLD: DIASPORA TV
+- GOLD: DIGI GOLD
+- GOLD: DIGI GOLD 1
+- GOLD: DIGI GOLD 2
+- GOLD: DIGI GOLD 3
+- GOLD: DIGI GOLD 4
+- GOLD: DISCOVERY SCIENCE ᴿᴬᵂ
+- GOLD: DISCOVERY ᴿᴬᵂ
+- GOLD: DISNEP CHANNEL
+- GOLD: DOKU 1
+- GOLD: DOKU 2
+- GOLD: DOKU BOX
+- GOLD: DTX
+- GOLD: DUCK TV
+- GOLD: E 2XL
+- GOLD: E ACTION ᴴᴰ
+- GOLD: E CA KA SHPIJA
+- GOLD: E CIFTELI ᴴᴰ
+- GOLD: E COMEDY ᴴᴰ
+- GOLD: E DARK ᴴᴰ
+- GOLD: E DRAMA ᴴᴰ
+- GOLD: E FAMILY ᴴᴰ
+- GOLD: E FILMA24
+- GOLD: E GJURMET SHQIPTARE
+- GOLD: E HISTORI ᴴᴰ
+- GOLD: E HUMOR ᴴᴰ
+- GOLD: E KAFENEJA JONE
+- GOLD: E KIDS
+- GOLD: E MUSIC HITS ᴴᴰ
+- GOLD: E NATYRA ᴴᴰ
+- GOLD: E OSA MIRE
+- GOLD: E POPULLORE ᴴᴰ
+- GOLD: E PREMIERE 1 ᴴᴰ
+- GOLD: E PREMIERE 2 ᴴᴰ
+- GOLD: E PREMIERE 3 ᴴᴰ
+- GOLD: E PREMIERE 4 ᴴᴰ
+- GOLD: E ROMANCE ᴴᴰ
+- GOLD: E SCI-FI ᴴᴰ
+- GOLD: E SHKENCA ᴴᴰ
+- GOLD: E STUPCAT
+- GOLD: E THRILLER ᴴᴰ
+- GOLD: E TOM & JERRY
+- GOLD: E WESTERN ᴴᴰ
+- GOLD: E XHAMIA E TABAKEVE
+- GOLD: EARTH TV
+- GOLD: ELRODI
+- GOLD: ELRODI TV
+- GOLD: ENGLISH CLUB
+- GOLD: EURO AL
+- GOLD: EURO CHANNEL
+- GOLD: EURO FILM
+- GOLD: EURONEWS DEUTSCH
+- GOLD: EXP HISTORY
+- GOLD: EXP NATYRA
+- GOLD: EXP SHKENCE
+- GOLD: FAMILY ᴴᴰ
+- GOLD: FAMILY ᴿᴬᵂ
+- GOLD: FASHION BOX
+- GOLD: FASHION TV EUROPE
+- GOLD: FAST & FUN BOX
+- GOLD: FAX NEWS
+- GOLD: FAX NEWS ᴴᴰ
+- GOLD: FIGHT BOX
+- GOLD: FILM AUTOR
+- GOLD: FILM BOX EXTRA
+- GOLD: FILM BOX PLUS
+- GOLD: FILM BOX PREMIUM ᴴᴰ
+- GOLD: FILM BOX STARS
+- GOLD: FILM GOLD
+- GOLD: FILM GOLD ᴿᴬᵂ
+- GOLD: FILM HITS
+- GOLD: FILM HITS ᴿᴬᵂ
+- GOLD: FILM MAX
+- GOLD: FILM MAX ᴿᴬᵂ
+- GOLD: FILM STINET
+- GOLD: FIRST CHANEL ᴿᴬᵂ
+- GOLD: FIRST CHANNEL
+- GOLD: FOLK +
+- GOLD: FOOD NETWORK
+- GOLD: FOX MOVIES
+- GOLD: FRANCE 24 ENGLISH
+- GOLD: FRANCE 24 FRANÇAIS
+- GOLD: GALAXY ᴴᴰ
+- GOLD: GAME TOON
+- GOLD: GEO ᴴᴰ
+- GOLD: HISTORY CHANNEL
+- GOLD: HISTORY2 CHANNEL
+- GOLD: ID XTRA
+- GOLD: IN TV
+- GOLD: INFO24
+- GOLD: ISTOGU CHANNEL ᴿᴬᵂ
+- GOLD: JIM JAM
+- GOLD: JUNIOR
+- GOLD: KANAL D ᴿᴬᵂ
+- GOLD: KANALI 10 ᴴᴰ
+- GOLD: KANALI 10 ᴿᴬᵂ
+- GOLD: KANALI 20
+- GOLD: KITCHEN24
+- GOLD: LEZHA TV
+- GOLD: LIFE ᴴᴰ
+- GOLD: LIVING ᴴᴰ
+- GOLD: LIVING ᴿᴬᵂ
+- GOLD: LUXE TV
+- GOLD: MCN TV
+- GOLD: MCN24
+- GOLD: MEDINA LIVE
+- GOLD: MEKKA LIVE
+- GOLD: MELODY TV
+- GOLD: MRTV 2 SAT
+- GOLD: MRTV 2 ᴿᴬᵂ
+- GOLD: MTV 00S
+- GOLD: MTV 80S
+- GOLD: MTV HITS
+- GOLD: MTV KOSOVA
+- GOLD: MTV LIVE ᴴᴰ
+- GOLD: MY MUSIC
+- GOLD: NASA LIVE
+- GOLD: NATIONAL GEOGRAPHIC WILD ᴴᴰ
+- GOLD: NATIONAL GEOGRAPHIC ᴿᴬᵂ
+- GOLD: NEWS 24
+- GOLD: NEWS 24 ᴿᴬᵂ
+- GOLD: NICKELODON
+- GOLD: NTV ALBANIA
+- GOLD: ON TV
+- GOLD: ORA NEWS
+- GOLD: ORA NEWS ᴿᴬᵂ
+- GOLD: PANORAMA TV
+- GOLD: PEACE TV SD
+- GOLD: PEACE TV ᴿᴬᵂ
+- GOLD: PIKABOO
+- GOLD: PLUS TV
+- GOLD: POLLOGU
+- GOLD: PREMIUM CHANNEL
+- GOLD: PREMIUM TRAVEL
+- GOLD: PREMUM CHANNEL
+- GOLD: PRINCE KIDS
+- GOLD: PRIVAT CHANNEL
+- GOLD: PRO1
+- GOLD: REPORT TV
+- GOLD: RT ENGLISH
+- GOLD: RT FRANÇAIS
+- GOLD: RTI
+- GOLD: RTK 3 ᴿᴬᵂ
+- GOLD: RTSH 2
+- GOLD: RTSH FEMIJE
+- GOLD: RTSH FILM
+- GOLD: RTSH GJIROKASTRA
+- GOLD: RTSH KORCA
+- GOLD: RTSH KUKESI
+- GOLD: RTSH KUVEND
+- GOLD: RTSH MUSIC
+- GOLD: RTSH PLUS
+- GOLD: RTSH SHKODRA
+- GOLD: RTSH SHKOLLË
+- GOLD: RTV 21 JUNIOR
+- GOLD: RTV 21 PLUS
+- GOLD: RTV 21 PLUS ᴿᴬᵂ
+- GOLD: RTV FONTANA
+- GOLD: RTV ISLAM
+- GOLD: RTV ORA ᴴᴰ
+- GOLD: RTV PENDIMI
+- GOLD: SARANDA TV
+- GOLD: SCAN TV
+- GOLD: SHOTA TV
+- GOLD: SKY 7
+- GOLD: SKY AKSION
+- GOLD: SKY DRAME
+- GOLD: SKY KOMEDI
+- GOLD: SKY MAX
+- GOLD: SKY NEWS
+- GOLD: SKY NOVELA
+- GOLD: SKY PLANET
+- GOLD: SKY SHQIP
+- GOLD: SOFIA ᴴᴰ
+- GOLD: SPIN TV
+- GOLD: STAR CRIME
+- GOLD: STAR LIFE
+- GOLD: STAR PLUS
+- GOLD: STAR PLUS ᴿᴬᵂ
+- GOLD: STV FOLK
+- GOLD: SUPER SONIC
+- GOLD: SYRI BLUE
+- GOLD: SYRI TV
+- GOLD: SYRI VISION
+- GOLD: T ᴴᴰ
+- GOLD: T ᴿᴬᵂ
+- GOLD: TAO TAO ᴴᴰ
+- GOLD: TDC
+- GOLD: TDC ᴿᴬᵂ
+- GOLD: TERRA ᴴᴰ
+- GOLD: TEVE1 ᴴᴰ
+- GOLD: TIP TV
+- GOLD: TIRANA 1
+- GOLD: TLC
+- GOLD: TRAVEL CHANNEL
+- GOLD: TRAVEL CHANNEL ᴿᴬᵂ
+- GOLD: TRING 3+
+- GOLD: TRING AKSION
+- GOLD: TRING AKSION ᴿᴬᵂ
+- GOLD: TRING CLASSIC ᴴᴰ
+- GOLD: TRING FAMILY ᴿᴬᵂ
+- GOLD: TRING FANTASY
+- GOLD: TRING HISTORY
+- GOLD: TRING INTERNATIONAL
+- GOLD: TRING MUSE
+- GOLD: TRING NOVELAS
+- GOLD: TRING ORIGINAL ᴴᴰ
+- GOLD: TRING SERIES ᴴᴰ
+- GOLD: TRING SERIES ᴿᴬᵂ
+- GOLD: TRING SHQIP
+- GOLD: TRING SMILE
+- GOLD: TRING TURKISH STORIES
+- GOLD: TURBO CHANNEL
+- GOLD: TV 1 CHANNEL SHKODER ᴿᴬᵂ
+- GOLD: TV 7 CHANNEL
+- GOLD: TV BESA
+- GOLD: TV DIELLI
+- GOLD: TV ERA
+- GOLD: TV GLOBI
+- GOLD: TV KOPLIKU
+- GOLD: TV KOPLIKU ᴿᴬᵂ
+- GOLD: TV LIRIA - RTV ILIRIDA
+- GOLD: TV LLAPI
+- GOLD: TV MITROVICA
+- GOLD: TV OPOJA
+- GOLD: TV PRIZRENI
+- GOLD: TV SHARRI
+- GOLD: TV SHENJA
+- GOLD: TV SHENJA ᴿᴬᵂ
+- GOLD: TV SOLE
+- GOLD: TV TEMA
+- GOLD: TV USKANA
+- GOLD: TV VALI
+- GOLD: TV ZICO
+- GOLD: TV2 MK
+- GOLD: TËVË AKSION
+- GOLD: TËVË COMEDY
+- GOLD: TËVË DOKU 1
+- GOLD: TËVË DOKU 2
+- GOLD: TËVË DRAME
+- GOLD: TËVË FANTASY
+- GOLD: TËVË NOVELA
+- GOLD: TËVË SHQIP
+- GOLD: ULQINITV TEUTATV
+- GOLD: ZERI TV ᴿᴬᵂ
+- GOLD: ZJARR TV
+- GOLD: ZJARR TV ᴿᴬᵂ
+
+### US| CINEMA TV SHOWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ (291)
 
 - ### CINEMANIA TV SHOWS ᴿᴬᵂ ⁶⁰ᶠᵖˢ ###
 - US: 2 BROKE GIRLS 4K
@@ -9217,7 +9091,6 @@ The published file is a supplement. It contains only channels the provider guide
 - US: DIFF'RENT STROKES 4K
 - US: DINERS DRIVE-INS AND DIVES 4K
 - US: DINOSAURS 4K
-- US: DOCTOR WHO 4K
 - US: DORA THE EXPLORER 4K
 - US: DRAGON BALL SUPER 4K
 - US: DRUNK HISTORY 4K
@@ -9291,7 +9164,6 @@ The published file is a supplement. It contains only channels the provider guide
 - US: JUST GOOD FRIENDS 4K
 - US: KEEPING UP APPEARANCES 4K
 - US: KEEPING UP WITH THE KARDASHIANS 4K
-- US: KEY AND PEELE 4K
 - US: KING OF THE HILL 4K
 - US: KITCHEN NIGHTMARES UK 4K
 - US: KITCHEN NIGHTMARES US 4K
@@ -9301,7 +9173,6 @@ The published file is a supplement. It contains only channels the provider guide
 - US: LAW & ORDER 4K
 - US: LAW AND ORDER ORGANIZED CRIME 4K
 - US: LAW AND ORDER SPECIAL VICTIMS UNIT 4K
-- US: LEGO STAR WARS 4K
 - US: LETHAL WEAPON 4K
 - US: LETTERKENNY 4K
 - US: LITTLE BRITAIN 4K
@@ -9395,7 +9266,7 @@ The published file is a supplement. It contains only channels the provider guide
 - US: WKRP 4K
 - US: YELLOWSTONE 4K
 
-### UK| 24/7 ᴴᴰ/ᴿᴬᵂ (283)
+### UK| 24/7 ᴴᴰ/ᴿᴬᵂ (273)
 
 - ###### 24/7 HD/4K ######
 - UK: 24 HOURS IN POLICE CUSTODY 4K
@@ -9439,8 +9310,6 @@ The published file is a supplement. It contains only channels the provider guide
 - UK: 24/7 CHARLIES ANGELS 4K
 - UK: 24/7 CHUCK 4K
 - UK: 24/7 CHUCKY 4K
-- UK: 24/7 CLASSIC WAR MOVIES 1 4K
-- UK: 24/7 CLASSIC WAR MOVIES 2 4K
 - UK: 24/7 COBRA KAI 4K
 - UK: 24/7 COLUMBO MR PETER FALK 4K
 - UK: 24/7 COMEDY MOVIES 4K
@@ -9561,8 +9430,6 @@ The published file is a supplement. It contains only channels the provider guide
 - UK: 24/7 NETFLIX STAND-UP 4K
 - UK: 24/7 NETFLIX THRILLER 4K
 - UK: 24/7 NETFLIX TOP TEN 4K
-- UK: 24/7 NETFLIX WAR 4K
-- UK: 24/7 NETFLIX WWE 4K
 - UK: 24/7 NIGHT AT THE MUSEUM 4K
 - UK: 24/7 NIGHT COURT 4K
 - UK: 24/7 NXT 4K
@@ -9608,7 +9475,6 @@ The published file is a supplement. It contains only channels the provider guide
 - UK: 24/7 STAND UP COMEDY 4K
 - UK: 24/7 STAR TREK 4K
 - UK: 24/7 STAR TREK MOVIES 4K
-- UK: 24/7 STAR WARS 4K
 - UK: 24/7 STEP UP 4K
 - UK: 24/7 STEVEN SEAGAL 4K
 - UK: 24/7 STEVEN SEGAL 4K
@@ -9668,11 +9534,6 @@ The published file is a supplement. It contains only channels the provider guide
 - UK: 24/7 UNDERWORLD 4K
 - UK: 24/7 VAN DAMME 4K
 - UK: 24/7 VIKINGS 4K
-- UK: 24/7 WAR MOVIES 1 4K
-- UK: 24/7 WAR MOVIES 2 4K
-- UK: 24/7 WAR MOVIES 3 4K
-- UK: 24/7 WAR MOVIES 4 4K
-- UK: 24/7 WAR MOVIES 5 4K
 - UK: 24/7 WAYANS BROS 4K
 - UK: 24/7 WHITE COLLAR 4K
 - UK: 24/7 WILL FERRELL 4K
@@ -9681,7 +9542,7 @@ The published file is a supplement. It contains only channels the provider guide
 - UK: 24/7 WRONG TURN 4K
 - UK: 24/7 X-MEN 4K
 
-### ASIA| YUPP TV EXCLUSIVE ᴿᴬᵂ (245)
+### ASIA| YUPP TV EXCLUSIVE ᴿᴬᵂ (241)
 
 - ##### YUPP TV EXCLUSIVE ᴿᴬᵂ ####
 - YP: 10TV ᴿᴬᵂ
@@ -9911,11 +9772,7 @@ The published file is a supplement. It contains only channels the provider guide
 - YP: VOA NEWS ᴿᴬᵂ
 - YP: VOYAGES ᴿᴬᵂ
 - YP: VTV GUJARATI ᴿᴬᵂ
-- YP: WAH PUNJABI ᴿᴬᵂ
 - YP: WESHORT ᴿᴬᵂ
-- YP: WILDEST WISH TV ᴿᴬᵂ
-- YP: WION ᴿᴬᵂ
-- YP: WPN WORLD PUNJABI NEWS ᴿᴬᵂ
 - YP: XTREM SPORTS ᴿᴬᵂ
 - YP: YACHTING TV ᴿᴬᵂ
 - YP: ZEE 24 KALAK ᴿᴬᵂ
@@ -9929,7 +9786,7 @@ The published file is a supplement. It contains only channels the provider guide
 - YP: ZEE PUNJAB HARYANA HIMACHAL ᴿᴬᵂ
 - YP: ZEE UP UK ᴿᴬᵂ
 
-### ASIA| 24/7 INDIA (243)
+### ASIA| 24/7 INDIA (240)
 
 - ##### 24/7 INDIA #####
 - IN-PREM: 2020-2022 2 HD
@@ -10057,7 +9914,6 @@ The published file is a supplement. It contains only channels the provider guide
 - IN-PREM: HINDI MUSICAL
 - IN-PREM: HINDI SPORTS
 - IN-PREM: HINDI THRILLER
-- IN-PREM: HINDI WAR
 - IN-PREM: HISTORY CINEMA HD
 - IN-PREM: HIT CINEMA 1 HD
 - IN-PREM: HOICHOI SERIES
@@ -10169,18 +10025,15 @@ The published file is a supplement. It contains only channels the provider guide
 - IN-PREM: VIU SERIES
 - IN-PREM: VIVEK OBEROI
 - IN-PREM: VOOT SERIES
-- IN-PREM: WAR CINEMA 1 HD
-- IN-PREM: WAR CINEMA 2 HD
 - IN-PREM: ZEE5 CINEMA HD
 - IN-PREM: ZEE5 HD
 - IN-PREM: ZEE5 SERIES
 
-### IR| IRAN ᴳᴼᴸᴰ (242)
+### IR| IRAN ᴳᴼᴸᴰ (240)
 
 - ##### IRAN ᴳᴼᴸᴰ #####
 - GOLD: 1 TV ᴿᴬᵂ
 - GOLD: 247 BOX TV ᴿᴬᵂ
-- GOLD: 4 KURD ᴿᴬᵂ
 - GOLD: 4U FAMILY ᴿᴬᵂ
 - GOLD: 4U TV ᴿᴬᵂ
 - GOLD: AEIN JADEED ᴿᴬᵂ
@@ -10268,7 +10121,6 @@ The published file is a supplement. It contains only channels the provider guide
 - GOLD: IRAN NATIONAL REVOLUTION TV ᴿᴬᵂ
 - GOLD: IRAN PROUD SERIES PLUS ᴿᴬᵂ
 - GOLD: IRAN TV ISRAEL ᴿᴬᵂ
-- GOLD: IRAN WIRE ᴿᴬᵂ
 - GOLD: IRANE ARYAEE ᴿᴬᵂ
 - GOLD: IRIB AMOOZESH ᴿᴬᵂ
 - GOLD: IRIB CHANNEL 1 ᴿᴬᵂ
@@ -10420,7 +10272,7 @@ The published file is a supplement. It contains only channels the provider guide
 - GOLD: ZED TV ᴿᴬᵂ
 - GOLD: ZHWANDOON TV ᴿᴬᵂ
 
-### CG| MONTENEGRO/CMA GORA ᴿᴬᵂ (223)
+### CG| MONTENEGRO/CMA GORA ᴿᴬᵂ (221)
 
 - ####### MONTENEGRO ᴿᴬᵂ #######
 - CG: 24 KITCHEN ᴿᴬᵂ
@@ -10603,7 +10455,6 @@ The published file is a supplement. It contains only channels the provider guide
 - CG: RTS 3 ᴿᴬᵂ
 - CG: RTS DRAMA ᴿᴬᵂ
 - CG: RTS KLASIKA ᴿᴬᵂ
-- CG: RTS KOLO ᴿᴬᵂ
 - CG: RTS MUZIKA ᴿᴬᵂ
 - CG: RTS NAUKA ᴿᴬᵂ
 - CG: RTS POLETARAC ᴿᴬᵂ
@@ -10643,13 +10494,11 @@ The published file is a supplement. It contains only channels the provider guide
 - CG: VESTI ᴿᴬᵂ
 - CG: VIJESTI ᴿᴬᵂ
 - CG: VIKOM TV ᴿᴬᵂ
-- CG: WOW MONTENEGRO ᴿᴬᵂ
 - CG: ZDRAVA TV ᴿᴬᵂ
 
-### IR| IRAN ⱽᴵᴾ (220)
+### IR| IRAN ⱽᴵᴾ (219)
 
 - IR: 24Box TV HD
-- IR: 4 Kurd Persiana
 - IR: 4U PLUS TV
 - IR: 4U TV
 - IR: Afra Film
@@ -11289,7 +11138,7 @@ The published file is a supplement. It contains only channels the provider guide
 - FR: WINNIE THE POOH ᴿᴬᵂ
 - FR: YAKARI ᴿᴬᵂ
 
-### PT| MEO ᴿᴬᵂ (206)
+### PT| MEO ᴿᴬᵂ (204)
 
 - ##### MEO ᴿᴬᵂ #####
 - MEO: 1+1 INTERNATIONAL ᴿᴬᵂ
@@ -11383,8 +11232,6 @@ The published file is a supplement. It contains only channels the provider guide
 - MEO: I24 NEWS (I) ᴿᴬᵂ
 - MEO: INVESTIGATION DISCOVERY ᴿᴬᵂ
 - MEO: KANUCA TV ᴿᴬᵂ
-- MEO: KBS WORLD ᴿᴬᵂ
-- MEO: KIKA ᴿᴬᵂ
 - MEO: KURIAKOS TV ᴿᴬᵂ
 - MEO: KVARTAL TV INTERNATIONAL ᴿᴬᵂ
 - MEO: LIVE 1 ᴿᴬᵂ
@@ -11514,19 +11361,18 @@ The published file is a supplement. It contains only channels the provider guide
 - End | Futebol De Areia - Sp. Luqueño (Par) X Juvenus - Semifinal | all |
 - End | Futebol De Areia - Vasco X Bullers (Chi) - Semifinal | all | 04-12-2026 |
 - End | Fórmula 1: 1º Treino Livre - Gp De Abu Dhabi | all | 04-12-2026 | 13:30
-- End | Fórmula 1: 3º Treino Livre - Gp De Abu Dhabi | all | 05-12-2026 | 11:15
 - End | Fórmula 2 - Classificação - Etapa Abu Dhabi | all | 04-12-2026 | 11:50
 - End | Grand Slam De Judô: Finais - Tóqio, Japão | all | 05-12-2026 | 08:55
 - End | Rio de Janeiro | all | 05-12-2026 | 00:50 (GMT) | 8K EXCLUSIVE | BR:
 - End | Sesi Bauru x Praia Clube | all | 04-12-2026 | 22:30 (GMT) | 8K EXCLUSIVE
 - End | Superliga Feminina De Vôlei: Mackenzie vs Brasília | all | 04-12-2026 |
 - End | Toulouse vs. PSG | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | BR:
-- End | Tóquio - Finais | all | 05-12-2026 | 08:55 (GMT) | 8K EXCLUSIVE | BR:
 - End | UFC Fight Night Preview Show: Adesanya vs. Kopylov | all | 04-12-2026 |
 - End | Zuffa Boxing-14 | all | 04-12-2026 | 14:24 (GMT) | 8K EXCLUSIVE | BR:
 - Next | Barcelona vs. Celta Vigo | all | 05-12-2026 | 20:20 (GMT) | 8K EXCLUSIVE
 - Next | Copa Do Mundo De Tênis De Mesa Por Equipes Mistas:: Quartas De Final -
 - Next | Frosinone vs. Inter | all | 05-12-2026 | 17:50 (GMT) | 8K EXCLUSIVE |
+- Next | Fórmula 1: 3º Treino Livre - Gp De Abu Dhabi | all | 05-12-2026 | 11:15
 - Next | Fórmula 1: Classificação - Gp De Abu Dhabi | all | 05-12-2026 | 14:05
 - Next | Japan vs. Brazil | all | 05-12-2026 | 06:34 (GMT) | 8K EXCLUSIVE | BR:
 - Next | Manchester United vs. Coventry | all | 05-12-2026 | 15:00 (GMT) | 8K
@@ -11540,6 +11386,7 @@ The published file is a supplement. It contains only channels the provider guide
 - Next | Superliga Feminina De Vôlei: Fluminense vs Brusque | all | 05-12-2026 |
 - Next | Superliga Feminina De Vôlei: Osasco vs Minas | all | 04-12-2026 | 00:06
 - Next | Tennis | all | 05-12-2026 | 23:15 (GMT) | 8K EXCLUSIVE | BR: SOCCER PPV
+- Next | Tóquio - Finais | all | 05-12-2026 | 08:55 (GMT) | 8K EXCLUSIVE | BR:
 - Next | UFC Fight Night: English | all | 05-12-2026 | 14:55 (GMT) | 8K EXCLUSIVE
 - Next | UFC Fight Night: Multiview | all | 05-12-2026 | 18:55 (GMT) | 8K
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 100
@@ -11702,210 +11549,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 98
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 99
 
-### US| SOCCER PPV (201)
-
-- ####### SOCCER PPV #######
-- End | #16 UConn vs. #4 Illinois | all | 05-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE
-- End | 2026 Mountain West Football Championship Pregame Show | all | 05-12-2026
-- End | 25m Champs: Day 4 AM | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
-- End | 25m Champs: Day 4 PM | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
-- End | 76ers vs. Hawks | all | 05-12-2026 | 00:30 (GMT) | 8K EXCLUSIVE | US:
-- End | Abu Dhabi: Practice 1 (Sky Sports) | all | 04-12-2026 | 00:00 (GMT) | 8K
-- End | Abu Dhabi: Practice 1 | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
-- End | Abu Dhabi: Practice 2 (Sky Sports) | all | 04-12-2026 | 00:00 (GMT) | 8K
-- End | Abu Dhabi: Practice 2 | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
-- End | Al Ahli FC vs. Al Faisaly FC | all | 04-12-2026 | 16:00 (GMT) | 8K
-- End | Al Nassr FC vs. Al Qadsiah FC | all | 04-12-2026 | 18:30 (GMT) | 8K
-- End | America's Day at the Races | all | 04-12-2026 | 18:00 (GMT) | 8K
-- End | Azim vs. Valenzuela | all | 05-12-2026 | 19:57 (GMT) | 8K EXCLUSIVE | US:
-- End | Azim vs. Valenzuela: Prelims | all | 04-12-2026 | 00:00 (GMT) | 8K
-- End | Bath Rugby vs Bristol Bears - Rugby | all | 04-12-2026 | 20:45 (GMT) | 8K
-- End | Benavidez vs. Cieslak: Weigh-In | all | 05-12-2026 | 01:25 (GMT) | 8K
-- End | BKFC Fight Night Hershey: Weigh-In | all | 04-12-2026 | 00:00 (GMT) | 8K
-- End | Bologna vs. Roma | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | US:
-- End | Bologna vs. Roma | all | 04-12-2026 | 20:40 (GMT) | 8K EXCLUSIVE | US:
-- End | Bronze Medal Match | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | US:
-- End | Caledonia Gladiators vs. Manchester Basketball | all | 04-12-2026 | 20:18
-- End | Cavaliers vs. Bulls | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | US:
-- End | Chiefs vs. Rams | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | US:
-- End | Chris Vernon Show | all | 04-12-2026 | 18:57 (GMT) | 8K EXCLUSIVE | US:
-- End | Conah Walker vs Alexis Rocha | all | 04-12-2026 | 14:00 (GMT) | 8K
-- End | CUPRA FIP Finals | all | 04-12-2026 | 09:55 (GMT) | 8K EXCLUSIVE | US:
-- End | CUPRA FIP Finals | all | 04-12-2026 | 18:00 (GMT) | 8K EXCLUSIVE | US:
-- End | Day 2 | all | 04-12-2026 | 08:30 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 10
-- End | Dec 4 - PTT Winston Salem | all | 05-12-2026 | 18:00 (GMT) | 8K EXCLUSIVE
-- End | Dec 4 - UTR Pro Fall Slam Champs Miami | all | 04-12-2026 | 15:00 (GMT) |
-- End | Durban City FC vs. Azam FC | all | 04-12-2026 | 16:55 (GMT) | 8K
-- End | FC Bayern vs. Paderborn | all | 04-12-2026 | 20:00 (GMT) | 8K EXCLUSIVE |
-- End | Final Open Freestyle Friday | all | 04-12-2026 | 00:00 (GMT) | 8K
-- End | Fognini, Fabio vs Kohlschreiber, Philipp | all | 04-12-2026 | 21:18 (GMT)
-- End | Galatasaray vs. Çaykur Rize SK | all | 04-12-2026 | 00:00 (GMT) | 8K
-- End | Gary Parrish Show | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | US:
-- End | Georgia State vs. Grand Canyon | all | 04-12-2026 | 00:00 (GMT) | 8K
-- End | Indoor Track - Silver State Invitational at Nevada | all | 05-12-2026 |
-- End | Inside The Ring - Dec 3: On The Road at Benavidez vs. Cieslak | all |
-- End | International League T20 2026 - 18th Match - Sharjah Warriorz vs Desert
-- End | Jazz vs. Trail Blazers | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
-- End | Jessica Benson Show | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | US:
-- End | Johansson T / Koubek S vs Melzer J / Haas T | all | 04-12-2026 | 20:24
-- End | Kansas State vs. Seton Hall | all | 05-12-2026 | 00:50 (GMT) | 8K
-- End | Kohlschreiber, Philipp vs Baghdatis, Marcos | all | 04-12-2026 | 00:00
-- End | Leicester Riders vs. Sheffield Sharks | all | 04-12-2026 | 20:18 (GMT) |
-- End | Liga MX Soccer | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | US:
-- End | LIVE: Nedbank Golf Challenge in Honour of Gary Player, Day 2 | all |
-- End | M Downhill: Beaver Creek Run 2 | all | 04-12-2026 | 19:00 (GMT) | 8K
-- End | Mali U17 vs. Venezuela U17 | all | 04-12-2026 | 00:00 (GMT) | 8K
-- End | MC Alger vs. Zamalek SC | all | 04-12-2026 | 19:55 (GMT) | 8K EXCLUSIVE |
-- End | Michigan State at Ohio State | all | 05-12-2026 | 00:00 (GMT) | 8K
-- End | Milwaukee Hong Kong Squash Open 2026 - Glass Court - December 4 | all |
-- End | Minnesota vs. Notre Dame | all | 05-12-2026 | 01:00 (GMT) | 8K EXCLUSIVE
-- End | MLTT - Week 7: Texas Smash vs. New York Slice | all | 05-12-2026 | 00:50
-- End | Montpellier vs Nantes | all | 04-12-2026 | 19:55 (GMT) | 8K EXCLUSIVE |
-- End | Not So Fast with Pabst & Perloff: 12.4.26 | all | 04-12-2026 | 00:00
-- End | Nürnberg Ice Tigers vs. Eisbären Berlin | all | 04-12-2026 | 19:30 (GMT)
-- End | ONE Friday Fights 181 | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
-- End | ONE Friday Fights 181 | all | 05-12-2026 | 14:30 (GMT) | 8K EXCLUSIVE |
-- End | PFT Live: 12.4.26 | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | US:
-- End | PL Review: 12.3.26 | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | US:
-- End | Regional Showdown, Qualifying | all | 04-12-2026 | 14:00 (GMT) | 8K
-- End | Riyadh Crown Series: 1st Leg | all | 04-12-2026 | 00:00 (GMT) | 8K
-- End | Round of 16: Teams TBA | all | 04-12-2026 | 13:48 (GMT) | 8K EXCLUSIVE |
-- End | Rutgers vs Drexel - Men's Wrestling | all | 05-12-2026 | 01:00 (GMT) | 8K
-- End | Serbia U17 vs. France U17 | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE
-- End | SF: Ascent FC v. Lexington SC | all | 05-12-2026 | 00:00 (GMT) | 8K
-- End | Sheffield United vs. West Ham United | all | 04-12-2026 | 00:00 (GMT) |
-- End | Snowbird Outlaw Nationals at Bradenton Motorsports Park | all |
-- End | South Africa vs. Bangladesh | all | 04-12-2026 | 12:00 (GMT) | 8K
-- End | Spain vs. Venezuela | all | 04-12-2026 | 21:00 (GMT) | 8K EXCLUSIVE | US:
-- End | Sporting CP vs. CS Marítimo | all | 04-12-2026 | 00:00 (GMT) | 8K
-- End | Stifel Snow Show: Ep. 1 | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
-- End | The Dan Patrick Show: 12.4.26 | all | 04-12-2026 | 00:00 (GMT) | 8K
-- End | Thiem, Dominic vs Fognini, Fabio | all | 04-12-2026 | 00:00 (GMT) | 8K
-- End | Toulouse vs. PSG | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | US:
-- End | UFC Fight Night Preview Show: Adesanya vs. Kopylov | all | 04-12-2026 |
-- End | United States Fencing Tournaments | all | 04-12-2026 | 20:00 (GMT) | 8K
-- End | Walker vs. Rocha: Weigh-In | all | 04-12-2026 | 00:00 (GMT) | 8K
-- End | West Virginia at Virginia | all | 04-12-2026 | 18:30 (GMT) | 8K EXCLUSIVE
-- End | Wieczysta Kraków vs. Korona Kielce | all | 04-12-2026 | 00:00 (GMT) | 8K
-- End | Winston-Salem State at Clark Atlanta | all | 04-12-2026 | 16:00 (GMT) |
-- End | Wizards vs. Heat | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | US:
-- End | World Cup SS: Heerenveen Day 1 | all | 04-12-2026 | 19:00 (GMT) | 8K
-- End | Zaglebie Lubin vs. Wisla Kraków | all | 04-12-2026 | 00:00 (GMT) | 8K
-- End | Zuffa Boxing 14 | all | 04-12-2026 | 14:24 (GMT) | 8K EXCLUSIVE | US:
-- End | Žalgiris Kaunas vs. Dubai Basketball | all | 04-12-2026 | 19:00 (GMT) |
-- Live | 2026 Snowball Derby-LIVE: Snowball Derby Qualifying Day | all | 8K
-- Live | 25m Champs: Day 5 AM | all | 8K EXCLUSIVE | US: SOCCER PPV 106
-- Live | BKFC Fight Night - Hershey: Pague vs. Richman | all | 8K EXCLUSIVE | US:
-- Live | Football - North Dakota State "Behind The Mic" | all | 8K EXCLUSIVE |
-- Live | Laketown Squadron @ Memphis Hustle | all | 8K EXCLUSIVE | US: SOCCER PPV
-- Live | LIVE: Capitol.com Australian Open Day 3 | all | 8K EXCLUSIVE | US:
-- Live | LIVE: Ring of Combat 92 | all | 8K EXCLUSIVE | US: SOCCER PPV 104
-- Live | Match 1: Louisville - The Starting Line | all | 8K EXCLUSIVE | US:
-- Live | North Dakota State vs. New Mexico | all | 8K EXCLUSIVE | US: SOCCER PPV
-- Live | Omaha at University of St. Thomas | all | 8K EXCLUSIVE | US: SOCCER PPV
-- Live | PPL Miami - Day 2 | all | 8K EXCLUSIVE | US: SOCCER PPV 41
-- Live | Regional Showdown, Match Play - Block 1 | all | 8K EXCLUSIVE | US:
-- Live | San Diego State vs. Boise State | all | 8K EXCLUSIVE | US: SOCCER PPV 93
-- Live | SPHL Hockey: Evansville Thunderbolts vs Huntsville Havoc | all | 8K
-- Live | Spurs vs. Mavericks | all | 8K EXCLUSIVE | US: SOCCER PPV 95
-- Live | Tomateros de Culiacán vs. Charros de Jalisco | all | 8K EXCLUSIVE | US:
-- Live | Wisconsin at Michigan | all | 8K EXCLUSIVE | US: SOCCER PPV 90
-- Next | Benavidez vs. Cieslak | all | 05-12-2026 | 23:42 (GMT) | 8K EXCLUSIVE |
-- Next | Chelsea vs. Liverpool | all | 05-12-2026 | 13:00 (GMT) | 8K EXCLUSIVE |
-- Next | Football - Mountain West Championship Postgame Press Conference | all |
-- Next | MLTT - Week 7: Princeton Revolution vs. Bay Area Blasters | all |
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 110
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 111
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 112
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 113
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 114
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 115
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 116
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 117
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 118
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 119
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 120
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 121
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 122
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 123
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 124
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 125
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 126
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 127
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 128
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 129
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 130
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 131
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 132
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 133
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 134
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 135
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 136
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 137
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 138
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 139
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 140
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 141
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 142
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 143
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 144
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 145
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 146
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 147
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 148
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 149
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 150
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 151
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 152
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 153
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 154
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 155
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 156
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 157
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 158
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 159
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 160
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 161
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 162
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 163
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 164
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 165
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 166
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 167
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 168
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 169
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 170
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 171
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 172
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 173
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 174
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 175
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 176
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 177
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 178
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 179
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 180
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 181
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 182
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 183
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 184
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 185
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 186
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 187
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 188
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 189
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 190
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 191
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 192
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 193
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 194
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 195
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 196
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 197
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 198
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 199
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 200
-
 ### ES| SOCCER PPV (200)
 
 - ####### SOCCER PPV #######
@@ -11917,6 +11560,7 @@ The published file is a supplement. It contains only channels the provider guide
 - End | Biatlón: Copa del Mundo Hochfilzen: Sprint, Femenino | all | 04-12-2026 |
 - End | Biatlón: Copa del Mundo Hochfilzen: Sprint, Masculino | all | 04-12-2026
 - End | Bologna vs. Roma | all | 04-12-2026 | 20:31 (GMT) | 8K EXCLUSIVE | ES:
+- End | Bournemouth vs. Hull | all | 05-12-2026 | 15:42 (GMT) | 8K EXCLUSIVE |
 - End | Bàsquet Girona - Real Madrid | all | 04-12-2026 | 18:22 (GMT) | 8K
 - End | Caledonia Gladiators - Manchester Basketball | all | 04-12-2026 | 20:18
 - End | Chang Bingyu - Mark Williams Campeonato del Reino Unido | Cuartos de
@@ -11971,11 +11615,11 @@ The published file is a supplement. It contains only channels the provider guide
 - Live | BKFC Fight Night Hershey: Pague vs. Richman | all | 8K EXCLUSIVE | ES:
 - Live | Finals - Day 2 | Miami | all | 8K EXCLUSIVE | ES: SOCCER PPV 25
 - Live | HOKA Chiang Mai Thailand by UTMB - Day 2 | all | 8K EXCLUSIVE | ES:
+- Live | MLTT - Week 7: Princeton Revolution vs. Bay Area Blasters | all | 8K
 - Live | Pro Padel League Finals Miami: Men's & Women's Quarterfinals | all | 8K
 - Live | Spurs vs. Mavericks | all | 8K EXCLUSIVE | ES: SOCCER PPV 66
 - Live | Thunder Bay, Ontario - Day 4: Draw 16 | all | 8K EXCLUSIVE | ES: SOCCER
 - Next | Biatlón: Copa del Mundo Hochfilzen: Persecución, Femenino | all |
-- Next | Bournemouth vs. Hull | all | 05-12-2026 | 15:42 (GMT) | 8K EXCLUSIVE |
 - Next | CD Tenerife vs. CD Eldense | all | 05-12-2026 | 21:00 (GMT) | 8K
 - Next | CE Sabadell FC vs. SD Eibar | all | 05-12-2026 | 16:15 (GMT) | 8K
 - Next | Cesena FC vs. Carrarese Calcio 1908 | all | 05-12-2026 | 14:50 (GMT) |
@@ -12000,7 +11644,6 @@ The published file is a supplement. It contains only channels the provider guide
 - Next | FC Andorra vs. Real Oviedo | all | 05-12-2026 | 18:30 (GMT) | 8K
 - Next | Free Practice 3 | Etihad Airways Abu Dhabi Grand Prix | all | 05-12-2026
 - Next | Mantova 1911 vs. Ascoli Calcio 1898 FC | all | 05-12-2026 | 14:50 (GMT)
-- Next | MLTT - Week 7: Princeton Revolution vs. Bay Area Blasters | all |
 - Next | Modena FC 2018 vs. SS Arezzo | all | 05-12-2026 | 14:50 (GMT) | 8K
 - Next | Qualifying | Etihad Airways Abu Dhabi Grand Prix | all | 05-12-2026 |
 - Next | Race 1 | Estoril | all | 05-12-2026 | 13:40 (GMT) | 8K EXCLUSIVE | ES:
@@ -12108,209 +11751,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 198
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 199
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 200
-
-### FR| SOCCER PPV (200)
-
-- ####### SOCCER PPV #######
-- End | 76ers vs. Hawks | all | 05-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | FR:
-- End | Al Ahli FC vs. Al Faisaly FC | all | 04-12-2026 | 00:00 (GMT) | 8K
-- End | Al Nassr FC vs. Al Qadsiah FC | all | 04-12-2026 | 00:00 (GMT) | 8K
-- End | Alavés vs. Espanyol | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | FR:
-- End | Azim vs. Valenzuela | all | 05-12-2026 | 19:57 (GMT) | 8K EXCLUSIVE | FR:
-- End | Azim vs. Valenzuela: Prelims | all | 04-12-2026 | 00:00 (GMT) | 8K
-- End | Beaver Creek | Descente (H) Coupe du monde FIS | all | 04-12-2026 | 00:00
-- End | Benavidez vs. Cieslak: Weigh-In | all | 05-12-2026 | 00:00 (GMT) | 8K
-- End | Biathlon : Coupe Du Monde: Hochfilzen : Sprint Dames | all | 04-12-2026 |
-- End | Biathlon : Coupe Du Monde: Hochfilzen : Sprint Messieurs | all |
-- End | BKFC Fight Night Hershey: Weigh-In | all | 04-12-2026 | 00:00 (GMT) | 8K
-- End | Bologna vs. Roma | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | FR:
-- End | Caledonia Gladiators vs. Manchester Basketball | all | 04-12-2026 | 00:00
-- End | Cavaliers vs. Bulls | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | FR:
-- End | Chang Bingyu - Mark Williams Leasing Options UK Championship | Quart de
-- End | Chiefs vs. Rams | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | FR:
-- End | Combine Nordique : Coupe Du Monde-Trondheim : HS102 Dames | all |
-- End | Combiné Nordique: Coupe du monde-Trondheim : Gundersen 5km Dames | all |
-- End | FC Stream Team Cherki, c'est quoi le soucis ? | – Épisode 60 (S1) | all |
-- End | Final Open Freestyle Friday | all | 04-12-2026 | 00:00 (GMT) | 8K
-- End | Heerenveen | 1re journée ISU World Cup Speed Skating | all | 04-12-2026 |
-- End | Hochfilzen | Sprint (F) Coupe du monde IBU | all | 04-12-2026 | 00:00
-- End | Hochfilzen | Sprint (F) – Entraînement Coupe du monde IBU | all |
-- End | Hochfilzen | Sprint (H) – Entraînement Coupe du monde IBU | all |
-- End | Hochfilzen | Sprint (H) – Pas de tir Coupe du monde IBU | all |
-- End | Innsbruck | Manche 1 (F) IBSF World Cup | all | 04-12-2026 | 00:00 (GMT)
-- End | Innsbruck | Manche 1 (H) IBSF World Cup | all | 04-12-2026 | 00:00 (GMT)
-- End | Innsbruck | Manche 2 (F) IBSF World Cup | all | 04-12-2026 | 00:00 (GMT)
-- End | Innsbruck | Manche 2 (H) IBSF World Cup | all | 04-12-2026 | 00:00 (GMT)
-- End | Innsbruck | Épreuve par équipes (M) IBSF World Cup | all | 04-12-2026 |
-- End | Inside The Ring - Dec 3: On The Road at Benavidez vs. Cieslak | all |
-- End | Jazz vs. Trail Blazers | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
-- End | Judd Trump - Ronnie O'Sullivan Leasing Options UK Championship | Quart de
-- End | Leicester Riders vs. Sheffield Sharks | all | 04-12-2026 | 00:00 (GMT) |
-- End | MLTT - Week 7: Texas Smash vs. New York Slice | all | 05-12-2026 | 00:00
-- End | Pisa Sporting Club vs. UC Sampdoria | all | 04-12-2026 | 00:00 (GMT) | 8K
-- End | Riyadh Crown Series: 1st Leg | all | 04-12-2026 | 00:00 (GMT) | 8K
-- End | Saut à ski : Coupe du monde: Wisla : HS 134 Messieurs | all | 04-12-2026
-- End | Shaun Murphy - Wu Yize Leasing Options UK Championship | Quart de finale
-- End | Ski alpin : Coupe du monde | all | 04-12-2026 | 00:00 (GMT) | 8K
-- End | Ski de fond : Coupe du monde | all | 04-12-2026 | 00:00 (GMT) | 8K
-- End | Snooker : Championnats du monde: Quart de finale | all | 04-12-2026 |
-- End | Swimming | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | FR: SOCCER PPV
-- End | Thunder Bay, Ontario - Day 3: Draw 12 | all | 04-12-2026 | 00:00 (GMT) |
-- End | Thunder Bay, Ontario - Day 4: Draw 14 | all | 04-12-2026 | 00:00 (GMT) |
-- End | Thunder Bay, Ontario - Day 4: Draw 15 | all | 05-12-2026 | 21:22 (GMT) |
-- End | Toulouse vs. PSG | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | FR:
-- End | Trondheim 1 | Gundersen 5km (F) Coupe du monde FIS | all | 04-12-2026 |
-- End | Trondheim 1 | HS 102 (F) Coupe du monde FIS | all | 04-12-2026 | 00:00
-- End | Trondheim | 10km Classique (F) Coupe du monde FIS | all | 04-12-2026 |
-- End | Trondheim | 10km Classique (H) Coupe du monde FIS | all | 04-12-2026 |
-- End | Walker vs. Rocha: Weigh-In | all | 04-12-2026 | 00:00 (GMT) | 8K
-- End | Wisla 1 | HS 134 (F) Coupe du monde FIS | all | 04-12-2026 | 00:00 (GMT)
-- End | Wisla 1 | HS 134 (H) – Qualifications Coupe du monde FIS | all |
-- End | Wizards vs. Heat | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | FR:
-- End | World Aquatics Championships (25m) 2026 | all | 04-12-2026 | 00:00 (GMT)
-- End | Zhang Anda - Mark Allen Leasing Options UK Championship | Quart de finale
-- Live | BKFC Fight Night Hershey: Pague vs. Richman | all | 8K EXCLUSIVE | FR:
-- Live | PPL Miami - Day 2 | all | 8K EXCLUSIVE | FR: SOCCER PPV 41
-- Live | Spurs vs. Mavericks | all | 8K EXCLUSIVE | FR: SOCCER PPV 64
-- Live | Thunder Bay, Ontario - Day 4: Draw 16 | all | 8K EXCLUSIVE | FR: SOCCER
-- Live | USL Super League: Carolina Ascent v Lexington SC | all | 8K EXCLUSIVE |
-- Next | 90+1-Journée 13 | all | 05-12-2026 | 19:10 (GMT) | 8K EXCLUSIVE | FR:
-- Next | 90+1-Journée 13 | all | 05-12-2026 | 22:40 (GMT) | 8K EXCLUSIVE | FR:
-- Next | Biathlon : Coupe Du Monde: Hochfilzen : Poursuite Dames | all |
-- Next | Cesena FC vs. Carrarese Calcio 1908 | all | 05-12-2026 | 14:50 (GMT) |
-- Next | Chalet Club Magazine | Sports d'hiver | all | 05-12-2026 | 11:15 (GMT) |
-- Next | Combiné nordique : Coupe du monde-Trondheim : mass start 10 km messieurs
-- Next | Combiné nordique : Coupe du monde-Trondheim : Mass start 5km Dames | all
-- Next | Concarneau vs. Le Puy | all | 05-12-2026 | 14:38 (GMT) | 8K EXCLUSIVE |
-- Next | French Ligue 1 Soccer | all | 05-12-2026 | 20:38 (GMT) | 8K EXCLUSIVE |
-- Next | Hochfilzen | Poursuite (F) Coupe du monde IBU | all | 05-12-2026 | 12:00
-- Next | Hochfilzen | Poursuite (F) – Entraînement Coupe du monde IBU | all |
-- Next | Innsbruck | Bob à 2 (H) – Manche 1 IBSF World Cup | all | 05-12-2026 |
-- Next | Innsbruck | Bob à 2 (H) – Manche 2 IBSF World Cup | all | 05-12-2026 |
-- Next | Lens vs. Havre | all | 05-12-2026 | 20:15 (GMT) | 8K EXCLUSIVE | FR:
-- Next | Lille vs. Auxerre | all | 05-12-2026 | 16:45 (GMT) | 8K EXCLUSIVE | FR:
-- Next | Mantova 1911 vs. Ascoli Calcio 1898 FC | all | 05-12-2026 | 14:50 (GMT)
-- Next | MLTT - Week 7: Princeton Revolution vs. Bay Area Blasters | all |
-- Next | Modena FC 2018 vs. SS Arezzo | all | 05-12-2026 | 14:50 (GMT) | 8K
-- Next | Monaco vs. Angers | all | 05-12-2026 | 20:25 (GMT) | 8K EXCLUSIVE | FR:
-- Next | Mylin | Slalom Géant Parallèle (H/F) – 1re journée Coupe du monde FIS |
-- Next | Paris 13 vs. Versailles | all | 05-12-2026 | 14:38 (GMT) | 8K EXCLUSIVE
-- Next | Paris FC vs. Le Mans | all | 05-12-2026 | 20:25 (GMT) | 8K EXCLUSIVE |
-- Next | Pékin | 1re journée ISU Short-Track World Tour | all | 05-12-2026 |
-- Next | Pékin | Big Air (H/F) Coupe du monde FIS | all | 05-12-2026 | 06:20
-- Next | Pékin | Big Air (H/F) Coupe du monde FIS | all | 05-12-2026 | 11:20
-- Next | Rayo Vallecano vs. Levante | all | 05-12-2026 | 15:52 (GMT) | 8K
-- Next | RWS Superfight: Kan Nakamura vs. Samingdet | all | 05-12-2026 | 13:10
-- Next | Santander vs. Deportivo | all | 05-12-2026 | 13:37 (GMT) | 8K EXCLUSIVE
-- Next | Saut à ski : Coupe du monde: Wisla : HS 134 Dames | all | 05-12-2026 |
-- Next | Ski de fond : Coupe du monde | all | 05-12-2026 | 10:10 (GMT) | 8K
-- Next | Sports d'hiver | La journée en direct Eurosport | all | 05-12-2026 |
-- Next | Strasbourg vs. Lorient | all | 05-12-2026 | 20:25 (GMT) | 8K EXCLUSIVE |
-- Next | Tokyo World Finals - Manufacturers Cup Show | all | 05-12-2026 | 09:00
-- Next | Trondheim 2 | Mass start 5km (F) Coupe du monde FIS | all | 05-12-2026 |
-- Next | Trondheim | Mass start 10km (H) Coupe du monde FIS | all | 05-12-2026 |
-- Next | Trondheim | Sprint Libre (H/F) Coupe du monde FIS | all | 05-12-2026 |
-- Next | Trondheim | Sprint Libre (H/F) – Qualifications Coupe du monde FIS | all
-- Next | Valenciennes vs. Villefranche | all | 05-12-2026 | 14:38 (GMT) | 8K
-- Next | Wisla 2 | HS 134 (F) Coupe du monde FIS | all | 05-12-2026 | 12:35 (GMT)
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 103
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 104
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 105
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 106
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 107
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 108
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 109
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 110
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 111
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 112
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 113
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 114
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 115
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 116
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 117
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 118
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 119
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 120
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 121
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 122
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 123
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 124
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 125
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 126
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 127
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 128
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 129
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 130
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 131
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 132
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 133
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 134
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 135
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 136
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 137
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 138
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 139
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 140
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 141
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 142
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 143
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 144
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 145
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 146
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 147
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 148
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 149
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 150
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 151
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 152
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 153
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 154
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 155
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 156
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 157
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 158
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 159
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 160
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 161
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 162
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 163
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 164
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 165
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 166
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 167
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 168
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 169
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 170
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 171
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 172
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 173
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 174
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 175
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 176
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 177
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 178
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 179
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 180
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 181
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 182
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 183
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 184
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 185
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 186
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 187
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 188
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 189
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 190
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 191
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 192
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 193
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 194
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 195
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 196
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 197
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 198
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 199
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 200
 
 ### SE| SOCCER PPV (200)
 
@@ -12515,7 +11955,612 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 98
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 99
 
-### LA| GENERAL (199)
+### US| SOCCER PPV (200)
+
+- ####### SOCCER PPV #######
+- End | #16 UConn vs. #4 Illinois | all | 05-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE
+- End | 2026 Mountain West Football Championship Pregame Show | all | 05-12-2026
+- End | 25m Champs: Day 4 AM | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
+- End | 25m Champs: Day 4 PM | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
+- End | 76ers vs. Hawks | all | 05-12-2026 | 00:30 (GMT) | 8K EXCLUSIVE | US:
+- End | Abu Dhabi: Practice 1 (Sky Sports) | all | 04-12-2026 | 00:00 (GMT) | 8K
+- End | Abu Dhabi: Practice 1 | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
+- End | Abu Dhabi: Practice 2 (Sky Sports) | all | 04-12-2026 | 00:00 (GMT) | 8K
+- End | Abu Dhabi: Practice 2 | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
+- End | Al Ahli FC vs. Al Faisaly FC | all | 04-12-2026 | 16:00 (GMT) | 8K
+- End | Al Nassr FC vs. Al Qadsiah FC | all | 04-12-2026 | 18:30 (GMT) | 8K
+- End | America's Day at the Races | all | 04-12-2026 | 18:00 (GMT) | 8K
+- End | Azim vs. Valenzuela | all | 05-12-2026 | 19:57 (GMT) | 8K EXCLUSIVE | US:
+- End | Azim vs. Valenzuela: Prelims | all | 04-12-2026 | 00:00 (GMT) | 8K
+- End | Bath Rugby vs Bristol Bears - Rugby | all | 04-12-2026 | 20:45 (GMT) | 8K
+- End | Benavidez vs. Cieslak: Weigh-In | all | 05-12-2026 | 01:25 (GMT) | 8K
+- End | BKFC Fight Night Hershey: Weigh-In | all | 04-12-2026 | 00:00 (GMT) | 8K
+- End | Bologna vs. Roma | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | US:
+- End | Bologna vs. Roma | all | 04-12-2026 | 20:40 (GMT) | 8K EXCLUSIVE | US:
+- End | Bronze Medal Match | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | US:
+- End | Caledonia Gladiators vs. Manchester Basketball | all | 04-12-2026 | 20:18
+- End | Cavaliers vs. Bulls | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | US:
+- End | Chiefs vs. Rams | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | US:
+- End | Chris Vernon Show | all | 04-12-2026 | 18:57 (GMT) | 8K EXCLUSIVE | US:
+- End | Conah Walker vs Alexis Rocha | all | 04-12-2026 | 14:00 (GMT) | 8K
+- End | CUPRA FIP Finals | all | 04-12-2026 | 09:55 (GMT) | 8K EXCLUSIVE | US:
+- End | CUPRA FIP Finals | all | 04-12-2026 | 18:00 (GMT) | 8K EXCLUSIVE | US:
+- End | Day 2 | all | 04-12-2026 | 08:30 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 10
+- End | Dec 4 - PTT Winston Salem | all | 05-12-2026 | 18:00 (GMT) | 8K EXCLUSIVE
+- End | Dec 4 - UTR Pro Fall Slam Champs Miami | all | 04-12-2026 | 15:00 (GMT) |
+- End | Durban City FC vs. Azam FC | all | 04-12-2026 | 16:55 (GMT) | 8K
+- End | FC Bayern vs. Paderborn | all | 04-12-2026 | 20:00 (GMT) | 8K EXCLUSIVE |
+- End | Final Open Freestyle Friday | all | 04-12-2026 | 00:00 (GMT) | 8K
+- End | Fognini, Fabio vs Kohlschreiber, Philipp | all | 04-12-2026 | 21:18 (GMT)
+- End | Galatasaray vs. Çaykur Rize SK | all | 04-12-2026 | 00:00 (GMT) | 8K
+- End | Gary Parrish Show | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | US:
+- End | Georgia State vs. Grand Canyon | all | 04-12-2026 | 00:00 (GMT) | 8K
+- End | Indoor Track - Silver State Invitational at Nevada | all | 05-12-2026 |
+- End | Inside The Ring - Dec 3: On The Road at Benavidez vs. Cieslak | all |
+- End | International League T20 2026 - 18th Match - Sharjah Warriorz vs Desert
+- End | Jazz vs. Trail Blazers | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
+- End | Jessica Benson Show | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | US:
+- End | Johansson T / Koubek S vs Melzer J / Haas T | all | 04-12-2026 | 20:24
+- End | Kansas State vs. Seton Hall | all | 05-12-2026 | 00:50 (GMT) | 8K
+- End | Kohlschreiber, Philipp vs Baghdatis, Marcos | all | 04-12-2026 | 00:00
+- End | Leicester Riders vs. Sheffield Sharks | all | 04-12-2026 | 20:18 (GMT) |
+- End | Liga MX Soccer | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | US:
+- End | LIVE: Nedbank Golf Challenge in Honour of Gary Player, Day 2 | all |
+- End | M Downhill: Beaver Creek Run 2 | all | 04-12-2026 | 19:00 (GMT) | 8K
+- End | Mali U17 vs. Venezuela U17 | all | 04-12-2026 | 00:00 (GMT) | 8K
+- End | MC Alger vs. Zamalek SC | all | 04-12-2026 | 19:55 (GMT) | 8K EXCLUSIVE |
+- End | Michigan State at Ohio State | all | 05-12-2026 | 00:00 (GMT) | 8K
+- End | Minnesota vs. Notre Dame | all | 05-12-2026 | 01:00 (GMT) | 8K EXCLUSIVE
+- End | MLTT - Week 7: Texas Smash vs. New York Slice | all | 05-12-2026 | 00:50
+- End | Montpellier vs Nantes | all | 04-12-2026 | 19:55 (GMT) | 8K EXCLUSIVE |
+- End | Not So Fast with Pabst & Perloff: 12.4.26 | all | 04-12-2026 | 00:00
+- End | Nürnberg Ice Tigers vs. Eisbären Berlin | all | 04-12-2026 | 19:30 (GMT)
+- End | ONE Friday Fights 181 | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
+- End | ONE Friday Fights 181 | all | 05-12-2026 | 14:30 (GMT) | 8K EXCLUSIVE |
+- End | PFT Live: 12.4.26 | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | US:
+- End | PL Review: 12.3.26 | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | US:
+- End | Regional Showdown, Match Play - Block 1 | all | 05-12-2026 | 00:00 (GMT)
+- End | Regional Showdown, Qualifying | all | 04-12-2026 | 14:00 (GMT) | 8K
+- End | Riyadh Crown Series: 1st Leg | all | 04-12-2026 | 00:00 (GMT) | 8K
+- End | Round of 16: Teams TBA | all | 04-12-2026 | 13:48 (GMT) | 8K EXCLUSIVE |
+- End | Rutgers vs Drexel - Men's Wrestling | all | 05-12-2026 | 01:00 (GMT) | 8K
+- End | Serbia U17 vs. France U17 | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE
+- End | SF: Ascent FC v. Lexington SC | all | 05-12-2026 | 00:00 (GMT) | 8K
+- End | Sheffield United vs. West Ham United | all | 04-12-2026 | 00:00 (GMT) |
+- End | Snowbird Outlaw Nationals at Bradenton Motorsports Park | all |
+- End | South Africa vs. Bangladesh | all | 04-12-2026 | 12:00 (GMT) | 8K
+- End | Spain vs. Venezuela | all | 04-12-2026 | 21:00 (GMT) | 8K EXCLUSIVE | US:
+- End | Sporting CP vs. CS Marítimo | all | 04-12-2026 | 00:00 (GMT) | 8K
+- End | Stifel Snow Show: Ep. 1 | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
+- End | The Dan Patrick Show: 12.4.26 | all | 04-12-2026 | 00:00 (GMT) | 8K
+- End | Thiem, Dominic vs Fognini, Fabio | all | 04-12-2026 | 00:00 (GMT) | 8K
+- End | Toulouse vs. PSG | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | US:
+- End | UFC Fight Night Preview Show: Adesanya vs. Kopylov | all | 04-12-2026 |
+- End | United States Fencing Tournaments | all | 04-12-2026 | 20:00 (GMT) | 8K
+- End | Walker vs. Rocha: Weigh-In | all | 04-12-2026 | 00:00 (GMT) | 8K
+- End | West Virginia at Virginia | all | 04-12-2026 | 18:30 (GMT) | 8K EXCLUSIVE
+- End | Wieczysta Kraków vs. Korona Kielce | all | 04-12-2026 | 00:00 (GMT) | 8K
+- End | Winston-Salem State at Clark Atlanta | all | 04-12-2026 | 16:00 (GMT) |
+- End | Wizards vs. Heat | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | US:
+- End | World Cup SS: Heerenveen Day 1 | all | 04-12-2026 | 19:00 (GMT) | 8K
+- End | Zaglebie Lubin vs. Wisla Kraków | all | 04-12-2026 | 00:00 (GMT) | 8K
+- End | Zuffa Boxing 14 | all | 04-12-2026 | 14:24 (GMT) | 8K EXCLUSIVE | US:
+- End | Žalgiris Kaunas vs. Dubai Basketball | all | 04-12-2026 | 19:00 (GMT) |
+- Live | 2026 Snowball Derby-LIVE: Snowball Derby Qualifying Day | all | 8K
+- Live | 25m Champs: Day 5 AM | all | 8K EXCLUSIVE | US: SOCCER PPV 106
+- Live | BKFC Fight Night - Hershey: Pague vs. Richman | all | 8K EXCLUSIVE | US:
+- Live | Football - North Dakota State "Behind The Mic" | all | 8K EXCLUSIVE |
+- Live | Laketown Squadron @ Memphis Hustle | all | 8K EXCLUSIVE | US: SOCCER PPV
+- Live | LIVE: Capitol.com Australian Open Day 3 | all | 8K EXCLUSIVE | US:
+- Live | LIVE: Ring of Combat 92 | all | 8K EXCLUSIVE | US: SOCCER PPV 104
+- Live | Match 1: Louisville - The Starting Line | all | 8K EXCLUSIVE | US:
+- Live | North Dakota State vs. New Mexico | all | 8K EXCLUSIVE | US: SOCCER PPV
+- Live | Omaha at University of St. Thomas | all | 8K EXCLUSIVE | US: SOCCER PPV
+- Live | PPL Miami - Day 2 | all | 8K EXCLUSIVE | US: SOCCER PPV 41
+- Live | San Diego State vs. Boise State | all | 8K EXCLUSIVE | US: SOCCER PPV 93
+- Live | SPHL Hockey: Evansville Thunderbolts vs Huntsville Havoc | all | 8K
+- Live | Spurs vs. Mavericks | all | 8K EXCLUSIVE | US: SOCCER PPV 95
+- Live | Tomateros de Culiacán vs. Charros de Jalisco | all | 8K EXCLUSIVE | US:
+- Live | Wisconsin at Michigan | all | 8K EXCLUSIVE | US: SOCCER PPV 90
+- Next | Benavidez vs. Cieslak | all | 05-12-2026 | 23:42 (GMT) | 8K EXCLUSIVE |
+- Next | Chelsea vs. Liverpool | all | 05-12-2026 | 13:00 (GMT) | 8K EXCLUSIVE |
+- Next | Football - Mountain West Championship Postgame Press Conference | all |
+- Next | MLTT - Week 7: Princeton Revolution vs. Bay Area Blasters | all |
+- Next | ST World Tour: Beijing 1 | all | 05-12-2026 | 07:00 (GMT) | 8K EXCLUSIVE
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 111
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 112
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 113
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 114
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 115
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 116
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 117
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 118
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 119
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 120
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 121
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 122
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 123
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 124
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 125
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 126
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 127
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 128
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 129
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 130
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 131
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 132
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 133
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 134
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 135
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 136
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 137
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 138
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 139
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 140
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 141
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 142
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 143
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 144
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 145
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 146
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 147
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 148
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 149
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 150
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 151
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 152
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 153
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 154
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 155
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 156
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 157
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 158
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 159
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 160
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 161
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 162
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 163
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 164
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 165
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 166
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 167
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 168
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 169
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 170
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 171
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 172
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 173
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 174
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 175
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 176
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 177
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 178
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 179
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 180
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 181
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 182
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 183
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 184
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 185
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 186
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 187
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 188
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 189
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 190
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 191
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 192
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 193
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 194
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 195
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 196
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 197
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 198
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 199
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 200
+
+### FR| SOCCER PPV (199)
+
+- ####### SOCCER PPV #######
+- End | 76ers vs. Hawks | all | 05-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | FR:
+- End | Al Ahli FC vs. Al Faisaly FC | all | 04-12-2026 | 00:00 (GMT) | 8K
+- End | Al Nassr FC vs. Al Qadsiah FC | all | 04-12-2026 | 00:00 (GMT) | 8K
+- End | Alavés vs. Espanyol | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | FR:
+- End | Azim vs. Valenzuela | all | 05-12-2026 | 19:57 (GMT) | 8K EXCLUSIVE | FR:
+- End | Azim vs. Valenzuela: Prelims | all | 04-12-2026 | 00:00 (GMT) | 8K
+- End | Beaver Creek | Descente (H) Coupe du monde FIS | all | 04-12-2026 | 00:00
+- End | Benavidez vs. Cieslak: Weigh-In | all | 05-12-2026 | 00:00 (GMT) | 8K
+- End | Biathlon : Coupe Du Monde: Hochfilzen : Sprint Dames | all | 04-12-2026 |
+- End | Biathlon : Coupe Du Monde: Hochfilzen : Sprint Messieurs | all |
+- End | BKFC Fight Night Hershey: Weigh-In | all | 04-12-2026 | 00:00 (GMT) | 8K
+- End | Bologna vs. Roma | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | FR:
+- End | Caledonia Gladiators vs. Manchester Basketball | all | 04-12-2026 | 00:00
+- End | Cavaliers vs. Bulls | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | FR:
+- End | Chang Bingyu - Mark Williams Leasing Options UK Championship | Quart de
+- End | Chiefs vs. Rams | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | FR:
+- End | Combine Nordique : Coupe Du Monde-Trondheim : HS102 Dames | all |
+- End | Combiné Nordique: Coupe du monde-Trondheim : Gundersen 5km Dames | all |
+- End | FC Stream Team Cherki, c'est quoi le soucis ? | – Épisode 60 (S1) | all |
+- End | Final Open Freestyle Friday | all | 04-12-2026 | 00:00 (GMT) | 8K
+- End | Heerenveen | 1re journée ISU World Cup Speed Skating | all | 04-12-2026 |
+- End | Hochfilzen | Sprint (F) Coupe du monde IBU | all | 04-12-2026 | 00:00
+- End | Hochfilzen | Sprint (F) – Entraînement Coupe du monde IBU | all |
+- End | Hochfilzen | Sprint (H) – Entraînement Coupe du monde IBU | all |
+- End | Hochfilzen | Sprint (H) – Pas de tir Coupe du monde IBU | all |
+- End | Innsbruck | Manche 1 (F) IBSF World Cup | all | 04-12-2026 | 00:00 (GMT)
+- End | Innsbruck | Manche 1 (H) IBSF World Cup | all | 04-12-2026 | 00:00 (GMT)
+- End | Innsbruck | Manche 2 (F) IBSF World Cup | all | 04-12-2026 | 00:00 (GMT)
+- End | Innsbruck | Manche 2 (H) IBSF World Cup | all | 04-12-2026 | 00:00 (GMT)
+- End | Innsbruck | Épreuve par équipes (M) IBSF World Cup | all | 04-12-2026 |
+- End | Inside The Ring - Dec 3: On The Road at Benavidez vs. Cieslak | all |
+- End | Jazz vs. Trail Blazers | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
+- End | Judd Trump - Ronnie O'Sullivan Leasing Options UK Championship | Quart de
+- End | Leicester Riders vs. Sheffield Sharks | all | 04-12-2026 | 00:00 (GMT) |
+- End | MLTT - Week 7: Texas Smash vs. New York Slice | all | 05-12-2026 | 00:00
+- End | Pisa Sporting Club vs. UC Sampdoria | all | 04-12-2026 | 00:00 (GMT) | 8K
+- End | Riyadh Crown Series: 1st Leg | all | 04-12-2026 | 00:00 (GMT) | 8K
+- End | Saut à ski : Coupe du monde: Wisla : HS 134 Messieurs | all | 04-12-2026
+- End | Shaun Murphy - Wu Yize Leasing Options UK Championship | Quart de finale
+- End | Ski alpin : Coupe du monde | all | 04-12-2026 | 00:00 (GMT) | 8K
+- End | Ski de fond : Coupe du monde | all | 04-12-2026 | 00:00 (GMT) | 8K
+- End | Snooker : Championnats du monde: Quart de finale | all | 04-12-2026 |
+- End | Swimming | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | FR: SOCCER PPV
+- End | Thunder Bay, Ontario - Day 3: Draw 12 | all | 04-12-2026 | 00:00 (GMT) |
+- End | Thunder Bay, Ontario - Day 4: Draw 14 | all | 04-12-2026 | 00:00 (GMT) |
+- End | Thunder Bay, Ontario - Day 4: Draw 15 | all | 05-12-2026 | 21:22 (GMT) |
+- End | Toulouse vs. PSG | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | FR:
+- End | Trondheim 1 | Gundersen 5km (F) Coupe du monde FIS | all | 04-12-2026 |
+- End | Trondheim 1 | HS 102 (F) Coupe du monde FIS | all | 04-12-2026 | 00:00
+- End | Trondheim | 10km Classique (F) Coupe du monde FIS | all | 04-12-2026 |
+- End | Trondheim | 10km Classique (H) Coupe du monde FIS | all | 04-12-2026 |
+- End | USL Super League: Carolina Ascent v Lexington SC | all | 05-12-2026 |
+- End | Walker vs. Rocha: Weigh-In | all | 04-12-2026 | 00:00 (GMT) | 8K
+- End | Wisla 1 | HS 134 (F) Coupe du monde FIS | all | 04-12-2026 | 00:00 (GMT)
+- End | Wisla 1 | HS 134 (H) – Qualifications Coupe du monde FIS | all |
+- End | Wizards vs. Heat | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | FR:
+- End | World Aquatics Championships (25m) 2026 | all | 04-12-2026 | 00:00 (GMT)
+- End | Zhang Anda - Mark Allen Leasing Options UK Championship | Quart de finale
+- Live | BKFC Fight Night Hershey: Pague vs. Richman | all | 8K EXCLUSIVE | FR:
+- Live | PPL Miami - Day 2 | all | 8K EXCLUSIVE | FR: SOCCER PPV 41
+- Live | Spurs vs. Mavericks | all | 8K EXCLUSIVE | FR: SOCCER PPV 64
+- Live | Thunder Bay, Ontario - Day 4: Draw 16 | all | 8K EXCLUSIVE | FR: SOCCER
+- Next | 90+1-Journée 13 | all | 05-12-2026 | 19:10 (GMT) | 8K EXCLUSIVE | FR:
+- Next | 90+1-Journée 13 | all | 05-12-2026 | 22:40 (GMT) | 8K EXCLUSIVE | FR:
+- Next | Biathlon : Coupe Du Monde: Hochfilzen : Poursuite Dames | all |
+- Next | Cesena FC vs. Carrarese Calcio 1908 | all | 05-12-2026 | 14:50 (GMT) |
+- Next | Chalet Club Magazine | Sports d'hiver | all | 05-12-2026 | 11:15 (GMT) |
+- Next | Combiné nordique : Coupe du monde-Trondheim : mass start 10 km messieurs
+- Next | Combiné nordique : Coupe du monde-Trondheim : Mass start 5km Dames | all
+- Next | Concarneau vs. Le Puy | all | 05-12-2026 | 14:38 (GMT) | 8K EXCLUSIVE |
+- Next | Fleury vs. Bastia | all | 05-12-2026 | 14:38 (GMT) | 8K EXCLUSIVE | FR:
+- Next | French Ligue 1 Soccer | all | 05-12-2026 | 20:38 (GMT) | 8K EXCLUSIVE |
+- Next | Hochfilzen | Poursuite (F) Coupe du monde IBU | all | 05-12-2026 | 12:00
+- Next | Hochfilzen | Poursuite (F) – Entraînement Coupe du monde IBU | all |
+- Next | Innsbruck | Bob à 2 (H) – Manche 1 IBSF World Cup | all | 05-12-2026 |
+- Next | Innsbruck | Bob à 2 (H) – Manche 2 IBSF World Cup | all | 05-12-2026 |
+- Next | Lens vs. Havre | all | 05-12-2026 | 20:15 (GMT) | 8K EXCLUSIVE | FR:
+- Next | Lille vs. Auxerre | all | 05-12-2026 | 16:45 (GMT) | 8K EXCLUSIVE | FR:
+- Next | Mantova 1911 vs. Ascoli Calcio 1898 FC | all | 05-12-2026 | 14:50 (GMT)
+- Next | MLTT - Week 7: Princeton Revolution vs. Bay Area Blasters | all |
+- Next | Modena FC 2018 vs. SS Arezzo | all | 05-12-2026 | 14:50 (GMT) | 8K
+- Next | Monaco vs. Angers | all | 05-12-2026 | 20:25 (GMT) | 8K EXCLUSIVE | FR:
+- Next | Mylin | Slalom Géant Parallèle (H/F) – 1re journée Coupe du monde FIS |
+- Next | Paris 13 vs. Versailles | all | 05-12-2026 | 14:38 (GMT) | 8K EXCLUSIVE
+- Next | Paris FC vs. Le Mans | all | 05-12-2026 | 20:25 (GMT) | 8K EXCLUSIVE |
+- Next | Pékin | 1re journée ISU Short-Track World Tour | all | 05-12-2026 |
+- Next | Pékin | Big Air (H/F) Coupe du monde FIS | all | 05-12-2026 | 06:20
+- Next | Pékin | Big Air (H/F) Coupe du monde FIS | all | 05-12-2026 | 11:20
+- Next | Rayo Vallecano vs. Levante | all | 05-12-2026 | 15:52 (GMT) | 8K
+- Next | Santander vs. Deportivo | all | 05-12-2026 | 13:37 (GMT) | 8K EXCLUSIVE
+- Next | Saut à ski : Coupe du monde: Wisla : HS 134 Dames | all | 05-12-2026 |
+- Next | Ski de fond : Coupe du monde | all | 05-12-2026 | 10:10 (GMT) | 8K
+- Next | Sports d'hiver | La journée en direct Eurosport | all | 05-12-2026 |
+- Next | Strasbourg vs. Lorient | all | 05-12-2026 | 20:25 (GMT) | 8K EXCLUSIVE |
+- Next | Tokyo World Finals - Manufacturers Cup Show | all | 05-12-2026 | 09:00
+- Next | Trondheim 2 | Mass start 5km (F) Coupe du monde FIS | all | 05-12-2026 |
+- Next | Trondheim | Mass start 10km (H) Coupe du monde FIS | all | 05-12-2026 |
+- Next | Trondheim | Sprint Libre (H/F) Coupe du monde FIS | all | 05-12-2026 |
+- Next | Trondheim | Sprint Libre (H/F) – Qualifications Coupe du monde FIS | all
+- Next | Valenciennes vs. Villefranche | all | 05-12-2026 | 14:38 (GMT) | 8K
+- Next | Wisla 2 | HS 134 (F) Coupe du monde FIS | all | 05-12-2026 | 12:35 (GMT)
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 104
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 105
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 106
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 107
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 108
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 109
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 110
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 111
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 112
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 113
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 114
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 115
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 116
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 117
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 118
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 119
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 120
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 121
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 122
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 123
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 124
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 125
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 126
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 127
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 128
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 129
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 130
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 131
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 132
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 133
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 134
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 135
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 136
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 137
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 138
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 139
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 140
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 141
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 142
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 143
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 144
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 145
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 146
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 147
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 148
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 149
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 150
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 151
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 152
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 153
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 154
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 155
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 156
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 157
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 158
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 159
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 160
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 161
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 162
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 163
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 164
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 165
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 166
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 167
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 168
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 169
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 170
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 171
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 172
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 173
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 174
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 175
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 176
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 177
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 178
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 179
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 180
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 181
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 182
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 183
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 184
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 185
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 186
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 187
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 188
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 189
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 190
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 191
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 192
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 193
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 194
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 195
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 196
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 197
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 198
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 199
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 200
+
+### CA| SOCCER PPV (197)
+
+- ####### SOCCER PPV #######
+- End | 76ers vs. Hawks | all | 05-12-2026 | 00:30 (GMT) | 8K EXCLUSIVE | CA:
+- End | Abu Dhabi Grand Prix, Practice 2 | all | 04-12-2026 | 00:00 (GMT) | 8K
+- End | Alavés vs. Espanyol | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | CA:
+- End | Azim vs. Valenzuela | all | 05-12-2026 | 19:57 (GMT) | 8K EXCLUSIVE | CA:
+- End | Azim vs. Valenzuela: Prelims | all | 04-12-2026 | 00:00 (GMT) | 8K
+- End | Benavidez vs. Cieslak: Weigh-In | all | 05-12-2026 | 01:27 (GMT) | 8K
+- End | Bologna vs. Roma | all | 04-12-2026 | 20:30 (GMT) | 8K EXCLUSIVE | CA:
+- End | Caledonia Gladiators vs. Manchester Basketball | all | 04-12-2026 | 20:18
+- End | Calgary Roughnecks at Halifax Thunderbirds | all | 05-12-2026 | 00:30
+- End | Day 2 | all | 04-12-2026 | 18:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 11
+- End | FC Bayern vs. Paderborn | all | 04-12-2026 | 20:14 (GMT) | 8K EXCLUSIVE |
+- End | Final Open Freestyle Friday | all | 04-12-2026 | 17:00 (GMT) | 8K
+- End | Formula 1 Bonus On-Board Camera-Kimi Antonelli: Abu Dhabi Grand Prix,
+- End | Formula 1 Bonus On-Board Camera-Lance Stroll: Abu Dhabi Grand Prix,
+- End | Formula 1 Bonus On-Board Camera-Max Verstappen: Abu Dhabi Grand Prix,
+- End | Formula 1 Bonus Pit Lane-Abu Dhabi Grand Prix, Practice 1 | all |
+- End | Formula 1 Bonus Pit Lane-Abu Dhabi Grand Prix, Practice 2 | all |
+- End | Formula 1 Driver Tracker-Abu Dhabi Grand Prix, Practice 1 | all |
+- End | Formula 1 Driver Tracker-Abu Dhabi Grand Prix, Practice 2 | all |
+- End | Formula 1 Mixed On-Board Camera-Abu Dhabi Grand Prix, Practice 1 | all |
+- End | Formula 1 Mixed On-Board Camera-Abu Dhabi Grand Prix, Practice 2 | all |
+- End | Formula 1 Timing Channel-Abu Dhabi Grand Prix, Practice 1 | all |
+- End | Formula 1 Timing Channel-Abu Dhabi Grand Prix, Practice 2 | all |
+- End | GSOC Open: Draw 14 | all | 04-12-2026 | 17:30 (GMT) | 8K EXCLUSIVE | CA:
+- End | GSOC Open: Draw 15 | all | 04-12-2026 | 21:30 (GMT) | 8K EXCLUSIVE | CA:
+- End | GSOC Open: Draw 16 | all | 04-12-2026 | 17:30 (GMT) | 8K EXCLUSIVE | CA:
+- End | Harvard vs. #13 Duke | all | 05-12-2026 | 01:00 (GMT) | 8K EXCLUSIVE |
+- End | International League T20 2026 - 18th Match - Sharjah Warriorz vs Desert
+- End | Leicester Riders vs. Sheffield Sharks | all | 04-12-2026 | 20:18 (GMT) |
+- End | Maine at New Hampshire | all | 05-12-2026 | 01:00 (GMT) | 8K EXCLUSIVE |
+- End | Manchester United vs. Coventry | all | 05-12-2026 | 15:45 (GMT) | 8K
+- End | MLTT - Week 7: Texas Smash vs. New York Slice | all | 05-12-2026 | 00:50
+- End | NCAA Division II Tournament: Cal State San Bernardino vs. Wayne State |
+- End | Riyadh Crown Series: 1st Leg | all | 04-12-2026 | 13:40 (GMT) | 8K
+- End | Round 14: Yas Island, Qualifying | all | 04-12-2026 | 11:55 (GMT) | 8K
+- End | Serbia U17 vs. France U17 | all | 04-12-2026 | 15:45 (GMT) | 8K EXCLUSIVE
+- End | Sharks vs. Islanders | all | 05-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
+- End | Sheffield United vs. West Ham | all | 04-12-2026 | 20:52 (GMT) | 8K
+- End | South Africa vs. Bangladesh | all | 04-12-2026 | 12:00 (GMT) | 8K
+- End | Walker vs. Rocha: Weigh-In | all | 04-12-2026 | 18:57 (GMT) | 8K
+- End | Wisconsin at Minnesota | all | 05-12-2026 | 01:00 (GMT) | 8K EXCLUSIVE |
+- End | Zuffa Boxing-14 | all | 04-12-2026 | 14:24 (GMT) | 8K EXCLUSIVE | CA:
+- Live | #9 Texas Tech vs. #2 Utah | all | 8K EXCLUSIVE | CA: SOCCER PPV 50
+- Live | BKFC Fight Night - Hershey: Pague vs. Richman | all | 8K EXCLUSIVE | CA:
+- Live | GSOC Open: Draw 16 | all | 8K EXCLUSIVE | CA: SOCCER PPV 48
+- Live | Laval Rocket vs. Wilkes-Barre/Scranton Penguins | all | 8K EXCLUSIVE |
+- Live | Louisiana Tech vs. Georgia Southern | all | 8K EXCLUSIVE | CA: SOCCER
+- Live | NCAA Division II Tournament: Lynn vs. Ferris State | all | 8K EXCLUSIVE
+- Live | North Dakota at Denver | all | 8K EXCLUSIVE | CA: SOCCER PPV 53
+- Live | North Dakota State vs. New Mexico | all | 8K EXCLUSIVE | CA: SOCCER PPV
+- Live | PPL Miami - Day 2 | all | 8K EXCLUSIVE | CA: SOCCER PPV 22
+- Live | Sabres vs. Canucks | all | 8K EXCLUSIVE | CA: SOCCER PPV 52
+- Live | Sabres vs. Canucks | all | 8K EXCLUSIVE | CA: SOCCER PPV 59
+- Live | Spurs vs. Mavericks | all | 8K EXCLUSIVE | CA: SOCCER PPV 54
+- Live | UConn vs. Illinois | all | 8K EXCLUSIVE | CA: SOCCER PPV 41
+- Next | Abu Dhabi Grand Prix, Qualifying | all | 05-12-2026 | 14:55 (GMT) | 8K
+- Next | Arizona State vs. Oklahoma | all | 05-12-2026 | 18:00 (GMT) | 8K
+- Next | Chelsea vs. Liverpool | all | 05-12-2026 | 13:15 (GMT) | 8K EXCLUSIVE |
+- Next | Formula 1 Pre Qualifying-Abu Dhabi Grand Prix | all | 05-12-2026 | 14:00
+- Next | Formula 1 Timing Channel-Abu Dhabi Grand Prix, Practice 3 | all |
+- Next | MLTT - Week 7: Princeton Revolution vs. Bay Area Blasters | all |
+- Next | Round 14: Yas Island, Sprint Race | all | 05-12-2026 | 13:10 (GMT) | 8K
+- Next | TCU vs. Notre Dame | all | 05-12-2026 | 20:00 (GMT) | 8K EXCLUSIVE | CA:
+- Next | Texas State vs. #1 Houston | all | 05-12-2026 | 23:30 (GMT) | 8K
+- Next | UFC Fight Night: Adesanya vs. Kopylov - Prelims | all | 05-12-2026 |
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 100
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 101
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 102
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 103
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 104
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 105
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 106
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 107
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 108
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 109
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 110
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 111
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 112
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 113
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 114
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 115
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 116
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 117
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 118
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 119
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 120
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 121
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 122
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 123
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 124
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 125
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 126
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 127
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 128
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 129
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 130
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 131
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 132
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 133
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 134
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 135
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 136
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 137
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 138
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 139
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 140
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 141
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 142
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 143
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 144
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 145
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 146
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 147
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 148
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 149
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 150
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 151
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 152
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 153
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 154
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 155
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 156
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 157
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 158
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 159
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 160
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 161
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 162
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 163
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 164
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 165
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 166
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 167
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 168
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 169
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 170
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 171
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 172
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 173
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 174
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 175
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 176
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 177
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 178
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 179
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 180
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 181
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 182
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 183
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 184
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 185
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 186
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 187
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 188
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 189
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 190
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 191
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 192
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 193
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 194
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 195
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 196
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 197
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 198
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 199
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 200
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 70
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 71
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 72
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 73
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 74
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 75
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 76
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 77
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 78
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 79
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 80
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 81
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 82
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 83
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 84
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 85
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 86
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 87
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 88
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 89
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 90
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 91
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 92
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 93
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 94
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 95
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 96
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 97
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 98
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 99
+
+### LA| GENERAL (197)
 
 - LA: A&E
 - LA: A&E HD
@@ -12713,212 +12758,9 @@ The published file is a supplement. It contains only channels the provider guide
 - LA: UNIVISION MIAMI HD
 - LA: UNIVISION SAN ANTONIO HD
 - LA: VH1 HD
-- LA: WAPA 2 HD
-- LA: WAPA HD
 - LA: WARNER HD
 
-### CA| SOCCER PPV (198)
-
-- ####### SOCCER PPV #######
-- End | 76ers vs. Hawks | all | 05-12-2026 | 00:30 (GMT) | 8K EXCLUSIVE | CA:
-- End | Abu Dhabi Grand Prix, Practice 2 | all | 04-12-2026 | 00:00 (GMT) | 8K
-- End | Alavés vs. Espanyol | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | CA:
-- End | Azim vs. Valenzuela | all | 05-12-2026 | 19:57 (GMT) | 8K EXCLUSIVE | CA:
-- End | Azim vs. Valenzuela: Prelims | all | 04-12-2026 | 00:00 (GMT) | 8K
-- End | Benavidez vs. Cieslak: Weigh-In | all | 05-12-2026 | 01:27 (GMT) | 8K
-- End | Bologna vs. Roma | all | 04-12-2026 | 20:30 (GMT) | 8K EXCLUSIVE | CA:
-- End | Caledonia Gladiators vs. Manchester Basketball | all | 04-12-2026 | 20:18
-- End | Calgary Roughnecks at Halifax Thunderbirds | all | 05-12-2026 | 00:30
-- End | Day 2 | all | 04-12-2026 | 18:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 11
-- End | FC Bayern vs. Paderborn | all | 04-12-2026 | 20:14 (GMT) | 8K EXCLUSIVE |
-- End | Final Open Freestyle Friday | all | 04-12-2026 | 17:00 (GMT) | 8K
-- End | Formula 1 Bonus On-Board Camera-Kimi Antonelli: Abu Dhabi Grand Prix,
-- End | Formula 1 Bonus On-Board Camera-Lance Stroll: Abu Dhabi Grand Prix,
-- End | Formula 1 Bonus On-Board Camera-Max Verstappen: Abu Dhabi Grand Prix,
-- End | Formula 1 Bonus Pit Lane-Abu Dhabi Grand Prix, Practice 1 | all |
-- End | Formula 1 Bonus Pit Lane-Abu Dhabi Grand Prix, Practice 2 | all |
-- End | Formula 1 Driver Tracker-Abu Dhabi Grand Prix, Practice 1 | all |
-- End | Formula 1 Driver Tracker-Abu Dhabi Grand Prix, Practice 2 | all |
-- End | Formula 1 Mixed On-Board Camera-Abu Dhabi Grand Prix, Practice 1 | all |
-- End | Formula 1 Mixed On-Board Camera-Abu Dhabi Grand Prix, Practice 2 | all |
-- End | Formula 1 Timing Channel-Abu Dhabi Grand Prix, Practice 1 | all |
-- End | Formula 1 Timing Channel-Abu Dhabi Grand Prix, Practice 2 | all |
-- End | GSOC Open: Draw 14 | all | 04-12-2026 | 17:30 (GMT) | 8K EXCLUSIVE | CA:
-- End | GSOC Open: Draw 15 | all | 04-12-2026 | 21:30 (GMT) | 8K EXCLUSIVE | CA:
-- End | GSOC Open: Draw 16 | all | 04-12-2026 | 17:30 (GMT) | 8K EXCLUSIVE | CA:
-- End | Harvard vs. #13 Duke | all | 05-12-2026 | 01:00 (GMT) | 8K EXCLUSIVE |
-- End | International League T20 2026 - 18th Match - Sharjah Warriorz vs Desert
-- End | Leicester Riders vs. Sheffield Sharks | all | 04-12-2026 | 20:18 (GMT) |
-- End | MLTT - Week 7: Texas Smash vs. New York Slice | all | 05-12-2026 | 00:50
-- End | NCAA Division II Tournament: Cal State San Bernardino vs. Wayne State |
-- End | Riyadh Crown Series: 1st Leg | all | 04-12-2026 | 13:40 (GMT) | 8K
-- End | Round 14: Yas Island, Qualifying | all | 04-12-2026 | 11:55 (GMT) | 8K
-- End | Serbia U17 vs. France U17 | all | 04-12-2026 | 15:45 (GMT) | 8K EXCLUSIVE
-- End | Sheffield United vs. West Ham | all | 04-12-2026 | 20:52 (GMT) | 8K
-- End | South Africa vs. Bangladesh | all | 04-12-2026 | 12:00 (GMT) | 8K
-- End | Walker vs. Rocha: Weigh-In | all | 04-12-2026 | 18:57 (GMT) | 8K
-- End | Zuffa Boxing-14 | all | 04-12-2026 | 14:24 (GMT) | 8K EXCLUSIVE | CA:
-- Live | #9 Texas Tech vs. #2 Utah | all | 8K EXCLUSIVE | CA: SOCCER PPV 50
-- Live | BKFC Fight Night - Hershey: Pague vs. Richman | all | 8K EXCLUSIVE | CA:
-- Live | GSOC Open: Draw 16 | all | 8K EXCLUSIVE | CA: SOCCER PPV 48
-- Live | Laval Rocket vs. Wilkes-Barre/Scranton Penguins | all | 8K EXCLUSIVE |
-- Live | Louisiana Tech vs. Georgia Southern | all | 8K EXCLUSIVE | CA: SOCCER
-- Live | Maine at New Hampshire | all | 8K EXCLUSIVE | CA: SOCCER PPV 60
-- Live | NCAA Division II Tournament: Lynn vs. Ferris State | all | 8K EXCLUSIVE
-- Live | North Dakota at Denver | all | 8K EXCLUSIVE | CA: SOCCER PPV 53
-- Live | North Dakota State vs. New Mexico | all | 8K EXCLUSIVE | CA: SOCCER PPV
-- Live | PPL Miami - Day 2 | all | 8K EXCLUSIVE | CA: SOCCER PPV 22
-- Live | Sabres vs. Canucks | all | 8K EXCLUSIVE | CA: SOCCER PPV 52
-- Live | Sabres vs. Canucks | all | 8K EXCLUSIVE | CA: SOCCER PPV 59
-- Live | Sharks vs. Islanders | all | 8K EXCLUSIVE | CA: SOCCER PPV 38
-- Live | Sharks vs. Islanders | all | 8K EXCLUSIVE | CA: SOCCER PPV 42
-- Live | Spurs vs. Mavericks | all | 8K EXCLUSIVE | CA: SOCCER PPV 54
-- Live | UConn vs. Illinois | all | 8K EXCLUSIVE | CA: SOCCER PPV 41
-- Live | Wisconsin at Minnesota | all | 8K EXCLUSIVE | CA: SOCCER PPV 44
-- Next | Arizona State vs. Oklahoma | all | 05-12-2026 | 18:00 (GMT) | 8K
-- Next | Chelsea vs. Liverpool | all | 05-12-2026 | 13:15 (GMT) | 8K EXCLUSIVE |
-- Next | Formula 1 Pre Qualifying-Abu Dhabi Grand Prix | all | 05-12-2026 | 14:00
-- Next | MLTT - Week 7: Princeton Revolution vs. Bay Area Blasters | all |
-- Next | TCU vs. Notre Dame | all | 05-12-2026 | 20:00 (GMT) | 8K EXCLUSIVE | CA:
-- Next | Texas State vs. #1 Houston | all | 05-12-2026 | 23:30 (GMT) | 8K
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 100
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 101
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 102
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 103
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 104
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 105
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 106
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 107
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 108
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 109
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 110
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 111
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 112
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 113
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 114
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 115
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 116
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 117
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 118
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 119
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 120
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 121
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 122
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 123
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 124
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 125
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 126
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 127
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 128
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 129
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 130
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 131
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 132
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 133
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 134
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 135
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 136
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 137
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 138
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 139
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 140
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 141
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 142
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 143
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 144
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 145
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 146
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 147
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 148
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 149
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 150
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 151
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 152
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 153
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 154
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 155
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 156
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 157
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 158
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 159
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 160
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 161
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 162
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 163
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 164
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 165
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 166
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 167
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 168
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 169
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 170
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 171
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 172
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 173
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 174
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 175
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 176
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 177
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 178
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 179
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 180
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 181
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 182
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 183
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 184
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 185
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 186
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 187
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 188
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 189
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 190
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 191
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 192
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 193
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 194
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 195
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 196
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 197
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 198
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 199
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 200
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 65
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 66
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 67
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 68
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 69
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 70
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 71
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 72
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 73
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 74
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 75
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 76
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 77
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 78
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 79
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 80
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 81
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 82
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 83
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 84
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 85
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 86
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 87
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 88
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 89
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 90
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 91
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 92
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 93
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 94
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 95
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 96
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 97
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 98
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 99
-
-### DE| SOCCER PPV (196)
+### DE| SOCCER PPV (195)
 
 - ####### SOCCER PPV #######
 - End | 2. BL: Multiview-14. Spieltag, Freitag | all | 04-12-2026 | 00:00 (GMT) |
@@ -12946,6 +12788,7 @@ The published file is a supplement. It contains only channels the provider guide
 - End | Bielefeld vs. Dresden | all | 04-12-2026 | 18:00 (GMT) | 8K EXCLUSIVE |
 - End | BL: Sky Sport Fantasy-FCB - SCP, 12. Spieltag | all | 04-12-2026 | 20:30
 - End | Bologna vs. Roma | all | 04-12-2026 | 20:30 (GMT) | 8K EXCLUSIVE | DE:
+- End | Calcio Padova Spa vs. LR Vicenza Virtus | all | 05-12-2026 | 17:05 (GMT)
 - End | Caledonia Gladiators - Manchester Basketball | all | 04-12-2026 | 20:18
 - End | Chang Bingyu - Mark Williams UK Championship | Viertelfinale | York | all
 - End | Chiefs vs. Rams | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | DE:
@@ -13037,7 +12880,6 @@ The published file is a supplement. It contains only channels the provider guide
 - Next | Brentford vs. Manchester City | all | 05-12-2026 | 20:40 (GMT) | 8K
 - Next | Bundesliga - Highlights | all | 05-12-2026 | 17:30 (GMT) | 8K EXCLUSIVE
 - Next | Bundesliga Conference | Matchday 12 | all | 05-12-2026 | 13:57 (GMT) |
-- Next | Calcio Padova Spa vs. LR Vicenza Virtus | all | 05-12-2026 | 17:05 (GMT)
 - Next | Cesena FC vs. Carrarese Calcio 1908 | all | 05-12-2026 | 14:50 (GMT) |
 - Next | Chelsea vs. Liverpool | all | 05-12-2026 | 13:20 (GMT) | 8K EXCLUSIVE |
 - Next | Detroit Red Wings at Boston Bruins | all | 05-12-2026 | 19:00 (GMT) | 8K
@@ -13066,7 +12908,6 @@ The published file is a supplement. It contains only channels the provider guide
 - Next | Prince Fahad Bin Jalawi Cup | all | 05-12-2026 | 13:40 (GMT) | 8K
 - Next | Rayo Vallecano vs. Levante | all | 05-12-2026 | 15:52 (GMT) | 8K
 - Next | Round 14: Yas Island, Sprint Race | all | 05-12-2026 | 13:05 (GMT) | 8K
-- Next | RWS Superfight: Kan Nakamura vs. Samingdet | all | 05-12-2026 | 13:10
 - Next | Santander vs. Deportivo | all | 05-12-2026 | 13:37 (GMT) | 8K EXCLUSIVE
 - Next | Seattle Kraken at Anaheim Ducks | all | 05-12-2026 | 04:00 (GMT) | 8K
 - Next | SS Juve Stabia vs. Benevento Calcio | all | 05-12-2026 | 19:20 (GMT) |
@@ -13117,7 +12958,7 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 199
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 200
 
-### 8K| SPORT ON AIR ⁸ᴷ (195)
+### 8K| SPORT ON AIR ⁸ᴷ (189)
 
 - ##### AFRICA ᴿᴬᵂ #####
 - ##### ALBANIA ᴿᴬᵂ #####
@@ -13220,11 +13061,6 @@ The published file is a supplement. It contains only channels the provider guide
 - HR: ARENA FIGHT ᴿᴬᵂ
 - HR: NOVA SPORT ᴿᴬᵂ
 - HR: SOPRT 1 T ᴿᴬᵂ
-- HR: SPORT KLUB 11 ᴿᴬᵂ
-- HR: SPORT KLUB 12 ᴿᴬᵂ
-- HR: SPORT KLUB 6 ᴿᴬᵂ
-- HR: SPORT KLUB 9 ᴿᴬᵂ
-- HR: SPORT KLUB FIGHT ᴿᴬᵂ
 - IL: YES 5 SPORT ᴿᴬᵂ
 - IT: DAZN 1 FAST+ ᴿᴬᵂ
 - IT: DAZN 2 ES ᴿᴬᵂ
@@ -13301,7 +13137,6 @@ The published file is a supplement. It contains only channels the provider guide
 - PL: POLSAT SPORT EXTRA 3 ᴿᴬᵂ
 - PL: POLSAT SPORT EXTRA 4 ᴿᴬᵂ
 - PPV: UFC MAIN EVENT
-- PPV: WWE MAIN EVENT
 - RO: PRIMA SPORT PPV1 ᴿᴬᵂ
 - RO: PRIMA SPORT PPV2 ᴿᴬᵂ
 - RO: PRIMA SPORT PPV3 ᴿᴬᵂ
@@ -13315,7 +13150,7 @@ The published file is a supplement. It contains only channels the provider guide
 - SI: SPORT TV 3 ᴿᴬᵂ
 - UK: SKY SPORT PLUS ᴿᴬᵂ
 
-### PH| PHILIPINES ᴴᴰ/ᴿᴬᵂ (180)
+### PH| PHILIPINES ᴴᴰ/ᴿᴬᵂ (178)
 
 - #### PHILIPINES ᴴᴰ/ᴿᴬᵂ ####
 - PH: A2Z ᴴᴰ
@@ -13402,8 +13237,6 @@ The published file is a supplement. It contains only channels the provider guide
 - PH: KAPATID CHANNEL ᴴᴰ
 - PH: KAPATID ONLINE SD
 - PH: KAPATID TV5 ᴴᴰ
-- PH: KBS WORLD ᴴᴰ
-- PH: KIX ᴴᴰ
 - PH: KNOWLEDGE CHANNEL ᴴᴰ
 - PH: LIFETIME ᴴᴰ
 - PH: LIGHT ᴴᴰ
@@ -13498,7 +13331,7 @@ The published file is a supplement. It contains only channels the provider guide
 - PH: WARNER ᴴᴰ
 - PH: WIL TV ᴴᴰ
 
-### US| 24/7 MOVIES/ACTORS ᴿᴬᵂ ⁶⁰ᶠᵖˢ (170)
+### US| 24/7 MOVIES/ACTORS ᴿᴬᵂ ⁶⁰ᶠᵖˢ (168)
 
 - ## 24/7 MOVIES/ACTORS ᴿᴬᵂ ⁶⁰ᶠᵖˢ ##
 - 24/7: ADAM DRIVER
@@ -13576,7 +13409,6 @@ The published file is a supplement. It contains only channels the provider guide
 - 24/7: KATE WINSLET
 - 24/7: KERI RUSSELL
 - 24/7: KUNGFU
-- 24/7: KYLE CHANDLER
 - 24/7: LAKEITH STANFIELD
 - 24/7: LEONARDO DICAPRIO
 - 24/7: LETITIA WRIGHT
@@ -13654,7 +13486,6 @@ The published file is a supplement. It contains only channels the provider guide
 - 24/7: SUPERSTAR OSCAR WINNING MOVIE 2020
 - 24/7: SUPERSTAR ROMANCE MOVIE
 - 24/7: SUPERSTAR ROMANCE MOVIE 2
-- 24/7: SUPERSTAR STAR WARS MOVIE
 - 24/7: TARAJI P HENSON
 - 24/7: TATIANA MASLANY
 - 24/7: THE EQUALIZER
@@ -13840,7 +13671,7 @@ The published file is a supplement. It contains only channels the provider guide
 - IR: YAZD TV TABAN ᶠ ᴴᴰ
 - IR: YOUR TIME TV ᶠ ᴴᴰ
 
-### CZ| CZECH REPUBLIC ᴿᴬᵂ (160)
+### CZ| CZECH REPUBLIC ᴿᴬᵂ (158)
 
 - ##### CZECH REPUBLIC ᴿᴬᵂ #####
 - CZ: AMC ᴴᴰ
@@ -13915,8 +13746,6 @@ The published file is a supplement. It contains only channels the provider guide
 - CZ: JOJKO ᴴᴰ
 - CZ: KANAL SPORT 1 ᴴᴰ
 - CZ: KANAL SPORT 2 ᴴᴰ
-- CZ: KINO BARRANDOV ʰᵉᵛᶜ
-- CZ: KINO BARRANDOV ᴴᴰ
 - CZ: LOVE NATURE ᴴᴰ
 - CZ: MARKIZA INTERNATIONAL ᴴᴰ
 - CZ: MARKIZA ʰᵉᵛᶜ
@@ -14003,327 +13832,7 @@ The published file is a supplement. It contains only channels the provider guide
 - CZ: WAU ʰᵉᵛᶜ
 - CZ: WAU ᴴᴰ
 
-### AT| AUSTRIA ⱽᴵᴾ (157)
-
-- ####### AUSTRIA ⱽᴵᴾ #######
-- AT: 123.TV ᴿᴬᵂ
-- AT: 13TH STREET ᴿᴬᵂ
-- AT: 3SAT ᴿᴬᵂ
-- AT: ARCADIA WORLD ᴿᴬᵂ
-- AT: ARD ALPHA ᴿᴬᵂ
-- AT: ARTE ᴿᴬᵂ
-- AT: AUTO MOTOR UND SPORT CHANNEL ᴿᴬᵂ
-- AT: BABY TV ᴿᴬᵂ
-- AT: BBC NEWS ᴿᴬᵂ
-- AT: BERGBLICK ᴿᴬᵂ
-- AT: BIBEL TV ᴿᴬᵂ
-- AT: BLOOMBERG TV ᴿᴬᵂ
-- AT: BONGUSTO ᴿᴬᵂ
-- AT: BR FERNSEHEN ᴿᴬᵂ
-- AT: BTV ᴿᴬᵂ
-- AT: BVN TV ᴿᴬᵂ
-- AT: CARTOON NETWORK ᴿᴬᵂ
-- AT: CGTN ᴿᴬᵂ
-- AT: CNBC ᴿᴬᵂ
-- AT: CNN INTERNATIONAL ᴿᴬᵂ
-- AT: COMEDY CENTRAL ᴿᴬᵂ
-- AT: CRIME + INVESTIGATION ᴿᴬᵂ
-- AT: CURIOSITY CHANNEL ᴿᴬᵂ
-- AT: DAS ERSTE ᴿᴬᵂ
-- AT: DELUXE MUSIC ᴿᴬᵂ
-- AT: DISNEY CHANNEL ᴿᴬᵂ
-- AT: DMAX ᴿᴬᵂ
-- AT: EURONEWS ᴿᴬᵂ
-- AT: EUROSPORT 1 ᴿᴬᵂ
-- AT: EUROSPORT 2 ᴿᴬᵂ
-- AT: FASHION-TV ᴿᴬᵂ
-- AT: FIX & FOXI ᴿᴬᵂ
-- AT: FRANCE 24 ᴿᴬᵂ
-- AT: GEO TELEVISION ᴿᴬᵂ
-- AT: GUTE LAUNE TV ᴿᴬᵂ
-- AT: HEIMATKANAL ᴿᴬᵂ
-- AT: HISTORY ᴿᴬᵂ
-- AT: HITRADIO OE3 ᴿᴬᵂ
-- AT: HOME & GARDEN TV ᴿᴬᵂ
-- AT: HR-FERNSEHEN ᴿᴬᵂ
-- AT: HSE EXTRA ᴿᴬᵂ
-- AT: HSE TREND ᴿᴬᵂ
-- AT: HSE ᴿᴬᵂ
-- AT: K-TV ᴿᴬᵂ
-- AT: K19 ᴿᴬᵂ
-- AT: KABEL EINS CLASSICS ᴿᴬᵂ
-- AT: KABEL EINS DOKU ᴿᴬᵂ
-- AT: KABEL EINS ᴿᴬᵂ
-- AT: KIKA ᴿᴬᵂ
-- AT: KINOWELT TV ᴿᴬᵂ
-- AT: KRONE.TV ᴿᴬᵂ
-- AT: KT 1 ᴿᴬᵂ
-- AT: KURIER TV ᴿᴬᵂ
-- AT: LAOLA1.TV ᴿᴬᵂ
-- AT: LÄNDLE TV ᴿᴬᵂ
-- AT: MAGENTA EVENTS 1 ᴿᴬᵂ
-- AT: MAGENTA EVENTS 2 ᴿᴬᵂ
-- AT: MAGENTA ON DEMAND ᴿᴬᵂ
-- AT: MAGENTA ᴿᴬᵂ
-- AT: MDR FERNSEHEN ᴿᴬᵂ
-- AT: MELODIE TV ᴿᴬᵂ
-- AT: MOTORVISION+ ᴿᴬᵂ
-- AT: MTV 80S ᴿᴬᵂ
-- AT: MTV LIVE ᴿᴬᵂ
-- AT: MTV ᴿᴬᵂ
-- AT: N24 DOKU ᴿᴬᵂ
-- AT: NAT GEO WILD ᴿᴬᵂ
-- AT: NAT GEO ᴿᴬᵂ
-- AT: NDR FERNSEHEN ᴿᴬᵂ
-- AT: NICK JUNIOR ᴿᴬᵂ
-- AT: NICKELODEON ᴿᴬᵂ
-- AT: NICKTOONS ᴿᴬᵂ
-- AT: NITRO ᴿᴬᵂ
-- AT: OE24.TV ᴿᴬᵂ
-- AT: OKTO ᴿᴬᵂ
-- AT: ONE ᴿᴬᵂ
-- AT: ORF 2 BURGENLAND ᴿᴬᵂ
-- AT: ORF 2 EUROPE ᴿᴬᵂ
-- AT: ORF 2 KÄRNTEN ᴿᴬᵂ
-- AT: ORF 2 NÖ ᴿᴬᵂ
-- AT: ORF 2 OBERÖSTERREICH ᴿᴬᵂ
-- AT: ORF 2 SALZBURG ᴿᴬᵂ
-- AT: ORF 2 STEIERMARK ᴿᴬᵂ
-- AT: ORF 2 TIROL ᴿᴬᵂ
-- AT: ORF 2 VORARLBERG ᴿᴬᵂ
-- AT: ORF 2 WIEN ᴿᴬᵂ
-- AT: ORF III ᴿᴬᵂ
-- AT: PANORAMA ELLMAU ᴿᴬᵂ
-- AT: PANORAMA KITZBÜHEL ᴿᴬᵂ
-- AT: PHOENIX ᴿᴬᵂ
-- AT: PROSIEBEN FUN ᴿᴬᵂ
-- AT: PROSIEBEN MAXX ᴿᴬᵂ
-- AT: PROSIEBEN ᴿᴬᵂ
-- AT: PULS 4 ᴿᴬᵂ
-- AT: PULS24 ᴿᴬᵂ
-- AT: QVC 2 ᴿᴬᵂ
-- AT: QVC STYLE ᴿᴬᵂ
-- AT: QVC ᴿᴬᵂ
-- AT: R9 ᴿᴬᵂ
-- AT: RAI 1 ᴿᴬᵂ
-- AT: RAI 2 ᴿᴬᵂ
-- AT: RAI 3 ᴿᴬᵂ
-- AT: RBB ᴿᴬᵂ
-- AT: RIC ᴿᴬᵂ
-- AT: RIC.TODAY ᴿᴬᵂ
-- AT: ROMANCE TV ᴿᴬᵂ
-- AT: RTL CRIME ᴿᴬᵂ
-- AT: RTL LIVING ᴿᴬᵂ
-- AT: RTL PASSION ᴿᴬᵂ
-- AT: RTL ᴿᴬᵂ
-- AT: RTLUP ᴿᴬᵂ
-- AT: RTLZWEI ᴿᴬᵂ
-- AT: RTS SVET ᴿᴬᵂ
-- AT: SAT.1 EMOTIONS ᴿᴬᵂ
-- AT: SAT.1 GOLD ᴿᴬᵂ
-- AT: SAT.1 ᴿᴬᵂ
-- AT: SERVUS TV ᴿᴬᵂ
-- AT: SIXX AUSTRIA ᴿᴬᵂ
-- AT: SKY KRIMI ᴿᴬᵂ
-- AT: SKY SPORT AUSTRIA 4 ᴿᴬᵂ
-- AT: SKY SPORT AUSTRIA 5 ᴿᴬᵂ
-- AT: SKY SPORT AUSTRIA 6 ᴿᴬᵂ
-- AT: SKY SPORT AUSTRIA 7 ᴿᴬᵂ
-- AT: SKY SPORT AUSTRIA 8 ᴿᴬᵂ
-- AT: SKY SPORT AUSTRIA ᴿᴬᵂ
-- AT: SPIEGEL GESCHICHTE ᴿᴬᵂ
-- AT: SPORT 1 ᴿᴬᵂ
-- AT: SPORTDIGITAL FUSSBALL ᴿᴬᵂ
-- AT: SR FERNSEHEN ᴿᴬᵂ
-- AT: SRF INFO ᴿᴬᵂ
-- AT: STINGRAY CLASSICA ᴿᴬᵂ
-- AT: STREAMSTER.TV ᴿᴬᵂ
-- AT: SUPER RTL ᴿᴬᵂ
-- AT: SWR ᴿᴬᵂ
-- AT: SYFY ᴿᴬᵂ
-- AT: TAGESSCHAU24 ᴿᴬᵂ
-- AT: TELE 5 ᴿᴬᵂ
-- AT: TIROL TV ᴿᴬᵂ
-- AT: TLC ᴿᴬᵂ
-- AT: TOXIC TV ᴿᴬᵂ
-- AT: TRT WORLD ᴿᴬᵂ
-- AT: TV SLOVENIJA 1 ᴿᴬᵂ
-- AT: TV5MONDE EUROPE ᴿᴬᵂ
-- AT: UNIVERSAL TV ᴿᴬᵂ
-- AT: VESTI ᴿᴬᵂ
-- AT: VOX ᴿᴬᵂ
-- AT: W24 ᴿᴬᵂ
-- AT: WARNER TV COMEDY ᴿᴬᵂ
-- AT: WARNER TV FILM ᴿᴬᵂ
-- AT: WARNER TV SERIE ᴿᴬᵂ
-- AT: WDR FERNSEHEN ᴿᴬᵂ
-- AT: WNTV ᴿᴬᵂ
-- AT: ZDF ᴿᴬᵂ
-- AT: ZDFINFO ᴿᴬᵂ
-- AT: ZDFNEO ᴿᴬᵂ
-- AT: ZILLERTAL TV ᴿᴬᵂ
-
-### RU| RUSSIAN HD/4K (157)
-
-- ######## SPEZIAL ########
-- ######## SPORT ########
-- RU: 1 HD
-- RU: 2X2
-- RU: 5 KANAL RU
-- RU: A HOME OF HBO 2 HD
-- RU: A1
-- RU: A2
-- RU: AMC
-- RU: AMEDIA
-- RU: AMEDIA 2
-- RU: AMEDIA HOME OF HBO 1 HD
-- RU: ANI
-- RU: ANIMAL FAMILY HD
-- RU: ANIMAL PLANET
-- RU: ANIMAL PLANET HD
-- RU: BOKS TV
-- RU: BOX TV
-- RU: CBS REALITY
-- RU: CHANNEL ONE
-- RU: CINEMA
-- RU: CTC LOVE
-- RU: CURRENTTIME HD
-- RU: DANGE TV
-- RU: DAVINCI LEARNING
-- RU: DETSKIJ
-- RU: DIKAYA OKHOTA HD
-- RU: DIKAYA RYBALKA HD
-- RU: DISCOVERY DTX
-- RU: DISCOVERY ID XTRA HD
-- RU: DISCOVERY SHOWCASE HD
-- RU: DOCUBOX HD
-- RU: DOJD HD
-- RU: DOMASHNIY +7
-- RU: DORAMA
-- RU: DOZD
-- RU: E TV
-- RU: EDA HD
-- RU: EGOIST TV
-- RU: EUREKA HD
-- RU: EURONEWS
-- RU: EUROPA PLUS TV
-- RU: FENIKS+KINO
-- RU: FENIX+ KINO
-- RU: FINE LIVING
-- RU: FIRST MUSIC CHANNEL 1BY HD
-- RU: GLAZAMI TURISTA
-- RU: GLAZELLA HD
-- RU: GOSTIAH U SKAZKI
-- RU: GULLI
-- RU: H 2 HD
-- RU: HIT
-- RU: HOLLYWOOD
-- RU: HTB
-- RU: ICONCERTS
-- RU: ID INVESTIGATION DISCOVERY
-- RU: ID XTRA
-- RU: ILLUZION PLUS
-- RU: JIVI TV
-- RU: KAPITAN FANTASTIKA
-- RU: KINOPOKAZ 2 HD
-- RU: KINOSERIJA
-- RU: KINOSERIJA HD
-- RU: KRIK TV
-- RU: KTNO TV
-- RU: KTO EST KTO
-- RU: KUCHNIA TV
-- RU: KVN TV
-- RU: LIFE HD
-- RU: LUXURI WORLD
-- RU: M1 GLOBAL
-- RU: MATCH NASH SPORT
-- RU: MIR SERIALA
-- RU: MOSKVA 24
-- RU: MOTORSPORT TV
-- RU: MTV
-- RU: MTV HITS
-- RU: MULT I MUZIKA
-- RU: MULYTIMANIYA
-- RU: MYZEN TV HD
-- RU: NAUKA 2 0
-- RU: NICK JUNIOR
-- RU: NICKELODEON
-- RU: NICKELODEON HD
-- RU: NTV MIR
-- RU: O!
-- RU: OKOK SPORT HD
-- RU: ORUZHIE
-- RU: OSTROSYUZHETNOYE KINO HD
-- RU: PARAMOUNT CHANNEL
-- RU: PARAMOUNT COMEDY
-- RU: PARAMOUNT COMEDY HD
-- RU: PEH TB
-- RU: PERVIY AVTOMOBILNIY HD
-- RU: PERVIY KANAL
-- RU: PERVIY KANAL EUROPE
-- RU: PERVIY KANAL HD
-- RU: PERVIY OBRAZOVATELNIY
-- RU: PRIKLYUCHENIYA HD
-- RU: PRODVIJENIE
-- RU: PYATIT KANAL
-- RU: PYATNITSA!
-- RU: RBK TV
-- RU: REN TV
-- RU: RETRO TV
-- RU: RT DOC
-- RU: RT HD
-- RU: RTR PLANETA
-- RU: RTVI NASHE KINO
-- RU: RUSSIA K
-- RU: RUSSIA MATCH PREMIER HD
-- RU: RUSSKAYA KOMEDIA
-- RU: RUSSKIJ BESTSELLER
-- RU: RUSSKIJILLUZION
-- RU: SAINT PETERBURG
-- RU: SARAFAN
-- RU: SERIAL
-- RU: SET HD
-- RU: SETANTA SPORT
-- RU: SETANTA SPORT 1 4K
-- RU: SETANTA SPORT 2
-- RU: SHOKIRUYUSCHEE
-- RU: SHOT TV
-- RU: SONY TB
-- RU: SONY TURBO
-- RU: START TV
-- RU: STRANA
-- RU: STRASHNOE
-- RU: STS
-- RU: STS BALTIC
-- RU: STS KIDS
-- RU: STYLE
-- RU: SUPER
-- RU: TELEKANAL FUTBOL
-- RU: THT
-- RU: THT4
-- RU: TLUM HD
-- RU: TNT
-- RU: TNT +7
-- RU: TNT HD
-- RU: TNT MUSIC
-- RU: TNT4
-- RU: TV1000 COMEDY HD
-- RU: TV1000 MEGAHIT HD
-- RU: TV1000 PREMIUM HD
-- RU: TVCI
-- RU: U
-- RU: U TV
-- RU: USADBA TV
-- RU: VIP COMEDY HD
-- RU: VIP MEGAHIT HD
-- RU: VIP PREMIERE
-- RU: VIP SERIAL
-- RU: VOPROSI I OTVETI
-- RU: ZAGORODNIY
-- RU: ZAGORODNIY HD INT
-- RU: ZEE TV
-
-### US| 24/7 PPV ᴿᴬᵂ ⁶⁰ᶠᵖˢ (157)
+### US| 24/7 PPV ᴿᴬᵂ ⁶⁰ᶠᵖˢ (156)
 
 - #### 24/7 MOVIES ᴿᴬᵂ ⁶⁰ᶠᵖˢ ####
 - US: 24/7 AL PACINO
@@ -14452,7 +13961,6 @@ The published file is a supplement. It contains only channels the provider guide
 - US: 24/7 SPONGEBOB SQUAREPANTS
 - US: 24/7 SPORTS MOVIES
 - US: 24/7 STAR TREK MOVIES
-- US: 24/7 STAR WARS
 - US: 24/7 STEVEN SEAGAL
 - US: 24/7 SUPERHERO MOVIES
 - US: 24/7 TEXAS CHAINSAW MOVIES
@@ -14483,161 +13991,317 @@ The published file is a supplement. It contains only channels the provider guide
 - US: 24/7 WESTERN 6
 - US: 24/7 WILL FERRELL MOVIES
 
-### US| TUBI ᴿᴬᵂ ⁶⁰ᶠᵖˢ (153)
+### AT| AUSTRIA ⱽᴵᴾ (154)
 
-- ####### TUBI ᴿᴬᵂ ⁶⁰ᶠᵖˢ #######
-- TUBI: A&E CRIME 360 ᴿᴬᵂ
-- TUBI: ABC NEWS LIVE ᴿᴬᵂ
-- TUBI: ALIEN NATION BY DUST ᴿᴬᵂ
-- TUBI: ALWAYS FUNNY ᴿᴬᵂ
-- TUBI: AMERICA'S TEST KITCHEN ᴿᴬᵂ
-- TUBI: ANGER MANAGEMENT ᴿᴬᵂ
-- TUBI: ANTIQUES ROAD TRIP ᴿᴬᵂ
-- TUBI: ARE WE THERE YET ᴿᴬᵂ
-- TUBI: AT THE MOVIES ᴿᴬᵂ
-- TUBI: AX MEN ᴿᴬᵂ
-- TUBI: BAYWATCH ᴿᴬᵂ
-- TUBI: BBC EARTH ᴿᴬᵂ
-- TUBI: BEIN SPORTS XTRA EN ESPAÑOL ᴿᴬᵂ
-- TUBI: BIG 12 STUDIOS ᴿᴬᵂ
-- TUBI: BLOOMBERG ORIGINALS ᴿᴬᵂ
-- TUBI: BLOOMBERG TV+ ᴿᴬᵂ
-- TUBI: BOUNCE XL ᴿᴬᵂ
-- TUBI: BRITBOX MYSTERIES ᴿᴬᵂ
-- TUBI: BUZZR ᴿᴬᵂ
-- TUBI: CBC NEWS ᴿᴬᵂ
-- TUBI: CHASING CRIMINALS ᴿᴬᵂ
-- TUBI: CHEATERS ᴿᴬᵂ
-- TUBI: CHEDDAR ᴿᴬᵂ
-- TUBI: CINE ESTRELLATV ᴿᴬᵂ
-- TUBI: CINEVAULT ᴿᴬᵂ
-- TUBI: CINEVAULT: CLASSICS ᴿᴬᵂ
-- TUBI: CINEVAULT: WESTERNS ᴿᴬᵂ
-- TUBI: CLASSIC CINEMA ᴿᴬᵂ
-- TUBI: CLASSIC DOCTOR WHO ᴿᴬᵂ
-- TUBI: COLD CASE FILES ᴿᴬᵂ
-- TUBI: COMEDY DYNAMICS ᴿᴬᵂ
-- TUBI: COSMOS ᴿᴬᵂ
-- TUBI: COURT TV ᴿᴬᵂ
-- TUBI: CRIME CULTS KILLERS ᴿᴬᵂ
-- TUBI: CRIME SCENES ᴿᴬᵂ
-- TUBI: CRIME THRILLHER ᴿᴬᵂ
-- TUBI: DANCE MOMS ᴿᴬᵂ
-- TUBI: DATELINE 24/7 ᴿᴬᵂ
-- TUBI: DEAL OR NO DEAL USA ᴿᴬᵂ
-- TUBI: DEAL ZONE ᴿᴬᵂ
-- TUBI: DEF JAM ᴿᴬᵂ
-- TUBI: DOG THE BOUNTY HUNTER ᴿᴬᵂ
-- TUBI: DR. G: MEDICAL EXAMINER ᴿᴬᵂ
-- TUBI: DUCK DYNASTY ᴿᴬᵂ
-- TUBI: EBONY TV BY LIONSGATE ᴿᴬᵂ
-- TUBI: ESTRELLA GAMES ᴿᴬᵂ
-- TUBI: ESTRELLA NEWS ᴿᴬᵂ
-- TUBI: ESTRELLATV ᴿᴬᵂ
-- TUBI: EURONEWS ᴿᴬᵂ
-- TUBI: FAMILY FAVES ᴿᴬᵂ
-- TUBI: FAMILY UNSCRIPTED ᴿᴬᵂ
-- TUBI: FBI FILES ᴿᴬᵂ
-- TUBI: FEAR FACTOR USA ᴿᴬᵂ
-- TUBI: FILMRISE BLACK TV ᴿᴬᵂ
-- TUBI: FILMRISE HORROR ᴿᴬᵂ
-- TUBI: FILMRISE TRUE CRIME ᴿᴬᵂ
-- TUBI: FORENSIC FILES ᴿᴬᵂ
-- TUBI: FOX 11 LOS ANGELES ᴿᴬᵂ
-- TUBI: FOX 5 NEW YORK ᴿᴬᵂ
-- TUBI: FOX 5 WASHINGTON DC ᴿᴬᵂ
-- TUBI: FOX SOUL ᴿᴬᵂ
-- TUBI: FOX SPORTS EXTRA ᴿᴬᵂ
-- TUBI: FOX SPORTS ON TUBI ᴿᴬᵂ
-- TUBI: FOX WEATHER ᴿᴬᵂ
-- TUBI: GAME SHOW CENTRAL ᴿᴬᵂ
-- TUBI: GARDENING WITH MONTY DON ᴿᴬᵂ
-- TUBI: GENERATION DRAMA ᴿᴬᵂ
-- TUBI: GHOSTS ARE REAL ᴿᴬᵂ
-- TUBI: GORDON RAMSAY ᴿᴬᵂ
-- TUBI: GRIT XTRA ᴿᴬᵂ
-- TUBI: GV TV ᴿᴬᵂ
-- TUBI: HAGERTY ᴿᴬᵂ
-- TUBI: HAUNTTV ᴿᴬᵂ
-- TUBI: HEARTLAND ᴿᴬᵂ
-- TUBI: HERSPHERE ᴿᴬᵂ
-- TUBI: HOMEFUL ᴿᴬᵂ
-- TUBI: HORROR BY ALTER ᴿᴬᵂ
-- TUBI: HOW TO ᴿᴬᵂ
-- TUBI: ICE ROAD TRUCKERS ᴿᴬᵂ
-- TUBI: IN THE GARAGE ᴿᴬᵂ
-- TUBI: ION MYSTERY ᴿᴬᵂ
-- TUBI: ION PLUS ᴿᴬᵂ
-- TUBI: ION ᴿᴬᵂ
-- TUBI: JAMIE OLIVER ᴿᴬᵂ
-- TUBI: KARTOON CHANNEL! ᴿᴬᵂ
-- TUBI: LIVENOW FROM FOX ᴿᴬᵂ
-- TUBI: LIVING WITH EVIL ᴿᴬᵂ
-- TUBI: LOCALISH ᴿᴬᵂ
-- TUBI: LOL! NETWORK ᴿᴬᵂ
-- TUBI: LOVE & DESIRE ᴿᴬᵂ
-- TUBI: LOVE & MARRIAGE ᴿᴬᵂ
-- TUBI: LOVE NATURE ᴿᴬᵂ
-- TUBI: MAVERICK BLACK CINEMA ᴿᴬᵂ
-- TUBI: MIDSOMER MURDERS ᴿᴬᵂ
-- TUBI: MOVIESPHERE ᴿᴬᵂ
-- TUBI: MRBEAST ᴿᴬᵂ
-- TUBI: MYSTERIOUS WORLDS ᴿᴬᵂ
-- TUBI: MYSTERY SCIENCE THEATER 3000 ᴿᴬᵂ
-- TUBI: NASCAR ᴿᴬᵂ
-- TUBI: NASH BRIDGES ᴿᴬᵂ
-- TUBI: NBA FAST CHANNEL ᴿᴬᵂ
-- TUBI: NBC NEWS NOW ᴿᴬᵂ
-- TUBI: NEWS 12 NEW YORK ᴿᴬᵂ
-- TUBI: NFL CHANNEL ᴿᴬᵂ
-- TUBI: NHL ᴿᴬᵂ
-- TUBI: NIKITA ᴿᴬᵂ
-- TUBI: NOSEY ᴿᴬᵂ
-- TUBI: OUTERSPHERE ᴿᴬᵂ
-- TUBI: PAWS & CLAWS ᴿᴬᵂ
-- TUBI: PLL NETWORK ᴿᴬᵂ
-- TUBI: REAL MADRID ᴿᴬᵂ
-- TUBI: REELZ FAMOUS & INFAMOUS ᴿᴬᵂ
-- TUBI: REVOLT MIXTAPE ᴿᴬᵂ
-- TUBI: SCRIPPS NEWS ᴿᴬᵂ
-- TUBI: SILENT WITNESS AND NEW TRICKS ᴿᴬᵂ
-- TUBI: SUPERMARKET SWEEP ᴿᴬᵂ
-- TUBI: SWEET ESCAPES ᴿᴬᵂ
-- TUBI: THE BIGGEST LOSER ᴿᴬᵂ
-- TUBI: THE BOB ROSS CHANNEL ᴿᴬᵂ
-- TUBI: THE BREAKFAST CLUB ON IHEARTRADIO ᴿᴬᵂ
-- TUBI: THE CAROL BURNETT SHOW ᴿᴬᵂ
-- TUBI: THE CONNERS ᴿᴬᵂ
-- TUBI: THE FBI ᴿᴬᵂ
-- TUBI: THE JACK HANNA CHANNEL ᴿᴬᵂ
-- TUBI: THE JOHNNY CARSON SHOW ᴿᴬᵂ
-- TUBI: THE MASKED SINGER ᴿᴬᵂ
-- TUBI: THE RIFLEMAN ᴿᴬᵂ
-- TUBI: THEGRIO ᴿᴬᵂ
-- TUBI: TMZ ᴿᴬᵂ
-- TUBI: TODAY ALL DAY ᴿᴬᵂ
-- TUBI: TOP GEAR ᴿᴬᵂ
-- TUBI: TORQUE ᴿᴬᵂ
-- TUBI: TOTAL CRIME ᴿᴬᵂ
-- TUBI: TRAVEL + ADVENTURE ᴿᴬᵂ
-- TUBI: TUBI ORIGINALS ᴿᴬᵂ
-- TUBI: TV ONE CRIME & JUSTICE ᴿᴬᵂ
-- TUBI: UFC ᴿᴬᵂ
-- TUBI: UNIQUE LIVES ᴿᴬᵂ
-- TUBI: UNSOLVED MYSTERIES ᴿᴬᵂ
-- TUBI: UNXPLAINED ZONE ᴿᴬᵂ
-- TUBI: VICE ᴿᴬᵂ
-- TUBI: WANTED: DEAD OR ALIVE ᴿᴬᵂ
-- TUBI: WATCHLIST ᴿᴬᵂ
-- TUBI: WBNS COLUMBUS 10 ᴿᴬᵂ
-- TUBI: WELCOME HOME ᴿᴬᵂ
-- TUBI: WEWS CLEVELAND NEWS 5 ᴿᴬᵂ
-- TUBI: WFTV ORLANDO ᴿᴬᵂ
-- TUBI: WIPEOUT XTRA ᴿᴬᵂ
-- TUBI: WKYC CLEVELAND 3 ᴿᴬᵂ
-- TUBI: WOMEN'S SPORTS NETWORK ᴿᴬᵂ
-- TUBI: WORLD'S MOST EVIL KILLERS ᴿᴬᵂ
-- TUBI: XPLORE ᴿᴬᵂ
+- ####### AUSTRIA ⱽᴵᴾ #######
+- AT: 123.TV ᴿᴬᵂ
+- AT: 13TH STREET ᴿᴬᵂ
+- AT: 3SAT ᴿᴬᵂ
+- AT: ARCADIA WORLD ᴿᴬᵂ
+- AT: ARD ALPHA ᴿᴬᵂ
+- AT: ARTE ᴿᴬᵂ
+- AT: AUTO MOTOR UND SPORT CHANNEL ᴿᴬᵂ
+- AT: BABY TV ᴿᴬᵂ
+- AT: BBC NEWS ᴿᴬᵂ
+- AT: BERGBLICK ᴿᴬᵂ
+- AT: BIBEL TV ᴿᴬᵂ
+- AT: BLOOMBERG TV ᴿᴬᵂ
+- AT: BONGUSTO ᴿᴬᵂ
+- AT: BR FERNSEHEN ᴿᴬᵂ
+- AT: BTV ᴿᴬᵂ
+- AT: BVN TV ᴿᴬᵂ
+- AT: CARTOON NETWORK ᴿᴬᵂ
+- AT: CGTN ᴿᴬᵂ
+- AT: CNBC ᴿᴬᵂ
+- AT: CNN INTERNATIONAL ᴿᴬᵂ
+- AT: COMEDY CENTRAL ᴿᴬᵂ
+- AT: CRIME + INVESTIGATION ᴿᴬᵂ
+- AT: CURIOSITY CHANNEL ᴿᴬᵂ
+- AT: DAS ERSTE ᴿᴬᵂ
+- AT: DELUXE MUSIC ᴿᴬᵂ
+- AT: DISNEY CHANNEL ᴿᴬᵂ
+- AT: DMAX ᴿᴬᵂ
+- AT: EURONEWS ᴿᴬᵂ
+- AT: EUROSPORT 1 ᴿᴬᵂ
+- AT: EUROSPORT 2 ᴿᴬᵂ
+- AT: FASHION-TV ᴿᴬᵂ
+- AT: FIX & FOXI ᴿᴬᵂ
+- AT: FRANCE 24 ᴿᴬᵂ
+- AT: GEO TELEVISION ᴿᴬᵂ
+- AT: GUTE LAUNE TV ᴿᴬᵂ
+- AT: HEIMATKANAL ᴿᴬᵂ
+- AT: HISTORY ᴿᴬᵂ
+- AT: HITRADIO OE3 ᴿᴬᵂ
+- AT: HOME & GARDEN TV ᴿᴬᵂ
+- AT: HR-FERNSEHEN ᴿᴬᵂ
+- AT: HSE EXTRA ᴿᴬᵂ
+- AT: HSE TREND ᴿᴬᵂ
+- AT: HSE ᴿᴬᵂ
+- AT: K-TV ᴿᴬᵂ
+- AT: K19 ᴿᴬᵂ
+- AT: KABEL EINS CLASSICS ᴿᴬᵂ
+- AT: KABEL EINS DOKU ᴿᴬᵂ
+- AT: KABEL EINS ᴿᴬᵂ
+- AT: KINOWELT TV ᴿᴬᵂ
+- AT: KRONE.TV ᴿᴬᵂ
+- AT: KT 1 ᴿᴬᵂ
+- AT: KURIER TV ᴿᴬᵂ
+- AT: LAOLA1.TV ᴿᴬᵂ
+- AT: LÄNDLE TV ᴿᴬᵂ
+- AT: MAGENTA EVENTS 1 ᴿᴬᵂ
+- AT: MAGENTA EVENTS 2 ᴿᴬᵂ
+- AT: MAGENTA ON DEMAND ᴿᴬᵂ
+- AT: MAGENTA ᴿᴬᵂ
+- AT: MDR FERNSEHEN ᴿᴬᵂ
+- AT: MELODIE TV ᴿᴬᵂ
+- AT: MOTORVISION+ ᴿᴬᵂ
+- AT: MTV 80S ᴿᴬᵂ
+- AT: MTV LIVE ᴿᴬᵂ
+- AT: MTV ᴿᴬᵂ
+- AT: N24 DOKU ᴿᴬᵂ
+- AT: NAT GEO WILD ᴿᴬᵂ
+- AT: NAT GEO ᴿᴬᵂ
+- AT: NDR FERNSEHEN ᴿᴬᵂ
+- AT: NICK JUNIOR ᴿᴬᵂ
+- AT: NICKELODEON ᴿᴬᵂ
+- AT: NICKTOONS ᴿᴬᵂ
+- AT: NITRO ᴿᴬᵂ
+- AT: OE24.TV ᴿᴬᵂ
+- AT: OKTO ᴿᴬᵂ
+- AT: ONE ᴿᴬᵂ
+- AT: ORF 2 BURGENLAND ᴿᴬᵂ
+- AT: ORF 2 EUROPE ᴿᴬᵂ
+- AT: ORF 2 KÄRNTEN ᴿᴬᵂ
+- AT: ORF 2 NÖ ᴿᴬᵂ
+- AT: ORF 2 OBERÖSTERREICH ᴿᴬᵂ
+- AT: ORF 2 SALZBURG ᴿᴬᵂ
+- AT: ORF 2 STEIERMARK ᴿᴬᵂ
+- AT: ORF 2 TIROL ᴿᴬᵂ
+- AT: ORF 2 VORARLBERG ᴿᴬᵂ
+- AT: ORF 2 WIEN ᴿᴬᵂ
+- AT: ORF III ᴿᴬᵂ
+- AT: PANORAMA ELLMAU ᴿᴬᵂ
+- AT: PANORAMA KITZBÜHEL ᴿᴬᵂ
+- AT: PHOENIX ᴿᴬᵂ
+- AT: PROSIEBEN FUN ᴿᴬᵂ
+- AT: PROSIEBEN MAXX ᴿᴬᵂ
+- AT: PROSIEBEN ᴿᴬᵂ
+- AT: PULS 4 ᴿᴬᵂ
+- AT: PULS24 ᴿᴬᵂ
+- AT: QVC 2 ᴿᴬᵂ
+- AT: QVC STYLE ᴿᴬᵂ
+- AT: QVC ᴿᴬᵂ
+- AT: R9 ᴿᴬᵂ
+- AT: RAI 1 ᴿᴬᵂ
+- AT: RAI 2 ᴿᴬᵂ
+- AT: RAI 3 ᴿᴬᵂ
+- AT: RBB ᴿᴬᵂ
+- AT: RIC ᴿᴬᵂ
+- AT: RIC.TODAY ᴿᴬᵂ
+- AT: ROMANCE TV ᴿᴬᵂ
+- AT: RTL CRIME ᴿᴬᵂ
+- AT: RTL LIVING ᴿᴬᵂ
+- AT: RTL PASSION ᴿᴬᵂ
+- AT: RTL ᴿᴬᵂ
+- AT: RTLUP ᴿᴬᵂ
+- AT: RTLZWEI ᴿᴬᵂ
+- AT: RTS SVET ᴿᴬᵂ
+- AT: SAT.1 EMOTIONS ᴿᴬᵂ
+- AT: SAT.1 GOLD ᴿᴬᵂ
+- AT: SAT.1 ᴿᴬᵂ
+- AT: SERVUS TV ᴿᴬᵂ
+- AT: SIXX AUSTRIA ᴿᴬᵂ
+- AT: SKY KRIMI ᴿᴬᵂ
+- AT: SKY SPORT AUSTRIA 4 ᴿᴬᵂ
+- AT: SKY SPORT AUSTRIA 5 ᴿᴬᵂ
+- AT: SKY SPORT AUSTRIA 6 ᴿᴬᵂ
+- AT: SKY SPORT AUSTRIA 7 ᴿᴬᵂ
+- AT: SKY SPORT AUSTRIA 8 ᴿᴬᵂ
+- AT: SKY SPORT AUSTRIA ᴿᴬᵂ
+- AT: SPIEGEL GESCHICHTE ᴿᴬᵂ
+- AT: SPORT 1 ᴿᴬᵂ
+- AT: SPORTDIGITAL FUSSBALL ᴿᴬᵂ
+- AT: SR FERNSEHEN ᴿᴬᵂ
+- AT: SRF INFO ᴿᴬᵂ
+- AT: STINGRAY CLASSICA ᴿᴬᵂ
+- AT: STREAMSTER.TV ᴿᴬᵂ
+- AT: SUPER RTL ᴿᴬᵂ
+- AT: SWR ᴿᴬᵂ
+- AT: SYFY ᴿᴬᵂ
+- AT: TAGESSCHAU24 ᴿᴬᵂ
+- AT: TELE 5 ᴿᴬᵂ
+- AT: TIROL TV ᴿᴬᵂ
+- AT: TLC ᴿᴬᵂ
+- AT: TOXIC TV ᴿᴬᵂ
+- AT: TRT WORLD ᴿᴬᵂ
+- AT: TV SLOVENIJA 1 ᴿᴬᵂ
+- AT: TV5MONDE EUROPE ᴿᴬᵂ
+- AT: UNIVERSAL TV ᴿᴬᵂ
+- AT: VESTI ᴿᴬᵂ
+- AT: VOX ᴿᴬᵂ
+- AT: W24 ᴿᴬᵂ
+- AT: WARNER TV COMEDY ᴿᴬᵂ
+- AT: WARNER TV FILM ᴿᴬᵂ
+- AT: WARNER TV SERIE ᴿᴬᵂ
+- AT: ZDF ᴿᴬᵂ
+- AT: ZDFINFO ᴿᴬᵂ
+- AT: ZDFNEO ᴿᴬᵂ
+- AT: ZILLERTAL TV ᴿᴬᵂ
+
+### RU| RUSSIAN HD/4K (152)
+
+- ######## SPEZIAL ########
+- ######## SPORT ########
+- RU: 1 HD
+- RU: 2X2
+- RU: 5 KANAL RU
+- RU: A HOME OF HBO 2 HD
+- RU: A1
+- RU: A2
+- RU: AMC
+- RU: AMEDIA
+- RU: AMEDIA 2
+- RU: AMEDIA HOME OF HBO 1 HD
+- RU: ANI
+- RU: ANIMAL FAMILY HD
+- RU: ANIMAL PLANET
+- RU: ANIMAL PLANET HD
+- RU: BOKS TV
+- RU: BOX TV
+- RU: CBS REALITY
+- RU: CHANNEL ONE
+- RU: CINEMA
+- RU: CTC LOVE
+- RU: CURRENTTIME HD
+- RU: DANGE TV
+- RU: DAVINCI LEARNING
+- RU: DETSKIJ
+- RU: DIKAYA OKHOTA HD
+- RU: DIKAYA RYBALKA HD
+- RU: DISCOVERY DTX
+- RU: DISCOVERY ID XTRA HD
+- RU: DISCOVERY SHOWCASE HD
+- RU: DOCUBOX HD
+- RU: DOJD HD
+- RU: DOMASHNIY +7
+- RU: DORAMA
+- RU: DOZD
+- RU: E TV
+- RU: EDA HD
+- RU: EGOIST TV
+- RU: EUREKA HD
+- RU: EURONEWS
+- RU: EUROPA PLUS TV
+- RU: FINE LIVING
+- RU: FIRST MUSIC CHANNEL 1BY HD
+- RU: GLAZAMI TURISTA
+- RU: GLAZELLA HD
+- RU: GOSTIAH U SKAZKI
+- RU: GULLI
+- RU: H 2 HD
+- RU: HIT
+- RU: HOLLYWOOD
+- RU: HTB
+- RU: ICONCERTS
+- RU: ID INVESTIGATION DISCOVERY
+- RU: ID XTRA
+- RU: ILLUZION PLUS
+- RU: JIVI TV
+- RU: KAPITAN FANTASTIKA
+- RU: KINOPOKAZ 2 HD
+- RU: KINOSERIJA
+- RU: KINOSERIJA HD
+- RU: KRIK TV
+- RU: KTNO TV
+- RU: KUCHNIA TV
+- RU: KVN TV
+- RU: LIFE HD
+- RU: LUXURI WORLD
+- RU: M1 GLOBAL
+- RU: MATCH NASH SPORT
+- RU: MIR SERIALA
+- RU: MOSKVA 24
+- RU: MOTORSPORT TV
+- RU: MTV
+- RU: MTV HITS
+- RU: MULT I MUZIKA
+- RU: MULYTIMANIYA
+- RU: MYZEN TV HD
+- RU: NAUKA 2 0
+- RU: NICK JUNIOR
+- RU: NICKELODEON
+- RU: NICKELODEON HD
+- RU: NTV MIR
+- RU: O!
+- RU: OKOK SPORT HD
+- RU: ORUZHIE
+- RU: PARAMOUNT CHANNEL
+- RU: PARAMOUNT COMEDY
+- RU: PARAMOUNT COMEDY HD
+- RU: PEH TB
+- RU: PERVIY AVTOMOBILNIY HD
+- RU: PERVIY KANAL
+- RU: PERVIY KANAL EUROPE
+- RU: PERVIY KANAL HD
+- RU: PERVIY OBRAZOVATELNIY
+- RU: PRIKLYUCHENIYA HD
+- RU: PRODVIJENIE
+- RU: PYATIT KANAL
+- RU: PYATNITSA!
+- RU: RBK TV
+- RU: REN TV
+- RU: RETRO TV
+- RU: RT DOC
+- RU: RT HD
+- RU: RTR PLANETA
+- RU: RUSSIA K
+- RU: RUSSIA MATCH PREMIER HD
+- RU: RUSSKAYA KOMEDIA
+- RU: RUSSKIJ BESTSELLER
+- RU: RUSSKIJILLUZION
+- RU: SAINT PETERBURG
+- RU: SARAFAN
+- RU: SERIAL
+- RU: SET HD
+- RU: SETANTA SPORT
+- RU: SETANTA SPORT 1 4K
+- RU: SETANTA SPORT 2
+- RU: SHOKIRUYUSCHEE
+- RU: SHOT TV
+- RU: SONY TB
+- RU: SONY TURBO
+- RU: START TV
+- RU: STRANA
+- RU: STRASHNOE
+- RU: STS
+- RU: STS BALTIC
+- RU: STS KIDS
+- RU: STYLE
+- RU: SUPER
+- RU: TELEKANAL FUTBOL
+- RU: THT
+- RU: THT4
+- RU: TLUM HD
+- RU: TNT
+- RU: TNT +7
+- RU: TNT HD
+- RU: TNT MUSIC
+- RU: TNT4
+- RU: TV1000 COMEDY HD
+- RU: TV1000 MEGAHIT HD
+- RU: TV1000 PREMIUM HD
+- RU: TVCI
+- RU: U
+- RU: U TV
+- RU: USADBA TV
+- RU: VIP COMEDY HD
+- RU: VIP MEGAHIT HD
+- RU: VIP PREMIERE
+- RU: VIP SERIAL
+- RU: VOPROSI I OTVETI
+- RU: ZAGORODNIY
+- RU: ZAGORODNIY HD INT
+- RU: ZEE TV
 
 ### AR| DAZN MENA PPV ⁸ᴷ (151)
 
@@ -14947,160 +14611,6 @@ The published file is a supplement. It contains only channels the provider guide
 - TSN+ 130 :
 - World Champions Cup Golf: Day Two @ Dec 4 12:00 :TSN+ 35
 
-### MC| RADIO LIVE (151)
-
-- MC: 1LV CREW RADIO
-- MC: 2000S
-- MC: 2000S R&B
-- MC: 2000S RAP
-- MC: 2010S
-- MC: 60S & '70S MELLOW HITS
-- MC: 60S BRITISH INVASION
-- MC: 60S CLASSIC ROCK
-- MC: 60S GENERATION
-- MC: 60S–'80S ROCK & POP
-- MC: 70S
-- MC: 70S & '80S FAVORITES
-- MC: 70S CLASSIC ROCK
-- MC: 70S SOUL
-- MC: 80S
-- MC: 80S ONE-HIT WONDERS
-- MC: 80S ROCK
-- MC: 90S
-- MC: 90S CLUB HITS
-- MC: 90S COUNTRY
-- MC: 90S HIP-HOP
-- MC: 90S R&B
-- MC: 90S ROCK
-- MC: ADULT ALTERNATIVE
-- MC: ADULT ALTERNATIVE & CLASSIC ROCK
-- MC: ALT & ROCK FAVORITES
-- MC: ALT R&B
-- MC: ALTERNATIVE
-- MC: AMERICANA
-- MC: BEACH HITS
-- MC: BETA CLASSIC ROCK
-- MC: BETA SOFT ROCK
-- MC: BETA SOLID GOLD OLDIES
-- MC: BETA TODAYS HITS
-- MC: BIG BAND
-- MC: BLACK EXCELLENCE
-- MC: BLUEGRASS
-- MC: BLUES
-- MC: BRAZILIAN POP
-- MC: BRITS & HITS
-- MC: BROADWAY
-- MC: CALMING CLASSICAL
-- MC: CALMING PET MUSIC
-- MC: CLASSIC ALTERNATIVE
-- MC: CLASSIC CHRISTMAS
-- MC: CLASSIC COUNTRY
-- MC: CLASSIC DANCE
-- MC: CLASSIC METAL
-- MC: CLASSIC ROCK
-- MC: CLASSICAL MASTERPIECES
-- MC: COFFEE SHOP FAVORITES
-- MC: CONTEMPORARY CHRISTIAN
-- MC: CONTEMPORARY INSTRUMENTALS
-- MC: COUNTRY FAVORITES
-- MC: COUNTRY HALL OF FAMERS
-- MC: COUNTRY PARTY
-- MC: COUNTRY ROCK
-- MC: COUNTRY SONGWRITERS
-- MC: DANCE
-- MC: DISNEY HITS
-- MC: DISNEY PIANO
-- MC: EASY LISTENING
-- MC: FAMILY HITS
-- MC: FEEL-GOOD FAVORITES
-- MC: FILIPINO
-- MC: FOLK
-- MC: FREESTYLE HITS
-- MC: FUNK
-- MC: GOSPEL
-- MC: HAPPY HITS
-- MC: HARD ROCK
-- MC: HAWAIIAN
-- MC: HIP-HOP AND R&B
-- MC: HIP-HOP CLASSICS
-- MC: HIP-HOP PARTY
-- MC: HONKY TONK
-- MC: INDIE
-- MC: IRISH FAVORITES
-- MC: ITALIAN FAVORITES
-- MC: JAZZ
-- MC: JAZZ VOCAL HITS
-- MC: JAZZ VOCAL STANDARDS
-- MC: JOYFUL INSTRUMENTALS
-- MC: K-POP
-- MC: KIDS MOVIES & MUSICALS
-- MC: KIDS ONLY
-- MC: LATIN JAZZ
-- MC: LIGHT CLASSICAL
-- MC: LOUNGE
-- MC: LOVE SONGS
-- MC: LULLABIES
-- MC: MAINSTREAM RAP
-- MC: MALT SHOP FAVORITES
-- MC: METAL
-- MC: MEXICANA
-- MC: MOTOWN HITS
-- MC: MOVIE SCORES
-- MC: MUSICA URBANA
-- MC: NATURE SOUNDS
-- MC: NEW AGE
-- MC: NEW MUSIC NOW
-- MC: NEW WAVE
-- MC: OPERA
-- MC: PARTY FAVORITES
-- MC: PJ'S SMOOTH BLEND
-- MC: POP & COUNTRY
-- MC: POP & HIP-HOP
-- MC: POP ENERGY
-- MC: POP HITS
-- MC: POP INSTRUMENTALS
-- MC: R&B CLASSICS
-- MC: R&B GROOVE
-- MC: R&B SLOW JAMS
-- MC: RAINY DAYS
-- MC: RAP
-- MC: RC - COUNTRY
-- MC: RC - HAWAIIAN
-- MC: RC - LATIN FUSION
-- MC: REGGAE
-- MC: RELAXING VIBES
-- MC: RETRO WORKOUT
-- MC: ROCK
-- MC: ROCK & POP HITS
-- MC: ROCK LATINO
-- MC: ROMANTIC LATIN POP
-- MC: SINGERS & SWING
-- MC: SLEEP NOISE
-- MC: SMOOTH JAZZ
-- MC: SOFT ROCK
-- MC: SOLID GOLD OLDIES
-- MC: SOUNDS OF THE SEASONS
-- MC: SOUNDSCAPES
-- MC: SOUTHERN GOSPEL
-- MC: STAGE & SCREEN
-- MC: SYMPHONY
-- MC: TASTE OF ITALY
-- MC: THE PULSE
-- MC: THROWBACK JAMS
-- MC: TODAY'S COUNTRY
-- MC: TODAY'S HITS
-- MC: TODAY'S LATIN HITS
-- MC: TODAY'S R&B
-- MC: TODDLER TUNES
-- MC: TRENDING HITS
-- MC: TROPICALES
-- MC: UNDERGROUND HIP-HOP
-- MC: VIETNAMESE
-- MC: WORKOUT
-- MC: YACHT ROCK
-- MC: YOGA VIBES
-- ♬♬♬ MUSIC RADIO ♬♬♬
-
 ### SE| SVENSK HOCKEY PPV (151)
 
 - ####### SVENSK HOCKEY PPV #######
@@ -15409,158 +14919,160 @@ The published file is a supplement. It contains only channels the provider guide
 - (US) (BTN+ 149) | (2098-12-31 08:01:28)
 - (US) (BTN+ 150) | (2098-12-31 08:01:29)
 
-### AL| ALBANIA ⱽᴵᴾ ᴿᴬᵂ (148)
+### MC| RADIO LIVE (150)
 
-- ####### ALBANIA VIP ᴿᴬᵂ #######
-- AL-VIP: 21 JUNIOR ᴿᴬᵂ
-- AL-VIP: 21 PLUS ᴿᴬᵂ
-- AL-VIP: 21 POPULLORE ᴿᴬᵂ
-- AL-VIP: 24 TV ᴿᴬᵂ
-- AL-VIP: 3 PLUS ᴿᴬᵂ
-- AL-VIP: A HABER ᴿᴬᵂ
-- AL-VIP: A NEWS ᴿᴬᵂ
-- AL-VIP: A PARA ᴿᴬᵂ
-- AL-VIP: A2 CNN ᴿᴬᵂ
-- AL-VIP: A2 ᴿᴬᵂ
-- AL-VIP: ALB UK TV ᴿᴬᵂ
-- AL-VIP: ALSAT M ᴿᴬᵂ
-- AL-VIP: ATD TV ᴿᴬᵂ
-- AL-VIP: ATV ᴿᴬᵂ
-- AL-VIP: BANG BANG ᴿᴬᵂ
-- AL-VIP: BBF ᴿᴬᵂ
-- AL-VIP: BEAT TV ᴿᴬᵂ
-- AL-VIP: BUBBLE ᴿᴬᵂ
-- AL-VIP: CLICK TV ᴿᴬᵂ
-- AL-VIP: CLUB TV ᴿᴬᵂ
-- AL-VIP: CUFO ᴿᴬᵂ
-- AL-VIP: DOKU 1 ᴿᴬᵂ
-- AL-VIP: DOKU 2 ᴿᴬᵂ
-- AL-VIP: DTV ᴿᴬᵂ
-- AL-VIP: E - TV ᴿᴬᵂ
-- AL-VIP: ELRODI ᴿᴬᵂ
-- AL-VIP: EPISODE ᴿᴬᵂ
-- AL-VIP: EURO D ᴿᴬᵂ
-- AL-VIP: EURO FILM ᴿᴬᵂ
-- AL-VIP: EURO NEWS ALBANIA ᴿᴬᵂ
-- AL-VIP: EURO STAR ᴿᴬᵂ
-- AL-VIP: EXP HISTORI ᴿᴬᵂ
-- AL-VIP: EXP SHKENCE ᴿᴬᵂ
-- AL-VIP: FAMILY ᴿᴬᵂ
-- AL-VIP: FAX NEWS ᴿᴬᵂ
-- AL-VIP: FILM AKSION ᴿᴬᵂ
-- AL-VIP: FILM AUTOR ᴿᴬᵂ
-- AL-VIP: FILM DRAME ᴿᴬᵂ
-- AL-VIP: FILM HITS ᴿᴬᵂ
-- AL-VIP: FILM KOMEDI ᴿᴬᵂ
-- AL-VIP: FILM THRILLER ᴿᴬᵂ
-- AL-VIP: FIRST CHANNEL ᴿᴬᵂ
-- AL-VIP: FOLK + ᴿᴬᵂ
-- AL-VIP: FRANCE 24 ᴿᴬᵂ
-- AL-VIP: GOLD ᴿᴬᵂ
-- AL-VIP: GURMANIA ᴿᴬᵂ
-- AL-VIP: HABER TURK ᴿᴬᵂ
-- AL-VIP: JUNIOR TV ᴿᴬᵂ
-- AL-VIP: KANAL 10 ᴿᴬᵂ
-- AL-VIP: KANAL 7 ᴿᴬᵂ
-- AL-VIP: KANALD DRAMA ᴿᴬᵂ
-- AL-VIP: KANALI 7 ᴿᴬᵂ
-- AL-VIP: KIDS ᴿᴬᵂ
-- AL-VIP: KINO 1 ᴿᴬᵂ
-- AL-VIP: KINO 2 ᴿᴬᵂ
-- AL-VIP: KINO 3 ᴿᴬᵂ
-- AL-VIP: KLAN KOSOVA ᴿᴬᵂ
-- AL-VIP: KLAN MUSIC ᴿᴬᵂ
-- AL-VIP: KLAN NEWS ᴿᴬᵂ
-- AL-VIP: KLAN PLUS ᴿᴬᵂ
-- AL-VIP: KLAN ᴿᴬᵂ
-- AL-VIP: KTV ᴿᴬᵂ
-- AL-VIP: LIFE ᴿᴬᵂ
-- AL-VIP: LIVING ᴿᴬᵂ
-- AL-VIP: MAX ᴿᴬᵂ
-- AL-VIP: MUSE ᴿᴬᵂ
-- AL-VIP: MY MUSIC ᴿᴬᵂ
-- AL-VIP: NOVELAS ᴿᴬᵂ
-- AL-VIP: NTV ᴿᴬᵂ
-- AL-VIP: PEACE TV ᴿᴬᵂ
-- AL-VIP: POSITIVE GOLD ᴿᴬᵂ
-- AL-VIP: PREMIERE 1 ᴿᴬᵂ
-- AL-VIP: PREMIERE 2 ᴿᴬᵂ
-- AL-VIP: PREMIERE 3 ᴿᴬᵂ
-- AL-VIP: PREMIERE 4 ᴿᴬᵂ
-- AL-VIP: PREMIUM CHANNEL ᴿᴬᵂ
-- AL-VIP: PRIME TV ᴿᴬᵂ
-- AL-VIP: PRINCE KIDS ᴿᴬᵂ
-- AL-VIP: PRO1 ᴿᴬᵂ
-- AL-VIP: RTK 1 ᴿᴬᵂ
-- AL-VIP: RTK 2 ᴿᴬᵂ
-- AL-VIP: RTK 3 ᴿᴬᵂ
-- AL-VIP: RTK 4 ᴿᴬᵂ
-- AL-VIP: RTSH 1 ᴿᴬᵂ
-- AL-VIP: RTSH 24 ᴿᴬᵂ
-- AL-VIP: RTSH 3 ᴿᴬᵂ
-- AL-VIP: RTSH MUZIKE ᴿᴬᵂ
-- AL-VIP: RTSH PLUS ᴿᴬᵂ
-- AL-VIP: RTSH SHQIP ᴿᴬᵂ
-- AL-VIP: RTV 21 ᴿᴬᵂ
-- AL-VIP: SHOW MAXX ᴿᴬᵂ
-- AL-VIP: SHOW TURK ᴿᴬᵂ
-- AL-VIP: SKY 360 ᴿᴬᵂ
-- AL-VIP: SMILE ᴿᴬᵂ
-- AL-VIP: SOFIA ᴿᴬᵂ
-- AL-VIP: STAR LIFE ᴿᴬᵂ
-- AL-VIP: STAR MOVIES ᴿᴬᵂ
-- AL-VIP: STAR PLUS TV ᴿᴬᵂ
-- AL-VIP: STAR ᴿᴬᵂ
-- AL-VIP: STINET ᴿᴬᵂ
-- AL-VIP: SUITE ᴿᴬᵂ
-- AL-VIP: SYRI TV ᴿᴬᵂ
-- AL-VIP: T ᴿᴬᵂ
-- AL-VIP: TAO TAO ᴿᴬᵂ
-- AL-VIP: TERRA ᴿᴬᵂ
-- AL-VIP: TEVE 1 ᴿᴬᵂ
-- AL-VIP: TGRT BELGESEL ᴿᴬᵂ
-- AL-VIP: TGRT EU ᴿᴬᵂ
-- AL-VIP: TGRT HABER ᴿᴬᵂ
-- AL-VIP: TOP CHANNEL ᴿᴬᵂ
-- AL-VIP: TOP NEWS ᴿᴬᵂ
-- AL-VIP: TRAVEL INGO ᴿᴬᵂ
-- AL-VIP: TRING ACTION ᴿᴬᵂ
-- AL-VIP: TRING CLASSICS ᴿᴬᵂ
-- AL-VIP: TRING COLLECTION ᴿᴬᵂ
-- AL-VIP: TRING COMEDY ᴿᴬᵂ
-- AL-VIP: TRING FAMILY ᴿᴬᵂ
-- AL-VIP: TRING FANTASY ᴿᴬᵂ
-- AL-VIP: TRING HISTORY ᴿᴬᵂ
-- AL-VIP: TRING KIDS ᴿᴬᵂ
-- AL-VIP: TRING LIFE ᴿᴬᵂ
-- AL-VIP: TRING ORIGINALS ᴿᴬᵂ
-- AL-VIP: TRING PLANET ᴿᴬᵂ
-- AL-VIP: TRING SERIES ᴿᴬᵂ
-- AL-VIP: TRING SHQIP ᴿᴬᵂ
-- AL-VIP: TRING SUPER ᴿᴬᵂ
-- AL-VIP: TRING TRING ᴿᴬᵂ
-- AL-VIP: TRING WORLD ᴿᴬᵂ
-- AL-VIP: TRT 1 ᴿᴬᵂ
-- AL-VIP: TRT BELGESEL ᴿᴬᵂ
-- AL-VIP: TRT COCUK ᴿᴬᵂ
-- AL-VIP: TRT HABER ᴿᴬᵂ
-- AL-VIP: TRT MUZIK ᴿᴬᵂ
-- AL-VIP: TRT TURK ᴿᴬᵂ
-- AL-VIP: TRT WORLD ᴿᴬᵂ
-- AL-VIP: TURKISH STORIES ᴿᴬᵂ
-- AL-VIP: TV 4 ᴿᴬᵂ
-- AL-VIP: TV ARTA ᴿᴬᵂ
-- AL-VIP: TV DUKAGJINI ᴿᴬᵂ
-- AL-VIP: TV FESTINA ᴿᴬᵂ
-- AL-VIP: TV LLAPI ᴿᴬᵂ
-- AL-VIP: TV PULS ᴿᴬᵂ
-- AL-VIP: TV SYRI VISION ᴿᴬᵂ
-- AL-VIP: TV8-INT ᴿᴬᵂ
-- AL-VIP: ULKE TV ᴿᴬᵂ
-- AL-VIP: VIZION + ᴿᴬᵂ
-- AL-VIP: ZICO TV ᴿᴬᵂ
+- MC: 1LV CREW RADIO
+- MC: 2000S
+- MC: 2000S R&B
+- MC: 2000S RAP
+- MC: 2010S
+- MC: 60S & '70S MELLOW HITS
+- MC: 60S BRITISH INVASION
+- MC: 60S CLASSIC ROCK
+- MC: 60S GENERATION
+- MC: 60S–'80S ROCK & POP
+- MC: 70S
+- MC: 70S & '80S FAVORITES
+- MC: 70S CLASSIC ROCK
+- MC: 70S SOUL
+- MC: 80S
+- MC: 80S ONE-HIT WONDERS
+- MC: 80S ROCK
+- MC: 90S
+- MC: 90S CLUB HITS
+- MC: 90S COUNTRY
+- MC: 90S HIP-HOP
+- MC: 90S R&B
+- MC: 90S ROCK
+- MC: ADULT ALTERNATIVE
+- MC: ADULT ALTERNATIVE & CLASSIC ROCK
+- MC: ALT & ROCK FAVORITES
+- MC: ALT R&B
+- MC: ALTERNATIVE
+- MC: AMERICANA
+- MC: BEACH HITS
+- MC: BETA CLASSIC ROCK
+- MC: BETA SOFT ROCK
+- MC: BETA SOLID GOLD OLDIES
+- MC: BETA TODAYS HITS
+- MC: BIG BAND
+- MC: BLACK EXCELLENCE
+- MC: BLUEGRASS
+- MC: BLUES
+- MC: BRAZILIAN POP
+- MC: BRITS & HITS
+- MC: BROADWAY
+- MC: CALMING CLASSICAL
+- MC: CALMING PET MUSIC
+- MC: CLASSIC ALTERNATIVE
+- MC: CLASSIC CHRISTMAS
+- MC: CLASSIC COUNTRY
+- MC: CLASSIC DANCE
+- MC: CLASSIC METAL
+- MC: CLASSIC ROCK
+- MC: CLASSICAL MASTERPIECES
+- MC: COFFEE SHOP FAVORITES
+- MC: CONTEMPORARY CHRISTIAN
+- MC: CONTEMPORARY INSTRUMENTALS
+- MC: COUNTRY FAVORITES
+- MC: COUNTRY HALL OF FAMERS
+- MC: COUNTRY PARTY
+- MC: COUNTRY ROCK
+- MC: COUNTRY SONGWRITERS
+- MC: DANCE
+- MC: DISNEY HITS
+- MC: DISNEY PIANO
+- MC: EASY LISTENING
+- MC: FAMILY HITS
+- MC: FEEL-GOOD FAVORITES
+- MC: FILIPINO
+- MC: FOLK
+- MC: FREESTYLE HITS
+- MC: FUNK
+- MC: GOSPEL
+- MC: HAPPY HITS
+- MC: HARD ROCK
+- MC: HAWAIIAN
+- MC: HIP-HOP AND R&B
+- MC: HIP-HOP CLASSICS
+- MC: HIP-HOP PARTY
+- MC: HONKY TONK
+- MC: INDIE
+- MC: IRISH FAVORITES
+- MC: ITALIAN FAVORITES
+- MC: JAZZ
+- MC: JAZZ VOCAL HITS
+- MC: JAZZ VOCAL STANDARDS
+- MC: JOYFUL INSTRUMENTALS
+- MC: K-POP
+- MC: KIDS MOVIES & MUSICALS
+- MC: KIDS ONLY
+- MC: LATIN JAZZ
+- MC: LIGHT CLASSICAL
+- MC: LOUNGE
+- MC: LOVE SONGS
+- MC: LULLABIES
+- MC: MAINSTREAM RAP
+- MC: MALT SHOP FAVORITES
+- MC: METAL
+- MC: MEXICANA
+- MC: MOTOWN HITS
+- MC: MOVIE SCORES
+- MC: MUSICA URBANA
+- MC: NATURE SOUNDS
+- MC: NEW AGE
+- MC: NEW MUSIC NOW
+- MC: OPERA
+- MC: PARTY FAVORITES
+- MC: PJ'S SMOOTH BLEND
+- MC: POP & COUNTRY
+- MC: POP & HIP-HOP
+- MC: POP ENERGY
+- MC: POP HITS
+- MC: POP INSTRUMENTALS
+- MC: R&B CLASSICS
+- MC: R&B GROOVE
+- MC: R&B SLOW JAMS
+- MC: RAINY DAYS
+- MC: RAP
+- MC: RC - COUNTRY
+- MC: RC - HAWAIIAN
+- MC: RC - LATIN FUSION
+- MC: REGGAE
+- MC: RELAXING VIBES
+- MC: RETRO WORKOUT
+- MC: ROCK
+- MC: ROCK & POP HITS
+- MC: ROCK LATINO
+- MC: ROMANTIC LATIN POP
+- MC: SINGERS & SWING
+- MC: SLEEP NOISE
+- MC: SMOOTH JAZZ
+- MC: SOFT ROCK
+- MC: SOLID GOLD OLDIES
+- MC: SOUNDS OF THE SEASONS
+- MC: SOUNDSCAPES
+- MC: SOUTHERN GOSPEL
+- MC: STAGE & SCREEN
+- MC: SYMPHONY
+- MC: TASTE OF ITALY
+- MC: THE PULSE
+- MC: THROWBACK JAMS
+- MC: TODAY'S COUNTRY
+- MC: TODAY'S HITS
+- MC: TODAY'S LATIN HITS
+- MC: TODAY'S R&B
+- MC: TODDLER TUNES
+- MC: TRENDING HITS
+- MC: TROPICALES
+- MC: UNDERGROUND HIP-HOP
+- MC: VIETNAMESE
+- MC: WORKOUT
+- MC: YACHT ROCK
+- MC: YOGA VIBES
+- ♬♬♬ MUSIC RADIO ♬♬♬
 
-### CZ| PLAY ᴿᴬᵂ (148)
+### CZ| PLAY ᴿᴬᵂ (147)
 
 - PLAY: AFRICKÉ NEBE ᴿᴬᵂ
 - PLAY: AKVÁRIUM ᴿᴬᵂ
@@ -15621,7 +15133,6 @@ The published file is a supplement. It contains only channels the provider guide
 - PLAY: JEDNOTKA ᴿᴬᵂ
 - PLAY: JOJ CINEMA ᴿᴬᵂ
 - PLAY: JOJ FAMILY ᴿᴬᵂ
-- PLAY: KINO BARRANDOV ᴿᴬᵂ
 - PLAY: KRB ᴿᴬᵂ
 - PLAY: LALA TV ᴿᴬᵂ
 - PLAY: MARKÍZA INTERNATIONAL ᴿᴬᵂ
@@ -15711,7 +15222,157 @@ The published file is a supplement. It contains only channels the provider guide
 - PLAY: ČT2 ᴿᴬᵂ
 - PLAY: ŠLÁGER ORIGINÁL ᴿᴬᵂ
 
-### FR| PREMIUM PLAY (146)
+### US| TUBI ᴿᴬᵂ ⁶⁰ᶠᵖˢ (147)
+
+- ####### TUBI ᴿᴬᵂ ⁶⁰ᶠᵖˢ #######
+- TUBI: A&E CRIME 360 ᴿᴬᵂ
+- TUBI: ABC NEWS LIVE ᴿᴬᵂ
+- TUBI: ALIEN NATION BY DUST ᴿᴬᵂ
+- TUBI: ALWAYS FUNNY ᴿᴬᵂ
+- TUBI: AMERICA'S TEST KITCHEN ᴿᴬᵂ
+- TUBI: ANGER MANAGEMENT ᴿᴬᵂ
+- TUBI: ANTIQUES ROAD TRIP ᴿᴬᵂ
+- TUBI: ARE WE THERE YET ᴿᴬᵂ
+- TUBI: AT THE MOVIES ᴿᴬᵂ
+- TUBI: AX MEN ᴿᴬᵂ
+- TUBI: BAYWATCH ᴿᴬᵂ
+- TUBI: BBC EARTH ᴿᴬᵂ
+- TUBI: BEIN SPORTS XTRA EN ESPAÑOL ᴿᴬᵂ
+- TUBI: BIG 12 STUDIOS ᴿᴬᵂ
+- TUBI: BLOOMBERG ORIGINALS ᴿᴬᵂ
+- TUBI: BLOOMBERG TV+ ᴿᴬᵂ
+- TUBI: BOUNCE XL ᴿᴬᵂ
+- TUBI: BRITBOX MYSTERIES ᴿᴬᵂ
+- TUBI: BUZZR ᴿᴬᵂ
+- TUBI: CBC NEWS ᴿᴬᵂ
+- TUBI: CHASING CRIMINALS ᴿᴬᵂ
+- TUBI: CHEATERS ᴿᴬᵂ
+- TUBI: CHEDDAR ᴿᴬᵂ
+- TUBI: CINE ESTRELLATV ᴿᴬᵂ
+- TUBI: CINEVAULT ᴿᴬᵂ
+- TUBI: CINEVAULT: CLASSICS ᴿᴬᵂ
+- TUBI: CINEVAULT: WESTERNS ᴿᴬᵂ
+- TUBI: CLASSIC CINEMA ᴿᴬᵂ
+- TUBI: COLD CASE FILES ᴿᴬᵂ
+- TUBI: COMEDY DYNAMICS ᴿᴬᵂ
+- TUBI: COSMOS ᴿᴬᵂ
+- TUBI: COURT TV ᴿᴬᵂ
+- TUBI: CRIME CULTS KILLERS ᴿᴬᵂ
+- TUBI: CRIME SCENES ᴿᴬᵂ
+- TUBI: CRIME THRILLHER ᴿᴬᵂ
+- TUBI: DANCE MOMS ᴿᴬᵂ
+- TUBI: DATELINE 24/7 ᴿᴬᵂ
+- TUBI: DEAL OR NO DEAL USA ᴿᴬᵂ
+- TUBI: DEAL ZONE ᴿᴬᵂ
+- TUBI: DEF JAM ᴿᴬᵂ
+- TUBI: DOG THE BOUNTY HUNTER ᴿᴬᵂ
+- TUBI: DR. G: MEDICAL EXAMINER ᴿᴬᵂ
+- TUBI: DUCK DYNASTY ᴿᴬᵂ
+- TUBI: EBONY TV BY LIONSGATE ᴿᴬᵂ
+- TUBI: ESTRELLA GAMES ᴿᴬᵂ
+- TUBI: ESTRELLA NEWS ᴿᴬᵂ
+- TUBI: ESTRELLATV ᴿᴬᵂ
+- TUBI: EURONEWS ᴿᴬᵂ
+- TUBI: FAMILY FAVES ᴿᴬᵂ
+- TUBI: FAMILY UNSCRIPTED ᴿᴬᵂ
+- TUBI: FBI FILES ᴿᴬᵂ
+- TUBI: FEAR FACTOR USA ᴿᴬᵂ
+- TUBI: FILMRISE BLACK TV ᴿᴬᵂ
+- TUBI: FILMRISE HORROR ᴿᴬᵂ
+- TUBI: FILMRISE TRUE CRIME ᴿᴬᵂ
+- TUBI: FORENSIC FILES ᴿᴬᵂ
+- TUBI: FOX 11 LOS ANGELES ᴿᴬᵂ
+- TUBI: FOX 5 WASHINGTON DC ᴿᴬᵂ
+- TUBI: FOX SOUL ᴿᴬᵂ
+- TUBI: FOX SPORTS EXTRA ᴿᴬᵂ
+- TUBI: FOX SPORTS ON TUBI ᴿᴬᵂ
+- TUBI: FOX WEATHER ᴿᴬᵂ
+- TUBI: GAME SHOW CENTRAL ᴿᴬᵂ
+- TUBI: GARDENING WITH MONTY DON ᴿᴬᵂ
+- TUBI: GENERATION DRAMA ᴿᴬᵂ
+- TUBI: GHOSTS ARE REAL ᴿᴬᵂ
+- TUBI: GORDON RAMSAY ᴿᴬᵂ
+- TUBI: GRIT XTRA ᴿᴬᵂ
+- TUBI: GV TV ᴿᴬᵂ
+- TUBI: HAGERTY ᴿᴬᵂ
+- TUBI: HAUNTTV ᴿᴬᵂ
+- TUBI: HEARTLAND ᴿᴬᵂ
+- TUBI: HERSPHERE ᴿᴬᵂ
+- TUBI: HOMEFUL ᴿᴬᵂ
+- TUBI: HORROR BY ALTER ᴿᴬᵂ
+- TUBI: HOW TO ᴿᴬᵂ
+- TUBI: ICE ROAD TRUCKERS ᴿᴬᵂ
+- TUBI: IN THE GARAGE ᴿᴬᵂ
+- TUBI: ION MYSTERY ᴿᴬᵂ
+- TUBI: ION PLUS ᴿᴬᵂ
+- TUBI: ION ᴿᴬᵂ
+- TUBI: JAMIE OLIVER ᴿᴬᵂ
+- TUBI: KARTOON CHANNEL! ᴿᴬᵂ
+- TUBI: LIVENOW FROM FOX ᴿᴬᵂ
+- TUBI: LIVING WITH EVIL ᴿᴬᵂ
+- TUBI: LOCALISH ᴿᴬᵂ
+- TUBI: LOL! NETWORK ᴿᴬᵂ
+- TUBI: LOVE & DESIRE ᴿᴬᵂ
+- TUBI: LOVE & MARRIAGE ᴿᴬᵂ
+- TUBI: LOVE NATURE ᴿᴬᵂ
+- TUBI: MAVERICK BLACK CINEMA ᴿᴬᵂ
+- TUBI: MIDSOMER MURDERS ᴿᴬᵂ
+- TUBI: MOVIESPHERE ᴿᴬᵂ
+- TUBI: MRBEAST ᴿᴬᵂ
+- TUBI: MYSTERIOUS WORLDS ᴿᴬᵂ
+- TUBI: MYSTERY SCIENCE THEATER 3000 ᴿᴬᵂ
+- TUBI: NASCAR ᴿᴬᵂ
+- TUBI: NASH BRIDGES ᴿᴬᵂ
+- TUBI: NBA FAST CHANNEL ᴿᴬᵂ
+- TUBI: NBC NEWS NOW ᴿᴬᵂ
+- TUBI: NEWS 12 NEW YORK ᴿᴬᵂ
+- TUBI: NFL CHANNEL ᴿᴬᵂ
+- TUBI: NHL ᴿᴬᵂ
+- TUBI: NIKITA ᴿᴬᵂ
+- TUBI: NOSEY ᴿᴬᵂ
+- TUBI: OUTERSPHERE ᴿᴬᵂ
+- TUBI: PAWS & CLAWS ᴿᴬᵂ
+- TUBI: PLL NETWORK ᴿᴬᵂ
+- TUBI: REAL MADRID ᴿᴬᵂ
+- TUBI: REELZ FAMOUS & INFAMOUS ᴿᴬᵂ
+- TUBI: REVOLT MIXTAPE ᴿᴬᵂ
+- TUBI: SCRIPPS NEWS ᴿᴬᵂ
+- TUBI: SILENT WITNESS AND NEW TRICKS ᴿᴬᵂ
+- TUBI: SUPERMARKET SWEEP ᴿᴬᵂ
+- TUBI: SWEET ESCAPES ᴿᴬᵂ
+- TUBI: THE BIGGEST LOSER ᴿᴬᵂ
+- TUBI: THE BOB ROSS CHANNEL ᴿᴬᵂ
+- TUBI: THE BREAKFAST CLUB ON IHEARTRADIO ᴿᴬᵂ
+- TUBI: THE CAROL BURNETT SHOW ᴿᴬᵂ
+- TUBI: THE CONNERS ᴿᴬᵂ
+- TUBI: THE FBI ᴿᴬᵂ
+- TUBI: THE JACK HANNA CHANNEL ᴿᴬᵂ
+- TUBI: THE JOHNNY CARSON SHOW ᴿᴬᵂ
+- TUBI: THE MASKED SINGER ᴿᴬᵂ
+- TUBI: THE RIFLEMAN ᴿᴬᵂ
+- TUBI: THEGRIO ᴿᴬᵂ
+- TUBI: TMZ ᴿᴬᵂ
+- TUBI: TODAY ALL DAY ᴿᴬᵂ
+- TUBI: TOP GEAR ᴿᴬᵂ
+- TUBI: TORQUE ᴿᴬᵂ
+- TUBI: TOTAL CRIME ᴿᴬᵂ
+- TUBI: TRAVEL + ADVENTURE ᴿᴬᵂ
+- TUBI: TUBI ORIGINALS ᴿᴬᵂ
+- TUBI: TV ONE CRIME & JUSTICE ᴿᴬᵂ
+- TUBI: UFC ᴿᴬᵂ
+- TUBI: UNIQUE LIVES ᴿᴬᵂ
+- TUBI: UNSOLVED MYSTERIES ᴿᴬᵂ
+- TUBI: UNXPLAINED ZONE ᴿᴬᵂ
+- TUBI: VICE ᴿᴬᵂ
+- TUBI: WANTED: DEAD OR ALIVE ᴿᴬᵂ
+- TUBI: WATCHLIST ᴿᴬᵂ
+- TUBI: WELCOME HOME ᴿᴬᵂ
+- TUBI: WIPEOUT XTRA ᴿᴬᵂ
+- TUBI: WOMEN'S SPORTS NETWORK ᴿᴬᵂ
+- TUBI: WORLD'S MOST EVIL KILLERS ᴿᴬᵂ
+- TUBI: XPLORE ᴿᴬᵂ
+
+### FR| PREMIUM PLAY (145)
 
 - ##### CINE+ PREMIUM #####
 - ##### FRANCE APPLE TV #####
@@ -15806,7 +15467,6 @@ The published file is a supplement. It contains only channels the provider guide
 - FR: LA CASA DE PAPEL 4K
 - FR: LEONARDO DICAPRIO 4K
 - FR: LIAM NEESON 4K
-- FR: LOCKE & KEY 4K
 - FR: LOSING ALICE 4K
 - FR: LOST 4K
 - FR: LOVE DEATH & ROBOTS 4K
@@ -15860,304 +15520,7 @@ The published file is a supplement. It contains only channels the provider guide
 - FR: TOM HANKS 4K
 - FR: UNIVERSCINE 4K
 
-### US| TV ᶜᶦᵗʸ ᴿᴬᵂ ⁶⁰ᶠᵖˢ (146)
-
-- TV: A3 NEW YORK 02 WCBS CBS NEW YORK ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: A3 NEW YORK 04 WNBC NBC NEW YORK ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: A3 NEW YORK 05 WNYW FOX NEW YORK ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: A3 NEW YORK 07 WABC ABC NEW YORK ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: ABC7 BAY AREA SAN FRANCISCO ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: ABC7 CHICAGO CHICAGO ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: ABC7 NEW YORK NEW YORK ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: ATLANTA, GA WABE PBS 30 A3 HD ATLANTA ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: ATLANTA, GA WAGA FOX 5 A3 HD ATLANTA ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: ATLANTA, GA WANF IND 46 A3 HD ATLANTA ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: ATLANTA, GA WGTV PBS 8 A3 HD ATLANTA ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: ATLANTA, GA WSB ABC 2 A3 HD ATLANTA ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: ATLANTA, GA WUPA CBS 69 A3 HD ATLANTA ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: ATLANTA, GA WXIA NBC 11 A3 HD ATLANTA ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: BINGHAMTON, NY WBGH NBC 20 A3 HD CAMBRIDGE ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: BINGHAMTON, NY WBNG CBS 12 A3 HD CAMBRIDGE ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: BINGHAMTON, NY WICZ FOX 40 A3 HD CAMBRIDGE ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: BINGHAMTON, NY WIVT ABC 34 A3 HD CAMBRIDGE ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: BINGHAMTON, NY WSKG PBS 46 A3 HD CAMBRIDGE ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: BOSTON, MA WBTS-CD NBC 10 A3 HD BOSTON ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: BOSTON, MA WBZ CBS 4 A3 HD BOSTON ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: BOSTON, MA WCVB ABC 5 A3 HD BOSTON ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: BOSTON, MA WENH PBS 11 A3 HD BOSTON ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: BOSTON, MA WFXT FOX 25 A3 HD BOSTON ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: BOSTON, MA WGBH PBS 2 A3 HD BOSTON ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: BOSTON, MA WMUR ABC 9 A3 HD BOSTON ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: CHATTANOOGA, TN WDEF CBS 12 A3 HD WASHINGTON ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: CHATTANOOGA, TN WNGH PBS 18 A3 HD WASHINGTON ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: CHATTANOOGA, TN WRCB NBC 3 A3 HD WASHINGTON ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: CHATTANOOGA, TN WTCI PBS 45 A3 HD WASHINGTON ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: CHATTANOOGA, TN WTVC ABC 9 A3 HD WASHINGTON ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: CHATTANOOGA, TN WTVC-D2 FOX 10 A3 HD WASHINGTON ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: CHICAGO, IL WBBM CBS 2 A3 HD CHICAGO ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: CHICAGO, IL WFLD FOX 32 A3 HD CHICAGO ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: CHICAGO, IL WLS ABC 7 A3 HD CHICAGO ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: CHICAGO, IL WMAQ NBC 5 A3 HD CHICAGO ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: CHICAGO, IL WTTW PBS 11 A3 HD CHICAGO ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: CHICAGO, IL WYIN PBS 56 A3 HD CHICAGO ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: DALLAS, TX KDFW FOX 4 A3 HD MIAMI ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: DALLAS, TX KERA PBS 13 A3 HD MIAMI ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: DALLAS, TX KFAA IND 29 A3 HD MIAMI ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: DALLAS, TX KTVT CBS 11 A3 HD MIAMI ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: DALLAS, TX KXAS NBC 5 A3 HD MIAMI ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: DALLAS, TX WFAA ABC 8 A3 HD MIAMI ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: DAVENPORT, IA KQIN PBS 36 A3 HD LOS ANGELES ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: DAVENPORT, IA KWQC NBC 6 A3 HD LOS ANGELES ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: DAVENPORT, IA WHBF CBS 4 A3 HD LOS ANGELES ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: DAVENPORT, IA WQAD ABC 8 A3 HD LOS ANGELES ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: DAVENPORT, IA WQPT PBS 24 A3 HD LOS ANGELES ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: DENVER, CO KBDI PBS 12 A3 HD (D11) DENVER ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: DENVER, CO KBDI PBS 12 A3 HD (D12) DENVER ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: DENVER, CO KCNC CBS 4 A3 HD (D10) DENVER ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: DENVER, CO KCNC CBS 4 A3 HD (D11) DENVER ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: DENVER, CO KDVR FOX 31 A3 HD (D11) DENVER ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: DENVER, CO KDVR FOX 31 A3 HD (D12) DENVER ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: DENVER, CO KMGH ABC 7 A3 HD (D11) DENVER ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: DENVER, CO KMGH ABC 7 A3 HD (D12) DENVER ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: DENVER, CO KRMA PBS 6 A3 HD (D11) DENVER ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: DENVER, CO KRMA PBS 6 A3 HD (D12) DENVER ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: DENVER, CO KTVD MNT 20 A3 HD (D11) DENVER ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: DENVER, CO KTVD MNT 20 A3 HD (D12) DENVER ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: DENVER, CO KUSA NBC 9 A3 HD (D11) DENVER ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: DENVER, CO KUSA NBC 9 A3 HD (D12) DENVER ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: EUGENE, OR KEPB PBS 28 A3 HD BOULDER ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: EUGENE, OR KEZI ABC 9 A3 HD BOULDER ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: EUGENE, OR KLSR FOX 34 A3 HD BOULDER ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: EUGENE, OR KMTR NBC 16 A3 HD BOULDER ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: EUGENE, OR KVAL CBS 13 A3 HD BOULDER ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: GREEN BAY, WI WBAY ABC 2 A3 HD GREENBAY ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: GREEN BAY, WI WFRV CBS 5 A3 HD GREENBAY ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: GREEN BAY, WI WGBA NBC 26 A3 HD GREENBAY ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: GREEN BAY, WI WLUK FOX 11 A3 HD GREENBAY ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: GREEN BAY, WI WPNE PBS 38 A3 HD GREENBAY ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: GREENWOOD, MS WABG ABC 6 A3 HD TAMPA ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: GREENWOOD, MS WABG-D2 FOX 7 A3 HD TAMPA ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: GREENWOOD, MS WMAO PBS 23 A3 HD TAMPA ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: GREENWOOD-GREENVILLE, MS WNBDLP NBC 33 A3 HD TAMPA ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: GREENWOOD-GREENVILLE, MS WXVT CBS 15 A3 HD TAMPA ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: JACKSON, TN WBBJ ABC 7 A3 HD NASHVILLE ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: JACKSON, TN WBBJ-D2 CBS 8 A3 HD NASHVILLE ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: JACKSON, TN WJKT FOX 16 A3 HD NASHVILLE ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: JACKSON, TN WLJT PBS 11 A3 HD NASHVILLE ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: JACKSON, TN WNBJ NBC 6 A3 HD NASHVILLE ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: LAFAYETTE, LA KADN FOX 15 A3 HD BROOKLYN ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: LAFAYETTE, LA KATC ABC 3 A3 HD BROOKLYN ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: LAFAYETTE, LA KLAF NBC 62 A3 HD BROOKLYN ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: LAFAYETTE, LA KLFY CBS 10 A3 HD BROOKLYN ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: LAFAYETTE, LA KLPB PBS 24 A3 HD BROOKLYN ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: LAKE CHARLES, LA KLTL PBS 18 A3 HD MARIETTA ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: LAKE CHARLES, LA KPLC NBC 7 A3 HD MARIETTA ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: LAKE CHARLES, LA KSWL CBS 17 A3 HD MARIETTA ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: LAKE CHARLES, LA KVHP FOX 29 A3 HD MARIETTA ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: LAKE CHARLES, LA KVHP-D2 ABC 30 A3 HD MARIETTA ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: LEXINGTON, KY WDKY FOX 56 A3 HD PHOENIX ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: LEXINGTON, KY WKLE PBS 46 A3 HD PHOENIX ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: LEXINGTON, KY WKYT CBS 27 A3 HD PHOENIX ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: LEXINGTON, KY WLEX NBC 18 A3 HD PHOENIX ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: LEXINGTON, KY WTVQ ABC 36 A3 HD PHOENIX ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: LITTLE ROCK, AR KARK NBC 4 A3 HD HOUSTON ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: LITTLE ROCK, AR KATV ABC 7 A3 HD HOUSTON ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: LITTLE ROCK, AR KETS PBS 2 A3 HD HOUSTON ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: LITTLE ROCK, AR KTHV CBS 11 A3 HD HOUSTON ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: MACON, GA WGXA FOX 24 A3 HD SILVER SPRING ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: MACON, GA WGXA-D2 ABC 25 A3 HD SILVER SPRING ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: MACON, GA WMAZ CBS 13 A3 HD SILVER SPRING ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: MACON, GA WMGT NBC 41 A3 HD SILVER SPRING ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: MACON, GA WMUM PBS 29 A3 HD SILVER SPRING ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: MIAMI, FL WPLG IND 10 A3 HD MIAMI-FT.LAUDERDALE ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: NEW YORK, NY WEDW PBS 49 A3 HD NEW YORK ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: NEW YORK, NY WNET PBS 13 A3 HD NEW YORK ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: NEW YORK, NY WNJN PBS 50 A3 HD NEW YORK ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: SALT LAKE CITY, UT KJZZ IND 14 A3 HD PHILADELPHIA ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: SALT LAKE CITY, UT KSL NBC 5 A3 HD PHILADELPHIA ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: SALT LAKE CITY, UT KSTU FOX 13 A3 HD PHILADELPHIA ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: SALT LAKE CITY, UT KTVX ABC 4 A3 HD PHILADELPHIA ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: SALT LAKE CITY, UT KUED PBS 7 A3 HD PHILADELPHIA ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: SALT LAKE CITY, UT KUPX IND 16 A3 HD PHILADELPHIA ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: SALT LAKE CITY, UT KUTV CBS 2 A3 HD PHILADELPHIA ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: SAN FRANCISCO, CA KGO ABC 7 A3 HD SAN FRANCISCO ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: SAN FRANCISCO, CA KNTV NBC 11 A3 HD SAN FRANCISCO ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: SAN FRANCISCO, CA KPIX CBS 5 A3 HD SAN FRANCISCO ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: SAN FRANCISCO, CA KQED PBS 9 A3 HD SAN FRANCISCO ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: SAN FRANCISCO, CA KRCB PBS 22 A3 HD SAN FRANCISCO ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: SAN FRANCISCO, CA KTVU FOX 2 A3 HD SAN FRANCISCO ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: SEATTLE, WA KBTC PBS 28 A3 HD SEATTLE ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: SEATTLE, WA KCPQ FOX 13 A3 HD SEATTLE ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: SEATTLE, WA KCTS PBS 9 A3 HD SEATTLE ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: SEATTLE, WA KING NBC 5 A3 HD SEATTLE ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: SEATTLE, WA KIRO CBS 7 A3 HD SEATTLE ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: SEATTLE, WA KOMO ABC 4 A3 HD SEATTLE ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: SEATTLE, WA KONG IND 16 A3 HD SEATTLE ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: SPRINGFIELD, MA WGBY PBS 57 A3 HD DETROIT ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: SPRINGFIELD, MA WGGB ABC 40 A3 HD DETROIT ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: SPRINGFIELD, MA WGGB-D2 FOX/MNT 6 A3 HD DETROIT ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: SPRINGFIELD, MA WSHM CBS 3 A3 HD DETROIT ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: SPRINGFIELD, MA WWLP NBC 22 A3 HD DETROIT ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: ST. LOUIS, MO KETC PBS 9 A3 HD COLUMBUS ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: ST. LOUIS, MO KMOV CBS 4 A3 HD COLUMBUS ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: ST. LOUIS, MO KMOV-D2 ABC 30 A3 HD COLUMBUS ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: ST. LOUIS, MO KSDK NBC 5 A3 HD COLUMBUS ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: ST. LOUIS, MO KTVI FOX 2 A3 HD COLUMBUS ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: WHEELING, WV PBS 65 (VIRTUAL) CLEVELAND ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: WHEELING, WV WTOV NBC 9 A3 HD CLEVELAND ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: WHEELING, WV WTOV-D2 FOX 10 A3 HD CLEVELAND ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: WHEELING, WV WTRF CBS 7 A3 HD CLEVELAND ᶜᶦᵗʸ ᴿᴬᵂ
-- TV: WHEELING, WV WTRF-D3 ABC 6 A3 HD CLEVELAND ᶜᶦᵗʸ ᴿᴬᵂ
-
-### US| 24/7 REALITY ᴿᴬᵂ ⁶⁰ᶠᵖˢ (145)
-
-- ## 24/7 REALITY ᴿᴬᵂ ⁶⁰ᶠᵖˢ ##
-- 24/7: ALASKAN BUSH PEOPLE
-- 24/7: AMERICA'S NEXT TOP MODEL
-- 24/7: AMERICAN DIGGER
-- 24/7: AMERICAN GRIT
-- 24/7: AMERICAN PICKERS
-- 24/7: AMY SCHUMER LEARNS TO COOK
-- 24/7: BACHELOR IN PARADISE
-- 24/7: BACKYARD ENVY
-- 24/7: BAKEAWAY CAMP WITH MARTHA STEWART
-- 24/7: BAR RESCUE
-- 24/7: BATTLEBOTS
-- 24/7: BELOW DECK SAILING YACHT
-- 24/7: BEYOND SCARED STRAIGHT
-- 24/7: BIG BROTHER
-- 24/7: BIG PAPI NEEDS A JOB
-- 24/7: BOY BAND
-- 24/7: BRITAIN'S GOT TALENT
-- 24/7: CAR ISSUES
-- 24/7: CATFISH: THE TV SHOW
-- 24/7: CELEBRITY IOU
-- 24/7: CELEBRITY WATCH PARTY
-- 24/7: CESAR 911
-- 24/7: CHOPPED
-- 24/7: CHRISTMAS COOKIE MATCHUP
-- 24/7: COMIC BOOK MEN
-- 24/7: COPS
-- 24/7: COUNTING CARS
-- 24/7: DANCE MOMS
-- 24/7: DATING AROUND
-- 24/7: DEADLIEST CATCH
-- 24/7: DEMARCUS FAMILY RULES
-- 24/7: DETROIT STEEL
-- 24/7: DIESEL BROTHERS
-- 24/7: DR. PIMPLE POPPER
-- 24/7: EX ON THE BEACH
-- 24/7: FACE OFF
-- 24/7: FEAR FACTOR
-- 24/7: FLINCH
-- 24/7: FLIPPING OUT
-- 24/7: FORGED IN FIRE
-- 24/7: GEORDIE SHORE
-- 24/7: GHOST LOOP
-- 24/7: GHOST NATION
-- 24/7: GOLD RUSH: WHITE WATER
-- 24/7: GOOD BONES
-- 24/7: GOOD EATS
-- 24/7: GORDON RAMSAY UNCHARTED
-- 24/7: GROWING UP HIP HOP
-- 24/7: GROWING UP HIP HOP: ATLANTA
-- 24/7: HOME TOWN
-- 24/7: HOW FAR IS TATTOO FAR?
-- 24/7: I LOVE KELLIE PICKLER
-- 24/7: ICE ROAD TRUCKERS
-- 24/7: INDIAN MATCHMAKING
-- 24/7: INK MASTER
-- 24/7: JAILBIRDS
-- 24/7: JERSEY SHORE
-- 24/7: JERSEY SHORE FAMILY VACATION
-- 24/7: JILL & JESSA: COUNTING ON
-- 24/7: KATE PLUS DATE
-- 24/7: KEEPING UP WITH THE KARDASHIANS
-- 24/7: KENDRA ON TOP
-- 24/7: KINDRED SPIRITS
-- 24/7: KITCHEN NIGHTMARES
-- 24/7: LABOR OF LOVE
-- 24/7: LEGENDARY
-- 24/7: LINDSAY LOHAN'S BEACH CLUB
-- 24/7: LOG CABIN LIVING
-- 24/7: LONE STAR LAW
-- 24/7: LONG ISLAND MEDIUM
-- 24/7: LOVE AFTER LOCKUP
-- 24/7: LOVE IS BLIND
-- 24/7: LOVE ISLAND
-- 24/7: MADE IN CHELSEA
-- 24/7: MAKING THE CUT
-- 24/7: MAMA JUNE: FROM NOT TO HOT
-- 24/7: MARRIED AT FIRST SIGHT
-- 24/7: MARRIED TO MEDICINE LOS ANGELES
-- 24/7: MASTERCHEF
-- 24/7: MASTERCHEF AUSTRALIA
-- 24/7: MASTERCHEF JUNIOR
-- 24/7: MILLION DOLLAR LISTING NEW YORK
-- 24/7: MOST EXPENSIVEST
-- 24/7: MOUNTAIN MAMAS
-- 24/7: MOUNTAIN MEN
-- 24/7: MY 600 LB LIFE
-- 24/7: NAKED AND AFRAID
-- 24/7: OUTBACK OPAL HUNTERS
-- 24/7: OUTDAUGHTERED
-- 24/7: PAWN STARS
-- 24/7: PROPERTY BROTHERS
-- 24/7: QUEER EYE
-- 24/7: RAISING WILD
-- 24/7: RETURN TO AMISH
-- 24/7: RUPAUL S DRAG RACE
-- 24/7: SAS: WHO DARES WINS
-- 24/7: SELLING SUNSET
-- 24/7: SHARK TANK BRASIL
-- 24/7: SIESTA KEY
-- 24/7: SKIN WARS
-- 24/7: SO SHARP
-- 24/7: SO YOU THINK YOU CAN DANCE
-- 24/7: SONGLAND
-- 24/7: SOUTHERN CHARM
-- 24/7: SOUTHERN CHARM NEW ORLEANS
-- 24/7: SOUTHERN SURVIVAL
-- 24/7: STORAGE WARS
-- 24/7: STRANGE EVIDENCE
-- 24/7: STRUT
-- 24/7: SUGAR RUSH
-- 24/7: SURVIVE
-- 24/7: SWAMP MURDERS
-- 24/7: TANKED
-- 24/7: TEEN MOM 2
-- 24/7: THANKS A MILLION
-- 24/7: THE APPRENTICE
-- 24/7: THE BACHELOR
-- 24/7: THE BACHELORETTE
-- 24/7: THE CHALLENGE
-- 24/7: THE CIRCLE
-- 24/7: THE F WORD
-- 24/7: THE GARY OWEN SHOW
-- 24/7: THE GREAT CHRISTMAS LIGHT FIGHT
-- 24/7: THE LITTLE COUPLE
-- 24/7: THE ONLY WAY IS ESSEX
-- 24/7: THE PIONEER WOMAN
-- 24/7: THE PROFIT
-- 24/7: THE REAL HOUSEWIVES OF ATLANTA
-- 24/7: THE REAL HOUSEWIVES OF BEVERLY HILLS
-- 24/7: THE REAL HOUSEWIVES OF CHESHIRE
-- 24/7: THE REAL HOUSEWIVES OF NEW YORK CITY
-- 24/7: THE REAL HOUSEWIVES OF ORANGE COUNTY
-- 24/7: THE REAL HOUSEWIVES OF POTOMAC
-- 24/7: THE SUPERVET
-- 24/7: THE ULTIMATE FIGHTER
-- 24/7: THE VOICE
-- 24/7: THE X FACTOR
-- 24/7: TOP CHEF
-- 24/7: TOTAL BELLAS
-- 24/7: ULTIMATE TAG
-- 24/7: VANDERPUMP RULES
-- 24/7: VEGAS CHEF PRIZEFIGHT
-- 24/7: WHAT HAPPENS AT THE ABBEY
-- 24/7: WORLD OF DANCE
-
-### FR| CANAL+ AFRICA (144)
+### FR| CANAL+ AFRICA (143)
 
 - #### FRANCE CANAL+ AFRICA ####
 - AF: 3TV
@@ -16219,7 +15582,6 @@ The published file is a supplement. It contains only channels the provider guide
 - AF: JOLIBA
 - AF: KALAC TV
 - AF: KC2
-- AF: KTO
 - AF: LA 3
 - AF: LCI
 - AF: LMTV
@@ -16303,296 +15665,6 @@ The published file is a supplement. It contains only channels the provider guide
 - AF: VOX TV
 - AF: VOXRICA
 - AF: ZEE MAGIC
-
-### AR| STC EXCLUSIVE ʰᵉᵛᶜ (142)
-
-- #### STC EXCLUSIVE ʰᵉᵛᶜ ####
-- STC: 24 SPORT ʰᵉᵛᶜ
-- STC: ABU DHABI ʰᵉᵛᶜ
-- STC: AD SPORTS 1 ʰᵉᵛᶜ
-- STC: AD SPORTS 2 ʰᵉᵛᶜ
-- STC: AL ARABIYA BUSINESS ʰᵉᵛᶜ
-- STC: AL ARABIYA ʰᵉᵛᶜ
-- STC: AL DHAFRA ʰᵉᵛᶜ
-- STC: AL EKHBARIYA ʰᵉᵛᶜ
-- STC: AL EMARAT ʰᵉᵛᶜ
-- STC: AL HADATH ʰᵉᵛᶜ
-- STC: AL HAYAT ʰᵉᵛᶜ
-- STC: AL KAHERA WAL NAS 2 ʰᵉᵛᶜ
-- STC: AL KAHERA WAL NAS ʰᵉᵛᶜ
-- STC: AL MAMLAKA ʰᵉᵛᶜ
-- STC: AL MASRIYA ʰᵉᵛᶜ
-- STC: AL NAHAR DRAMA ʰᵉᵛᶜ
-- STC: AL NAHAR ʰᵉᵛᶜ
-- STC: AL RESALAH ʰᵉᵛᶜ
-- STC: AL THAQAFEYA ʰᵉᵛᶜ
-- STC: AMMAN TV ʰᵉᵛᶜ
-- STC: ANIMAL PLANET ʰᵉᵛᶜ
-- STC: ASHARQ DISCOVERY ʰᵉᵛᶜ
-- STC: ASHARQ DOCUMENTARY ʰᵉᵛᶜ
-- STC: ASHARQ ʰᵉᵛᶜ
-- STC: BAHRAIN SPORTS TV ʰᵉᵛᶜ
-- STC: BAHRAIN TV ʰᵉᵛᶜ
-- STC: BBC ARABIC ʰᵉᵛᶜ
-- STC: BBC WORLD NEWS ʰᵉᵛᶜ
-- STC: BIGG TV ʰᵉᵛᶜ
-- STC: BLIPPI AND FRIENDS ʰᵉᵛᶜ
-- STC: CARTOONITO ʰᵉᵛᶜ
-- STC: CBC DRAMA ʰᵉᵛᶜ
-- STC: CBC SOFRA ʰᵉᵛᶜ
-- STC: CBC ʰᵉᵛᶜ
-- STC: CN ARABIC ʰᵉᵛᶜ
-- STC: CN ENGLISH ʰᵉᵛᶜ
-- STC: CNBC ARABIYA ʰᵉᵛᶜ
-- STC: CNN ʰᵉᵛᶜ
-- STC: DISCOVERY FAMILY ʰᵉᵛᶜ
-- STC: DISCOVERY ID ʰᵉᵛᶜ
-- STC: DISCOVERY ʰᵉᵛᶜ
-- STC: DISNEY CHANNEL ʰᵉᵛᶜ
-- STC: DISNEY JUNIOR ʰᵉᵛᶜ
-- STC: DUBAI ONE ʰᵉᵛᶜ
-- STC: DUBAI RACING 2 ʰᵉᵛᶜ
-- STC: DUBAI RACING ʰᵉᵛᶜ
-- STC: DUBAI SPORTS 2 ʰᵉᵛᶜ
-- STC: DUBAI SPORTS ʰᵉᵛᶜ
-- STC: DUBAI ʰᵉᵛᶜ
-- STC: FATAFEAT ʰᵉᵛᶜ
-- STC: FOOD NETWORK ʰᵉᵛᶜ
-- STC: FRANCE 24 ʰᵉᵛᶜ
-- STC: FUJAIRAH TV ʰᵉᵛᶜ
-- STC: HGTV ʰᵉᵛᶜ
-- STC: JORDAN TV ʰᵉᵛᶜ
-- STC: KARAMEESH ʰᵉᵛᶜ
-- STC: KSA NOW ʰᵉᵛᶜ
-- STC: LBC ʰᵉᵛᶜ
-- STC: LTV ʰᵉᵛᶜ
-- STC: MAJID ʰᵉᵛᶜ
-- STC: MBC 2 ʰᵉᵛᶜ
-- STC: MBC 3 ʰᵉᵛᶜ
-- STC: MBC 4 ʰᵉᵛᶜ
-- STC: MBC ACTION ʰᵉᵛᶜ
-- STC: MBC BOLLYWOOD ʰᵉᵛᶜ
-- STC: MBC DRAMA ʰᵉᵛᶜ
-- STC: MBC MASR 2 ʰᵉᵛᶜ
-- STC: MBC MASR ʰᵉᵛᶜ
-- STC: MBC MAX ʰᵉᵛᶜ
-- STC: MBC MOOD ʰᵉᵛᶜ
-- STC: MBC VARIETY ʰᵉᵛᶜ
-- STC: MBC ʰᵉᵛᶜ
-- STC: MBC+ DRAMA ʰᵉᵛᶜ
-- STC: MTV LEBANON ʰᵉᵛᶜ
-- STC: NAT. GEO. AD ʰᵉᵛᶜ
-- STC: NAT. GEO. WILD ʰᵉᵛᶜ
-- STC: NAT. GEO. ʰᵉᵛᶜ
-- STC: OMAN AL THAKAFEYAH ʰᵉᵛᶜ
-- STC: OMAN MUBASHER ʰᵉᵛᶜ
-- STC: OMAN SPORT ʰᵉᵛᶜ
-- STC: OMAN TV ʰᵉᵛᶜ
-- STC: ONE TV ʰᵉᵛᶜ
-- STC: ROTANA + ʰᵉᵛᶜ
-- STC: ROTANA AFLAM + ʰᵉᵛᶜ
-- STC: ROTANA CINEMA + US ʰᵉᵛᶜ
-- STC: ROTANA CINEMA KSA ʰᵉᵛᶜ
-- STC: ROTANA CINEMA MASR ʰᵉᵛᶜ
-- STC: ROTANA CLASSIC ʰᵉᵛᶜ
-- STC: ROTANA CLIP ʰᵉᵛᶜ
-- STC: ROTANA COMEDY ʰᵉᵛᶜ
-- STC: ROTANA DRAMA ʰᵉᵛᶜ
-- STC: ROTANA KHALEJIYA ʰᵉᵛᶜ
-- STC: ROTANA KIDS ʰᵉᵛᶜ
-- STC: ROTANA M+ ʰᵉᵛᶜ
-- STC: ROTANA MUSIC ʰᵉᵛᶜ
-- STC: ROYA ʰᵉᵛᶜ
-- STC: RT ARABIC ʰᵉᵛᶜ
-- STC: RT DOCUMENTARY ʰᵉᵛᶜ
-- STC: RT NEWS ʰᵉᵛᶜ
-- STC: SAMA DUBAI ʰᵉᵛᶜ
-- STC: SAUDI 1 ʰᵉᵛᶜ
-- STC: SAUDI QURAN ʰᵉᵛᶜ
-- STC: SAUDI SPORTS 1 ʰᵉᵛᶜ
-- STC: SAUDI SPORTS 2 ʰᵉᵛᶜ
-- STC: SAUDI SPORTS 3 ʰᵉᵛᶜ
-- STC: SAUDI SUNNAH ʰᵉᵛᶜ
-- STC: SBC ʰᵉᵛᶜ
-- STC: SHARJAH QURAN ʰᵉᵛᶜ
-- STC: SHARJAH SPORTS ʰᵉᵛᶜ
-- STC: SHARJAH TV ʰᵉᵛᶜ
-- STC: SHARQIYA FROM KALBA ʰᵉᵛᶜ
-- STC: SKY NEWS ARABIA ʰᵉᵛᶜ
-- STC: SPACETOON ʰᵉᵛᶜ
-- STC: STAR ACTION ʰᵉᵛᶜ
-- STC: STAR MOVIES ʰᵉᵛᶜ
-- STC: STAR WORLD ʰᵉᵛᶜ
-- STC: STARZPLAY SPORTS 1 ʰᵉᵛᶜ
-- STC: STARZPLAY SPORTS 2 ʰᵉᵛᶜ
-- STC: STARZPLAY SPORTS 3 ʰᵉᵛᶜ
-- STC: STC EWC ʰᵉᵛᶜ
-- STC: STC TV CINEMA ʰᵉᵛᶜ
-- STC: STC TV DRAMA ʰᵉᵛᶜ
-- STC: STC TV FAMILY ʰᵉᵛᶜ
-- STC: STC TV MUNDIAL POWR ʰᵉᵛᶜ
-- STC: STC TV SHABAB AL BOMB ʰᵉᵛᶜ
-- STC: STC TV SPORTS 1 ʰᵉᵛᶜ
-- STC: STC TV SPORTS 2 ʰᵉᵛᶜ
-- STC: STC TV THMANYAH ʰᵉᵛᶜ
-- STC: SYRIA TV ʰᵉᵛᶜ
-- STC: TCM ʰᵉᵛᶜ
-- STC: TEN ʰᵉᵛᶜ
-- STC: THEKRAYAT ʰᵉᵛᶜ
-- STC: THMANYAH.1 ʰᵉᵛᶜ
-- STC: THMANYAH.2 ʰᵉᵛᶜ
-- STC: THMANYAH.3 ʰᵉᵛᶜ
-- STC: TLC ʰᵉᵛᶜ
-- STC: TOYOUR AL JANNAH ʰᵉᵛᶜ
-- STC: TRAVEL CHANNEL ʰᵉᵛᶜ
-- STC: WOUSTA FROM AL DHAID ʰᵉᵛᶜ
-- STC: ZEE AFLAM ʰᵉᵛᶜ
-- STC: ZEE ALWAN ʰᵉᵛᶜ
-
-### AR| STC EXCLUSIVE ᴴᴰ (142)
-
-- #### STC EXCLUSIVE ᴴᴰ ####
-- STC: 24 SPORT ᴴᴰ
-- STC: ABU DHABI ᴴᴰ
-- STC: AD SPORTS 1 ᴴᴰ
-- STC: AD SPORTS 2 ᴴᴰ
-- STC: AL ARABIYA BUSINESS ᴴᴰ
-- STC: AL ARABIYA ᴴᴰ
-- STC: AL DHAFRA ᴴᴰ
-- STC: AL EKHBARIYA ᴴᴰ
-- STC: AL EMARAT ᴴᴰ
-- STC: AL HADATH ᴴᴰ
-- STC: AL HAYAT ᴴᴰ
-- STC: AL KAHERA WAL NAS 2 ᴴᴰ
-- STC: AL KAHERA WAL NAS ᴴᴰ
-- STC: AL MAMLAKA ᴴᴰ
-- STC: AL MASRIYA ᴴᴰ
-- STC: AL NAHAR DRAMA ᴴᴰ
-- STC: AL NAHAR ᴴᴰ
-- STC: AL RESALAH ᴴᴰ
-- STC: AL THAQAFEYA ᴴᴰ
-- STC: AMMAN TV ᴴᴰ
-- STC: ANIMAL PLANET ᴴᴰ
-- STC: ASHARQ DISCOVERY ᴴᴰ
-- STC: ASHARQ DOCUMENTARY ᴴᴰ
-- STC: ASHARQ ᴴᴰ
-- STC: BAHRAIN SPORTS TV ᴴᴰ
-- STC: BAHRAIN TV ᴴᴰ
-- STC: BBC ARABIC ᴴᴰ
-- STC: BBC WORLD NEWS ᴴᴰ
-- STC: BIGG TV ᴴᴰ
-- STC: BLIPPI AND FRIENDS ᴴᴰ
-- STC: CARTOONITO ᴴᴰ
-- STC: CBC DRAMA ᴴᴰ
-- STC: CBC SOFRA ᴴᴰ
-- STC: CBC ᴴᴰ
-- STC: CN ARABIC ᴴᴰ
-- STC: CN ENGLISH ᴴᴰ
-- STC: CNBC ARABIYA ᴴᴰ
-- STC: CNN ᴴᴰ
-- STC: DISCOVERY FAMILY ᴴᴰ
-- STC: DISCOVERY ID ᴴᴰ
-- STC: DISCOVERY ᴴᴰ
-- STC: DISNEY CHANNEL ᴴᴰ
-- STC: DISNEY JUNIOR ᴴᴰ
-- STC: DUBAI ONE ᴴᴰ
-- STC: DUBAI RACING 2 ᴴᴰ
-- STC: DUBAI RACING ᴴᴰ
-- STC: DUBAI SPORTS 2 ᴴᴰ
-- STC: DUBAI SPORTS ᴴᴰ
-- STC: DUBAI ᴴᴰ
-- STC: FATAFEAT ᴴᴰ
-- STC: FOOD NETWORK ᴴᴰ
-- STC: FRANCE 24 ᴴᴰ
-- STC: FUJAIRAH TV ᴴᴰ
-- STC: HGTV ᴴᴰ
-- STC: JORDAN TV ᴴᴰ
-- STC: KARAMEESH ᴴᴰ
-- STC: KSA NOW ᴴᴰ
-- STC: LBC ᴴᴰ
-- STC: LTV ᴴᴰ
-- STC: MAJID ᴴᴰ
-- STC: MBC 2 ᴴᴰ
-- STC: MBC 3 ᴴᴰ
-- STC: MBC 4 ᴴᴰ
-- STC: MBC ACTION ᴴᴰ
-- STC: MBC BOLLYWOOD ᴴᴰ
-- STC: MBC DRAMA ᴴᴰ
-- STC: MBC MASR 2 ᴴᴰ
-- STC: MBC MASR ᴴᴰ
-- STC: MBC MAX ᴴᴰ
-- STC: MBC MOOD ᴴᴰ
-- STC: MBC VARIETY ᴴᴰ
-- STC: MBC ᴴᴰ
-- STC: MBC+ DRAMA ᴴᴰ
-- STC: MTV LEBANON ᴴᴰ
-- STC: NAT. GEO. AD ᴴᴰ
-- STC: NAT. GEO. WILD ᴴᴰ
-- STC: NAT. GEO. ᴴᴰ
-- STC: OMAN AL THAKAFEYAH ᴴᴰ
-- STC: OMAN MUBASHER ᴴᴰ
-- STC: OMAN SPORT ᴴᴰ
-- STC: OMAN TV ᴴᴰ
-- STC: ONE TV ᴴᴰ
-- STC: ROTANA + ᴴᴰ
-- STC: ROTANA AFLAM + ᴴᴰ
-- STC: ROTANA CINEMA + US ᴴᴰ
-- STC: ROTANA CINEMA KSA ᴴᴰ
-- STC: ROTANA CINEMA MASR ᴴᴰ
-- STC: ROTANA CLASSIC ᴴᴰ
-- STC: ROTANA CLIP ᴴᴰ
-- STC: ROTANA COMEDY ᴴᴰ
-- STC: ROTANA DRAMA ᴴᴰ
-- STC: ROTANA KHALEJIYA ᴴᴰ
-- STC: ROTANA KIDS ᴴᴰ
-- STC: ROTANA M+ ᴴᴰ
-- STC: ROTANA MUSIC ᴴᴰ
-- STC: ROYA ᴴᴰ
-- STC: RT ARABIC ᴴᴰ
-- STC: RT DOCUMENTARY ᴴᴰ
-- STC: RT NEWS ᴴᴰ
-- STC: SAMA DUBAI ᴴᴰ
-- STC: SAUDI 1 ᴴᴰ
-- STC: SAUDI QURAN ᴴᴰ
-- STC: SAUDI SPORTS 1 ᴴᴰ
-- STC: SAUDI SPORTS 2 ᴴᴰ
-- STC: SAUDI SPORTS 3 ᴴᴰ
-- STC: SAUDI SUNNAH ᴴᴰ
-- STC: SBC ᴴᴰ
-- STC: SHARJAH QURAN ᴴᴰ
-- STC: SHARJAH SPORTS ᴴᴰ
-- STC: SHARJAH TV ᴴᴰ
-- STC: SHARQIYA FROM KALBA ᴴᴰ
-- STC: SKY NEWS ARABIA ᴴᴰ
-- STC: SPACETOON ᴴᴰ
-- STC: STAR ACTION ᴴᴰ
-- STC: STAR MOVIES ᴴᴰ
-- STC: STAR WORLD ᴴᴰ
-- STC: STARZPLAY SPORTS 1 ᴴᴰ
-- STC: STARZPLAY SPORTS 2 ᴴᴰ
-- STC: STARZPLAY SPORTS 3 ᴴᴰ
-- STC: STC EWC ᴴᴰ
-- STC: STC TV CINEMA ᴴᴰ
-- STC: STC TV DRAMA ᴴᴰ
-- STC: STC TV FAMILY ᴴᴰ
-- STC: STC TV MUNDIAL POWR ᴴᴰ
-- STC: STC TV SHABAB AL BOMB ᴴᴰ
-- STC: STC TV SPORTS 1 ᴴᴰ
-- STC: STC TV SPORTS 2 ᴴᴰ
-- STC: STC TV THMANYAH ᴴᴰ
-- STC: SYRIA TV ᴴᴰ
-- STC: TCM ᴴᴰ
-- STC: TEN ᴴᴰ
-- STC: THEKRAYAT ᴴᴰ
-- STC: THMANYAH.1 ᴴᴰ
-- STC: THMANYAH.2 ᴴᴰ
-- STC: THMANYAH.3 ᴴᴰ
-- STC: TLC ᴴᴰ
-- STC: TOYOUR AL JANNAH ᴴᴰ
-- STC: TRAVEL CHANNEL ᴴᴰ
-- STC: WOUSTA FROM AL DHAID ᴴᴰ
-- STC: ZEE AFLAM ᴴᴰ
-- STC: ZEE ALWAN ᴴᴰ
 
 ### TH| THAILAND (141)
 
@@ -16737,6 +15809,574 @@ The published file is a supplement. It contains only channels the provider guide
 - TH: WHITE CHANNEL
 - TH: YATEEM TV
 - TH: ZEEHUU HD
+
+### US| 24/7 REALITY ᴿᴬᵂ ⁶⁰ᶠᵖˢ (141)
+
+- ## 24/7 REALITY ᴿᴬᵂ ⁶⁰ᶠᵖˢ ##
+- 24/7: ALASKAN BUSH PEOPLE
+- 24/7: AMERICA'S NEXT TOP MODEL
+- 24/7: AMERICAN DIGGER
+- 24/7: AMERICAN GRIT
+- 24/7: AMERICAN PICKERS
+- 24/7: AMY SCHUMER LEARNS TO COOK
+- 24/7: BACHELOR IN PARADISE
+- 24/7: BACKYARD ENVY
+- 24/7: BAKEAWAY CAMP WITH MARTHA STEWART
+- 24/7: BAR RESCUE
+- 24/7: BATTLEBOTS
+- 24/7: BELOW DECK SAILING YACHT
+- 24/7: BEYOND SCARED STRAIGHT
+- 24/7: BIG BROTHER
+- 24/7: BIG PAPI NEEDS A JOB
+- 24/7: BOY BAND
+- 24/7: BRITAIN'S GOT TALENT
+- 24/7: CAR ISSUES
+- 24/7: CATFISH: THE TV SHOW
+- 24/7: CELEBRITY IOU
+- 24/7: CELEBRITY WATCH PARTY
+- 24/7: CESAR 911
+- 24/7: CHOPPED
+- 24/7: CHRISTMAS COOKIE MATCHUP
+- 24/7: COMIC BOOK MEN
+- 24/7: COPS
+- 24/7: COUNTING CARS
+- 24/7: DANCE MOMS
+- 24/7: DATING AROUND
+- 24/7: DEADLIEST CATCH
+- 24/7: DEMARCUS FAMILY RULES
+- 24/7: DETROIT STEEL
+- 24/7: DIESEL BROTHERS
+- 24/7: DR. PIMPLE POPPER
+- 24/7: EX ON THE BEACH
+- 24/7: FACE OFF
+- 24/7: FEAR FACTOR
+- 24/7: FLINCH
+- 24/7: FLIPPING OUT
+- 24/7: FORGED IN FIRE
+- 24/7: GEORDIE SHORE
+- 24/7: GHOST LOOP
+- 24/7: GHOST NATION
+- 24/7: GOLD RUSH: WHITE WATER
+- 24/7: GOOD BONES
+- 24/7: GOOD EATS
+- 24/7: GORDON RAMSAY UNCHARTED
+- 24/7: GROWING UP HIP HOP
+- 24/7: GROWING UP HIP HOP: ATLANTA
+- 24/7: HOME TOWN
+- 24/7: HOW FAR IS TATTOO FAR?
+- 24/7: I LOVE KELLIE PICKLER
+- 24/7: ICE ROAD TRUCKERS
+- 24/7: INDIAN MATCHMAKING
+- 24/7: INK MASTER
+- 24/7: JAILBIRDS
+- 24/7: JERSEY SHORE
+- 24/7: JERSEY SHORE FAMILY VACATION
+- 24/7: JILL & JESSA: COUNTING ON
+- 24/7: KATE PLUS DATE
+- 24/7: KEEPING UP WITH THE KARDASHIANS
+- 24/7: KENDRA ON TOP
+- 24/7: KINDRED SPIRITS
+- 24/7: KITCHEN NIGHTMARES
+- 24/7: LABOR OF LOVE
+- 24/7: LEGENDARY
+- 24/7: LINDSAY LOHAN'S BEACH CLUB
+- 24/7: LOG CABIN LIVING
+- 24/7: LONE STAR LAW
+- 24/7: LONG ISLAND MEDIUM
+- 24/7: LOVE AFTER LOCKUP
+- 24/7: LOVE IS BLIND
+- 24/7: LOVE ISLAND
+- 24/7: MADE IN CHELSEA
+- 24/7: MAKING THE CUT
+- 24/7: MAMA JUNE: FROM NOT TO HOT
+- 24/7: MARRIED AT FIRST SIGHT
+- 24/7: MARRIED TO MEDICINE LOS ANGELES
+- 24/7: MASTERCHEF
+- 24/7: MASTERCHEF AUSTRALIA
+- 24/7: MASTERCHEF JUNIOR
+- 24/7: MILLION DOLLAR LISTING NEW YORK
+- 24/7: MOST EXPENSIVEST
+- 24/7: MOUNTAIN MAMAS
+- 24/7: MOUNTAIN MEN
+- 24/7: MY 600 LB LIFE
+- 24/7: NAKED AND AFRAID
+- 24/7: OUTBACK OPAL HUNTERS
+- 24/7: OUTDAUGHTERED
+- 24/7: PAWN STARS
+- 24/7: PROPERTY BROTHERS
+- 24/7: QUEER EYE
+- 24/7: RAISING WILD
+- 24/7: RETURN TO AMISH
+- 24/7: RUPAUL S DRAG RACE
+- 24/7: SELLING SUNSET
+- 24/7: SHARK TANK BRASIL
+- 24/7: SO SHARP
+- 24/7: SO YOU THINK YOU CAN DANCE
+- 24/7: SONGLAND
+- 24/7: SOUTHERN CHARM
+- 24/7: SOUTHERN CHARM NEW ORLEANS
+- 24/7: SOUTHERN SURVIVAL
+- 24/7: STRANGE EVIDENCE
+- 24/7: STRUT
+- 24/7: SUGAR RUSH
+- 24/7: SURVIVE
+- 24/7: SWAMP MURDERS
+- 24/7: TANKED
+- 24/7: TEEN MOM 2
+- 24/7: THANKS A MILLION
+- 24/7: THE APPRENTICE
+- 24/7: THE BACHELOR
+- 24/7: THE BACHELORETTE
+- 24/7: THE CHALLENGE
+- 24/7: THE CIRCLE
+- 24/7: THE F WORD
+- 24/7: THE GARY OWEN SHOW
+- 24/7: THE GREAT CHRISTMAS LIGHT FIGHT
+- 24/7: THE LITTLE COUPLE
+- 24/7: THE ONLY WAY IS ESSEX
+- 24/7: THE PIONEER WOMAN
+- 24/7: THE PROFIT
+- 24/7: THE REAL HOUSEWIVES OF ATLANTA
+- 24/7: THE REAL HOUSEWIVES OF BEVERLY HILLS
+- 24/7: THE REAL HOUSEWIVES OF CHESHIRE
+- 24/7: THE REAL HOUSEWIVES OF NEW YORK CITY
+- 24/7: THE REAL HOUSEWIVES OF ORANGE COUNTY
+- 24/7: THE REAL HOUSEWIVES OF POTOMAC
+- 24/7: THE SUPERVET
+- 24/7: THE ULTIMATE FIGHTER
+- 24/7: THE VOICE
+- 24/7: THE X FACTOR
+- 24/7: TOP CHEF
+- 24/7: TOTAL BELLAS
+- 24/7: ULTIMATE TAG
+- 24/7: VANDERPUMP RULES
+- 24/7: VEGAS CHEF PRIZEFIGHT
+- 24/7: WHAT HAPPENS AT THE ABBEY
+- 24/7: WORLD OF DANCE
+
+### AL| ALBANIA ⱽᴵᴾ ᴿᴬᵂ (139)
+
+- ####### ALBANIA VIP ᴿᴬᵂ #######
+- AL-VIP: 21 JUNIOR ᴿᴬᵂ
+- AL-VIP: 21 PLUS ᴿᴬᵂ
+- AL-VIP: 21 POPULLORE ᴿᴬᵂ
+- AL-VIP: 24 TV ᴿᴬᵂ
+- AL-VIP: 3 PLUS ᴿᴬᵂ
+- AL-VIP: A HABER ᴿᴬᵂ
+- AL-VIP: A NEWS ᴿᴬᵂ
+- AL-VIP: A PARA ᴿᴬᵂ
+- AL-VIP: A2 CNN ᴿᴬᵂ
+- AL-VIP: A2 ᴿᴬᵂ
+- AL-VIP: ALB UK TV ᴿᴬᵂ
+- AL-VIP: ALSAT M ᴿᴬᵂ
+- AL-VIP: ATD TV ᴿᴬᵂ
+- AL-VIP: ATV ᴿᴬᵂ
+- AL-VIP: BANG BANG ᴿᴬᵂ
+- AL-VIP: BBF ᴿᴬᵂ
+- AL-VIP: BEAT TV ᴿᴬᵂ
+- AL-VIP: BUBBLE ᴿᴬᵂ
+- AL-VIP: CLICK TV ᴿᴬᵂ
+- AL-VIP: CLUB TV ᴿᴬᵂ
+- AL-VIP: CUFO ᴿᴬᵂ
+- AL-VIP: DOKU 1 ᴿᴬᵂ
+- AL-VIP: DOKU 2 ᴿᴬᵂ
+- AL-VIP: DTV ᴿᴬᵂ
+- AL-VIP: E - TV ᴿᴬᵂ
+- AL-VIP: ELRODI ᴿᴬᵂ
+- AL-VIP: EPISODE ᴿᴬᵂ
+- AL-VIP: EURO D ᴿᴬᵂ
+- AL-VIP: EURO FILM ᴿᴬᵂ
+- AL-VIP: EURO NEWS ALBANIA ᴿᴬᵂ
+- AL-VIP: EURO STAR ᴿᴬᵂ
+- AL-VIP: EXP HISTORI ᴿᴬᵂ
+- AL-VIP: EXP SHKENCE ᴿᴬᵂ
+- AL-VIP: FAMILY ᴿᴬᵂ
+- AL-VIP: FAX NEWS ᴿᴬᵂ
+- AL-VIP: FILM AKSION ᴿᴬᵂ
+- AL-VIP: FILM AUTOR ᴿᴬᵂ
+- AL-VIP: FILM DRAME ᴿᴬᵂ
+- AL-VIP: FILM HITS ᴿᴬᵂ
+- AL-VIP: FILM KOMEDI ᴿᴬᵂ
+- AL-VIP: FILM THRILLER ᴿᴬᵂ
+- AL-VIP: FIRST CHANNEL ᴿᴬᵂ
+- AL-VIP: FOLK + ᴿᴬᵂ
+- AL-VIP: FRANCE 24 ᴿᴬᵂ
+- AL-VIP: GOLD ᴿᴬᵂ
+- AL-VIP: GURMANIA ᴿᴬᵂ
+- AL-VIP: HABER TURK ᴿᴬᵂ
+- AL-VIP: JUNIOR TV ᴿᴬᵂ
+- AL-VIP: KANAL 10 ᴿᴬᵂ
+- AL-VIP: KANAL 7 ᴿᴬᵂ
+- AL-VIP: KANALD DRAMA ᴿᴬᵂ
+- AL-VIP: KANALI 7 ᴿᴬᵂ
+- AL-VIP: KIDS ᴿᴬᵂ
+- AL-VIP: LIFE ᴿᴬᵂ
+- AL-VIP: LIVING ᴿᴬᵂ
+- AL-VIP: MAX ᴿᴬᵂ
+- AL-VIP: MUSE ᴿᴬᵂ
+- AL-VIP: MY MUSIC ᴿᴬᵂ
+- AL-VIP: NOVELAS ᴿᴬᵂ
+- AL-VIP: NTV ᴿᴬᵂ
+- AL-VIP: PEACE TV ᴿᴬᵂ
+- AL-VIP: POSITIVE GOLD ᴿᴬᵂ
+- AL-VIP: PREMIERE 1 ᴿᴬᵂ
+- AL-VIP: PREMIERE 2 ᴿᴬᵂ
+- AL-VIP: PREMIERE 3 ᴿᴬᵂ
+- AL-VIP: PREMIERE 4 ᴿᴬᵂ
+- AL-VIP: PREMIUM CHANNEL ᴿᴬᵂ
+- AL-VIP: PRIME TV ᴿᴬᵂ
+- AL-VIP: PRINCE KIDS ᴿᴬᵂ
+- AL-VIP: PRO1 ᴿᴬᵂ
+- AL-VIP: RTK 1 ᴿᴬᵂ
+- AL-VIP: RTK 2 ᴿᴬᵂ
+- AL-VIP: RTK 3 ᴿᴬᵂ
+- AL-VIP: RTK 4 ᴿᴬᵂ
+- AL-VIP: RTSH 1 ᴿᴬᵂ
+- AL-VIP: RTSH 24 ᴿᴬᵂ
+- AL-VIP: RTSH 3 ᴿᴬᵂ
+- AL-VIP: RTSH MUZIKE ᴿᴬᵂ
+- AL-VIP: RTSH PLUS ᴿᴬᵂ
+- AL-VIP: RTSH SHQIP ᴿᴬᵂ
+- AL-VIP: RTV 21 ᴿᴬᵂ
+- AL-VIP: SHOW MAXX ᴿᴬᵂ
+- AL-VIP: SHOW TURK ᴿᴬᵂ
+- AL-VIP: SKY 360 ᴿᴬᵂ
+- AL-VIP: SMILE ᴿᴬᵂ
+- AL-VIP: SOFIA ᴿᴬᵂ
+- AL-VIP: STAR LIFE ᴿᴬᵂ
+- AL-VIP: STAR MOVIES ᴿᴬᵂ
+- AL-VIP: STAR PLUS TV ᴿᴬᵂ
+- AL-VIP: STAR ᴿᴬᵂ
+- AL-VIP: STINET ᴿᴬᵂ
+- AL-VIP: SUITE ᴿᴬᵂ
+- AL-VIP: SYRI TV ᴿᴬᵂ
+- AL-VIP: T ᴿᴬᵂ
+- AL-VIP: TAO TAO ᴿᴬᵂ
+- AL-VIP: TERRA ᴿᴬᵂ
+- AL-VIP: TEVE 1 ᴿᴬᵂ
+- AL-VIP: TGRT BELGESEL ᴿᴬᵂ
+- AL-VIP: TGRT EU ᴿᴬᵂ
+- AL-VIP: TGRT HABER ᴿᴬᵂ
+- AL-VIP: TOP CHANNEL ᴿᴬᵂ
+- AL-VIP: TOP NEWS ᴿᴬᵂ
+- AL-VIP: TRAVEL INGO ᴿᴬᵂ
+- AL-VIP: TRING ACTION ᴿᴬᵂ
+- AL-VIP: TRING CLASSICS ᴿᴬᵂ
+- AL-VIP: TRING COLLECTION ᴿᴬᵂ
+- AL-VIP: TRING COMEDY ᴿᴬᵂ
+- AL-VIP: TRING FAMILY ᴿᴬᵂ
+- AL-VIP: TRING FANTASY ᴿᴬᵂ
+- AL-VIP: TRING HISTORY ᴿᴬᵂ
+- AL-VIP: TRING KIDS ᴿᴬᵂ
+- AL-VIP: TRING LIFE ᴿᴬᵂ
+- AL-VIP: TRING ORIGINALS ᴿᴬᵂ
+- AL-VIP: TRING PLANET ᴿᴬᵂ
+- AL-VIP: TRING SERIES ᴿᴬᵂ
+- AL-VIP: TRING SHQIP ᴿᴬᵂ
+- AL-VIP: TRING SUPER ᴿᴬᵂ
+- AL-VIP: TRING TRING ᴿᴬᵂ
+- AL-VIP: TRING WORLD ᴿᴬᵂ
+- AL-VIP: TRT 1 ᴿᴬᵂ
+- AL-VIP: TRT BELGESEL ᴿᴬᵂ
+- AL-VIP: TRT COCUK ᴿᴬᵂ
+- AL-VIP: TRT HABER ᴿᴬᵂ
+- AL-VIP: TRT MUZIK ᴿᴬᵂ
+- AL-VIP: TRT TURK ᴿᴬᵂ
+- AL-VIP: TRT WORLD ᴿᴬᵂ
+- AL-VIP: TURKISH STORIES ᴿᴬᵂ
+- AL-VIP: TV 4 ᴿᴬᵂ
+- AL-VIP: TV ARTA ᴿᴬᵂ
+- AL-VIP: TV DUKAGJINI ᴿᴬᵂ
+- AL-VIP: TV FESTINA ᴿᴬᵂ
+- AL-VIP: TV LLAPI ᴿᴬᵂ
+- AL-VIP: TV PULS ᴿᴬᵂ
+- AL-VIP: TV SYRI VISION ᴿᴬᵂ
+- AL-VIP: TV8-INT ᴿᴬᵂ
+- AL-VIP: ULKE TV ᴿᴬᵂ
+- AL-VIP: VIZION + ᴿᴬᵂ
+- AL-VIP: ZICO TV ᴿᴬᵂ
+
+### AR| STC EXCLUSIVE ʰᵉᵛᶜ (138)
+
+- #### STC EXCLUSIVE ʰᵉᵛᶜ ####
+- STC: 24 SPORT ʰᵉᵛᶜ
+- STC: ABU DHABI ʰᵉᵛᶜ
+- STC: AD SPORTS 1 ʰᵉᵛᶜ
+- STC: AD SPORTS 2 ʰᵉᵛᶜ
+- STC: AL ARABIYA BUSINESS ʰᵉᵛᶜ
+- STC: AL ARABIYA ʰᵉᵛᶜ
+- STC: AL DHAFRA ʰᵉᵛᶜ
+- STC: AL EKHBARIYA ʰᵉᵛᶜ
+- STC: AL EMARAT ʰᵉᵛᶜ
+- STC: AL HADATH ʰᵉᵛᶜ
+- STC: AL HAYAT ʰᵉᵛᶜ
+- STC: AL MAMLAKA ʰᵉᵛᶜ
+- STC: AL MASRIYA ʰᵉᵛᶜ
+- STC: AL NAHAR DRAMA ʰᵉᵛᶜ
+- STC: AL NAHAR ʰᵉᵛᶜ
+- STC: AL RESALAH ʰᵉᵛᶜ
+- STC: AL THAQAFEYA ʰᵉᵛᶜ
+- STC: AMMAN TV ʰᵉᵛᶜ
+- STC: ANIMAL PLANET ʰᵉᵛᶜ
+- STC: ASHARQ DISCOVERY ʰᵉᵛᶜ
+- STC: ASHARQ DOCUMENTARY ʰᵉᵛᶜ
+- STC: ASHARQ ʰᵉᵛᶜ
+- STC: BAHRAIN SPORTS TV ʰᵉᵛᶜ
+- STC: BAHRAIN TV ʰᵉᵛᶜ
+- STC: BBC ARABIC ʰᵉᵛᶜ
+- STC: BBC WORLD NEWS ʰᵉᵛᶜ
+- STC: BIGG TV ʰᵉᵛᶜ
+- STC: BLIPPI AND FRIENDS ʰᵉᵛᶜ
+- STC: CARTOONITO ʰᵉᵛᶜ
+- STC: CBC DRAMA ʰᵉᵛᶜ
+- STC: CBC SOFRA ʰᵉᵛᶜ
+- STC: CBC ʰᵉᵛᶜ
+- STC: CN ARABIC ʰᵉᵛᶜ
+- STC: CN ENGLISH ʰᵉᵛᶜ
+- STC: CNBC ARABIYA ʰᵉᵛᶜ
+- STC: CNN ʰᵉᵛᶜ
+- STC: DISCOVERY FAMILY ʰᵉᵛᶜ
+- STC: DISCOVERY ID ʰᵉᵛᶜ
+- STC: DISCOVERY ʰᵉᵛᶜ
+- STC: DISNEY CHANNEL ʰᵉᵛᶜ
+- STC: DISNEY JUNIOR ʰᵉᵛᶜ
+- STC: DUBAI ONE ʰᵉᵛᶜ
+- STC: DUBAI RACING 2 ʰᵉᵛᶜ
+- STC: DUBAI RACING ʰᵉᵛᶜ
+- STC: DUBAI SPORTS 2 ʰᵉᵛᶜ
+- STC: DUBAI SPORTS ʰᵉᵛᶜ
+- STC: DUBAI ʰᵉᵛᶜ
+- STC: FATAFEAT ʰᵉᵛᶜ
+- STC: FOOD NETWORK ʰᵉᵛᶜ
+- STC: FRANCE 24 ʰᵉᵛᶜ
+- STC: FUJAIRAH TV ʰᵉᵛᶜ
+- STC: HGTV ʰᵉᵛᶜ
+- STC: JORDAN TV ʰᵉᵛᶜ
+- STC: KARAMEESH ʰᵉᵛᶜ
+- STC: LBC ʰᵉᵛᶜ
+- STC: LTV ʰᵉᵛᶜ
+- STC: MAJID ʰᵉᵛᶜ
+- STC: MBC 2 ʰᵉᵛᶜ
+- STC: MBC 3 ʰᵉᵛᶜ
+- STC: MBC 4 ʰᵉᵛᶜ
+- STC: MBC ACTION ʰᵉᵛᶜ
+- STC: MBC BOLLYWOOD ʰᵉᵛᶜ
+- STC: MBC DRAMA ʰᵉᵛᶜ
+- STC: MBC MASR 2 ʰᵉᵛᶜ
+- STC: MBC MASR ʰᵉᵛᶜ
+- STC: MBC MAX ʰᵉᵛᶜ
+- STC: MBC MOOD ʰᵉᵛᶜ
+- STC: MBC VARIETY ʰᵉᵛᶜ
+- STC: MBC ʰᵉᵛᶜ
+- STC: MBC+ DRAMA ʰᵉᵛᶜ
+- STC: MTV LEBANON ʰᵉᵛᶜ
+- STC: NAT. GEO. AD ʰᵉᵛᶜ
+- STC: NAT. GEO. WILD ʰᵉᵛᶜ
+- STC: NAT. GEO. ʰᵉᵛᶜ
+- STC: OMAN AL THAKAFEYAH ʰᵉᵛᶜ
+- STC: OMAN MUBASHER ʰᵉᵛᶜ
+- STC: OMAN SPORT ʰᵉᵛᶜ
+- STC: OMAN TV ʰᵉᵛᶜ
+- STC: ONE TV ʰᵉᵛᶜ
+- STC: ROTANA + ʰᵉᵛᶜ
+- STC: ROTANA AFLAM + ʰᵉᵛᶜ
+- STC: ROTANA CINEMA + US ʰᵉᵛᶜ
+- STC: ROTANA CINEMA MASR ʰᵉᵛᶜ
+- STC: ROTANA CLASSIC ʰᵉᵛᶜ
+- STC: ROTANA CLIP ʰᵉᵛᶜ
+- STC: ROTANA COMEDY ʰᵉᵛᶜ
+- STC: ROTANA DRAMA ʰᵉᵛᶜ
+- STC: ROTANA KHALEJIYA ʰᵉᵛᶜ
+- STC: ROTANA KIDS ʰᵉᵛᶜ
+- STC: ROTANA M+ ʰᵉᵛᶜ
+- STC: ROTANA MUSIC ʰᵉᵛᶜ
+- STC: ROYA ʰᵉᵛᶜ
+- STC: RT ARABIC ʰᵉᵛᶜ
+- STC: RT DOCUMENTARY ʰᵉᵛᶜ
+- STC: RT NEWS ʰᵉᵛᶜ
+- STC: SAMA DUBAI ʰᵉᵛᶜ
+- STC: SAUDI 1 ʰᵉᵛᶜ
+- STC: SAUDI QURAN ʰᵉᵛᶜ
+- STC: SAUDI SPORTS 1 ʰᵉᵛᶜ
+- STC: SAUDI SPORTS 2 ʰᵉᵛᶜ
+- STC: SAUDI SPORTS 3 ʰᵉᵛᶜ
+- STC: SAUDI SUNNAH ʰᵉᵛᶜ
+- STC: SBC ʰᵉᵛᶜ
+- STC: SHARJAH QURAN ʰᵉᵛᶜ
+- STC: SHARJAH SPORTS ʰᵉᵛᶜ
+- STC: SHARJAH TV ʰᵉᵛᶜ
+- STC: SHARQIYA FROM KALBA ʰᵉᵛᶜ
+- STC: SKY NEWS ARABIA ʰᵉᵛᶜ
+- STC: SPACETOON ʰᵉᵛᶜ
+- STC: STAR ACTION ʰᵉᵛᶜ
+- STC: STAR MOVIES ʰᵉᵛᶜ
+- STC: STAR WORLD ʰᵉᵛᶜ
+- STC: STARZPLAY SPORTS 1 ʰᵉᵛᶜ
+- STC: STARZPLAY SPORTS 2 ʰᵉᵛᶜ
+- STC: STARZPLAY SPORTS 3 ʰᵉᵛᶜ
+- STC: STC EWC ʰᵉᵛᶜ
+- STC: STC TV CINEMA ʰᵉᵛᶜ
+- STC: STC TV DRAMA ʰᵉᵛᶜ
+- STC: STC TV FAMILY ʰᵉᵛᶜ
+- STC: STC TV MUNDIAL POWR ʰᵉᵛᶜ
+- STC: STC TV SHABAB AL BOMB ʰᵉᵛᶜ
+- STC: STC TV SPORTS 1 ʰᵉᵛᶜ
+- STC: STC TV SPORTS 2 ʰᵉᵛᶜ
+- STC: STC TV THMANYAH ʰᵉᵛᶜ
+- STC: SYRIA TV ʰᵉᵛᶜ
+- STC: TCM ʰᵉᵛᶜ
+- STC: TEN ʰᵉᵛᶜ
+- STC: THEKRAYAT ʰᵉᵛᶜ
+- STC: THMANYAH.1 ʰᵉᵛᶜ
+- STC: THMANYAH.2 ʰᵉᵛᶜ
+- STC: THMANYAH.3 ʰᵉᵛᶜ
+- STC: TLC ʰᵉᵛᶜ
+- STC: TOYOUR AL JANNAH ʰᵉᵛᶜ
+- STC: TRAVEL CHANNEL ʰᵉᵛᶜ
+- STC: WOUSTA FROM AL DHAID ʰᵉᵛᶜ
+- STC: ZEE AFLAM ʰᵉᵛᶜ
+- STC: ZEE ALWAN ʰᵉᵛᶜ
+
+### AR| STC EXCLUSIVE ᴴᴰ (138)
+
+- #### STC EXCLUSIVE ᴴᴰ ####
+- STC: 24 SPORT ᴴᴰ
+- STC: ABU DHABI ᴴᴰ
+- STC: AD SPORTS 1 ᴴᴰ
+- STC: AD SPORTS 2 ᴴᴰ
+- STC: AL ARABIYA BUSINESS ᴴᴰ
+- STC: AL ARABIYA ᴴᴰ
+- STC: AL DHAFRA ᴴᴰ
+- STC: AL EKHBARIYA ᴴᴰ
+- STC: AL EMARAT ᴴᴰ
+- STC: AL HADATH ᴴᴰ
+- STC: AL HAYAT ᴴᴰ
+- STC: AL MAMLAKA ᴴᴰ
+- STC: AL MASRIYA ᴴᴰ
+- STC: AL NAHAR DRAMA ᴴᴰ
+- STC: AL NAHAR ᴴᴰ
+- STC: AL RESALAH ᴴᴰ
+- STC: AL THAQAFEYA ᴴᴰ
+- STC: AMMAN TV ᴴᴰ
+- STC: ANIMAL PLANET ᴴᴰ
+- STC: ASHARQ DISCOVERY ᴴᴰ
+- STC: ASHARQ DOCUMENTARY ᴴᴰ
+- STC: ASHARQ ᴴᴰ
+- STC: BAHRAIN SPORTS TV ᴴᴰ
+- STC: BAHRAIN TV ᴴᴰ
+- STC: BBC ARABIC ᴴᴰ
+- STC: BBC WORLD NEWS ᴴᴰ
+- STC: BIGG TV ᴴᴰ
+- STC: BLIPPI AND FRIENDS ᴴᴰ
+- STC: CARTOONITO ᴴᴰ
+- STC: CBC DRAMA ᴴᴰ
+- STC: CBC SOFRA ᴴᴰ
+- STC: CBC ᴴᴰ
+- STC: CN ARABIC ᴴᴰ
+- STC: CN ENGLISH ᴴᴰ
+- STC: CNBC ARABIYA ᴴᴰ
+- STC: CNN ᴴᴰ
+- STC: DISCOVERY FAMILY ᴴᴰ
+- STC: DISCOVERY ID ᴴᴰ
+- STC: DISCOVERY ᴴᴰ
+- STC: DISNEY CHANNEL ᴴᴰ
+- STC: DISNEY JUNIOR ᴴᴰ
+- STC: DUBAI ONE ᴴᴰ
+- STC: DUBAI RACING 2 ᴴᴰ
+- STC: DUBAI RACING ᴴᴰ
+- STC: DUBAI SPORTS 2 ᴴᴰ
+- STC: DUBAI SPORTS ᴴᴰ
+- STC: DUBAI ᴴᴰ
+- STC: FATAFEAT ᴴᴰ
+- STC: FOOD NETWORK ᴴᴰ
+- STC: FRANCE 24 ᴴᴰ
+- STC: FUJAIRAH TV ᴴᴰ
+- STC: HGTV ᴴᴰ
+- STC: JORDAN TV ᴴᴰ
+- STC: KARAMEESH ᴴᴰ
+- STC: LBC ᴴᴰ
+- STC: LTV ᴴᴰ
+- STC: MAJID ᴴᴰ
+- STC: MBC 2 ᴴᴰ
+- STC: MBC 3 ᴴᴰ
+- STC: MBC 4 ᴴᴰ
+- STC: MBC ACTION ᴴᴰ
+- STC: MBC BOLLYWOOD ᴴᴰ
+- STC: MBC DRAMA ᴴᴰ
+- STC: MBC MASR 2 ᴴᴰ
+- STC: MBC MASR ᴴᴰ
+- STC: MBC MAX ᴴᴰ
+- STC: MBC MOOD ᴴᴰ
+- STC: MBC VARIETY ᴴᴰ
+- STC: MBC ᴴᴰ
+- STC: MBC+ DRAMA ᴴᴰ
+- STC: MTV LEBANON ᴴᴰ
+- STC: NAT. GEO. AD ᴴᴰ
+- STC: NAT. GEO. WILD ᴴᴰ
+- STC: NAT. GEO. ᴴᴰ
+- STC: OMAN AL THAKAFEYAH ᴴᴰ
+- STC: OMAN MUBASHER ᴴᴰ
+- STC: OMAN SPORT ᴴᴰ
+- STC: OMAN TV ᴴᴰ
+- STC: ONE TV ᴴᴰ
+- STC: ROTANA + ᴴᴰ
+- STC: ROTANA AFLAM + ᴴᴰ
+- STC: ROTANA CINEMA + US ᴴᴰ
+- STC: ROTANA CINEMA MASR ᴴᴰ
+- STC: ROTANA CLASSIC ᴴᴰ
+- STC: ROTANA CLIP ᴴᴰ
+- STC: ROTANA COMEDY ᴴᴰ
+- STC: ROTANA DRAMA ᴴᴰ
+- STC: ROTANA KHALEJIYA ᴴᴰ
+- STC: ROTANA KIDS ᴴᴰ
+- STC: ROTANA M+ ᴴᴰ
+- STC: ROTANA MUSIC ᴴᴰ
+- STC: ROYA ᴴᴰ
+- STC: RT ARABIC ᴴᴰ
+- STC: RT DOCUMENTARY ᴴᴰ
+- STC: RT NEWS ᴴᴰ
+- STC: SAMA DUBAI ᴴᴰ
+- STC: SAUDI 1 ᴴᴰ
+- STC: SAUDI QURAN ᴴᴰ
+- STC: SAUDI SPORTS 1 ᴴᴰ
+- STC: SAUDI SPORTS 2 ᴴᴰ
+- STC: SAUDI SPORTS 3 ᴴᴰ
+- STC: SAUDI SUNNAH ᴴᴰ
+- STC: SBC ᴴᴰ
+- STC: SHARJAH QURAN ᴴᴰ
+- STC: SHARJAH SPORTS ᴴᴰ
+- STC: SHARJAH TV ᴴᴰ
+- STC: SHARQIYA FROM KALBA ᴴᴰ
+- STC: SKY NEWS ARABIA ᴴᴰ
+- STC: SPACETOON ᴴᴰ
+- STC: STAR ACTION ᴴᴰ
+- STC: STAR MOVIES ᴴᴰ
+- STC: STAR WORLD ᴴᴰ
+- STC: STARZPLAY SPORTS 1 ᴴᴰ
+- STC: STARZPLAY SPORTS 2 ᴴᴰ
+- STC: STARZPLAY SPORTS 3 ᴴᴰ
+- STC: STC EWC ᴴᴰ
+- STC: STC TV CINEMA ᴴᴰ
+- STC: STC TV DRAMA ᴴᴰ
+- STC: STC TV FAMILY ᴴᴰ
+- STC: STC TV MUNDIAL POWR ᴴᴰ
+- STC: STC TV SHABAB AL BOMB ᴴᴰ
+- STC: STC TV SPORTS 1 ᴴᴰ
+- STC: STC TV SPORTS 2 ᴴᴰ
+- STC: STC TV THMANYAH ᴴᴰ
+- STC: SYRIA TV ᴴᴰ
+- STC: TCM ᴴᴰ
+- STC: TEN ᴴᴰ
+- STC: THEKRAYAT ᴴᴰ
+- STC: THMANYAH.1 ᴴᴰ
+- STC: THMANYAH.2 ᴴᴰ
+- STC: THMANYAH.3 ᴴᴰ
+- STC: TLC ᴴᴰ
+- STC: TOYOUR AL JANNAH ᴴᴰ
+- STC: TRAVEL CHANNEL ᴴᴰ
+- STC: WOUSTA FROM AL DHAID ᴴᴰ
+- STC: ZEE AFLAM ᴴᴰ
+- STC: ZEE ALWAN ᴴᴰ
 
 ### ES| AVATEL ᴿᴬᵂ (136)
 
@@ -17014,7 +16654,138 @@ The published file is a supplement. It contains only channels the provider guide
 - PL VIP:TVP 3 ᴿᴬᵂ
 - PL VP: ROZRYWKA ᴿᴬᵂ
 
-### CR| CARIBBEAN AMP (130)
+### US| NETFLIX ON AIR ᴿᴬᵂ ⁶⁰ᶠᵖˢ (128)
+
+- ### NETFLIX ON AIR ᴿᴬᵂ ⁶⁰ᶠᵖˢ ###
+- US: 13 REASONS WHY ᴿᴬᵂ
+- US: 3 BODY PROPLEM ᴿᴬᵂ
+- US: A MAN IN FULL ᴿᴬᵂ
+- US: A SERIES OF UNFORTUNATE EVENTS ᴿᴬᵂ
+- US: ADOLESCENCE ᴿᴬᵂ
+- US: AGENT ELVIS ᴿᴬᵂ
+- US: ALICE IN BORDERLAND ᴿᴬᵂ
+- US: ALL OF US ARE DEAD ᴿᴬᵂ
+- US: ALTERED CARBON ᴿᴬᵂ
+- US: AMERICAN PRIMEVAL ᴿᴬᵂ
+- US: ANNE WITH AN E ᴿᴬᵂ
+- US: ANOTHER LIFE ᴿᴬᵂ
+- US: ARCANE ᴿᴬᵂ
+- US: ATYPICAL ᴿᴬᵂ
+- US: AVATAR THE LAST AIRBENDER ᴿᴬᵂ
+- US: BANDIDOS ᴿᴬᵂ
+- US: BLACK DOVES ᴿᴬᵂ
+- US: BLACK MIRROR ᴿᴬᵂ
+- US: BLACK RABBIT ᴿᴬᵂ
+- US: BLOOD OF ZEUS ᴿᴬᵂ
+- US: BLUE EYE SAMURAI ᴿᴬᵂ
+- US: BODKIN ᴿᴬᵂ
+- US: BOJACK HORSEMAN ᴿᴬᵂ
+- US: BRIDGERTON ᴿᴬᵂ
+- US: CARMEN SANDIEGO ᴿᴬᵂ
+- US: CHILLING ADVENTURES OF SABRINA ᴿᴬᵂ
+- US: CLICKBAIT ᴿᴬᵂ
+- US: COBRA KAI ᴿᴬᵂ
+- US: COLIN IN BLACK AND WHITE ᴿᴬᵂ
+- US: CYBERPUNK EDGERUNNERS ᴿᴬᵂ
+- US: DEAD BOY DETECTIVES ᴿᴬᵂ
+- US: DEAD TO ME ᴿᴬᵂ
+- US: DEVIL MAY CRY ᴿᴬᵂ
+- US: ELITE ᴿᴬᵂ
+- US: EMILY IN PARIS ᴿᴬᵂ
+- US: ERIC ᴿᴬᵂ
+- US: FAST AND FURIOUS SPY RACERS ᴿᴬᵂ
+- US: FUBAR ᴿᴬᵂ
+- US: FULLER HOUSE ᴿᴬᵂ
+- US: GINNY AND GEORGIA ᴿᴬᵂ
+- US: GODLESS ᴿᴬᵂ
+- US: GUILLERMO DEL TOROS CABINET OF CURIOSITIES ᴿᴬᵂ
+- US: HOSTAGE ᴿᴬᵂ
+- US: HOUSE OF CARDS ᴿᴬᵂ
+- US: INSIDE JOB ᴿᴬᵂ
+- US: JURASSIC WORLD CHAOS THEORY ᴿᴬᵂ
+- US: KAOS ᴿᴬᵂ
+- US: KLEO ᴿᴬᵂ
+- US: KUNG FU PANDA THE DRAGON KNIGHT ᴿᴬᵂ
+- US: LA CASA DE PAPEL ᴿᴬᵂ
+- US: LOST IN SPACE ᴿᴬᵂ
+- US: LUCIFER ᴿᴬᵂ
+- US: LUPIN ᴿᴬᵂ
+- US: MANIFEST ᴿᴬᵂ
+- US: MARVELS DAREDEVIL ᴿᴬᵂ
+- US: MARVELS IRON FIST ᴿᴬᵂ
+- US: MARVELS LUKE CAGE ᴿᴬᵂ
+- US: MARVELS THE PUNISHER ᴿᴬᵂ
+- US: MERCY FOR NONE ᴿᴬᵂ
+- US: MIDNIGHT MASS ᴿᴬᵂ
+- US: MINDHUNTER ᴿᴬᵂ
+- US: MONEY HEIST KOREA JOINT ECONOMIC AREA ᴿᴬᵂ
+- US: MY LIFE WITH THE WALTER BOYS ᴿᴬᵂ
+- US: NARCOS ᴿᴬᵂ
+- US: OBSESSION ᴿᴬᵂ
+- US: ONE DAY AT A TIME ᴿᴬᵂ
+- US: ONE PIECE ᴿᴬᵂ
+- US: ORANGE IS THE NEW BLACK ᴿᴬᵂ
+- US: OUTER BANKS ᴿᴬᵂ
+- US: OUTLAST ᴿᴬᵂ
+- US: OZARK ᴿᴬᵂ
+- US: QUEEN CHARLOTTE A BRIDGERTON STORY ᴿᴬᵂ
+- US: RECORD OF RAGNAROK ᴿᴬᵂ
+- US: RIVERDALE ᴿᴬᵂ
+- US: SENSE8 ᴿᴬᵂ
+- US: SKULL ISLAND ᴿᴬᵂ
+- US: SPACE FORCE ᴿᴬᵂ
+- US: SQUID GAME ᴿᴬᵂ
+- US: STRANGER THINGS ᴿᴬᵂ
+- US: SUITS ᴿᴬᵂ
+- US: SUNDERLAND TIL I DIE ᴿᴬᵂ
+- US: SWEET TOOTH ᴿᴬᵂ
+- US: TERRITORY ᴿᴬᵂ
+- US: THAT 90S SHOW ᴿᴬᵂ
+- US: THE CROWN ᴿᴬᵂ
+- US: THE DARK CRYSTAL AGE OF RESISTANCE ᴿᴬᵂ
+- US: THE DEAD GIRLS ᴿᴬᵂ
+- US: THE DECAMERON ᴿᴬᵂ
+- US: THE DIPLOMAT ᴿᴬᵂ
+- US: THE DRAGON PRINCE ᴿᴬᵂ
+- US: THE ENGLISH GAME ᴿᴬᵂ
+- US: THE EPIC TALES OF CAPTAIN UNDERPANTS ᴿᴬᵂ
+- US: THE GARDENER ᴿᴬᵂ
+- US: THE GENTLEMEN ᴿᴬᵂ
+- US: THE GLORY ᴿᴬᵂ
+- US: THE HAUNTING OF BLY MANOR ᴿᴬᵂ
+- US: THE HAUNTING OF HILL HOUSE ᴿᴬᵂ
+- US: THE KOMINSKY METHOD ᴿᴬᵂ
+- US: THE LAST KINGDOM ᴿᴬᵂ
+- US: THE LINCOLN LAWYER ᴿᴬᵂ
+- US: THE MADNESS ᴿᴬᵂ
+- US: THE MANNY ᴿᴬᵂ
+- US: THE NIGHT AGENT ᴿᴬᵂ
+- US: THE OA ᴿᴬᵂ
+- US: THE QUEENS GAMBIT ᴿᴬᵂ
+- US: THE RECRUIT ᴿᴬᵂ
+- US: THE RESIDENCE ᴿᴬᵂ
+- US: THE SANDMAN ᴿᴬᵂ
+- US: THE SMURFS ᴿᴬᵂ
+- US: THE UMBRELLA ACADEMY ᴿᴬᵂ
+- US: THE WATCHER ᴿᴬᵂ
+- US: THE WITCHER BLOOD ORIGIN ᴿᴬᵂ
+- US: THE WITCHER ᴿᴬᵂ
+- US: TITANS ᴿᴬᵂ
+- US: TRIGGER ᴿᴬᵂ
+- US: TROLLHUNTERS ᴿᴬᵂ
+- US: UNTAMED ᴿᴬᵂ
+- US: VAN HELSING ᴿᴬᵂ
+- US: VIKINGS VALHALLA ᴿᴬᵂ
+- US: VIRGIN RIVER ᴿᴬᵂ
+- US: WARRIOR NUN ᴿᴬᵂ
+- US: WEDNESDAY ᴿᴬᵂ
+- US: WHEN LIFE GIVES YOU TANGERINES ᴿᴬᵂ
+- US: WHEN THEY SEE US ᴿᴬᵂ
+- US: WOLF KING ᴿᴬᵂ
+- US: WORKIN MOMS ᴿᴬᵂ
+- US: ZERO DAY ᴿᴬᵂ
+
+### CR| CARIBBEAN AMP (126)
 
 - ##### CARIBBEAN AMP #####
 - AMP: 3ABN
@@ -17139,405 +16910,11 @@ The published file is a supplement. It contains only channels the provider guide
 - AMP: VH1
 - AMP: WARNER BROTHERS
 - AMP: WESN
-- AMP: WGN9
-- AMP: WION
-- AMP: WPIX
-- AMP: WSVN FOX
 - AMP: ZEE CINEMA
 - AMP: ZEE WORLD
 - AMP: ZNS TV
 
-### US| NETFLIX ON AIR ᴿᴬᵂ ⁶⁰ᶠᵖˢ (130)
-
-- ### NETFLIX ON AIR ᴿᴬᵂ ⁶⁰ᶠᵖˢ ###
-- US: 13 REASONS WHY ᴿᴬᵂ
-- US: 3 BODY PROPLEM ᴿᴬᵂ
-- US: A MAN IN FULL ᴿᴬᵂ
-- US: A SERIES OF UNFORTUNATE EVENTS ᴿᴬᵂ
-- US: ADOLESCENCE ᴿᴬᵂ
-- US: AGENT ELVIS ᴿᴬᵂ
-- US: ALICE IN BORDERLAND ᴿᴬᵂ
-- US: ALL OF US ARE DEAD ᴿᴬᵂ
-- US: ALTERED CARBON ᴿᴬᵂ
-- US: AMERICAN PRIMEVAL ᴿᴬᵂ
-- US: ANNE WITH AN E ᴿᴬᵂ
-- US: ANOTHER LIFE ᴿᴬᵂ
-- US: ARCANE ᴿᴬᵂ
-- US: ATYPICAL ᴿᴬᵂ
-- US: AVATAR THE LAST AIRBENDER ᴿᴬᵂ
-- US: BANDIDOS ᴿᴬᵂ
-- US: BLACK DOVES ᴿᴬᵂ
-- US: BLACK MIRROR ᴿᴬᵂ
-- US: BLACK RABBIT ᴿᴬᵂ
-- US: BLOOD OF ZEUS ᴿᴬᵂ
-- US: BLUE EYE SAMURAI ᴿᴬᵂ
-- US: BODKIN ᴿᴬᵂ
-- US: BOJACK HORSEMAN ᴿᴬᵂ
-- US: BRIDGERTON ᴿᴬᵂ
-- US: CARMEN SANDIEGO ᴿᴬᵂ
-- US: CHILLING ADVENTURES OF SABRINA ᴿᴬᵂ
-- US: CLICKBAIT ᴿᴬᵂ
-- US: COBRA KAI ᴿᴬᵂ
-- US: COLIN IN BLACK AND WHITE ᴿᴬᵂ
-- US: CYBERPUNK EDGERUNNERS ᴿᴬᵂ
-- US: DEAD BOY DETECTIVES ᴿᴬᵂ
-- US: DEAD TO ME ᴿᴬᵂ
-- US: DEVIL MAY CRY ᴿᴬᵂ
-- US: ELITE ᴿᴬᵂ
-- US: EMILY IN PARIS ᴿᴬᵂ
-- US: ERIC ᴿᴬᵂ
-- US: FAST AND FURIOUS SPY RACERS ᴿᴬᵂ
-- US: FATE THE WINX SAGA ᴿᴬᵂ
-- US: FUBAR ᴿᴬᵂ
-- US: FULLER HOUSE ᴿᴬᵂ
-- US: GINNY AND GEORGIA ᴿᴬᵂ
-- US: GODLESS ᴿᴬᵂ
-- US: GUILLERMO DEL TOROS CABINET OF CURIOSITIES ᴿᴬᵂ
-- US: HOSTAGE ᴿᴬᵂ
-- US: HOUSE OF CARDS ᴿᴬᵂ
-- US: INSIDE JOB ᴿᴬᵂ
-- US: JURASSIC WORLD CHAOS THEORY ᴿᴬᵂ
-- US: KAOS ᴿᴬᵂ
-- US: KLEO ᴿᴬᵂ
-- US: KUNG FU PANDA THE DRAGON KNIGHT ᴿᴬᵂ
-- US: LA CASA DE PAPEL ᴿᴬᵂ
-- US: LOCKE AND KEY ᴿᴬᵂ
-- US: LOST IN SPACE ᴿᴬᵂ
-- US: LUCIFER ᴿᴬᵂ
-- US: LUPIN ᴿᴬᵂ
-- US: MANIFEST ᴿᴬᵂ
-- US: MARVELS DAREDEVIL ᴿᴬᵂ
-- US: MARVELS IRON FIST ᴿᴬᵂ
-- US: MARVELS LUKE CAGE ᴿᴬᵂ
-- US: MARVELS THE PUNISHER ᴿᴬᵂ
-- US: MERCY FOR NONE ᴿᴬᵂ
-- US: MIDNIGHT MASS ᴿᴬᵂ
-- US: MINDHUNTER ᴿᴬᵂ
-- US: MONEY HEIST KOREA JOINT ECONOMIC AREA ᴿᴬᵂ
-- US: MY LIFE WITH THE WALTER BOYS ᴿᴬᵂ
-- US: NARCOS ᴿᴬᵂ
-- US: OBSESSION ᴿᴬᵂ
-- US: ONE DAY AT A TIME ᴿᴬᵂ
-- US: ONE PIECE ᴿᴬᵂ
-- US: ORANGE IS THE NEW BLACK ᴿᴬᵂ
-- US: OUTER BANKS ᴿᴬᵂ
-- US: OUTLAST ᴿᴬᵂ
-- US: OZARK ᴿᴬᵂ
-- US: QUEEN CHARLOTTE A BRIDGERTON STORY ᴿᴬᵂ
-- US: RECORD OF RAGNAROK ᴿᴬᵂ
-- US: RIVERDALE ᴿᴬᵂ
-- US: SENSE8 ᴿᴬᵂ
-- US: SKULL ISLAND ᴿᴬᵂ
-- US: SPACE FORCE ᴿᴬᵂ
-- US: SQUID GAME ᴿᴬᵂ
-- US: STRANGER THINGS ᴿᴬᵂ
-- US: SUITS ᴿᴬᵂ
-- US: SUNDERLAND TIL I DIE ᴿᴬᵂ
-- US: SWEET TOOTH ᴿᴬᵂ
-- US: TERRITORY ᴿᴬᵂ
-- US: THAT 90S SHOW ᴿᴬᵂ
-- US: THE CROWN ᴿᴬᵂ
-- US: THE DARK CRYSTAL AGE OF RESISTANCE ᴿᴬᵂ
-- US: THE DEAD GIRLS ᴿᴬᵂ
-- US: THE DECAMERON ᴿᴬᵂ
-- US: THE DIPLOMAT ᴿᴬᵂ
-- US: THE DRAGON PRINCE ᴿᴬᵂ
-- US: THE ENGLISH GAME ᴿᴬᵂ
-- US: THE EPIC TALES OF CAPTAIN UNDERPANTS ᴿᴬᵂ
-- US: THE GARDENER ᴿᴬᵂ
-- US: THE GENTLEMEN ᴿᴬᵂ
-- US: THE GLORY ᴿᴬᵂ
-- US: THE HAUNTING OF BLY MANOR ᴿᴬᵂ
-- US: THE HAUNTING OF HILL HOUSE ᴿᴬᵂ
-- US: THE KOMINSKY METHOD ᴿᴬᵂ
-- US: THE LAST KINGDOM ᴿᴬᵂ
-- US: THE LINCOLN LAWYER ᴿᴬᵂ
-- US: THE MADNESS ᴿᴬᵂ
-- US: THE MANNY ᴿᴬᵂ
-- US: THE NIGHT AGENT ᴿᴬᵂ
-- US: THE OA ᴿᴬᵂ
-- US: THE QUEENS GAMBIT ᴿᴬᵂ
-- US: THE RECRUIT ᴿᴬᵂ
-- US: THE RESIDENCE ᴿᴬᵂ
-- US: THE SANDMAN ᴿᴬᵂ
-- US: THE SMURFS ᴿᴬᵂ
-- US: THE UMBRELLA ACADEMY ᴿᴬᵂ
-- US: THE WATCHER ᴿᴬᵂ
-- US: THE WITCHER BLOOD ORIGIN ᴿᴬᵂ
-- US: THE WITCHER ᴿᴬᵂ
-- US: TITANS ᴿᴬᵂ
-- US: TRIGGER ᴿᴬᵂ
-- US: TROLLHUNTERS ᴿᴬᵂ
-- US: UNTAMED ᴿᴬᵂ
-- US: VAN HELSING ᴿᴬᵂ
-- US: VIKINGS VALHALLA ᴿᴬᵂ
-- US: VIRGIN RIVER ᴿᴬᵂ
-- US: WARRIOR NUN ᴿᴬᵂ
-- US: WEDNESDAY ᴿᴬᵂ
-- US: WHEN LIFE GIVES YOU TANGERINES ᴿᴬᵂ
-- US: WHEN THEY SEE US ᴿᴬᵂ
-- US: WOLF KING ᴿᴬᵂ
-- US: WORKIN MOMS ᴿᴬᵂ
-- US: ZERO DAY ᴿᴬᵂ
-
-### DE| JOYN ᴿᴬᵂ (126)
-
-- ##### JOYN ᴿᴬᵂ ᴰᴱ #####
-- JOYN: 3SAT ᴿᴬᵂ
-- JOYN: ALLGÄU.TV ᴿᴬᵂ
-- JOYN: ARD PLUS KRIMI DE ᴿᴬᵂ
-- JOYN: ARD PLUS LINDENSTRASSE ᴿᴬᵂ
-- JOYN: ARD-ALPHA ᴿᴬᵂ
-- JOYN: ARTE ᴿᴬᵂ
-- JOYN: AUGSBURG.TV ᴿᴬᵂ
-- JOYN: BEST OF STAND UP COMEDY ᴿᴬᵂ
-- JOYN: BIG BROTHER CLASSICS ᴿᴬᵂ
-- JOYN: BLOOMBERG ᴿᴬᵂ
-- JOYN: BR FERNSEHEN NORD ᴿᴬᵂ
-- JOYN: BR FERNSEHEN SÜD ᴿᴬᵂ
-- JOYN: CNBC ᴿᴬᵂ
-- JOYN: CNN INTERNATIONAL ᴿᴬᵂ
-- JOYN: COMEDY & SHOWS ᴿᴬᵂ
-- JOYN: COMEDY CENTRAL ᴿᴬᵂ
-- JOYN: CURIOSITY NOW ᴿᴬᵂ
-- JOYN: DAS ERSTE ᴿᴬᵂ
-- JOYN: DEFA TV ᴿᴬᵂ
-- JOYN: DELUXE MUSIC ᴿᴬᵂ
-- JOYN: DF1-DE-HD ᴿᴬᵂ
-- JOYN: DMAX ᴿᴬᵂ
-- JOYN: DYN SPORTMIX ᴿᴬᵂ
-- JOYN: ELF ᴿᴬᵂ
-- JOYN: EURONEWS ᴿᴬᵂ
-- JOYN: EUROSPORT 1 ᴿᴬᵂ
-- JOYN: FARMLAND TV ᴿᴬᵂ
-- JOYN: FILMGOLD ᴿᴬᵂ
-- JOYN: FRANKEN FERNSEHEN ᴿᴬᵂ
-- JOYN: FREE COMEDY DE ᴿᴬᵂ
-- JOYN: GRJNGO ᴿᴬᵂ
-- JOYN: HESSISCHER RUNDFUNK ᴿᴬᵂ
-- JOYN: HGTV ᴿᴬᵂ
-- JOYN: HIMMLISCHES KINO DE ᴿᴬᵂ
-- JOYN: JUST COOKING ᴿᴬᵂ
-- JOYN: JUST FISHING ᴿᴬᵂ
-- JOYN: KABEL EINS DOKU ᴿᴬᵂ
-- JOYN: KABEL EINS ᴿᴬᵂ
-- JOYN: KIKA ᴿᴬᵂ
-- JOYN: LANDLUST-TV ᴿᴬᵂ
-- JOYN: MDR SACHSEN ᴿᴬᵂ
-- JOYN: MDR SACHSEN-ANHALT ᴿᴬᵂ
-- JOYN: MDR THÜRINGEN ᴿᴬᵂ
-- JOYN: MOTORVISION CLASSIC ᴿᴬᵂ
-- JOYN: MOTORVISION MORE THAN SPORTS ᴿᴬᵂ
-- JOYN: MOTORVISION ᴿᴬᵂ
-- JOYN: MOVIEDOME FAMILY ᴿᴬᵂ
-- JOYN: MOVIEDOME ᴿᴬᵂ
-- JOYN: MTV ᴿᴬᵂ
-- JOYN: MÜNCHEN TV ᴿᴬᵂ
-- JOYN: N24 DOKU ᴿᴬᵂ
-- JOYN: NARUTO-HD ᴿᴬᵂ
-- JOYN: NDR HAMBURG ᴿᴬᵂ
-- JOYN: NDR MECKLENBURG-VORPOMMERN ᴿᴬᵂ
-- JOYN: NDR NIEDERSACHSEN ᴿᴬᵂ
-- JOYN: NDR SCHLESWIG-HOLSTEIN ᴿᴬᵂ
-- JOYN: NFL NETWORK ᴿᴬᵂ
-- JOYN: NICKELODEON ᴿᴬᵂ
-- JOYN: NIEDERBAYERN TV DEGGENDORF-STRAUBING ᴿᴬᵂ
-- JOYN: NIEDERBAYERN TV LANDSHUT ᴿᴬᵂ
-- JOYN: NIEDERBAYERN TV PASSAU ᴿᴬᵂ
-- JOYN: OBERPFALZ TV ᴿᴬᵂ
-- JOYN: ONE TERRA ᴿᴬᵂ
-- JOYN: ONE ᴿᴬᵂ
-- JOYN: OUTTV ᴿᴬᵂ
-- JOYN: PHOENIX ᴿᴬᵂ
-- JOYN: PROSIEBEN MAXX ᴿᴬᵂ
-- JOYN: PROSIEBEN ᴿᴬᵂ
-- JOYN: RADIO BREMEN ᴿᴬᵂ
-- JOYN: RBB BERLIN ᴿᴬᵂ
-- JOYN: RBB BRANDENBURG ᴿᴬᵂ
-- JOYN: RED BULL TV ᴿᴬᵂ
-- JOYN: REGIO TV SCHWABEN ᴿᴬᵂ
-- JOYN: REGIONAL FERNSEHEN OBERBAYERN ᴿᴬᵂ
-- JOYN: RIC ᴿᴬᵂ
-- JOYN: SAT.1 BAYERN ᴿᴬᵂ
-- JOYN: SAT.1 GOLD ᴿᴬᵂ
-- JOYN: SAT.1 HAMBURG / SCHLESWIG-HOLSTEIN ᴿᴬᵂ
-- JOYN: SAT.1 NIEDERSACHSEN / BREMEN ᴿᴬᵂ
-- JOYN: SAT.1 NRW ᴿᴬᵂ
-- JOYN: SAT.1 RHEINLAND-PFALZ / HESSEN ᴿᴬᵂ
-- JOYN: SAT.1 ᴿᴬᵂ
-- JOYN: SCOOORE-HD ᴿᴬᵂ
-- JOYN: SERIENKLASSIKER ᴿᴬᵂ
-- JOYN: SIXX ᴿᴬᵂ
-- JOYN: SPIEGEL TV KONFLIKTE ᴿᴬᵂ
-- JOYN: SPORT1 ᴿᴬᵂ
-- JOYN: SR ᴿᴬᵂ
-- JOYN: STARS IN GEFAHR ᴿᴬᵂ
-- JOYN: SWR BADEN-WÜRTTEMBERG ᴿᴬᵂ
-- JOYN: SWR RHEINLAND-PFALZ ᴿᴬᵂ
-- JOYN: TAGESSCHAU 24 ᴿᴬᵂ
-- JOYN: TELE 5 ᴿᴬᵂ
-- JOYN: TENNIS CHANNEL ᴿᴬᵂ
-- JOYN: TERRA MATER WILD ᴿᴬᵂ
-- JOYN: TLC ᴿᴬᵂ
-- JOYN: TOP FILME ᴿᴬᵂ
-- JOYN: TOP SCI-FI ᴿᴬᵂ
-- JOYN: TOP SERIEN ᴿᴬᵂ
-- JOYN: TV MAINFRANKEN ᴿᴬᵂ
-- JOYN: TV OBERFRANKEN ᴿᴬᵂ
-- JOYN: TV.INGOLSTADT ᴿᴬᵂ
-- JOYN: TVA OSTBAYERN ᴿᴬᵂ
-- JOYN: WDR AACHEN ᴿᴬᵂ
-- JOYN: WDR BIELEFELD ᴿᴬᵂ
-- JOYN: WDR BONN ᴿᴬᵂ
-- JOYN: WDR DORTMUND ᴿᴬᵂ
-- JOYN: WDR DUISBURG ᴿᴬᵂ
-- JOYN: WDR DÜSSELDORF ᴿᴬᵂ
-- JOYN: WDR ESSEN ᴿᴬᵂ
-- JOYN: WDR KÖLN ᴿᴬᵂ
-- JOYN: WDR MÜNSTER ᴿᴬᵂ
-- JOYN: WDR SIEGEN ᴿᴬᵂ
-- JOYN: WDR WUPPERTAL ᴿᴬᵂ
-- JOYN: WEDOTV BIG STORIES ᴿᴬᵂ
-- JOYN: WEDOTV MOVIES ᴿᴬᵂ
-- JOYN: WEDOTV-SPORTS ᴿᴬᵂ
-- JOYN: WELT ᴿᴬᵂ
-- JOYN: WORLD OF FREESPORTS ᴿᴬᵂ
-- JOYN: XPLORE ᴿᴬᵂ
-- JOYN: YU-GI-OH ᴿᴬᵂ
-- JOYN: ZDF INFO ᴿᴬᵂ
-- JOYN: ZDF NEO ᴿᴬᵂ
-- JOYN: ZDF ᴿᴬᵂ
-- JOYN: ZEE ONE ᴿᴬᵂ
-
-### DE| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ (125)
-
-- PRIME: 3SAT ᴿᴬᵂ
-- PRIME: AMASIA ᴿᴬᵂ
-- PRIME: AMERICAN CRIMES ᴿᴬᵂ
-- PRIME: ARD PLUS KRIMI ᴿᴬᵂ
-- PRIME: ARD PLUS LINDENSTRASSE ᴿᴬᵂ
-- PRIME: ARD-ALPHA ᴿᴬᵂ
-- PRIME: ARTE ᴿᴬᵂ
-- PRIME: AXN BLACK ᴿᴬᵂ
-- PRIME: AXN WHITE ᴿᴬᵂ
-- PRIME: BBC FOOD ᴿᴬᵂ
-- PRIME: BBC HISTORY ᴿᴬᵂ
-- PRIME: BBC TRAVEL ᴿᴬᵂ
-- PRIME: BERGBLICK ᴿᴬᵂ
-- PRIME: BIONIC WOMAN ᴿᴬᵂ
-- PRIME: BLOOMBERG ORIGINALS ᴿᴬᵂ
-- PRIME: BLOOMBERG TV+ ᴿᴬᵂ
-- PRIME: BR FERNSEHEN NORD ᴿᴬᵂ
-- PRIME: BR FERNSEHEN SÜD ᴿᴬᵂ
-- PRIME: CNN HEADLINES ᴿᴬᵂ
-- PRIME: CNN INTERNATIONAL ᴿᴬᵂ
-- PRIME: CRIME + INVESTIGATION PLAY ᴿᴬᵂ
-- PRIME: CRIME SCENE TV | DE ᴿᴬᵂ
-- PRIME: CURIOSITY NOW ᴿᴬᵂ
-- PRIME: DAS ERSTE ᴿᴬᵂ
-- PRIME: DATELINE 24/7 ᴿᴬᵂ
-- PRIME: DEFA TV ᴿᴬᵂ
-- PRIME: DR. G: MEDICAL EXAMINER ᴿᴬᵂ
-- PRIME: EIN ENGEL AUF ERDEN ᴿᴬᵂ
-- PRIME: ESPORTSONE ᴿᴬᵂ
-- PRIME: EURONEWS DEUTSCH ᴿᴬᵂ
-- PRIME: FAIL ARMY DE ᴿᴬᵂ
-- PRIME: FILMGOLD ᴿᴬᵂ
-- PRIME: FILMRISE BINGE WATCH ᴿᴬᵂ
-- PRIME: FILMRISE TRUE CRIME ᴿᴬᵂ
-- PRIME: FIX&FOXI TV ᴿᴬᵂ
-- PRIME: GOLDSTAR TV ᴿᴬᵂ
-- PRIME: GRJNGO - WESTERNFILME ᴿᴬᵂ
-- PRIME: GUTE LAUNE ᴿᴬᵂ
-- PRIME: H&C TV ᴿᴬᵂ
-- PRIME: HEIMATKANAL ᴿᴬᵂ
-- PRIME: HELL'S KITCHEN ᴿᴬᵂ
-- PRIME: HGTV ᴿᴬᵂ
-- PRIME: HISTORY PLAY ᴿᴬᵂ
-- PRIME: HOT ONES ᴿᴬᵂ
-- PRIME: HR-FERNSEHEN ᴿᴬᵂ
-- PRIME: INSPECTOR GADGET ᴿᴬᵂ
-- PRIME: IRONSIDE ᴿᴬᵂ
-- PRIME: JUDY JUSTICE ᴿᴬᵂ
-- PRIME: KABEL EINS CLASSICS ᴿᴬᵂ
-- PRIME: KIKA ᴿᴬᵂ
-- PRIME: LADYKRACHER ᴿᴬᵂ
-- PRIME: LOVE THE PLANET ᴿᴬᵂ
-- PRIME: MADE IN CHELSEA ᴿᴬᵂ
-- PRIME: MAGELLANTV NOW ᴿᴬᵂ
-- PRIME: MAVTV INTERNATIONAL ᴿᴬᵂ
-- PRIME: MDR SACHSEN ᴿᴬᵂ
-- PRIME: MDR SACHSEN-ANHALT ᴿᴬᵂ
-- PRIME: MDR THÜRINGEN ᴿᴬᵂ
-- PRIME: MEET, MARRY, MURDER ᴿᴬᵂ
-- PRIME: MORE THAN SPORTS TV ᴿᴬᵂ
-- PRIME: MOTORVISION DE ᴿᴬᵂ
-- PRIME: MOTORVISION.TV ᴿᴬᵂ
-- PRIME: MOVIESPHERE BY LIONSGATE ᴿᴬᵂ
-- PRIME: MV CLASSIC ᴿᴬᵂ
-- PRIME: MYTIME MOVIE NETWORK ᴿᴬᵂ
-- PRIME: NARUTO ᴿᴬᵂ
-- PRIME: NATUR ᴿᴬᵂ
-- PRIME: NAUTICAL CHANNEL DE ᴿᴬᵂ
-- PRIME: NBC NEWS NOW ᴿᴬᵂ
-- PRIME: NDR FERNSEHEN HH ᴿᴬᵂ
-- PRIME: NDR FERNSEHEN MV ᴿᴬᵂ
-- PRIME: NDR FERNSEHEN NDS ᴿᴬᵂ
-- PRIME: NDR FERNSEHEN SH ᴿᴬᵂ
-- PRIME: ONE ᴿᴬᵂ
-- PRIME: OUTTV ᴿᴬᵂ
-- PRIME: PHOENIX ᴿᴬᵂ
-- PRIME: PRIME ᴿᴬᵂ
-- PRIME: PROFILING PARIS ᴿᴬᵂ
-- PRIME: PROSIEBEN FUN ᴿᴬᵂ
-- PRIME: RADIO BREMEN ᴿᴬᵂ
-- PRIME: RBB BERLIN FERNSEHEN ᴿᴬᵂ
-- PRIME: RBB BRANDENBURG ᴿᴬᵂ
-- PRIME: RED BULL TV ᴿᴬᵂ
-- PRIME: RIVER MONSTERS ᴿᴬᵂ
-- PRIME: ROMANCE TV ᴿᴬᵂ
-- PRIME: SAT.1 EMOTIONS ᴿᴬᵂ
-- PRIME: SCOOORE ᴿᴬᵂ
-- PRIME: SILVERLINE TV DE ᴿᴬᵂ
-- PRIME: SPIEGEL GESCHICHTE ᴿᴬᵂ
-- PRIME: SPIEGEL TV KONFLIKTE ᴿᴬᵂ
-- PRIME: SPORTDIGITAL DE ᴿᴬᵂ
-- PRIME: SR FERNSEHEN ᴿᴬᵂ
-- PRIME: STINGRAY CLASSICA ᴿᴬᵂ
-- PRIME: SWR FERNSEHEN BW ᴿᴬᵂ
-- PRIME: SWR FERNSEHEN RP ᴿᴬᵂ
-- PRIME: TAGESSCHAU24 ᴿᴬᵂ
-- PRIME: TELE5 ᴿᴬᵂ
-- PRIME: TERRA MATER WILD ᴿᴬᵂ
-- PRIME: THE REAL HOUSEWIVES ᴿᴬᵂ
-- PRIME: THE WICKED TUNA CHANNEL ᴿᴬᵂ
-- PRIME: TLC ᴿᴬᵂ
-- PRIME: TOP CHEF ᴿᴬᵂ
-- PRIME: TOP GEAR ᴿᴬᵂ
-- PRIME: TOP SCI-FI ᴿᴬᵂ
-- PRIME: TOP TRUE CRIME ᴿᴬᵂ
-- PRIME: TRAILERS ᴿᴬᵂ
-- PRIME: TÄTERJAGD (CRIME SCENE SOLVERS) ᴿᴬᵂ
-- PRIME: UNSOLVED MYSTERIES ᴿᴬᵂ
-- PRIME: WDR BIELEFELD ᴿᴬᵂ
-- PRIME: WDR BONN ᴿᴬᵂ
-- PRIME: WDR DORTMUND ᴿᴬᵂ
-- PRIME: WDR DUISBURG ᴿᴬᵂ
-- PRIME: WDR DÜSSELDORF ᴿᴬᵂ
-- PRIME: WDR ESSEN ᴿᴬᵂ
-- PRIME: WDR KÖLN ᴿᴬᵂ
-- PRIME: WDR MÜNSTER ᴿᴬᵂ
-- PRIME: WDR SIEGEN ᴿᴬᵂ
-- PRIME: WDR WUPPERTAL ᴿᴬᵂ
-- PRIME: WELT ᴿᴬᵂ
-- PRIME: X-FACTOR: DAS UNFASSBARE ᴿᴬᵂ
-- PRIME: XENA WARRIOR PRINCESS ᴿᴬᵂ
-- PRIME: YU-GI-OH! ᴿᴬᵂ
-- PRIME: ZDF ᴿᴬᵂ
-- PRIME: ZDFINFO ᴿᴬᵂ
-- PRIME: ZDFNEO ᴿᴬᵂ
-
-### US| 24/7 ONEPLAY ᴿᴬᵂ ⁶⁰ᶠᵖˢ (125)
+### US| 24/7 ONEPLAY ᴿᴬᵂ ⁶⁰ᶠᵖˢ (124)
 
 - ##### KIDS ONEPLAY #####
 - ##### ONEPLAY ADVENTURE #####
@@ -17558,7 +16935,6 @@ The published file is a supplement. It contains only channels the provider guide
 - US: ONEPLAY - Saw ᴿᴬᵂ
 - US: ONEPLAY - Scream ᴿᴬᵂ
 - US: ONEPLAY - SpiderMan ᴿᴬᵂ
-- US: ONEPLAY - Star Wars ᴿᴬᵂ
 - US: ONEPLAY - The Dark Knight ᴿᴬᵂ
 - US: ONEPLAY - The Expendables ᴿᴬᵂ
 - US: ONEPLAY - The Twilight ᴿᴬᵂ
@@ -17915,7 +17291,7 @@ The published file is a supplement. It contains only channels the provider guide
 - BU: TRAVELXP
 - BU: VIAMEDIA TV
 
-### SE| PLAY+ PPV ⱽᴵᴾ (121)
+### SE| PLAY+ PPV ⱽᴵᴾ (120)
 
 - #### PLAY+ PPV ⱽᴵᴾ ####
 - #3 South Carolina vs #1 SMU (Quarterfinal) @ Dec 5 00:55 :TeliaPlay SE 54
@@ -17983,7 +17359,6 @@ The published file is a supplement. It contains only channels the provider guide
 - F1: Abu Dhabi GP vs Traning 2 @ Dec 4 13:55 :TeliaPlay SE 13
 - FIS Alpine Ski: Stortlopp (H) @ Dec 4 18:50 :TeliaPlay SE 27
 - Florida A&M vs Norfolk State @ Dec 5 02:25 :TeliaPlay SE 69
-- Formula 2: Abu Dhabi vs Kval @ Dec 4 11:55 :TeliaPlay SE 08
 - Formula 2: Abu Dhabi vs Traning @ Dec 4 08:05 :TeliaPlay SE 01
 - Fri, 12_4 vs The Rich Eisen Show @ Dec 4 17:55 :TeliaPlay SE 21
 - Grambling State vs Tennessee State @ Dec 4 23:55 :TeliaPlay SE 49
@@ -18399,242 +17774,6 @@ The published file is a supplement. It contains only channels the provider guide
 - Ice Hockey: Storhamar 2 vs Manglerud Star Ishockey, IL :Tv2Play NO 20
 - Ice Hockey: Tromsø vs Manglerud Star @ Dec 4 18:55 :Tv2Play NO 05
 
-### ID| VISION+ (115)
-
-- ####### VISION+ #######
-- V+: ABC AUSTRALIA
-- V+: AL QURAN AL KAREEM
-- V+: ALJAZEERA
-- V+: ANHUI
-- V+: ANIMAX
-- V+: ANTV
-- V+: ARIRANG
-- V+: AXN
-- V+: BALI TV
-- V+: BANDUNG TV
-- V+: BBC EARTH
-- V+: BBC WORLD NEWS
-- V+: BEIN SPORTS
-- V+: BEIN SPORTS 2
-- V+: BEIN SPORTS 3
-- V+: BEIN SPORTS 4
-- V+: BEIN SPORTS 5
-- V+: BLOOMBERG
-- V+: BTV
-- V+: BUDDY STAR
-- V+: CBEEBIES
-- V+: CCM
-- V+: CELEBRITIES TV
-- V+: CELESTIAL MOVIES
-- V+: CGTN
-- V+: CGTN DOCUMENTARY
-- V+: CHANNEL NEWS ASIA
-- V+: CINEEDGE
-- V+: CRIME INVESTIGATION
-- V+: DAAI TV
-- V+: DMI TV
-- V+: DRAMA WORLD
-- V+: DREAM WORKS
-- V+: DW
-- V+: ENTERTAINMENT
-- V+: EWTN
-- V+: FIGHT SPORTS
-- V+: FOOD TRAVEL
-- V+: FRANCE 24
-- V+: GALAXY
-- V+: GALAXY PREMIUM
-- V+: GLOBAL TREKKER
-- V+: GTV
-- V+: GTV WORLD
-- V+: HANACARAKA TV
-- V+: HISTORY
-- V+: HITS
-- V+: HITS MOVIES
-- V+: HUNAN TV
-- V+: IDX
-- V+: IMC (INDONESIA MOVIE CHANNEL)
-- V+: INEWS
-- V+: JAK TV
-- V+: JIANGSU TV
-- V+: JTV
-- V+: KIDS TV
-- V+: KIX
-- V+: KOMPAS TV
-- V+: LIFE
-- V+: LIFETIME
-- V+: LOVE NATURE
-- V+: MDTV
-- V+: METRO TV
-- V+: MNCTV
-- V+: MNCTV WORLD
-- V+: MOONBUG
-- V+: MUSIC TV
-- V+: MUSLIM TV
-- V+: NHK
-- V+: NHK WORLD PREMIUM
-- V+: NICK
-- V+: NICK JR
-- V+: ONE
-- V+: ORIGINALS
-- V+: OUTDOOR CHANNEL
-- V+: R+ LIVE
-- V+: RCTI
-- V+: RCTI WORLD
-- V+: REFORMED 21
-- V+: ROCK ACTION
-- V+: ROCK ENTERTAINMENT
-- V+: RT
-- V+: RTV
-- V+: SHANGHAI DRAGON
-- V+: SINDONEWS
-- V+: SOCCER CHANNEL
-- V+: SPORTSTARS
-- V+: SPORTSTARS 2
-- V+: SPOTV 1
-- V+: SPOTV 2
-- V+: STUDIO UNIVERSAL
-- V+: SUPERRIX
-- V+: THRILL
-- V+: TRANS 7
-- V+: TRANS TV
-- V+: TRT WORLD
-- V+: TV 9
-- V+: TV MU
-- V+: TV5MONDE
-- V+: TVN
-- V+: TVN MOVIES
-- V+: TVONE
-- V+: TVRI
-- V+: UNIQUES
-- V+: V+ LIVE
-- V+: V+ LIVE 2
-- V+: V+ LIVE 3
-- V+: V+ LIVE 4
-- V+: V+ LIVE 5
-- V+: V+ SPORTS
-- V+: VISION PRIME
-- V+: XING KONG TV
-- V+: ZEE BIOSKOP
-- V+: ZOO MOO
-
-### US| 24/7 ACTION/ADVENTURE ᴿᴬᵂ ⁶⁰ᶠᵖˢ (115)
-
-- ## 24/7 ACTION/ADVENTURE ᴿᴬᵂ ⁶⁰ᶠᵖˢ ##
-- 24/7: 24
-- 24/7: ALIAS
-- 24/7: AMAZING STORIES
-- 24/7: AMPHIBIA
-- 24/7: ANDROMEDA
-- 24/7: ATLANTIS
-- 24/7: AUSSIE GOLD HUNTERS
-- 24/7: BATWOMAN
-- 24/7: BETAAL
-- 24/7: BEWARE THE BATMAN
-- 24/7: BLACK CLOVER
-- 24/7: BRAQUO
-- 24/7: BURN NOTICE
-- 24/7: CLEANERS
-- 24/7: COBRA KAI
-- 24/7: COMRADE DETECTIVE
-- 24/7: CONTINUUM
-- 24/7: COPPER
-- 24/7: CROSSING LINES
-- 24/7: CURSED
-- 24/7: DANIEL BOONE
-- 24/7: DARK ANGEL
-- 24/7: DARKWING DUCK
-- 24/7: DC'S LEGENDS OF TOMORROW
-- 24/7: DIE HART
-- 24/7: DINOTRUX
-- 24/7: DOCTOR WHO
-- 24/7: DORORO
-- 24/7: ENDLINGS
-- 24/7: FALLING SKIES
-- 24/7: FANBOY AND CHUM CHUM
-- 24/7: FARSCAPE
-- 24/7: FEAR THE WALKING DEAD
-- 24/7: HANNA
-- 24/7: HAP AND LEONARD
-- 24/7: HELL ON WHEELS
-- 24/7: HERCULES: THE LEGENDARY JOURNEYS
-- 24/7: HUMAN TARGET
-- 24/7: INCORPORATED
-- 24/7: INTELLIGENCE
-- 24/7: INTO THE BADLANDS
-- 24/7: JACK OF ALL TRADES
-- 24/7: JACKIE CHAN ADVENTURES
-- 24/7: JERICHO
-- 24/7: JONAS
-- 24/7: JUSTICE LEAGUE
-- 24/7: KICKIN' IT
-- 24/7: KILLJOYS
-- 24/7: KIM POSSIBLE
-- 24/7: KNIGHTFALL
-- 24/7: KRYPTON
-- 24/7: LA FEMME NIKITA
-- 24/7: LAST RESORT
-- 24/7: LEGO NEXO KNIGHTS
-- 24/7: LETHAL WEAPON
-- 24/7: LOST
-- 24/7: MARCO POLO
-- 24/7: MARTIN MYSTERY
-- 24/7: MARVEL'S THE PUNISHER
-- 24/7: MERLIN
-- 24/7: MISFITS OF SCIENCE
-- 24/7: NCIS
-- 24/7: NCIS: LOS ANGELES
-- 24/7: NCIS: NEW ORLEANS
-- 24/7: PAIR OF KINGS
-- 24/7: PLUNDERER
-- 24/7: PRIMEVAL
-- 24/7: PRISON BREAK
-- 24/7: QUANTUM LEAP
-- 24/7: RADIANT
-- 24/7: RIVER MONSTERS
-- 24/7: ROME
-- 24/7: RUNNING WILD WITH BEAR GRYLLS
-- 24/7: SAMURAI JACK
-- 24/7: SANCTUARY
-- 24/7: SCARECROW AND MRS. KING
-- 24/7: SCORPION
-- 24/7: SEAL TEAM
-- 24/7: SINBAD
-- 24/7: SLIDERS
-- 24/7: SMALLVILLE
-- 24/7: SONIC BOOM
-- 24/7: STAR TREK: DEEP SPACE NINE
-- 24/7: STAR TREK: ENTERPRISE
-- 24/7: STAR WARS REBELS
-- 24/7: STAR WARS: THE CLONE WARS
-- 24/7: STARGATE ATLANTIS
-- 24/7: STARGATE SG-1
-- 24/7: STARGIRL
-- 24/7: STARHUNTER REDUX
-- 24/7: STATIC SHOCK
-- 24/7: TAKEN
-- 24/7: TEENAGE BOUNTY HUNTERS
-- 24/7: TEXAS RANGER
-- 24/7: THE DEAD LANDS
-- 24/7: THE DETECTIVES
-- 24/7: THE GIFTED
-- 24/7: THE LAST KINGDOM
-- 24/7: THE LEGEND OF BRUCE LEE
-- 24/7: THE LIBRARIANS
-- 24/7: THE REAL GHOSTBUSTERS
-- 24/7: THE SUPER HERO SQUAD SHOW
-- 24/7: THE UMBRELLA ACADEMY
-- 24/7: THE WILD WILD WEST
-- 24/7: THEN CAME BRONSON
-- 24/7: THUNDERBIRDS ARE GO!
-- 24/7: TIN MAN
-- 24/7: TITANS
-- 24/7: TORCHWOOD
-- 24/7: ULTIMATE BEASTMASTER
-- 24/7: VIKINGS
-- 24/7: WICKED TUNA
-- 24/7: WYNONNA EARP
-- 24/7: YOUNG JUSTICE
-
 ### DE| 24/7 CINEMA PPV HD/4K (113)
 
 - ###### VIP BOX FILME ######
@@ -18751,7 +17890,354 @@ The published file is a supplement. It contains only channels the provider guide
 - DE: TWO AND A HALF MAN 2 4K
 - DE: TWO AND A HALF MAN 4K
 
-### IT| CINEMA HD/4K (113)
+### DE| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ (113)
+
+- PRIME: 3SAT ᴿᴬᵂ
+- PRIME: AMASIA ᴿᴬᵂ
+- PRIME: AMERICAN CRIMES ᴿᴬᵂ
+- PRIME: ARD PLUS KRIMI ᴿᴬᵂ
+- PRIME: ARD PLUS LINDENSTRASSE ᴿᴬᵂ
+- PRIME: ARD-ALPHA ᴿᴬᵂ
+- PRIME: ARTE ᴿᴬᵂ
+- PRIME: AXN BLACK ᴿᴬᵂ
+- PRIME: AXN WHITE ᴿᴬᵂ
+- PRIME: BBC FOOD ᴿᴬᵂ
+- PRIME: BBC HISTORY ᴿᴬᵂ
+- PRIME: BBC TRAVEL ᴿᴬᵂ
+- PRIME: BERGBLICK ᴿᴬᵂ
+- PRIME: BIONIC WOMAN ᴿᴬᵂ
+- PRIME: BLOOMBERG ORIGINALS ᴿᴬᵂ
+- PRIME: BLOOMBERG TV+ ᴿᴬᵂ
+- PRIME: BR FERNSEHEN NORD ᴿᴬᵂ
+- PRIME: BR FERNSEHEN SÜD ᴿᴬᵂ
+- PRIME: CNN HEADLINES ᴿᴬᵂ
+- PRIME: CNN INTERNATIONAL ᴿᴬᵂ
+- PRIME: CRIME + INVESTIGATION PLAY ᴿᴬᵂ
+- PRIME: CRIME SCENE TV | DE ᴿᴬᵂ
+- PRIME: CURIOSITY NOW ᴿᴬᵂ
+- PRIME: DAS ERSTE ᴿᴬᵂ
+- PRIME: DATELINE 24/7 ᴿᴬᵂ
+- PRIME: DEFA TV ᴿᴬᵂ
+- PRIME: DR. G: MEDICAL EXAMINER ᴿᴬᵂ
+- PRIME: EIN ENGEL AUF ERDEN ᴿᴬᵂ
+- PRIME: ESPORTSONE ᴿᴬᵂ
+- PRIME: EURONEWS DEUTSCH ᴿᴬᵂ
+- PRIME: FAIL ARMY DE ᴿᴬᵂ
+- PRIME: FILMGOLD ᴿᴬᵂ
+- PRIME: FILMRISE BINGE WATCH ᴿᴬᵂ
+- PRIME: FILMRISE TRUE CRIME ᴿᴬᵂ
+- PRIME: FIX&FOXI TV ᴿᴬᵂ
+- PRIME: GOLDSTAR TV ᴿᴬᵂ
+- PRIME: GRJNGO - WESTERNFILME ᴿᴬᵂ
+- PRIME: GUTE LAUNE ᴿᴬᵂ
+- PRIME: H&C TV ᴿᴬᵂ
+- PRIME: HEIMATKANAL ᴿᴬᵂ
+- PRIME: HELL'S KITCHEN ᴿᴬᵂ
+- PRIME: HGTV ᴿᴬᵂ
+- PRIME: HISTORY PLAY ᴿᴬᵂ
+- PRIME: HOT ONES ᴿᴬᵂ
+- PRIME: HR-FERNSEHEN ᴿᴬᵂ
+- PRIME: INSPECTOR GADGET ᴿᴬᵂ
+- PRIME: IRONSIDE ᴿᴬᵂ
+- PRIME: JUDY JUSTICE ᴿᴬᵂ
+- PRIME: KABEL EINS CLASSICS ᴿᴬᵂ
+- PRIME: LADYKRACHER ᴿᴬᵂ
+- PRIME: LOVE THE PLANET ᴿᴬᵂ
+- PRIME: MADE IN CHELSEA ᴿᴬᵂ
+- PRIME: MAGELLANTV NOW ᴿᴬᵂ
+- PRIME: MAVTV INTERNATIONAL ᴿᴬᵂ
+- PRIME: MDR SACHSEN ᴿᴬᵂ
+- PRIME: MDR SACHSEN-ANHALT ᴿᴬᵂ
+- PRIME: MDR THÜRINGEN ᴿᴬᵂ
+- PRIME: MEET, MARRY, MURDER ᴿᴬᵂ
+- PRIME: MORE THAN SPORTS TV ᴿᴬᵂ
+- PRIME: MOTORVISION DE ᴿᴬᵂ
+- PRIME: MOTORVISION.TV ᴿᴬᵂ
+- PRIME: MOVIESPHERE BY LIONSGATE ᴿᴬᵂ
+- PRIME: MV CLASSIC ᴿᴬᵂ
+- PRIME: MYTIME MOVIE NETWORK ᴿᴬᵂ
+- PRIME: NARUTO ᴿᴬᵂ
+- PRIME: NATUR ᴿᴬᵂ
+- PRIME: NAUTICAL CHANNEL DE ᴿᴬᵂ
+- PRIME: NBC NEWS NOW ᴿᴬᵂ
+- PRIME: NDR FERNSEHEN HH ᴿᴬᵂ
+- PRIME: NDR FERNSEHEN MV ᴿᴬᵂ
+- PRIME: NDR FERNSEHEN NDS ᴿᴬᵂ
+- PRIME: NDR FERNSEHEN SH ᴿᴬᵂ
+- PRIME: ONE ᴿᴬᵂ
+- PRIME: OUTTV ᴿᴬᵂ
+- PRIME: PHOENIX ᴿᴬᵂ
+- PRIME: PRIME ᴿᴬᵂ
+- PRIME: PROFILING PARIS ᴿᴬᵂ
+- PRIME: PROSIEBEN FUN ᴿᴬᵂ
+- PRIME: RADIO BREMEN ᴿᴬᵂ
+- PRIME: RBB BERLIN FERNSEHEN ᴿᴬᵂ
+- PRIME: RBB BRANDENBURG ᴿᴬᵂ
+- PRIME: RED BULL TV ᴿᴬᵂ
+- PRIME: RIVER MONSTERS ᴿᴬᵂ
+- PRIME: ROMANCE TV ᴿᴬᵂ
+- PRIME: SAT.1 EMOTIONS ᴿᴬᵂ
+- PRIME: SCOOORE ᴿᴬᵂ
+- PRIME: SILVERLINE TV DE ᴿᴬᵂ
+- PRIME: SPIEGEL GESCHICHTE ᴿᴬᵂ
+- PRIME: SPIEGEL TV KONFLIKTE ᴿᴬᵂ
+- PRIME: SPORTDIGITAL DE ᴿᴬᵂ
+- PRIME: SR FERNSEHEN ᴿᴬᵂ
+- PRIME: STINGRAY CLASSICA ᴿᴬᵂ
+- PRIME: SWR FERNSEHEN BW ᴿᴬᵂ
+- PRIME: SWR FERNSEHEN RP ᴿᴬᵂ
+- PRIME: TAGESSCHAU24 ᴿᴬᵂ
+- PRIME: TELE5 ᴿᴬᵂ
+- PRIME: TERRA MATER WILD ᴿᴬᵂ
+- PRIME: THE REAL HOUSEWIVES ᴿᴬᵂ
+- PRIME: THE WICKED TUNA CHANNEL ᴿᴬᵂ
+- PRIME: TLC ᴿᴬᵂ
+- PRIME: TOP CHEF ᴿᴬᵂ
+- PRIME: TOP GEAR ᴿᴬᵂ
+- PRIME: TOP SCI-FI ᴿᴬᵂ
+- PRIME: TOP TRUE CRIME ᴿᴬᵂ
+- PRIME: TRAILERS ᴿᴬᵂ
+- PRIME: TÄTERJAGD (CRIME SCENE SOLVERS) ᴿᴬᵂ
+- PRIME: UNSOLVED MYSTERIES ᴿᴬᵂ
+- PRIME: X-FACTOR: DAS UNFASSBARE ᴿᴬᵂ
+- PRIME: XENA WARRIOR PRINCESS ᴿᴬᵂ
+- PRIME: YU-GI-OH! ᴿᴬᵂ
+- PRIME: ZDF ᴿᴬᵂ
+- PRIME: ZDFINFO ᴿᴬᵂ
+- PRIME: ZDFNEO ᴿᴬᵂ
+
+### ID| VISION+ (113)
+
+- ####### VISION+ #######
+- V+: ABC AUSTRALIA
+- V+: AL QURAN AL KAREEM
+- V+: ALJAZEERA
+- V+: ANHUI
+- V+: ANIMAX
+- V+: ANTV
+- V+: ARIRANG
+- V+: AXN
+- V+: BALI TV
+- V+: BANDUNG TV
+- V+: BBC EARTH
+- V+: BBC WORLD NEWS
+- V+: BEIN SPORTS
+- V+: BEIN SPORTS 2
+- V+: BEIN SPORTS 3
+- V+: BEIN SPORTS 4
+- V+: BEIN SPORTS 5
+- V+: BLOOMBERG
+- V+: BTV
+- V+: BUDDY STAR
+- V+: CBEEBIES
+- V+: CCM
+- V+: CELEBRITIES TV
+- V+: CELESTIAL MOVIES
+- V+: CGTN
+- V+: CGTN DOCUMENTARY
+- V+: CHANNEL NEWS ASIA
+- V+: CINEEDGE
+- V+: CRIME INVESTIGATION
+- V+: DAAI TV
+- V+: DMI TV
+- V+: DRAMA WORLD
+- V+: DREAM WORKS
+- V+: DW
+- V+: ENTERTAINMENT
+- V+: EWTN
+- V+: FIGHT SPORTS
+- V+: FOOD TRAVEL
+- V+: FRANCE 24
+- V+: GALAXY
+- V+: GALAXY PREMIUM
+- V+: GLOBAL TREKKER
+- V+: GTV
+- V+: GTV WORLD
+- V+: HANACARAKA TV
+- V+: HISTORY
+- V+: HITS
+- V+: HITS MOVIES
+- V+: HUNAN TV
+- V+: IDX
+- V+: IMC (INDONESIA MOVIE CHANNEL)
+- V+: INEWS
+- V+: JAK TV
+- V+: JIANGSU TV
+- V+: JTV
+- V+: KIDS TV
+- V+: KOMPAS TV
+- V+: LIFE
+- V+: LIFETIME
+- V+: LOVE NATURE
+- V+: MDTV
+- V+: METRO TV
+- V+: MNCTV
+- V+: MNCTV WORLD
+- V+: MOONBUG
+- V+: MUSIC TV
+- V+: MUSLIM TV
+- V+: NHK
+- V+: NHK WORLD PREMIUM
+- V+: NICK
+- V+: NICK JR
+- V+: ONE
+- V+: ORIGINALS
+- V+: OUTDOOR CHANNEL
+- V+: R+ LIVE
+- V+: RCTI
+- V+: RCTI WORLD
+- V+: REFORMED 21
+- V+: ROCK ACTION
+- V+: ROCK ENTERTAINMENT
+- V+: RT
+- V+: RTV
+- V+: SHANGHAI DRAGON
+- V+: SINDONEWS
+- V+: SOCCER CHANNEL
+- V+: SPORTSTARS
+- V+: SPORTSTARS 2
+- V+: SPOTV 1
+- V+: SPOTV 2
+- V+: STUDIO UNIVERSAL
+- V+: SUPERRIX
+- V+: THRILL
+- V+: TRANS 7
+- V+: TRANS TV
+- V+: TRT WORLD
+- V+: TV 9
+- V+: TV MU
+- V+: TV5MONDE
+- V+: TVN
+- V+: TVN MOVIES
+- V+: TVONE
+- V+: TVRI
+- V+: UNIQUES
+- V+: V+ LIVE
+- V+: V+ LIVE 2
+- V+: V+ LIVE 3
+- V+: V+ LIVE 4
+- V+: V+ LIVE 5
+- V+: V+ SPORTS
+- V+: VISION PRIME
+- V+: ZEE BIOSKOP
+- V+: ZOO MOO
+
+### DE| JOYN ᴿᴬᵂ (112)
+
+- ##### JOYN ᴿᴬᵂ ᴰᴱ #####
+- JOYN: 3SAT ᴿᴬᵂ
+- JOYN: ALLGÄU.TV ᴿᴬᵂ
+- JOYN: ARD PLUS KRIMI DE ᴿᴬᵂ
+- JOYN: ARD PLUS LINDENSTRASSE ᴿᴬᵂ
+- JOYN: ARD-ALPHA ᴿᴬᵂ
+- JOYN: ARTE ᴿᴬᵂ
+- JOYN: AUGSBURG.TV ᴿᴬᵂ
+- JOYN: BEST OF STAND UP COMEDY ᴿᴬᵂ
+- JOYN: BIG BROTHER CLASSICS ᴿᴬᵂ
+- JOYN: BLOOMBERG ᴿᴬᵂ
+- JOYN: BR FERNSEHEN NORD ᴿᴬᵂ
+- JOYN: BR FERNSEHEN SÜD ᴿᴬᵂ
+- JOYN: CNBC ᴿᴬᵂ
+- JOYN: CNN INTERNATIONAL ᴿᴬᵂ
+- JOYN: COMEDY & SHOWS ᴿᴬᵂ
+- JOYN: COMEDY CENTRAL ᴿᴬᵂ
+- JOYN: CURIOSITY NOW ᴿᴬᵂ
+- JOYN: DAS ERSTE ᴿᴬᵂ
+- JOYN: DEFA TV ᴿᴬᵂ
+- JOYN: DELUXE MUSIC ᴿᴬᵂ
+- JOYN: DF1-DE-HD ᴿᴬᵂ
+- JOYN: DMAX ᴿᴬᵂ
+- JOYN: DYN SPORTMIX ᴿᴬᵂ
+- JOYN: ELF ᴿᴬᵂ
+- JOYN: EURONEWS ᴿᴬᵂ
+- JOYN: EUROSPORT 1 ᴿᴬᵂ
+- JOYN: FARMLAND TV ᴿᴬᵂ
+- JOYN: FILMGOLD ᴿᴬᵂ
+- JOYN: FRANKEN FERNSEHEN ᴿᴬᵂ
+- JOYN: FREE COMEDY DE ᴿᴬᵂ
+- JOYN: GRJNGO ᴿᴬᵂ
+- JOYN: HESSISCHER RUNDFUNK ᴿᴬᵂ
+- JOYN: HGTV ᴿᴬᵂ
+- JOYN: JUST COOKING ᴿᴬᵂ
+- JOYN: JUST FISHING ᴿᴬᵂ
+- JOYN: KABEL EINS DOKU ᴿᴬᵂ
+- JOYN: KABEL EINS ᴿᴬᵂ
+- JOYN: LANDLUST-TV ᴿᴬᵂ
+- JOYN: MDR SACHSEN ᴿᴬᵂ
+- JOYN: MDR SACHSEN-ANHALT ᴿᴬᵂ
+- JOYN: MDR THÜRINGEN ᴿᴬᵂ
+- JOYN: MOTORVISION CLASSIC ᴿᴬᵂ
+- JOYN: MOTORVISION MORE THAN SPORTS ᴿᴬᵂ
+- JOYN: MOTORVISION ᴿᴬᵂ
+- JOYN: MOVIEDOME FAMILY ᴿᴬᵂ
+- JOYN: MOVIEDOME ᴿᴬᵂ
+- JOYN: MTV ᴿᴬᵂ
+- JOYN: MÜNCHEN TV ᴿᴬᵂ
+- JOYN: N24 DOKU ᴿᴬᵂ
+- JOYN: NARUTO-HD ᴿᴬᵂ
+- JOYN: NDR HAMBURG ᴿᴬᵂ
+- JOYN: NDR MECKLENBURG-VORPOMMERN ᴿᴬᵂ
+- JOYN: NDR NIEDERSACHSEN ᴿᴬᵂ
+- JOYN: NDR SCHLESWIG-HOLSTEIN ᴿᴬᵂ
+- JOYN: NFL NETWORK ᴿᴬᵂ
+- JOYN: NICKELODEON ᴿᴬᵂ
+- JOYN: NIEDERBAYERN TV DEGGENDORF-STRAUBING ᴿᴬᵂ
+- JOYN: NIEDERBAYERN TV LANDSHUT ᴿᴬᵂ
+- JOYN: NIEDERBAYERN TV PASSAU ᴿᴬᵂ
+- JOYN: OBERPFALZ TV ᴿᴬᵂ
+- JOYN: ONE TERRA ᴿᴬᵂ
+- JOYN: ONE ᴿᴬᵂ
+- JOYN: OUTTV ᴿᴬᵂ
+- JOYN: PHOENIX ᴿᴬᵂ
+- JOYN: PROSIEBEN MAXX ᴿᴬᵂ
+- JOYN: PROSIEBEN ᴿᴬᵂ
+- JOYN: RADIO BREMEN ᴿᴬᵂ
+- JOYN: RBB BERLIN ᴿᴬᵂ
+- JOYN: RBB BRANDENBURG ᴿᴬᵂ
+- JOYN: RED BULL TV ᴿᴬᵂ
+- JOYN: REGIO TV SCHWABEN ᴿᴬᵂ
+- JOYN: REGIONAL FERNSEHEN OBERBAYERN ᴿᴬᵂ
+- JOYN: RIC ᴿᴬᵂ
+- JOYN: SAT.1 BAYERN ᴿᴬᵂ
+- JOYN: SAT.1 GOLD ᴿᴬᵂ
+- JOYN: SAT.1 HAMBURG / SCHLESWIG-HOLSTEIN ᴿᴬᵂ
+- JOYN: SAT.1 NIEDERSACHSEN / BREMEN ᴿᴬᵂ
+- JOYN: SAT.1 NRW ᴿᴬᵂ
+- JOYN: SAT.1 RHEINLAND-PFALZ / HESSEN ᴿᴬᵂ
+- JOYN: SAT.1 ᴿᴬᵂ
+- JOYN: SCOOORE-HD ᴿᴬᵂ
+- JOYN: SERIENKLASSIKER ᴿᴬᵂ
+- JOYN: SIXX ᴿᴬᵂ
+- JOYN: SPIEGEL TV KONFLIKTE ᴿᴬᵂ
+- JOYN: SPORT1 ᴿᴬᵂ
+- JOYN: SR ᴿᴬᵂ
+- JOYN: STARS IN GEFAHR ᴿᴬᵂ
+- JOYN: SWR BADEN-WÜRTTEMBERG ᴿᴬᵂ
+- JOYN: SWR RHEINLAND-PFALZ ᴿᴬᵂ
+- JOYN: TAGESSCHAU 24 ᴿᴬᵂ
+- JOYN: TELE 5 ᴿᴬᵂ
+- JOYN: TENNIS CHANNEL ᴿᴬᵂ
+- JOYN: TERRA MATER WILD ᴿᴬᵂ
+- JOYN: TLC ᴿᴬᵂ
+- JOYN: TOP FILME ᴿᴬᵂ
+- JOYN: TOP SCI-FI ᴿᴬᵂ
+- JOYN: TOP SERIEN ᴿᴬᵂ
+- JOYN: TV MAINFRANKEN ᴿᴬᵂ
+- JOYN: TV OBERFRANKEN ᴿᴬᵂ
+- JOYN: TV.INGOLSTADT ᴿᴬᵂ
+- JOYN: TVA OSTBAYERN ᴿᴬᵂ
+- JOYN: WEDOTV BIG STORIES ᴿᴬᵂ
+- JOYN: WEDOTV MOVIES ᴿᴬᵂ
+- JOYN: WEDOTV-SPORTS ᴿᴬᵂ
+- JOYN: WORLD OF FREESPORTS ᴿᴬᵂ
+- JOYN: XPLORE ᴿᴬᵂ
+- JOYN: YU-GI-OH ᴿᴬᵂ
+- JOYN: ZDF INFO ᴿᴬᵂ
+- JOYN: ZDF NEO ᴿᴬᵂ
+- JOYN: ZDF ᴿᴬᵂ
+- JOYN: ZEE ONE ᴿᴬᵂ
+
+### IT| CINEMA HD/4K (112)
 
 - IT: 20thCenturyFox 4K
 - IT: American Dad 24H
@@ -18857,7 +18343,6 @@ The published file is a supplement. It contains only channels the provider guide
 - IT: Sky Primafila Premiere 8 4K
 - IT: Sky Primafila Premiere 9 4K
 - IT: Sky Primafila Premiere Vetrina HD
-- IT: Star Wars Channel 4K
 - IT: Super Pigiamini 4K
 - IT: Terminator Channel 4K
 - IT: The Big Bang Theory 4K
@@ -18982,119 +18467,119 @@ The published file is a supplement. It contains only channels the provider guide
 - 24/7: WHAT'S HAPPENING!!
 - 24/7: WKRP IN CINCINNATI
 
-### FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ (111)
+### US| 24/7 ACTION/ADVENTURE ᴿᴬᵂ ⁶⁰ᶠᵖˢ (111)
 
-- #### FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ ####
-- VIP: CANAL+ F1 ᴿᴬᵂ
-- VIP: CANAL+ LIVE 1 ᴴᴰ
-- VIP: CANAL+ LIVE 1 ᴿᴬᵂ
-- VIP: CANAL+ LIVE 10 ᴴᴰ
-- VIP: CANAL+ LIVE 10 ᴿᴬᵂ
-- VIP: CANAL+ LIVE 11 ᴴᴰ
-- VIP: CANAL+ LIVE 11 ᴿᴬᵂ
-- VIP: CANAL+ LIVE 12 ᴴᴰ
-- VIP: CANAL+ LIVE 12 ᴿᴬᵂ
-- VIP: CANAL+ LIVE 13 ᴴᴰ
-- VIP: CANAL+ LIVE 13 ᴿᴬᵂ
-- VIP: CANAL+ LIVE 14 ᴴᴰ
-- VIP: CANAL+ LIVE 14 ᴿᴬᵂ
-- VIP: CANAL+ LIVE 15 ᴴᴰ
-- VIP: CANAL+ LIVE 15 ᴿᴬᵂ
-- VIP: CANAL+ LIVE 16 ᴴᴰ
-- VIP: CANAL+ LIVE 16 ᴿᴬᵂ
-- VIP: CANAL+ LIVE 17 ᴴᴰ
-- VIP: CANAL+ LIVE 17 ᴿᴬᵂ
-- VIP: CANAL+ LIVE 18 ᴴᴰ
-- VIP: CANAL+ LIVE 18 ᴿᴬᵂ
-- VIP: CANAL+ LIVE 19 ᴴᴰ
-- VIP: CANAL+ LIVE 19 ᴿᴬᵂ
-- VIP: CANAL+ LIVE 2 ᴴᴰ
-- VIP: CANAL+ LIVE 2 ᴿᴬᵂ
-- VIP: CANAL+ LIVE 3 ᴴᴰ
-- VIP: CANAL+ LIVE 3 ᴿᴬᵂ
-- VIP: CANAL+ LIVE 4 ᴿᴬᵂ
-- VIP: CANAL+ LIVE 5 ᴴᴰ
-- VIP: CANAL+ LIVE 5 ᴿᴬᵂ
-- VIP: CANAL+ LIVE 6 ᴴᴰ
-- VIP: CANAL+ LIVE 6 ᴿᴬᵂ
-- VIP: CANAL+ LIVE 7 ᴴᴰ
-- VIP: CANAL+ LIVE 7 ᴿᴬᵂ
-- VIP: CANAL+ LIVE 8 ᴴᴰ
-- VIP: CANAL+ LIVE 8 ᴿᴬᵂ
-- VIP: CANAL+ LIVE 9 ᴴᴰ
-- VIP: CANAL+ LIVE 9 ᴿᴬᵂ
-- VIP: CANAL+ SPORT 1 ᴴᴰ
-- VIP: CANAL+ SPORT 2 ᴴᴰ
-- VIP: CANAL+ SPORT 3 ᴴᴰ
-- VIP: CANAL+ SPORT 4 ᴴᴰ
-- VIP: CANAL+ SPORT 5 ᴴᴰ
-- VIP: CRTV SPORTS
-- VIP: EQUIDIA RACING 1
-- VIP: EQUIDIA RACING 2
-- VIP: EQUIDIA RACING 3
-- VIP: EQUIDIA RACING 4
-- VIP: EQUIDIA RACING 5
-- VIP: EQUIDIA RACING 6
-- VIP: EQUIDIA RACING 7
-- VIP: EQUIDIA RACING 8
-- VIP: EQUIDIA RACING GALOP
-- VIP: EQUIDIA RACING MAG
-- VIP: EQUIDIA RACING TROT
-- VIP: EURO SPORT 360 10
-- VIP: EURO SPORT 360 11
-- VIP: EURO SPORT 360 12
-- VIP: EURO SPORT 360 13
-- VIP: EURO SPORT 360 14
-- VIP: EURO SPORT 360 15
-- VIP: EURO SPORT 360 16
-- VIP: EURO SPORT 360 9
-- VIP: FFF TV 1 PPV
-- VIP: FFF TV 2 PPV
-- VIP: FFF TV 3 PPV
-- VIP: FFF TV 4 PPV
-- VIP: FFF TV 5 PPV
-- VIP: FFF TV 6 PPV
-- VIP: FFF TV 7 PPV
-- VIP: FFF TV 8 PPV
-- VIP: FIGHTBOX ᴴᴰ
-- VIP: INFO SPORT AFR
-- VIP: LIGUE 1+ 1 ᴴᴰ
-- VIP: LIGUE 1+ 1 ᴿᴬᵂ
-- VIP: LIGUE 1+ 10 ᴿᴬᵂ
-- VIP: LIGUE 1+ 2 ᴴᴰ
-- VIP: LIGUE 1+ 2 ᴿᴬᵂ
-- VIP: LIGUE 1+ 3 ᴴᴰ
-- VIP: LIGUE 1+ 3 ᴿᴬᵂ
-- VIP: LIGUE 1+ 4 ᴴᴰ
-- VIP: LIGUE 1+ 4 ᴿᴬᵂ
-- VIP: LIGUE 1+ 5 ᴴᴰ
-- VIP: LIGUE 1+ 5 ᴿᴬᵂ
-- VIP: LIGUE 1+ 6 ᴴᴰ
-- VIP: LIGUE 1+ 6 ᴿᴬᵂ
-- VIP: LIGUE 1+ 7 ᴴᴰ
-- VIP: LIGUE 1+ 7 ᴿᴬᵂ
-- VIP: LIGUE 1+ 8 ᴴᴰ
-- VIP: LIGUE 1+ 8 ᴿᴬᵂ
-- VIP: LIGUE 1+ 9 ᴴᴰ
-- VIP: LIGUE 1+ 9 ᴿᴬᵂ
-- VIP: MULTI SPORTS 1 ᴴᴰ
-- VIP: MULTI SPORTS 2 ᴴᴰ
-- VIP: MULTI SPORTS 3 ᴴᴰ
-- VIP: MULTI SPORTS 4 ᴴᴰ
-- VIP: MULTI SPORTS 5 ᴴᴰ
-- VIP: NBA TV
-- VIP: RMC SPORT LIVE 3 ᴿᴬᵂ
-- VIP: RMC SPORT LIVE 4 ᴿᴬᵂ
-- VIP: RMC TALK INFO ᴿᴬᵂ
-- VIP: RMC TALK SPORT ᴴᴰ
-- VIP: RMC TALK SPORT ᴿᴬᵂ
-- VIP: RMC WOW ᴴᴰ
-- VIP: RMC WOW ᴿᴬᵂ
-- VIP: SUPER FOOTBALL
-- VIP: SUPER FOOTBALL PLUS
-- VIP: SUPER LA LIGA
-- VIP: SUPER PREMIER LEAGUE
-- VIP: W SPORT ᴴᴰ
+- ## 24/7 ACTION/ADVENTURE ᴿᴬᵂ ⁶⁰ᶠᵖˢ ##
+- 24/7: 24
+- 24/7: ALIAS
+- 24/7: AMAZING STORIES
+- 24/7: AMPHIBIA
+- 24/7: ANDROMEDA
+- 24/7: ATLANTIS
+- 24/7: AUSSIE GOLD HUNTERS
+- 24/7: BATWOMAN
+- 24/7: BETAAL
+- 24/7: BEWARE THE BATMAN
+- 24/7: BLACK CLOVER
+- 24/7: BRAQUO
+- 24/7: BURN NOTICE
+- 24/7: CLEANERS
+- 24/7: COBRA KAI
+- 24/7: COMRADE DETECTIVE
+- 24/7: CONTINUUM
+- 24/7: COPPER
+- 24/7: CROSSING LINES
+- 24/7: CURSED
+- 24/7: DANIEL BOONE
+- 24/7: DARK ANGEL
+- 24/7: DARKWING DUCK
+- 24/7: DC'S LEGENDS OF TOMORROW
+- 24/7: DIE HART
+- 24/7: DINOTRUX
+- 24/7: DORORO
+- 24/7: ENDLINGS
+- 24/7: FALLING SKIES
+- 24/7: FANBOY AND CHUM CHUM
+- 24/7: FARSCAPE
+- 24/7: FEAR THE WALKING DEAD
+- 24/7: HANNA
+- 24/7: HAP AND LEONARD
+- 24/7: HELL ON WHEELS
+- 24/7: HERCULES: THE LEGENDARY JOURNEYS
+- 24/7: HUMAN TARGET
+- 24/7: INCORPORATED
+- 24/7: INTELLIGENCE
+- 24/7: INTO THE BADLANDS
+- 24/7: JACK OF ALL TRADES
+- 24/7: JACKIE CHAN ADVENTURES
+- 24/7: JERICHO
+- 24/7: JONAS
+- 24/7: JUSTICE LEAGUE
+- 24/7: KICKIN' IT
+- 24/7: KILLJOYS
+- 24/7: KNIGHTFALL
+- 24/7: KRYPTON
+- 24/7: LA FEMME NIKITA
+- 24/7: LAST RESORT
+- 24/7: LEGO NEXO KNIGHTS
+- 24/7: LETHAL WEAPON
+- 24/7: LOST
+- 24/7: MARCO POLO
+- 24/7: MARTIN MYSTERY
+- 24/7: MARVEL'S THE PUNISHER
+- 24/7: MERLIN
+- 24/7: MISFITS OF SCIENCE
+- 24/7: NCIS
+- 24/7: NCIS: LOS ANGELES
+- 24/7: NCIS: NEW ORLEANS
+- 24/7: PAIR OF KINGS
+- 24/7: PLUNDERER
+- 24/7: PRIMEVAL
+- 24/7: PRISON BREAK
+- 24/7: QUANTUM LEAP
+- 24/7: RADIANT
+- 24/7: RIVER MONSTERS
+- 24/7: ROME
+- 24/7: RUNNING WILD WITH BEAR GRYLLS
+- 24/7: SAMURAI JACK
+- 24/7: SANCTUARY
+- 24/7: SCARECROW AND MRS. KING
+- 24/7: SCORPION
+- 24/7: SEAL TEAM
+- 24/7: SINBAD
+- 24/7: SLIDERS
+- 24/7: SMALLVILLE
+- 24/7: SONIC BOOM
+- 24/7: STAR TREK: DEEP SPACE NINE
+- 24/7: STAR TREK: ENTERPRISE
+- 24/7: STARGATE ATLANTIS
+- 24/7: STARGATE SG-1
+- 24/7: STARGIRL
+- 24/7: STARHUNTER REDUX
+- 24/7: STATIC SHOCK
+- 24/7: TAKEN
+- 24/7: TEENAGE BOUNTY HUNTERS
+- 24/7: TEXAS RANGER
+- 24/7: THE DEAD LANDS
+- 24/7: THE DETECTIVES
+- 24/7: THE GIFTED
+- 24/7: THE LAST KINGDOM
+- 24/7: THE LEGEND OF BRUCE LEE
+- 24/7: THE LIBRARIANS
+- 24/7: THE REAL GHOSTBUSTERS
+- 24/7: THE SUPER HERO SQUAD SHOW
+- 24/7: THE UMBRELLA ACADEMY
+- 24/7: THE WILD WILD WEST
+- 24/7: THEN CAME BRONSON
+- 24/7: THUNDERBIRDS ARE GO!
+- 24/7: TIN MAN
+- 24/7: TITANS
+- 24/7: TORCHWOOD
+- 24/7: ULTIMATE BEASTMASTER
+- 24/7: VIKINGS
+- 24/7: WICKED TUNA
+- 24/7: WYNONNA EARP
+- 24/7: YOUNG JUSTICE
 
 ### NO| MAX PPV ⱽᴵᴾ (110)
 
@@ -19209,116 +18694,117 @@ The published file is a supplement. It contains only channels the provider guide
 - Snooker: Shaun Murphy vs Wu Yize @ Dec 4 20:00 PM :MAX NO 09
 - Snooker: Zhang Anda vs Mark Allen @ Dec 4 20:00 PM :MAX NO 08
 
-### PT| VODAFONE ᴴᴰ (108)
+### FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ (109)
 
-- ####### VODAFONE ᴴᴰ #######
-- VO: 11 ᴴᴰ
-- VO: 180 MUSIC ᴴᴰ
-- VO: 24 KITCHEN ᴴᴰ
-- VO: 24H ᴴᴰ
-- VO: A ᴴᴰ
-- VO: ALJAZEERA ᴴᴰ
-- VO: AMC CRIME ᴴᴰ
-- VO: AR TV ᴴᴰ
-- VO: ARIRANG ᴴᴰ
-- VO: AXN MOVIES ᴴᴰ
-- VO: BBC WORLD ᴴᴰ
-- VO: BIGGS ᴴᴰ
-- VO: BLOOMBERG ᴴᴰ
-- VO: CANAL HOLLYWOOD ᴴᴰ
-- VO: CANAL PORTO ᴴᴰ
-- VO: CANAL Q ᴴᴰ
-- VO: CANCAO NOVA ᴴᴰ
-- VO: CARTOON NETWORK ᴴᴰ
-- VO: CARTOONITO ᴴᴰ
-- VO: CASA E COZINHA ᴴᴰ
-- VO: CINE MUNDO ᴴᴰ
-- VO: CM TV ᴴᴰ
-- VO: CNBC EUROPE ᴴᴰ
-- VO: CNN PORTUGAL ᴴᴰ
-- VO: CNN ᴴᴰ
-- VO: DISNEY CHANNEL ᴴᴰ
-- VO: DIZI ᴴᴰ
-- VO: DUCUBOX ᴴᴰ
-- VO: DW NEWS ᴴᴰ
-- VO: E! ᴴᴰ
-- VO: EURO NEWS ENGLISH ᴴᴰ
-- VO: EURONEWS ᴴᴰ
-- VO: FASHION TV ᴴᴰ
-- VO: FIGHT NETWORK ᴴᴰ
-- VO: FOOD ᴴᴰ
-- VO: FRANCE 24 ENGLISH ᴴᴰ
-- VO: FRANCE 24 ᴴᴰ
-- VO: FREEDOM ᴴᴰ
-- VO: FUEL TV ᴴᴰ
-- VO: GAMETOON ᴴᴰ
-- VO: GINX ESPORTS TV ᴴᴰ
-- VO: GLOBO ᴴᴰ
-- VO: HGTV ᴴᴰ
-- VO: ID ᴴᴰ
-- VO: INSIGHT ᴴᴰ
-- VO: K SIC ᴴᴰ
-- VO: KBS WORLD ᴴᴰ
-- VO: KURIAKOSTV ᴴᴰ
-- VO: LOCALVISAO ᴴᴰ
-- VO: MCM TOP ᴴᴰ
-- VO: MEZZO LIVE ᴴᴰ
-- VO: MTV 00s ᴴᴰ
-- VO: MTV ᴴᴰ
-- VO: MUSIC TV ᴴᴰ
-- VO: NATGEO GRAPHIC ᴴᴰ
-- VO: NATGEO WILD ᴴᴰ
-- VO: NAUTICAL ᴴᴰ
-- VO: NHK WORLD ᴴᴰ
-- VO: NOW ᴴᴰ
-- VO: ODISSEIA ᴴᴰ
-- VO: PANDA KIDS ᴴᴰ
-- VO: PANDA ᴴᴰ
-- VO: PHEONIX ᴴᴰ
-- VO: PROTV INTERNATIONAL ᴴᴰ
-- VO: RAI 1 ᴴᴰ
-- VO: RECORD EUROPA ᴴᴰ
-- VO: RECORD NEWS ᴴᴰ
-- VO: RTL ᴴᴰ
-- VO: RTP 1 ᴴᴰ
-- VO: RTP 2 ᴴᴰ
-- VO: RTP 3 MADEIRA ᴴᴰ
-- VO: RTP 3 ᴴᴰ
-- VO: RTP ACORES ᴴᴰ
-- VO: RTP AFRICA ᴴᴰ
-- VO: RTP MEMORIA ᴴᴰ
-- VO: S+ ᴴᴰ
-- VO: SIC CARAS ᴴᴰ
-- VO: SIC MULHER ᴴᴰ
-- VO: SIC NOTICIAS ᴴᴰ
-- VO: SIC NOVELAS ᴴᴰ
-- VO: SIC RADICAL ᴴᴰ
-- VO: SIC ᴴᴰ
-- VO: SKY NEWS ᴴᴰ
-- VO: SPORT TV+ ᴴᴰ
-- VO: SPORTING TV ᴴᴰ
-- VO: STAR CHANNEL ᴴᴰ
-- VO: STAR COMEDY ᴴᴰ
-- VO: STAR CRIME ᴴᴰ
-- VO: STAR LIFE ᴴᴰ
-- VO: STAR MOVIES ᴴᴰ
-- VO: TCV NEWS ᴴᴰ
-- VO: TLC ᴴᴰ
-- VO: TPA ᴴᴰ
-- VO: TRACE TOCA ᴴᴰ
-- VO: TRACE URBAN ᴴᴰ
-- VO: TRAVEL CHANNEL ᴴᴰ
-- VO: TV CALICIA ᴴᴰ
-- VO: TV5 MONDE ᴴᴰ
-- VO: TVCINE ACTION ᴴᴰ
-- VO: TVCINE EDITION ᴴᴰ
-- VO: TVCINE EMOTION ᴴᴰ
-- VO: TVCINE TOP ᴴᴰ
-- VO: TVEI ᴴᴰ
-- VO: TVI REALITY ᴴᴰ
-- VO: TVI ᴴᴰ
-- VO: V+ TVI ᴴᴰ
-- VO: VIVA ᴴᴰ
+- #### FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ ####
+- VIP: CANAL+ F1 ᴿᴬᵂ
+- VIP: CANAL+ LIVE 1 ᴴᴰ
+- VIP: CANAL+ LIVE 1 ᴿᴬᵂ
+- VIP: CANAL+ LIVE 10 ᴴᴰ
+- VIP: CANAL+ LIVE 10 ᴿᴬᵂ
+- VIP: CANAL+ LIVE 11 ᴴᴰ
+- VIP: CANAL+ LIVE 11 ᴿᴬᵂ
+- VIP: CANAL+ LIVE 12 ᴴᴰ
+- VIP: CANAL+ LIVE 12 ᴿᴬᵂ
+- VIP: CANAL+ LIVE 13 ᴴᴰ
+- VIP: CANAL+ LIVE 13 ᴿᴬᵂ
+- VIP: CANAL+ LIVE 14 ᴴᴰ
+- VIP: CANAL+ LIVE 14 ᴿᴬᵂ
+- VIP: CANAL+ LIVE 15 ᴴᴰ
+- VIP: CANAL+ LIVE 15 ᴿᴬᵂ
+- VIP: CANAL+ LIVE 16 ᴴᴰ
+- VIP: CANAL+ LIVE 16 ᴿᴬᵂ
+- VIP: CANAL+ LIVE 17 ᴴᴰ
+- VIP: CANAL+ LIVE 17 ᴿᴬᵂ
+- VIP: CANAL+ LIVE 18 ᴴᴰ
+- VIP: CANAL+ LIVE 18 ᴿᴬᵂ
+- VIP: CANAL+ LIVE 19 ᴴᴰ
+- VIP: CANAL+ LIVE 19 ᴿᴬᵂ
+- VIP: CANAL+ LIVE 2 ᴴᴰ
+- VIP: CANAL+ LIVE 2 ᴿᴬᵂ
+- VIP: CANAL+ LIVE 3 ᴴᴰ
+- VIP: CANAL+ LIVE 3 ᴿᴬᵂ
+- VIP: CANAL+ LIVE 4 ᴿᴬᵂ
+- VIP: CANAL+ LIVE 5 ᴴᴰ
+- VIP: CANAL+ LIVE 5 ᴿᴬᵂ
+- VIP: CANAL+ LIVE 6 ᴴᴰ
+- VIP: CANAL+ LIVE 6 ᴿᴬᵂ
+- VIP: CANAL+ LIVE 7 ᴴᴰ
+- VIP: CANAL+ LIVE 7 ᴿᴬᵂ
+- VIP: CANAL+ LIVE 8 ᴴᴰ
+- VIP: CANAL+ LIVE 8 ᴿᴬᵂ
+- VIP: CANAL+ LIVE 9 ᴴᴰ
+- VIP: CANAL+ LIVE 9 ᴿᴬᵂ
+- VIP: CANAL+ SPORT 1 ᴴᴰ
+- VIP: CANAL+ SPORT 2 ᴴᴰ
+- VIP: CANAL+ SPORT 3 ᴴᴰ
+- VIP: CANAL+ SPORT 4 ᴴᴰ
+- VIP: CANAL+ SPORT 5 ᴴᴰ
+- VIP: CRTV SPORTS
+- VIP: EQUIDIA RACING 1
+- VIP: EQUIDIA RACING 2
+- VIP: EQUIDIA RACING 3
+- VIP: EQUIDIA RACING 4
+- VIP: EQUIDIA RACING 5
+- VIP: EQUIDIA RACING 6
+- VIP: EQUIDIA RACING 7
+- VIP: EQUIDIA RACING 8
+- VIP: EQUIDIA RACING GALOP
+- VIP: EQUIDIA RACING MAG
+- VIP: EQUIDIA RACING TROT
+- VIP: EURO SPORT 360 10
+- VIP: EURO SPORT 360 11
+- VIP: EURO SPORT 360 12
+- VIP: EURO SPORT 360 13
+- VIP: EURO SPORT 360 14
+- VIP: EURO SPORT 360 15
+- VIP: EURO SPORT 360 16
+- VIP: EURO SPORT 360 9
+- VIP: FFF TV 1 PPV
+- VIP: FFF TV 2 PPV
+- VIP: FFF TV 3 PPV
+- VIP: FFF TV 4 PPV
+- VIP: FFF TV 5 PPV
+- VIP: FFF TV 6 PPV
+- VIP: FFF TV 7 PPV
+- VIP: FFF TV 8 PPV
+- VIP: FIGHTBOX ᴴᴰ
+- VIP: INFO SPORT AFR
+- VIP: LIGUE 1+ 1 ᴴᴰ
+- VIP: LIGUE 1+ 1 ᴿᴬᵂ
+- VIP: LIGUE 1+ 10 ᴿᴬᵂ
+- VIP: LIGUE 1+ 2 ᴴᴰ
+- VIP: LIGUE 1+ 2 ᴿᴬᵂ
+- VIP: LIGUE 1+ 3 ᴴᴰ
+- VIP: LIGUE 1+ 3 ᴿᴬᵂ
+- VIP: LIGUE 1+ 4 ᴴᴰ
+- VIP: LIGUE 1+ 4 ᴿᴬᵂ
+- VIP: LIGUE 1+ 5 ᴴᴰ
+- VIP: LIGUE 1+ 5 ᴿᴬᵂ
+- VIP: LIGUE 1+ 6 ᴴᴰ
+- VIP: LIGUE 1+ 6 ᴿᴬᵂ
+- VIP: LIGUE 1+ 7 ᴴᴰ
+- VIP: LIGUE 1+ 7 ᴿᴬᵂ
+- VIP: LIGUE 1+ 8 ᴴᴰ
+- VIP: LIGUE 1+ 8 ᴿᴬᵂ
+- VIP: LIGUE 1+ 9 ᴴᴰ
+- VIP: LIGUE 1+ 9 ᴿᴬᵂ
+- VIP: MULTI SPORTS 1 ᴴᴰ
+- VIP: MULTI SPORTS 2 ᴴᴰ
+- VIP: MULTI SPORTS 3 ᴴᴰ
+- VIP: MULTI SPORTS 4 ᴴᴰ
+- VIP: MULTI SPORTS 5 ᴴᴰ
+- VIP: NBA TV
+- VIP: RMC SPORT LIVE 3 ᴿᴬᵂ
+- VIP: RMC SPORT LIVE 4 ᴿᴬᵂ
+- VIP: RMC TALK INFO ᴿᴬᵂ
+- VIP: RMC TALK SPORT ᴴᴰ
+- VIP: RMC TALK SPORT ᴿᴬᵂ
+- VIP: SUPER FOOTBALL
+- VIP: SUPER FOOTBALL PLUS
+- VIP: SUPER LA LIGA
+- VIP: SUPER PREMIER LEAGUE
+- VIP: W SPORT ᴴᴰ
 
 ### UK| SOCCER REPLAY ᴿᴬᵂ (108)
 
@@ -19431,113 +18917,115 @@ The published file is a supplement. It contains only channels the provider guide
 - UK: SPFL REPLAY HIGHLIGHTS ᴿᴬᵂ
 - UK: SPFL REPLAY INFO ᴿᴬᵂ
 
-### SR| SERBIA ⱽᴵᴾ ᴿᴬᵂ (105)
+### PT| VODAFONE ᴴᴰ (107)
 
-- ###### SERBIA ⱽᴵᴾ ᴿᴬᵂ ######
-- SR: AGRO TV ⱽᴵᴾ ᴿᴬᵂ
-- SR: ANIMAL PLANET ⱽᴵᴾ ᴿᴬᵂ
-- SR: ARENA 1X2 ⱽᴵᴾ ᴿᴬᵂ
-- SR: B92 ⱽᴵᴾ ᴿᴬᵂ
-- SR: BELLE AMI ⱽᴵᴾ ᴿᴬᵂ
-- SR: BLIC TV ⱽᴵᴾ ᴿᴬᵂ
-- SR: CARTOONITO ⱽᴵᴾ ᴿᴬᵂ
-- SR: DEXY TV ⱽᴵᴾ ᴿᴬᵂ
-- SR: DISCOVERY ⱽᴵᴾ ᴿᴬᵂ
-- SR: DM SAT ⱽᴵᴾ ᴿᴬᵂ
-- SR: DOX ⱽᴵᴾ ᴿᴬᵂ
-- SR: EKO VIZIJA ⱽᴵᴾ ᴿᴬᵂ
-- SR: EPIC DRAMA ⱽᴵᴾ ᴿᴬᵂ
-- SR: EURO CINEMA 1 ⱽᴵᴾ ᴿᴬᵂ
-- SR: EURO CINEMA 2 ⱽᴵᴾ ᴿᴬᵂ
-- SR: EURO CINEMA 3 ⱽᴵᴾ ᴿᴬᵂ
-- SR: EURO CINEMA 4 ⱽᴵᴾ ᴿᴬᵂ
-- SR: FILMBOX ARTHOUSE ⱽᴵᴾ ᴿᴬᵂ
-- SR: FILMBOX EXTRA ⱽᴵᴾ ᴿᴬᵂ
-- SR: FILMBOX PREMIUM ⱽᴵᴾ ᴿᴬᵂ
-- SR: FILMBOX STARS ⱽᴵᴾ ᴿᴬᵂ
-- SR: GAMETOON ⱽᴵᴾ ᴿᴬᵂ
-- SR: HAPPY REALITY 1 ⱽᴵᴾ ᴿᴬᵂ
-- SR: HAPPY REALITY 2 ⱽᴵᴾ ᴿᴬᵂ
-- SR: HAPPY ⱽᴵᴾ ᴿᴬᵂ
-- SR: HGTV ⱽᴵᴾ ᴿᴬᵂ
-- SR: IDJ TV ⱽᴵᴾ ᴿᴬᵂ
-- SR: INFORMER TV ⱽᴵᴾ ᴿᴬᵂ
-- SR: INSAJDER ⱽᴵᴾ ᴿᴬᵂ
-- SR: INVESTIGATION DISCOVERY ID ⱽᴵᴾ ᴿᴬᵂ
-- SR: K1 ⱽᴵᴾ ᴿᴬᵂ
-- SR: KAZBUKA ⱽᴵᴾ ᴿᴬᵂ
-- SR: KCN 3 ⱽᴵᴾ ᴿᴬᵂ
-- SR: KLASIK TV ⱽᴵᴾ ᴿᴬᵂ
-- SR: KORENI ⱽᴵᴾ ᴿᴬᵂ
-- SR: KURIR TV ⱽᴵᴾ ᴿᴬᵂ
-- SR: KUVO TV ⱽᴵᴾ ᴿᴬᵂ
-- SR: LFCTV ⱽᴵᴾ ᴿᴬᵂ
-- SR: MOJ HAPPY DRUSTVO ⱽᴵᴾ ᴿᴬᵂ
-- SR: MOJ HAPPY MUZIKA ⱽᴵᴾ ᴿᴬᵂ
-- SR: MOJ HAPPY ZEMLJA ⱽᴵᴾ ᴿᴬᵂ
-- SR: MOJ HAPPY ZIVOT ⱽᴵᴾ ᴿᴬᵂ
-- SR: NATIONAL GEOGRAPHIC WILD ⱽᴵᴾ ᴿᴬᵂ
-- SR: NOVOSADSKA TV ⱽᴵᴾ ᴿᴬᵂ
-- SR: PINK ELITA 1 ⱽᴵᴾ ᴿᴬᵂ
-- SR: PINK ELITA 2 ⱽᴵᴾ ᴿᴬᵂ
-- SR: PINK ELITA 3 ⱽᴵᴾ ᴿᴬᵂ
-- SR: PINK ELITA 4 ⱽᴵᴾ ᴿᴬᵂ
-- SR: PINK FOLK 2 ⱽᴵᴾ ᴿᴬᵂ
-- SR: PINK FOLK ⱽᴵᴾ ᴿᴬᵂ
-- SR: PINK HAHA ⱽᴵᴾ ᴿᴬᵂ
-- SR: PINK HITS 1 ⱽᴵᴾ ᴿᴬᵂ
-- SR: PINK HITS 2 ⱽᴵᴾ ᴿᴬᵂ
-- SR: PINK KONCERT ⱽᴵᴾ ᴿᴬᵂ
-- SR: PINK LOL ⱽᴵᴾ ᴿᴬᵂ
-- SR: PINK MUSIC 2 ⱽᴵᴾ ᴿᴬᵂ
-- SR: PINK WORLD ⱽᴵᴾ ᴿᴬᵂ
-- SR: PINK&ROLL ⱽᴵᴾ ᴿᴬᵂ
-- SR: PREMIER LEAGUE TV ⱽᴵᴾ ᴿᴬᵂ
-- SR: RT VOJVODINA 1 ⱽᴵᴾ ᴿᴬᵂ
-- SR: RT VOJVODINA 2 ⱽᴵᴾ ᴿᴬᵂ
-- SR: RTS KLASIKA ⱽᴵᴾ ᴿᴬᵂ
-- SR: RTS MUZIKA ⱽᴵᴾ ᴿᴬᵂ
-- SR: RTS NAUKA ⱽᴵᴾ ᴿᴬᵂ
-- SR: RTS TREZOR ⱽᴵᴾ ᴿᴬᵂ
-- SR: RTV 101 ⱽᴵᴾ ᴿᴬᵂ
-- SR: RTV NOVI PAZAR ⱽᴵᴾ ᴿᴬᵂ
-- SR: RTV TESLA ⱽᴵᴾ ᴿᴬᵂ
-- SR: SCI FI ⱽᴵᴾ ᴿᴬᵂ
-- SR: SLOBODNA TV ⱽᴵᴾ ᴿᴬᵂ
-- SR: SOS KANAL PLUS ⱽᴵᴾ ᴿᴬᵂ
-- SR: STAR CRIME ⱽᴵᴾ ᴿᴬᵂ
-- SR: STAR LIFE ⱽᴵᴾ ᴿᴬᵂ
-- SR: STAR MOVIES ⱽᴵᴾ ᴿᴬᵂ
-- SR: STAR ⱽᴵᴾ ᴿᴬᵂ
-- SR: STUDIO B ⱽᴵᴾ ᴿᴬᵂ
-- SR: SUPERSTAR 2 ⱽᴵᴾ ᴿᴬᵂ
-- SR: SUPERSTAR 3 ⱽᴵᴾ ᴿᴬᵂ
-- SR: TIMELESS DIZI CHANNEL ⱽᴵᴾ ᴿᴬᵂ
-- SR: TOXIC FOLK ⱽᴵᴾ ᴿᴬᵂ
-- SR: TOXIC TV ⱽᴵᴾ ᴿᴬᵂ
-- SR: TRAVEL XP ⱽᴵᴾ ᴿᴬᵂ
-- SR: TV DR ⱽᴵᴾ ᴿᴬᵂ
-- SR: TV DUGA PLUS ⱽᴵᴾ ᴿᴬᵂ
-- SR: TV FRONT ⱽᴵᴾ ᴿᴬᵂ
-- SR: TV HRAM ⱽᴵᴾ ᴿᴬᵂ
-- SR: TV HYPE 2 ⱽᴵᴾ ᴿᴬᵂ
-- SR: TV HYPE ⱽᴵᴾ ᴿᴬᵂ
-- SR: TV K23 ⱽᴵᴾ ᴿᴬᵂ
-- SR: TV LAV PLUS ⱽᴵᴾ ᴿᴬᵂ
-- SR: TV MOST ⱽᴵᴾ ᴿᴬᵂ
-- SR: TV PALMA PLUS ⱽᴵᴾ ᴿᴬᵂ
-- SR: TV PARTIZAN ⱽᴵᴾ ᴿᴬᵂ
-- SR: TV POZEGA ⱽᴵᴾ ᴿᴬᵂ
-- SR: TV RAS ⱽᴵᴾ ᴿᴬᵂ
-- SR: TV SUMADIJA ⱽᴵᴾ ᴿᴬᵂ
-- SR: TV TANJUG ⱽᴵᴾ ᴿᴬᵂ
-- SR: TV TRSTENIK ⱽᴵᴾ ᴿᴬᵂ
-- SR: TV1000 ⱽᴵᴾ ᴿᴬᵂ
-- SR: VESTI ⱽᴵᴾ ᴿᴬᵂ
-- SR: VIJESTI ⱽᴵᴾ ᴿᴬᵂ
-- SR: VTV ⱽᴵᴾ ᴿᴬᵂ
-- SR: ZELENA TV ZDRAVLJE ⱽᴵᴾ ᴿᴬᵂ
-- SR: ZVEZDA TV ⱽᴵᴾ ᴿᴬᵂ
+- ####### VODAFONE ᴴᴰ #######
+- VO: 11 ᴴᴰ
+- VO: 180 MUSIC ᴴᴰ
+- VO: 24 KITCHEN ᴴᴰ
+- VO: 24H ᴴᴰ
+- VO: A ᴴᴰ
+- VO: ALJAZEERA ᴴᴰ
+- VO: AMC CRIME ᴴᴰ
+- VO: AR TV ᴴᴰ
+- VO: ARIRANG ᴴᴰ
+- VO: AXN MOVIES ᴴᴰ
+- VO: BBC WORLD ᴴᴰ
+- VO: BIGGS ᴴᴰ
+- VO: BLOOMBERG ᴴᴰ
+- VO: CANAL HOLLYWOOD ᴴᴰ
+- VO: CANAL PORTO ᴴᴰ
+- VO: CANAL Q ᴴᴰ
+- VO: CANCAO NOVA ᴴᴰ
+- VO: CARTOON NETWORK ᴴᴰ
+- VO: CARTOONITO ᴴᴰ
+- VO: CASA E COZINHA ᴴᴰ
+- VO: CINE MUNDO ᴴᴰ
+- VO: CM TV ᴴᴰ
+- VO: CNBC EUROPE ᴴᴰ
+- VO: CNN PORTUGAL ᴴᴰ
+- VO: CNN ᴴᴰ
+- VO: DISNEY CHANNEL ᴴᴰ
+- VO: DIZI ᴴᴰ
+- VO: DUCUBOX ᴴᴰ
+- VO: DW NEWS ᴴᴰ
+- VO: E! ᴴᴰ
+- VO: EURO NEWS ENGLISH ᴴᴰ
+- VO: EURONEWS ᴴᴰ
+- VO: FASHION TV ᴴᴰ
+- VO: FIGHT NETWORK ᴴᴰ
+- VO: FOOD ᴴᴰ
+- VO: FRANCE 24 ENGLISH ᴴᴰ
+- VO: FRANCE 24 ᴴᴰ
+- VO: FREEDOM ᴴᴰ
+- VO: FUEL TV ᴴᴰ
+- VO: GAMETOON ᴴᴰ
+- VO: GINX ESPORTS TV ᴴᴰ
+- VO: GLOBO ᴴᴰ
+- VO: HGTV ᴴᴰ
+- VO: ID ᴴᴰ
+- VO: INSIGHT ᴴᴰ
+- VO: K SIC ᴴᴰ
+- VO: KURIAKOSTV ᴴᴰ
+- VO: LOCALVISAO ᴴᴰ
+- VO: MCM TOP ᴴᴰ
+- VO: MEZZO LIVE ᴴᴰ
+- VO: MTV 00s ᴴᴰ
+- VO: MTV ᴴᴰ
+- VO: MUSIC TV ᴴᴰ
+- VO: NATGEO GRAPHIC ᴴᴰ
+- VO: NATGEO WILD ᴴᴰ
+- VO: NAUTICAL ᴴᴰ
+- VO: NHK WORLD ᴴᴰ
+- VO: NOW ᴴᴰ
+- VO: ODISSEIA ᴴᴰ
+- VO: PANDA KIDS ᴴᴰ
+- VO: PANDA ᴴᴰ
+- VO: PHEONIX ᴴᴰ
+- VO: PROTV INTERNATIONAL ᴴᴰ
+- VO: RAI 1 ᴴᴰ
+- VO: RECORD EUROPA ᴴᴰ
+- VO: RECORD NEWS ᴴᴰ
+- VO: RTL ᴴᴰ
+- VO: RTP 1 ᴴᴰ
+- VO: RTP 2 ᴴᴰ
+- VO: RTP 3 MADEIRA ᴴᴰ
+- VO: RTP 3 ᴴᴰ
+- VO: RTP ACORES ᴴᴰ
+- VO: RTP AFRICA ᴴᴰ
+- VO: RTP MEMORIA ᴴᴰ
+- VO: S+ ᴴᴰ
+- VO: SIC CARAS ᴴᴰ
+- VO: SIC MULHER ᴴᴰ
+- VO: SIC NOTICIAS ᴴᴰ
+- VO: SIC NOVELAS ᴴᴰ
+- VO: SIC RADICAL ᴴᴰ
+- VO: SIC ᴴᴰ
+- VO: SKY NEWS ᴴᴰ
+- VO: SPORT TV+ ᴴᴰ
+- VO: SPORTING TV ᴴᴰ
+- VO: STAR CHANNEL ᴴᴰ
+- VO: STAR COMEDY ᴴᴰ
+- VO: STAR CRIME ᴴᴰ
+- VO: STAR LIFE ᴴᴰ
+- VO: STAR MOVIES ᴴᴰ
+- VO: TCV NEWS ᴴᴰ
+- VO: TLC ᴴᴰ
+- VO: TPA ᴴᴰ
+- VO: TRACE TOCA ᴴᴰ
+- VO: TRACE URBAN ᴴᴰ
+- VO: TRAVEL CHANNEL ᴴᴰ
+- VO: TV CALICIA ᴴᴰ
+- VO: TV5 MONDE ᴴᴰ
+- VO: TVCINE ACTION ᴴᴰ
+- VO: TVCINE EDITION ᴴᴰ
+- VO: TVCINE EMOTION ᴴᴰ
+- VO: TVCINE TOP ᴴᴰ
+- VO: TVEI ᴴᴰ
+- VO: TVI REALITY ᴴᴰ
+- VO: TVI ᴴᴰ
+- VO: V+ TVI ᴴᴰ
+- VO: VIVA ᴴᴰ
 
 ### ASIA| BANGLADESH (103)
 
@@ -19645,6 +19133,112 @@ The published file is a supplement. It contains only channels the provider guide
 - BAN: ZEE BANGLA CINEMA
 - BAN: ZEE BANGLA HD
 
+### SR| SERBIA ⱽᴵᴾ ᴿᴬᵂ (103)
+
+- ###### SERBIA ⱽᴵᴾ ᴿᴬᵂ ######
+- SR: AGRO TV ⱽᴵᴾ ᴿᴬᵂ
+- SR: ANIMAL PLANET ⱽᴵᴾ ᴿᴬᵂ
+- SR: ARENA 1X2 ⱽᴵᴾ ᴿᴬᵂ
+- SR: B92 ⱽᴵᴾ ᴿᴬᵂ
+- SR: BELLE AMI ⱽᴵᴾ ᴿᴬᵂ
+- SR: BLIC TV ⱽᴵᴾ ᴿᴬᵂ
+- SR: CARTOONITO ⱽᴵᴾ ᴿᴬᵂ
+- SR: DEXY TV ⱽᴵᴾ ᴿᴬᵂ
+- SR: DISCOVERY ⱽᴵᴾ ᴿᴬᵂ
+- SR: DM SAT ⱽᴵᴾ ᴿᴬᵂ
+- SR: DOX ⱽᴵᴾ ᴿᴬᵂ
+- SR: EKO VIZIJA ⱽᴵᴾ ᴿᴬᵂ
+- SR: EPIC DRAMA ⱽᴵᴾ ᴿᴬᵂ
+- SR: EURO CINEMA 1 ⱽᴵᴾ ᴿᴬᵂ
+- SR: EURO CINEMA 2 ⱽᴵᴾ ᴿᴬᵂ
+- SR: EURO CINEMA 3 ⱽᴵᴾ ᴿᴬᵂ
+- SR: EURO CINEMA 4 ⱽᴵᴾ ᴿᴬᵂ
+- SR: FILMBOX ARTHOUSE ⱽᴵᴾ ᴿᴬᵂ
+- SR: FILMBOX EXTRA ⱽᴵᴾ ᴿᴬᵂ
+- SR: FILMBOX PREMIUM ⱽᴵᴾ ᴿᴬᵂ
+- SR: FILMBOX STARS ⱽᴵᴾ ᴿᴬᵂ
+- SR: GAMETOON ⱽᴵᴾ ᴿᴬᵂ
+- SR: HAPPY REALITY 1 ⱽᴵᴾ ᴿᴬᵂ
+- SR: HAPPY REALITY 2 ⱽᴵᴾ ᴿᴬᵂ
+- SR: HAPPY ⱽᴵᴾ ᴿᴬᵂ
+- SR: HGTV ⱽᴵᴾ ᴿᴬᵂ
+- SR: IDJ TV ⱽᴵᴾ ᴿᴬᵂ
+- SR: INFORMER TV ⱽᴵᴾ ᴿᴬᵂ
+- SR: INSAJDER ⱽᴵᴾ ᴿᴬᵂ
+- SR: INVESTIGATION DISCOVERY ID ⱽᴵᴾ ᴿᴬᵂ
+- SR: K1 ⱽᴵᴾ ᴿᴬᵂ
+- SR: KAZBUKA ⱽᴵᴾ ᴿᴬᵂ
+- SR: KLASIK TV ⱽᴵᴾ ᴿᴬᵂ
+- SR: KORENI ⱽᴵᴾ ᴿᴬᵂ
+- SR: KURIR TV ⱽᴵᴾ ᴿᴬᵂ
+- SR: LFCTV ⱽᴵᴾ ᴿᴬᵂ
+- SR: MOJ HAPPY DRUSTVO ⱽᴵᴾ ᴿᴬᵂ
+- SR: MOJ HAPPY MUZIKA ⱽᴵᴾ ᴿᴬᵂ
+- SR: MOJ HAPPY ZEMLJA ⱽᴵᴾ ᴿᴬᵂ
+- SR: MOJ HAPPY ZIVOT ⱽᴵᴾ ᴿᴬᵂ
+- SR: NATIONAL GEOGRAPHIC WILD ⱽᴵᴾ ᴿᴬᵂ
+- SR: NOVOSADSKA TV ⱽᴵᴾ ᴿᴬᵂ
+- SR: PINK ELITA 1 ⱽᴵᴾ ᴿᴬᵂ
+- SR: PINK ELITA 2 ⱽᴵᴾ ᴿᴬᵂ
+- SR: PINK ELITA 3 ⱽᴵᴾ ᴿᴬᵂ
+- SR: PINK ELITA 4 ⱽᴵᴾ ᴿᴬᵂ
+- SR: PINK FOLK 2 ⱽᴵᴾ ᴿᴬᵂ
+- SR: PINK FOLK ⱽᴵᴾ ᴿᴬᵂ
+- SR: PINK HAHA ⱽᴵᴾ ᴿᴬᵂ
+- SR: PINK HITS 1 ⱽᴵᴾ ᴿᴬᵂ
+- SR: PINK HITS 2 ⱽᴵᴾ ᴿᴬᵂ
+- SR: PINK KONCERT ⱽᴵᴾ ᴿᴬᵂ
+- SR: PINK LOL ⱽᴵᴾ ᴿᴬᵂ
+- SR: PINK MUSIC 2 ⱽᴵᴾ ᴿᴬᵂ
+- SR: PINK WORLD ⱽᴵᴾ ᴿᴬᵂ
+- SR: PINK&ROLL ⱽᴵᴾ ᴿᴬᵂ
+- SR: PREMIER LEAGUE TV ⱽᴵᴾ ᴿᴬᵂ
+- SR: RT VOJVODINA 1 ⱽᴵᴾ ᴿᴬᵂ
+- SR: RT VOJVODINA 2 ⱽᴵᴾ ᴿᴬᵂ
+- SR: RTS KLASIKA ⱽᴵᴾ ᴿᴬᵂ
+- SR: RTS MUZIKA ⱽᴵᴾ ᴿᴬᵂ
+- SR: RTS NAUKA ⱽᴵᴾ ᴿᴬᵂ
+- SR: RTS TREZOR ⱽᴵᴾ ᴿᴬᵂ
+- SR: RTV 101 ⱽᴵᴾ ᴿᴬᵂ
+- SR: RTV NOVI PAZAR ⱽᴵᴾ ᴿᴬᵂ
+- SR: RTV TESLA ⱽᴵᴾ ᴿᴬᵂ
+- SR: SCI FI ⱽᴵᴾ ᴿᴬᵂ
+- SR: SLOBODNA TV ⱽᴵᴾ ᴿᴬᵂ
+- SR: SOS KANAL PLUS ⱽᴵᴾ ᴿᴬᵂ
+- SR: STAR CRIME ⱽᴵᴾ ᴿᴬᵂ
+- SR: STAR LIFE ⱽᴵᴾ ᴿᴬᵂ
+- SR: STAR MOVIES ⱽᴵᴾ ᴿᴬᵂ
+- SR: STAR ⱽᴵᴾ ᴿᴬᵂ
+- SR: STUDIO B ⱽᴵᴾ ᴿᴬᵂ
+- SR: SUPERSTAR 2 ⱽᴵᴾ ᴿᴬᵂ
+- SR: SUPERSTAR 3 ⱽᴵᴾ ᴿᴬᵂ
+- SR: TIMELESS DIZI CHANNEL ⱽᴵᴾ ᴿᴬᵂ
+- SR: TOXIC FOLK ⱽᴵᴾ ᴿᴬᵂ
+- SR: TOXIC TV ⱽᴵᴾ ᴿᴬᵂ
+- SR: TRAVEL XP ⱽᴵᴾ ᴿᴬᵂ
+- SR: TV DR ⱽᴵᴾ ᴿᴬᵂ
+- SR: TV DUGA PLUS ⱽᴵᴾ ᴿᴬᵂ
+- SR: TV FRONT ⱽᴵᴾ ᴿᴬᵂ
+- SR: TV HRAM ⱽᴵᴾ ᴿᴬᵂ
+- SR: TV HYPE 2 ⱽᴵᴾ ᴿᴬᵂ
+- SR: TV HYPE ⱽᴵᴾ ᴿᴬᵂ
+- SR: TV K23 ⱽᴵᴾ ᴿᴬᵂ
+- SR: TV LAV PLUS ⱽᴵᴾ ᴿᴬᵂ
+- SR: TV MOST ⱽᴵᴾ ᴿᴬᵂ
+- SR: TV PALMA PLUS ⱽᴵᴾ ᴿᴬᵂ
+- SR: TV PARTIZAN ⱽᴵᴾ ᴿᴬᵂ
+- SR: TV POZEGA ⱽᴵᴾ ᴿᴬᵂ
+- SR: TV RAS ⱽᴵᴾ ᴿᴬᵂ
+- SR: TV SUMADIJA ⱽᴵᴾ ᴿᴬᵂ
+- SR: TV TANJUG ⱽᴵᴾ ᴿᴬᵂ
+- SR: TV TRSTENIK ⱽᴵᴾ ᴿᴬᵂ
+- SR: TV1000 ⱽᴵᴾ ᴿᴬᵂ
+- SR: VESTI ⱽᴵᴾ ᴿᴬᵂ
+- SR: VIJESTI ⱽᴵᴾ ᴿᴬᵂ
+- SR: VTV ⱽᴵᴾ ᴿᴬᵂ
+- SR: ZELENA TV ZDRAVLJE ⱽᴵᴾ ᴿᴬᵂ
+- SR: ZVEZDA TV ⱽᴵᴾ ᴿᴬᵂ
+
 ### SE| VIAPLAY PPV (102)
 
 - ####### VIAPLAY PPV #######
@@ -19684,6 +19278,7 @@ The published file is a supplement. It contains only channels the provider guide
 - ENDED | VIAPLAY VINTER NORDISK KOMBINATION (D) NORMALBACKE | Fri 04 Dec 10:45
 - ENDED | VIAPLAY VINTER STUDIO: VIAPLAY VINTER | Fri 04 Dec 08:45 CET (SE) | 8K
 - LIVE | DP WORLD TOUR AUSTRALIAN OPEN | Sat 05 Dec 02:00 CET (SE) | 8K EXCLUSIVE
+- LIVE | NHL ANAHEIM - SEATTLE | Sat 05 Dec 04:05 CET (SE) | 8K EXCLUSIVE | SE:
 - LIVE | NHL ST. LOUIS - CHICAGO | Sat 05 Dec 02:05 CET (SE) | 8K EXCLUSIVE | SE:
 - LIVE | NHL VANCOUVER - BUFFALO | Sat 05 Dec 03:05 CET (SE) | 8K EXCLUSIVE | SE:
 - NEXT | 2. BUNDESLIGA KAISERSLAUTERN - GREUTHER FÜRTH | Sat 05 Dec 12:55 CET
@@ -19722,7 +19317,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NEXT | HANDBOLLS-EM MONTENEGRO - ISLAND | Sat 05 Dec 17:25 CET (SE) | 8K
 - NEXT | HANDBOLLS-EM SPANIEN - GREKLAND | Sat 05 Dec 16:25 CET (SE) | 8K
 - NEXT | LIGUE 1 LILLE - AUXERRE | Sat 05 Dec 17:10 CET (SE) | 8K EXCLUSIVE | SE:
-- NEXT | NHL ANAHEIM - SEATTLE | Sat 05 Dec 04:05 CET (SE) | 8K EXCLUSIVE | SE:
 - NEXT | NHL NHL ON THE FLY | Sat 05 Dec 12:00 CET (SE) | 8K EXCLUSIVE | SE:
 - NEXT | OKTAGON MMA ARAS VS FLORES | Sat 05 Dec 17:45 CET (SE) | 8K EXCLUSIVE |
 - NEXT | PREMIER LEAGUE ASTON VILLA - CRYSTAL PALACE | Sat 05 Dec 15:50 CET (SE)
@@ -19749,111 +19343,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NEXT | VIAPLAY VINTER SNOWBOARD (D/M) PARALLELLSTORSLALOM | Sat 05 Dec 04:50
 - NEXT | VIAPLAY VINTER STUDIO: VIAPLAY VINTER | Sat 05 Dec 10:00 CET (SE) | 8K
 - SE: VIAPLAY FOTBOLLSLÖRDAG ᴴᴰ
-
-### SR| SERBIA ᴴᴰ/ᴿᴬᵂ (102)
-
-- RS: 24 Kitchen
-- RS: 24kitchen HD
-- RS: Amc
-- RS: Amc HD
-- RS: Arena Sport 1 PREMIUM 4K
-- RS: Arena Sport 2 PREMIUM 4K
-- RS: Arena Sport 3 PREMIUM 4K
-- RS: Axn Adria
-- RS: B92
-- RS: Balkan Trip TV HD
-- RS: BBC EARHT HD
-- RS: Bbc Earth
-- RS: Blic TV 4K
-- RS: Cbs Reality
-- RS: Cinema 1
-- RS: Cinemax 1 HD
-- RS: Cinemax 2 HD
-- RS: Cinestar TV
-- RS: Crime & Investigation Network
-- RS: Discovery ID
-- RS: Discovery Showcase HD
-- RS: Discovery World
-- RS: Discovery Xtra
-- RS: DISCOVERY_DTX
-- RS: Disney Channel
-- RS: Diva
-- RS: Dm Sat
-- RS: Docu Box
-- RS: Dr. Fit
-- RS: Duga Tv
-- RS: Enterteiment
-- RS: Esp 1 HD
-- RS: Esp 2 HD
-- RS: Fight Network
-- RS: Film Klub Extra
-- RS: FilmBox Premium
-- RS: FilmBoxPlus
-- RS: Fine Living
-- RS: Food Network
-- RS: Grand Narodna Tv
-- RS: Happy :) Parovi Uzivo 24h Kanal 1
-- RS: HISTORY H2 HD
-- RS: IDJT TV
-- RS: Informer TV
-- RS: K1
-- RS: Kcn 3
-- RS: Kurir HD
-- RS: Leskovac TV
-- RS: Life Holiday
-- RS: Mtv Adria
-- RS: Mtv Dance
-- RS: Mtv Hits
-- RS: N1 Info
-- RS: NARODNA TV HD
-- RS: National Geo Wild
-- RS: Ngc HD
-- RS: Ngc Wild HD
-- RS: Novi Pazar
-- RS: Ntv Jata
-- RS: Pick Box
-- RS: Pink 2
-- RS: Pink 3 Info
-- RS: Pink Bravo
-- RS: Pink Family
-- RS: Pink Folk
-- RS: Pink Folk 2
-- RS: Pink HAHA
-- RS: Pink Hits
-- RS: Pink Hits 2
-- RS: Pink Koncert
-- RS: Pink LoL
-- RS: Pink Music 2
-- RS: Pink Roll
-- RS: Pink World
-- RS: Planet Earth HD
-- RS: Podrinje TV
-- RS: Prva Max
-- RS: Prva World
-- RS: Roma TV
-- RS: Rtcg Sat
-- RS: Rts Drama
-- RS: Rts Kolo
-- RS: Rts Trezor
-- RS: RTV AS
-- RS: Sandzak TV
-- RS: Simic Tv
-- RS: Sport Klub 6
-- RS: Sport Klub Golf
-- RS: Sport Klub Special
-- RS: SuperStar 2 TV HD
-- RS: SuperStar TV HD
-- RS: SyFy
-- RS: TANJUG 4K
-- RS: Toxictv
-- RS: Travel Channel
-- RS: TV BELLE AMIE HD
-- RS: TV-Istok
-- RS: Woman
-- RS: Zadruga 1
-- RS: Zadruga 2
-- RS: Zadruga 3
-- RS: Zadruga 4
 
 ### US| 24/7 CRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ (102)
 
@@ -20376,110 +19865,6 @@ The published file is a supplement. It contains only channels the provider guide
 - AU (STAN 97) | Men`s Elite: Koksijde UCI Cyclocross World Cup 2026/27
 - AU (STAN 98) | Manchester United v Tottenham Hotspur WSL 2026/27 (2026-12-21
 - AU (STAN 99) | Bristol v Harlequins PREM Rugby Round 7 2026/27 (2026-12-21
-
-### BR| FANATIZ PPV (101)
-
-- ##### FANATIZ PPV #####
-- (Fanatiz 001) | Durban City vs Azam (2026-12-04 11:00:00)
-- (Fanatiz 002) | Wieczysta Kraków vs Korona Kielce (2026-12-04 11:55:00)
-- (Fanatiz 003) | Galatasaray vs Rizespor (2026-12-04 11:55:05)
-- (Fanatiz 004) | MC Alger vs Zamalek (2026-12-04 14:00:00)
-- (Fanatiz 005) | Montpellier vs Nantes (2026-12-04 14:00:05)
-- (Fanatiz 006) | Zaglebie Lubin vs Wisła Kraków (2026-12-04 14:25:00)
-- (Fanatiz 007) | Toulouse vs Paris Saint_Germain (2026-12-04 14:45:00)
-- (Fanatiz 008) | Sporting CP vs Marítimo (2026-12-04 15:15:00)
-- (Fanatiz 009) | Olimpia vs Spvo. San Lorenzo (2026-12-04 15:30:00)
-- (Fanatiz 010) | Envigado vs Real Cartagena (2026-12-04 16:00:00)
-- (Fanatiz 011) | Los Leones vs Basket UdeC (2026-12-04 18:00:00)
-- (Fanatiz 012) | Club Guaraní vs Sportivo Trinidense (2026-12-04 18:00:05)
-- (Fanatiz 013) | Universitario vs Sport Huancayo (2026-12-04 20:30:00)
-- (Fanatiz 014) | Singida Black Stars vs Belouizdad (2026-12-05 08:00:00)
-- (Fanatiz 015) | Red Arrows vs Maniema Union (2026-12-05 08:00:05)
-- (Fanatiz 016) | Orlando Pirates vs RSB Berkane (2026-12-05 08:00:10)
-- (Fanatiz 017) | Cracovia vs Widzew Lodz (2026-12-05 08:40:00)
-- (Fanatiz 018) | Nacional vs Benfica (2026-12-05 10:30:00)
-- (Fanatiz 019) | İstanbul Başakşehir vs Fenerbahçe (2026-12-05 10:55:00)
-- (Fanatiz 020) | 1º de Agosto vs Raja Casablanca (2026-12-05 11:00:00)
-- (Fanatiz 021) | Club Africain vs Young Africans (2026-12-05 11:00:05)
-- (Fanatiz 022) | Lille vs Auxerre (2026-12-05 11:15:00)
-- (Fanatiz 023) | Santa Clara vs Porto (2026-12-05 13:00:00)
-- (Fanatiz 024) | Strasbourg vs Lorient (2026-12-05 14:45:00)
-- (Fanatiz 025) | Paris FC vs Le Mans (2026-12-05 14:45:05)
-- (Fanatiz 026) | Lens vs Le Havre (2026-12-05 14:45:10)
-- (Fanatiz 027) | Saint_Étienne vs Nancy (2026-12-05 14:45:15)
-- (Fanatiz 028) | Monaco vs Angers (2026-12-05 14:45:20)
-- (Fanatiz 029) | 2 de Mayo vs Nacional (2026-12-05 16:00:00)
-- (Fanatiz 030) | Sportivo Ameliano vs Libertad (2026-12-05 16:00:05)
-- (Fanatiz 031) | Magnus vs Joinville (2026-12-05 17:00:00)
-- (Fanatiz 032) | Los Leones vs Basket UdeC (2026-12-05 18:00:00)
-- (Fanatiz 033) | Atlético Bucaramanga vs Millonarios (2026-12-05 19:00:00)
-- (Fanatiz 034) | Deportivo Cali vs América de Cali (2026-12-05 19:00:05)
-- (Fanatiz 035) | RKS Radomiak Radom vs Rakow Czestochowa (2026-12-06 06:10:00)
-- (Fanatiz 036) | Beşiktaş vs Samsunspor (2026-12-06 07:55:00)
-- (Fanatiz 037) | Black Bulls Maputo vs USM Alger (2026-12-06 08:00:00)
-- (Fanatiz 038) | Pogon Szczecin vs Gornik Zabrze (2026-12-06 08:40:00)
-- (Fanatiz 039) | Troyes vs Olympique Lyonnais (2026-12-06 09:00:00)
-- (Fanatiz 040) | Trabzonspor vs Çorum FK (2026-12-06 10:55:00)
-- (Fanatiz 041) | ASKO de Kara vs Al Ahly (2026-12-06 11:00:00)
-- (Fanatiz 042) | Wiliete vs Petro de Luanda (2026-12-06 11:00:05)
-- (Fanatiz 043) | Horoya vs Pyramids (2026-12-06 11:00:10)
-- (Fanatiz 044) | Rennes vs Brest (2026-12-06 11:15:00)
-- (Fanatiz 045) | Vasco vs Chopinzinho (2026-12-06 12:00:00)
-- (Fanatiz 046) | Nouadhibou vs ES Tunis (2026-12-06 14:00:00)
-- (Fanatiz 047) | Olympique Marseille vs Nice (2026-12-06 14:45:00)
-- (Fanatiz 048) | River Plate vs Independiente (2026-12-06 17:00:00)
-- (Fanatiz 049) | Once Caldas vs Independiente Santa Fe (2026-12-06 18:30:00)
-- (Fanatiz 050) | Independiente Medellín vs Atlético Nacional (2026-12-06
-- (Fanatiz 051) | Rosario Central vs Boca Juniors (2026-12-06 20:00:00)
-- (Fanatiz 052) | Wisla Plock vs Śląsk Wrocław (2026-12-07 12:55:00)
-- (Fanatiz 053) | Millonarios vs Deportivo Cali (2026-12-08 20:15:00)
-- (Fanatiz 054) | América de Cali vs Atlético Bucaramanga (2026-12-08 20:15:05)
-- (Fanatiz 055) | Independiente Santa Fe vs Independiente Medellín (2026-12-09
-- (Fanatiz 056) | Atlético Nacional vs Once Caldas (2026-12-09 19:30:05)
-- (Fanatiz 057) | Çorum FK vs AMED Sportif (2026-12-11 11:55:00)
-- (Fanatiz 058) | Wisla Plock vs Rakow Czestochowa (2026-12-11 11:55:05)
-- (Fanatiz 059) | Legia Warszawa vs Pogon Szczecin (2026-12-11 14:25:00)
-- (Fanatiz 060) | Auxerre vs Toulouse (2026-12-11 14:45:00)
-- (Fanatiz 061) | Pau vs Saint_Étienne (2026-12-12 08:00:00)
-- (Fanatiz 062) | Wieczysta Kraków vs RKS Radomiak Radom (2026-12-12 08:40:00)
-- (Fanatiz 063) | Eyüpspor vs Galatasaray (2026-12-12 10:55:00)
-- (Fanatiz 064) | Paris Saint_Germain vs Paris FC (2026-12-12 11:15:00)
-- (Fanatiz 065) | Motor Lublin vs Widzew Lodz (2026-12-12 11:25:00)
-- (Fanatiz 066) | Śląsk Wrocław vs Gornik Zabrze (2026-12-12 14:10:00)
-- (Fanatiz 067) | Angers vs Strasbourg (2026-12-12 14:45:00)
-- (Fanatiz 068) | Nice vs Lens (2026-12-12 14:45:05)
-- (Fanatiz 069) | Le Havre vs Le Mans (2026-12-12 14:45:10)
-- (Fanatiz 070) | Brest vs Troyes (2026-12-12 14:45:15)
-- (Fanatiz 071) | Gil Vicente vs Sporting CP (2026-12-12 15:30:00)
-- (Fanatiz 072) | Korona Kielce vs Jagiellonia Bialystok (2026-12-13 06:10:00)
-- (Fanatiz 073) | Cracovia vs Lech Poznan (2026-12-13 08:40:00)
-- (Fanatiz 074) | Lorient vs Lille (2026-12-13 09:00:00)
-- (Fanatiz 075) | Fenerbahçe vs Trabzonspor (2026-12-13 10:55:00)
-- (Fanatiz 076) | Rennes vs Monaco (2026-12-13 11:15:00)
-- (Fanatiz 077) | GKS Katowice vs Wisła Kraków (2026-12-13 11:25:00)
-- (Fanatiz 078) | Olympique Lyonnais vs Olympique Marseille (2026-12-13 14:45:00)
-- (Fanatiz 079) | Porto vs Estrela (2026-12-13 15:30:00)
-- (Fanatiz 080) | Brest vs Olympique Marseille (2027-01-02 11:00:00)
-- (Fanatiz 081) | Troyes vs Rennes (2027-01-02 15:00:00)
-- (Fanatiz 082) | Toulouse vs Angers (2027-01-02 15:00:05)
-- (Fanatiz 083) | Monaco vs Nice (2027-01-02 15:00:10)
-- (Fanatiz 084) | Lorient vs Auxerre (2027-01-02 15:00:15)
-- (Fanatiz 085) | Le Mans vs Olympique Lyonnais (2027-01-03 09:00:00)
-- (Fanatiz 086) | Lille vs Strasbourg (2027-01-03 11:15:00)
-- (Fanatiz 087) | Paris FC vs Le Havre (2027-01-03 11:15:05)
-- (Fanatiz 088) | Lens vs Paris Saint_Germain (2027-01-03 14:45:00)
-- (Fanatiz 089) | Olympique Marseille vs Lille (2027-01-15 14:45:00)
-- (Fanatiz 090) | Angers vs Paris Saint_Germain (2027-01-16 11:15:00)
-- (Fanatiz 091) | Nice vs Le Havre (2027-01-16 14:45:00)
-- (Fanatiz 092) | Strasbourg vs Le Mans (2027-01-16 14:45:05)
-- (Fanatiz 093) | Rennes vs Lens (2027-01-16 14:45:10)
-- (Fanatiz 094) | Auxerre vs Troyes (2027-01-16 14:45:15)
-- (Fanatiz 095) | Paris FC vs Toulouse (2027-01-17 09:00:00)
-- (Fanatiz 096) | Monaco vs Brest (2027-01-17 11:15:00)
-- (Fanatiz 097) | Olympique Lyonnais vs Lorient (2027-01-17 14:45:00)
-- (Fanatiz 098) | Troyes vs Monaco (2027-01-22 14:45:00)
-- (Fanatiz 099) | Lille vs Paris FC (2027-01-23 11:15:00)
-- (Fanatiz 100) | Lens vs Brest (2027-01-23 14:45:00)
 
 ### CA| VICTORY+ PPV (101)
 
@@ -21244,6 +20629,7 @@ The published file is a supplement. It contains only channels the provider guide
 - ENDED | VIAPLAY VINTER SKIHOP (D) STOR BAKKE | Fri 04 Dec 15:35 CET (DK) | 8K
 - ENDED | VIAPLAY VINTER SKIHOP (H) STOR BAKKE | Fri 04 Dec 17:50 CET (DK) | 8K
 - LIVE | DP WORLD TOUR AUSTRALIAN OPEN | Sat 05 Dec 02:00 CET (DK) | 8K EXCLUSIVE
+- LIVE | NHL ANAHEIM - SEATTLE | Sat 05 Dec 04:05 CET (DK) | 8K EXCLUSIVE | DK:
 - LIVE | NHL NY ISLANDERS - SAN JOSE | Sat 05 Dec 01:05 CET (DK) | 8K EXCLUSIVE |
 - LIVE | NHL ST. LOUIS - CHICAGO | Sat 05 Dec 02:05 CET (DK) | 8K EXCLUSIVE | DK:
 - LIVE | NHL VANCOUVER - BUFFALO | Sat 05 Dec 03:05 CET (DK) | 8K EXCLUSIVE | DK:
@@ -21282,7 +20668,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NEXT | FORMEL 2 YAS ISLAND | Sat 05 Dec 13:10 CET (DK) | 8K EXCLUSIVE | DK:
 - NEXT | GRAN TURISMO WORLD SERIES TOKYO | Sat 05 Dec 09:00 CET (DK) | 8K
 - NEXT | LIGUE 1 LILLE - AUXERRE | Sat 05 Dec 17:10 CET (DK) | 8K EXCLUSIVE | DK:
-- NEXT | NHL ANAHEIM - SEATTLE | Sat 05 Dec 04:05 CET (DK) | 8K EXCLUSIVE | DK:
 - NEXT | NHL BOSTON - DETROIT | Sat 05 Dec 19:05 CET (DK) | 8K EXCLUSIVE | DK:
 - NEXT | NHL MONTREAL - FLORIDA | Sat 05 Dec 19:05 CET (DK) | 8K EXCLUSIVE | DK:
 - NEXT | NHL NASHVILLE - COLUMBUS | Sat 05 Dec 20:05 CET (DK) | 8K EXCLUSIVE |
@@ -21312,110 +20697,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NEXT | VIAPLAY VINTER SKIHOP (H) STOR BAKKE | Sat 05 Dec 15:50 CET (DK) | 8K
 - NEXT | VIAPLAY VINTER SNOWBOARD (D/M) BIG AIR | Sat 05 Dec 11:20 CET (DK) | 8K
 - NEXT | VIAPLAY VINTER SNOWBOARD (D/M) PARALLELL STORSLALOM | Sat 05 Dec 04:50
-
-### ES| DAZN PPV (101)
-
-- ####### DAZN PPV #######
-- Next | Anse Reunion FC vs. La Passe FC | Premier League - Seychelles |
-- Next | Arnett Gardens FC vs. Proven Girls SC | Jamaica Women's Premier League |
-- Next | AS Armée vs. ASC Gendrim | Premier League - Mauritania | 2026-12-05 |
-- Next | ASC Police vs. Nouakchott Academie | Premier League - Mauritania |
-- Next | ASKO vs. CS Bamako | Première Division - Mali | 2026-12-05 | 18:15 (GMT)
-- Next | Azerbaijan vs. Saudi Arabia | Women’s International Friendlies |
-- Next | Bantu FC vs. Majantja FC | Premier League - Lesotho | 2026-12-05 | 14:15
-- Next | Beaches FC vs. Cheshire Hall FC | Premier League - Turks and Caicos |
-- Next | Benavidez vs. Cieslak: Preliminares | PBC | 2026-12-05 | 23:00 (GMT) |
-- Next | Boys | Day 2: Pitch 1 | CAF African Schools Football Championship -
-- Next | Boys | Day 2: Pitch 2 | CAF African Schools Football Championship -
-- Next | Braga - Benfica | Portuguese LPB | 2026-12-05 | 18:00 (GMT) | 8K
-- Next | Burayu vs. Arba Minch | Higher League - Ethiopia | 2026-12-05 | 13:00
-- Next | Carrera 1 | Estoril | Iberian Supercars | 2026-12-05 | 12:40 (GMT) | 8K
-- Next | CFFEB vs. Real du Faso | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
-- Next | Chemal FC vs. Kaedi FC | Premier League - Mauritania | 2026-12-05 |
-- Next | Chinese Taipei vs. Ecuador | Women's WC Qualification Intercontinental
-- Next | Creck Sporting FC vs. Masters FC | FDH Bank Premiership - Malawi |
-- Next | Debre Birhan vs. Addis Ketema | Higher League - Ethiopia | 2026-12-05 |
-- Next | Diamond Stars FC vs. Wusum Stars FC | Premier League - Sierra Leone |
-- Next | East End Lions FC vs. Bullom Stars FC | Premier League - Sierra Leone |
-- Next | ESPI vs. 2 Plateaux FC | Ligue 2 - Côte d'Ivoire | 2026-12-05 | 15:30
-- Next | Estrella vs. Dakota | Division di Honor - Aruba | 2026-12-05 | 22:30
-- Next | FC Diarra vs. Afrique Football Elite | Première Division - Mali |
-- Next | FCB Nyasa Big Bullets vs. Kamuzu Barracks FC | FDH Bank Premiership -
-- Next | Finales - Día 3 | Miami | Pro Padel League | 2026-12-05 | 21:00 (GMT) |
-- Next | Finales Tokio | Copa de fabricantes | Gran Turismo World Series |
-- Next | Flambeau du Centre vs. Ngozi City | Ligue A - Burundi | 2026-12-05 |
-- Next | FocuSport FC vs. ASF Bobo | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
-- Next | Forte Virtus vs. Al Dhaid | Division 1 - UAE | 2026-12-05 | 12:40 (GMT)
-- Next | Frazsiers Whip FC vs. UWI Women's FC | Jamaica Women's Premier League |
-- Next | Fujairah vs. Gulf United | Division 1 - UAE | 2026-12-05 | 12:40 (GMT) |
-- Next | Gala FIM 2026 | MotoGP | 2026-12-05 | 21:00 (GMT) | 8K EXCLUSIVE | ES:
-- Next | Girls | Day 2: Pitch 1 | CAF African Schools Football Championship -
-- Next | Girls | Day 2: Pitch 2 | CAF African Schools Football Championship -
-- Next | Green City FC vs. Greenbay Hoppers FC | Premier League - Antigua |
-- Next | Grenades FC vs. Pigotts Bullets SC | Premier League - Antigua |
-- Next | Hapoel Kfar Shalem vs. Hakoach Macabi Amidar Ramat Gan | Liga Noar
-- Next | Hekmeh SC vs. Akhaa Ahli | Premier League - Lebanon | 2026-12-05 | 12:15
-- Next | Inter Club vs. AS Vegas | Championnat National Direct Ligue 1 |
-- Next | Joventut Badalona - Obradoiro | Liga U | 2026-12-05 | 12:00 (GMT) | 8K
-- Next | JU Kintélé vs. RC Brazzaville | Championnat National Direct Ligue 1 |
-- Next | Karonga United vs. Blue Eagles | FDH Bank Premiership - Malawi |
-- Next | Kitwe United vs. Chambishi FC | ZPL Men's National League - Zambia |
-- Next | LCS FC vs. Lioli FC | Premier League - Lesotho | 2026-12-05 | 08:00
-- Next | LDF FC vs. Linare FC | Premier League - Lesotho | 2026-12-05 | 10:15
-- Next | Majees vs. Al Wahda | First Division League - Oman | 2026-12-05 | 12:40
-- Next | Malawi U17 vs. Madagascar U17 | CAF U-17 Africa Cup Of Nations
-- Next | Matlama FC vs. Mzamane FC | Premier League - Lesotho | 2026-12-05 |
-- Next | Mbuni FC vs. Bandari FC | Championship League - Tanzania | 2026-12-05 |
-- Next | Melka Nono vs. Bishoftu | Higher League - Ethiopia | 2026-12-05 | 12:30
-- Next | Mitundu Baptist vs. Moyale Barracks | FDH Bank Premiership - Malawi |
-- Next | MLTT - Week 7: Princeton Revolution vs. Bay Area Blasters | Major League
-- Next | MMA Bushido 106: Frankfurt, Germany | MMA Bushido | 2026-12-05 | 18:00
-- Next | Mozambique U17 vs. Lesotho U17 | CAF U-17 Africa Cup Of Nations
-- Next | Mrango vs. Komorozine | Comoros Division 1 - Comoros | 2026-12-05 |
-- Next | Muzinga vs. Inter Star | Ligue A - Burundi | 2026-12-05 | 13:00 (GMT) |
-- Next | National Havoc Robot League 2026 - Finals - KO Show | National Havoc
-- Next | Oklahoma vs. Michigan | Women's College Basketball | 2026-12-05 | 19:00
-- Next | OKTAGON 99: Aras vs. Flores | OKTAGON MMA | 2026-12-05 | 16:45 (GMT) |
-- Next | Old Edwardians FC vs. Wilberforce Strikers FC | Premier League - Sierra
-- Next | Ovarense - Esgueira | Portuguese LPB | 2026-12-05 | 16:00 (GMT) | 8K
-- Next | Panthere Noir vs Vision FC | Ligue A - Burundi | 2026-12-05 | 13:00
-- Next | Papua New Guinea vs. Ghana | Women's WC Qualification Intercontinental
-- Next | Portimonense - CAB Madeira | Portuguese LPB | 2026-12-05 | 11:00 (GMT) |
-- Next | Prince Fahad Bin Jalawi Cup | Riyadh Season Horse Racing | 2026-12-05 |
-- Next | PVV vs. Flora | Major League - Suriname | 2026-12-05 | 21:30 (GMT) | 8K
-- Next | Póvoa - Oliveirense | Portuguese LPB | 2026-12-05 | 21:00 (GMT) | 8K
-- Next | Rahimo FC vs. US Comoé | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
-- Next | RB Leipzig - Mainz 05 | Bundesliga | 2026-12-05 | 14:30 (GMT) | 8K
-- Next | RWS Superfight: Kan Nakamura vs. Samingdet | RWS Muay Thai | 2026-12-05
-- Next | Sahel SC vs. AS UAM | Niger Super Ligue 1 - Niger | 2026-12-05 | 15:00
-- Next | Salitas FC vs. ASFA Yennenga | Ligue 1 - Burkina Faso | 2026-12-05 |
-- Next | SENSHI 34 Grand Prix | SENSHI Kickboxing | 2026-12-05 | 17:00 (GMT) | 8K
-- Next | Sobemap FC vs. Djèffa FC | Championnat National - Benin | 2026-12-05 |
-- Next | South Africa U17 vs. Botswana U17 | CAF U-17 Africa Cup Of Nations
-- Next | South Africa vs. Uzbekistan | Women's WC Qualification Intercontinental
-- Next | Sporting - Porto | Portuguese LPB | 2026-12-05 | 15:00 (GMT) | 8K
-- Next | Sporting Cascades vs. Vitesse FC | Ligue 1 - Burkina Faso | 2026-12-05 |
-- Next | St Louis FC vs. Light Stars FC | Premier League - Seychelles |
-- Next | Stade Malien vs. Djoliba AC | Première Division - Mali | 2026-12-05 |
-- Next | Thunder Bay, ON - Day 5 - Men’s Quarter-Finals | Grand Slam of Curling |
-- Next | Thunder Bay, ON - Day 5 - Women’s Quarter-Finals | Grand Slam of Curling
-- Next | USFAS vs. Derby Academie | Première Division - Mali | 2026-12-05 | 16:00
-- Next | USGN vs. AS GNN | Niger Super Ligue 1 - Niger | 2026-12-05 | 15:00 (GMT)
-- Next | USS Kraké vs. Dynamo FC | Championnat National - Benin | 2026-12-05 |
-- Next | Valencia Basket - Barça Atlètic | Liga U | 2026-12-05 | 11:00 (GMT) | 8K
-- Next | Vitória Guimarães - CA Queluz | Portuguese LPB | 2026-12-05 | 15:00
-- Next | Volcan Club vs. Atomic Ngome | Comoros Division 1 - Comoros | 2026-12-05
-- Next | Voorwaarts vs. Inter Wanica | Major League - Suriname | 2026-12-05 |
-- Next | Walker vs. Rocha | Matchroom Boxing | 2026-12-05 | 19:00 (GMT) | 8K
-- Next | Walker vs. Rocha: Preliminares | Matchroom Boxing | 2026-12-05 | 17:00
-- Next | Yeka vs. Homosha Shenga | Higher League - Ethiopia | 2026-12-05 | 15:00
-- Next | Zambia U17 vs. Zimbabwe U17 | CAF U-17 Africa Cup Of Nations Qualifiers
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: DAZN PPV 100
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: DAZN PPV 2
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: DAZN PPV 3
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: DAZN PPV 4
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: DAZN PPV 5
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: DAZN PPV 6
 
 ### ES| MAX PPV (101)
 
@@ -21941,20 +21222,39 @@ The published file is a supplement. It contains only channels the provider guide
 
 - ####### VIAPLAY PPV #######
 - ENDED | 2. BUNDESLIIGA ARMINIA BIELEFELD - DYNAMO DRESDEN | Fri 04 Dec 19:20
+- ENDED | 2. BUNDESLIIGA ENERGIE COTTBUS - OSNABRÜCK | Fri 04 Dec 19:20 EET (FI)
 - ENDED | BUNDESLIIGA BAYERN MÜNCHEN - PADERBORN | Fri 04 Dec 21:15 EET (FI) | 8K
 - ENDED | CHAMPIONSHIP SHEFFIELD UNITED - WEST HAM | Fri 04 Dec 21:50 EET (FI) |
+- ENDED | DP WORLD TOUR NEDBANK GOLF CHALLENGE | Fri 04 Dec 10:00 EET (FI) | 8K
+- ENDED | FORMULA 1 ABU DHABIN GRAND PRIX | Fri 04 Dec 14:50 EET (FI) | 8K
+- ENDED | FORMULA 1 ONBOARD | Fri 04 Dec 15:00 EET (FI) | 8K EXCLUSIVE | FI:
+- ENDED | FORMULA 1 PITLANE | Fri 04 Dec 15:00 EET (FI) | 8K EXCLUSIVE | FI:
+- ENDED | FORMULA 1 TIMING | Fri 04 Dec 15:00 EET (FI) | 8K EXCLUSIVE | FI:
+- ENDED | FORMULA 1 TRACK POSITIONING | Fri 04 Dec 15:00 EET (FI) | 8K EXCLUSIVE
+- ENDED | FORMULA 2 YAS ISLAND | Fri 04 Dec 12:55 EET (FI) | 8K EXCLUSIVE | FI:
 - ENDED | KÄSIPALLON BUNDESLIIGA BIETIGHEIM - GUMMERSBACH | Fri 04 Dec 19:55 EET
 - ENDED | KÄSIPALLON EM-KISAT HOLLANTI - TSHEKKI | Fri 04 Dec 21:25 EET (FI) | 8K
+- ENDED | KÄSIPALLON EM-KISAT ITÄVALTA - KROATIA | Fri 04 Dec 18:55 EET (FI) | 8K
 - ENDED | KÄSIPALLON EM-KISAT NORJA - ROMANIA | Fri 04 Dec 20:05 EET (FI) | 8K
+- ENDED | KÄSIPALLON EM-KISAT RUOTSI - SAKSA | Fri 04 Dec 18:30 EET (FI) | 8K
 - ENDED | KÄSIPALLON EM-KISAT SLOVAKIA - SERBIA | Fri 04 Dec 21:25 EET (FI) | 8K
+- ENDED | KÄSIPALLON EM-KISAT SVEITSI - POHJOIS-MAKEDONIA | Fri 04 Dec 18:00 EET
 - ENDED | LIGUE 1 TOULOUSE - PSG | Fri 04 Dec 21:30 EET (FI) | 8K EXCLUSIVE | FI:
 - ENDED | LIGUE 2 MONTPELLIER - NANTES | Fri 04 Dec 20:55 EET (FI) | 8K EXCLUSIVE
+- ENDED | NHL NHL ON THE FLY | Fri 04 Dec 13:00 EET (FI) | 8K EXCLUSIVE | FI:
 - ENDED | TANSKAN 1. DIVISIOONA AARHUS FREMAD - AB GLADSAXE | Fri 04 Dec 19:55
 - ENDED | TANSKAN 1. DIVISIOONA KOLDING IF - ESBJERG FB | Fri 04 Dec 19:30 EET
 - ENDED | VALIOLIIGA PREMIER LEAGUE PREVIEW | Fri 04 Dec 20:50 EET (FI) | 8K
 - ENDED | VALIOLIIGA PREMIER LEAGUE TEAM TALKS | Fri 04 Dec 20:00 EET (FI) | 8K
 - ENDED | VIAPLAY TALVI ALPPIHIIHTO (M) SYÖKSYLASKU | Fri 04 Dec 19:50 EET (FI) |
+- ENDED | VIAPLAY TALVI MAASTOHIIHTO (M) 10KM, PERINTEINEN | Fri 04 Dec 13:10 EET
+- ENDED | VIAPLAY TALVI MAASTOHIIHTO (N) 10KM, PERINTEINEN | Fri 04 Dec 10:25 EET
+- ENDED | VIAPLAY TALVI MÄKIHYPPY (M) SUURMÄKI | Fri 04 Dec 18:50 EET (FI) | 8K
+- ENDED | VIAPLAY TALVI MÄKIHYPPY (N) SUURMÄKI | Fri 04 Dec 16:35 EET (FI) | 8K
 - ENDED | VIAPLAY TALVI PIKALUISTELUN MAAILMANCUP | Fri 04 Dec 19:50 EET (FI) |
+- ENDED | VIAPLAY TALVI VIAPLAY TALVI -STUDIO | Fri 04 Dec 09:55 EET (FI) | 8K
+- ENDED | VIAPLAY TALVI YHDISTETTY (N) HIIHTO-OSUUS, 5KM | Fri 04 Dec 14:45 EET
+- ENDED | VIAPLAY TALVI YHDISTETTY (N) NORMAALIMÄKI | Fri 04 Dec 11:45 EET (FI) |
 - LIVE | DP WORLD TOUR AUSTRALIAN OPEN | Sat 05 Dec 03:00 EET (FI) | 8K EXCLUSIVE
 - LIVE | NHL ANAHEIM - SEATTLE | Sat 05 Dec 05:00 EET (FI) | 8K EXCLUSIVE | FI:
 - LIVE | NHL NY ISLANDERS - SAN JOSE | Sat 05 Dec 02:00 EET (FI) | 8K EXCLUSIVE |
@@ -21980,9 +21280,7 @@ The published file is a supplement. It contains only channels the provider guide
 - NEXT | CHAMPIONSHIP STOKE - QPR | Sat 05 Dec 16:50 EET (FI) | 8K EXCLUSIVE |
 - NEXT | CHAMPIONSHIP WATFORD - MILLWALL | Sat 05 Dec 14:20 EET (FI) | 8K
 - NEXT | CHAMPIONSHIP WOLVERHAMPTON - SOUTHAMPTON | Sat 05 Dec 16:50 EET (FI) |
-- NEXT | DP WORLD TOUR AUSTRALIAN OPEN | Sun 06 Dec 02:00 CET (DK) | 8K EXCLUSIVE
 - NEXT | DP WORLD TOUR NEDBANK GOLF CHALLENGE | Sat 05 Dec 11:00 EET (FI) | 8K
-- NEXT | FA CUP BARROW AFC - KIDDERMINSTER HARRIERS | Sat 05 Dec 20:50 CET (DK) |
 - NEXT | FA CUP FA CUP GOALS SHOW | Sat 05 Dec 16:45 EET (FI) | 8K EXCLUSIVE |
 - NEXT | FORMULA 1 ABU DHABIN GRAND PRIX | Sat 05 Dec 12:20 EET (FI) | 8K
 - NEXT | FORMULA 1 ONBOARD | Sat 05 Dec 12:30 EET (FI) | 8K EXCLUSIVE | FI:
@@ -21994,26 +21292,10 @@ The published file is a supplement. It contains only channels the provider guide
 - NEXT | KÄSIPALLON EM-KISAT ESPANJA - KREIKKA | Sat 05 Dec 17:25 EET (FI) | 8K
 - NEXT | KÄSIPALLON EM-KISAT MONTENEGRO - ISLANTI | Sat 05 Dec 18:25 EET (FI) |
 - NEXT | KÄSIPALLON EM-KISAT RANSKA - PUOLA | Sat 05 Dec 18:55 EET (FI) | 8K
-- NEXT | LIGUE 1 LENS - LE HAVRE | Sat 05 Dec 20:40 CET (DK) | 8K EXCLUSIVE | DK:
 - NEXT | LIGUE 1 LILLE - AUXERRE | Sat 05 Dec 18:10 EET (FI) | 8K EXCLUSIVE | FI:
-- NEXT | LIGUE 1 MONACO - ANGERS | Sat 05 Dec 20:40 CET (DK) | 8K EXCLUSIVE | DK:
-- NEXT | LIGUE 1 PARIS FC - LE MANS | Sat 05 Dec 20:40 CET (DK) | 8K EXCLUSIVE |
-- NEXT | LIGUE 1 STRASBOURG - LORIENT | Sat 05 Dec 20:40 CET (DK) | 8K EXCLUSIVE
-- NEXT | LIGUE 2 SAINT-ÉTIENNE - NANCY | Sat 05 Dec 20:40 CET (DK) | 8K EXCLUSIVE
-- NEXT | NHL CALGARY - WASHINGTON | Sat 05 Dec 21:35 CET (DK) | 8K EXCLUSIVE |
-- NEXT | NHL CAROLINA - TORONTO | Sun 06 Dec 01:05 CET (DK) | 8K EXCLUSIVE | DK:
-- NEXT | NHL LOS ANGELES - UTAH | Sun 06 Dec 04:05 CET (DK) | 8K EXCLUSIVE | DK:
-- NEXT | NHL MINNESOTA - PHILADELPHIA | Sun 06 Dec 02:05 CET (DK) | 8K EXCLUSIVE
 - NEXT | NHL MONTREAL - FLORIDA | Sat 05 Dec 19:25 EET (FI) | 8K EXCLUSIVE | FI:
 - NEXT | NHL NHL ON THE FLY | Sat 05 Dec 13:00 EET (FI) | 8K EXCLUSIVE | FI:
-- NEXT | NHL NY RANGERS - COLORADO | Sun 06 Dec 01:05 CET (DK) | 8K EXCLUSIVE |
-- NEXT | NHL OTTAWA - TAMPA BAY | Sun 06 Dec 01:05 CET (DK) | 8K EXCLUSIVE | DK:
-- NEXT | NHL PITTSBURGH - NEW JERSEY | Sat 05 Dec 21:05 CET (DK) | 8K EXCLUSIVE |
-- NEXT | NHL VANCOUVER - DALLAS | Sun 06 Dec 04:05 CET (DK) | 8K EXCLUSIVE | DK:
-- NEXT | NHL VEGAS - WINNIPEG | Sun 06 Dec 01:05 CET (DK) | 8K EXCLUSIVE | DK:
 - NEXT | OKTAGON MMA ARAS VS FLORES | Sat 05 Dec 18:45 EET (FI) | 8K EXCLUSIVE |
-- NEXT | PREMIER LEAGUE BRENTFORD - MAN CITY | Sat 05 Dec 20:30 CET (DK) | 8K
-- NEXT | PREMIER LEAGUE THE SATURDAY WRAP | Sat 05 Dec 23:30 CET (DK) | 8K
 - NEXT | TANSKAN 1. DIVISIOONA HILLERØD FODBOLD - HB KØGE | Sat 05 Dec 13:55 EET
 - NEXT | TANSKAN 1. DIVISIOONA VENDSYSSEL FF - AAB | Sat 05 Dec 14:25 EET (FI) |
 - NEXT | TANSKAN SUPERLIIGA AGF - RANDERS | Sat 05 Dec 17:00 EET (FI) | 8K
@@ -22039,7 +21321,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NEXT | VIAPLAY TALVI YHDISTETTY (M) NORMAALIMÄKI | Sat 05 Dec 16:05 EET (FI) |
 - NEXT | VIAPLAY TALVI YHDISTETTY (N) HIIHTO-OSUUS, 5KM, YHTEISLÄHTÖ | Sat 05 Dec
 - NEXT | VIAPLAY TALVI YHDISTETTY (N) NORMAALIMÄKI | Sat 05 Dec 17:20 EET (FI) |
-- NEXT | VIAPLAY VINTER SNOWBOARD (D/H) PARALLELL STORSLALOM | Sun 06 Dec 04:50
 
 ### FR| MAX PPV (101)
 
@@ -22144,110 +21425,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NEXT | WORLD CUP | HEERENVEEN | Sat 05 Dec 14:05 CET (FR) | 8K EXCLUSIVE | FR:
 - NEXT | WORLD TOUR | BEIJING | Sat 05 Dec 07:00 CET (FR) | 8K EXCLUSIVE | FR:
 - NEXT | WORLD TOUR | BEIJING | Sun 06 Dec 07:00 CET (FR) | 8K EXCLUSIVE | FR:
-
-### FR| MAX PPV ⱽᴵᴾ (101)
-
-- ####### MAX PPV ⱽᴵᴾ #######
-- :MAX FR 100
-- :MAX FR 89
-- :MAX FR 90
-- :MAX FR 91
-- :MAX FR 92
-- :MAX FR 93
-- :MAX FR 94
-- :MAX FR 95
-- :MAX FR 96
-- :MAX FR 97
-- :MAX FR 98
-- :MAX FR 99
-- Cyclisme: GP Industria & Artigianato @ Sep 6 14:30 PM :MAX FR 10
-- Cyclisme: La Vuelta: 15e étape @ Sep 6 14:45 PM :MAX FR 12
-- Cyclisme: Les Rois de la Pédale: Le débrief @ Sep 6 17:30 PM :MAX FR 34
-- Cyclisme: Pointe du Raz Classic F @ Sep 6 15:00 PM :MAX FR 13
-- Endurance Auto: Lone Star Le Mans: Course @ Sep 6 19:30 PM :MAX FR 43
-- Moto Racing: France: Course 2 @ Sep 6 10:05 AM :MAX FR 03
-- Motocross: Turquie: MX2 – Course 1 @ Sep 6 12:00 PM :MAX FR 05
-- Motocross: Turquie: MX2 – Course 2 @ Sep 6 15:00 PM :MAX FR 14
-- Motocross: Turquie: MXGP – Course 1 @ Sep 6 13:00 PM :MAX FR 07
-- Motocross: Turquie: MXGP – Course 2 @ Sep 6 16:00 PM :MAX FR 15
-- Snooker: Mark Selby vs Jak Jones @ Sep 6 20:00 PM :MAX FR 51
-- Sports équestres: Valkenswaard: Saut dobstacles @ Sep 6 13:37 PM :MAX FR 09
-- Superbike: France: Course 1 @ Sep 6 13:12 PM :MAX FR 08
-- Superbike: France: Sportbike – Course 2 @ Sep 6 14:42 PM :MAX FR 11
-- Superbike: France: SSP – Course 2 @ Sep 6 12:02 PM :MAX FR 06
-- Superbike: France: Superpole @ Sep 6 10:55 AM :MAX FR 04
-- Tennis: A Muhammad F Stollár vs E Hozumi A Klepac @ Sep 6 19:30 PM :MAX FR 45
-- Tennis: A Pavlásek P Rikl vs J Cash L Glasspool @ Sep 6 22:00 PM :MAX FR 54
-- Tennis: Alex Michelsen vs Tomás Etcheverry @ Sep 6 22:00 PM :MAX FR 65
-- Tennis: Alexander Zverev vs Alejandro Tabilo @ Sep 6 04:31 AM :MAX FR 02
-- Tennis: Allison Wang vs Mariia Makarova @ Sep 6 19:30 PM :MAX FR 50
-- Tennis: Andrew Johnson vs Arnav Vijay Paparkar @ Sep 6 17:00 PM :MAX FR 20
-- Tennis: Anna Pushkareva vs Shristi Selvan @ Sep 6 19:30 PM :MAX FR 47
-- Tennis: Annika Penickova vs Victoria Luiza Barros @ Sep 6 19:30 PM :MAX FR 35
-- Tennis: Antonina Sushkova vs Yu Chen Lin @ Sep 6 19:30 PM :MAX FR 37
-- Tennis: Aryna Sabalenka vs Taylor Townsend @ Sep 6 17:30 PM :MAX FR 33
-- Tennis: B Carpico N Filin vs M Melo J Peers @ Sep 6 17:00 PM :MAX FR 30
-- Tennis: Ben Shelton vs Stefanos Tsitsipas @ Sep 7 01:00 AM :MAX FR 85
-- Tennis: Clemence Mercier vs Anita Tu @ Sep 6 22:00 PM :MAX FR 60
-- Tennis: Connor Doig vs Teodor Davidov @ Sep 7 00:30 AM :MAX FR 81
-- Tennis: Courtside @ Sep 6 16:30 PM :MAX FR 16
-- Tennis: Courtside: Spécial night session @ Sep 7 00:45 AM :MAX FR 84
-- Tennis: Daniel Jade vs Mason Vaughan @ Sep 6 19:30 PM :MAX FR 38
-- Tennis: Daniel Jovanovski vs Dan Brand @ Sep 6 17:00 PM :MAX FR 18
-- Tennis: Daniil Medvedev vs Frances Tiafoe @ Sep 6 22:00 PM :MAX FR 64
-- Tennis: Dante Pagani vs Nicolas Baena @ Sep 6 19:30 PM :MAX FR 39
-- Tennis: Dusica Popovski vs Charo Esquiva Banuls @ Sep 7 00:30 AM :MAX FR 80
-- Tennis: Ekaterina Dotsenko vs Nadia Lagaev @ Sep 6 17:00 PM :MAX FR 26
-- Tennis: Eurosport Tennis Club @ Sep 6 23:00 PM :MAX FR 68
-- Tennis: Filippo Alfano vs Yannick Theodor Alexandrescou @ Sep 7 00:30 AM :MAX
-- Tennis: H Dart M Lumsden vs C Bucsa N Melichar Martinez @ Sep 6 22:00 PM :MAX
-- Tennis: H Heliövaara H Patten vs M Arnaldi vs J Struff @ Sep 6 17:00 PM :MAX FR
-- Tennis: H Su Wei J Ostapenko vs M Bouzková S Sorribes @ Sep 6 22:00 PM :MAX FR
-- Tennis: Ilary Pistola vs Anna Pircher @ Sep 6 22:00 PM :MAX FR 67
-- Tennis: J Xinyu Z Shuai vs E Chong Y Zhaoxuan @ Sep 7 00:30 AM :MAX FR 74
-- Tennis: Jack Kennedy vs Ryo Tabata @ Sep 7 03:00 AM :MAX FR 88
-- Tennis: Jack Secord vs Damir Zhalgasbay @ Sep 7 00:30 AM :MAX FR 82
-- Tennis: Jakub Mensik vs Learner Tien @ Sep 6 04:03 AM :MAX FR 01
-- Tennis: Jessica Pegula vs Sorana Cîrstea @ Sep 7 00:30 AM :MAX FR 70
-- Tennis: Jordyn Hazelitt vs Lujza Beviz @ Sep 6 17:00 PM :MAX FR 28
-- Tennis: Juan Miguel Bolivar Idarraga vs Valentin Gonzalez Galino @ Sep 6 22:00
-- Tennis: Kanta Watanabe vs Jerrid Gaines Jr @ Sep 7 00:30 AM :MAX FR 71
-- Tennis: Kayden Colombo vs Matei Victor Chelemen @ Sep 6 19:30 PM :MAX FR 46
-- Tennis: Koki Nara vs Mathys Domenc @ Sep 6 17:00 PM :MAX FR 22
-- Tennis: Ksenia Efremova vs Scarlett Fagan @ Sep 7 00:30 AM :MAX FR 75
-- Tennis: Kuan Shou Chen vs Oluwaseun Peter Ogunsakin @ Sep 7 00:30 AM :MAX FR 72
-- Tennis: L Kichenok N Kichenok vs M Kato W Fang Hsien @ Sep 7 00:30 AM :MAX FR 73
-- Tennis: L Miedler M Polmans vs R Cash A Erler @ Sep 6 22:00 PM :MAX FR 55
-- Tennis: Luis Guto Miguel vs Daniel Malacek @ Sep 6 22:00 PM :MAX FR 66
-- Tennis: M González A Molteni vs P Nouza N Oberleitner @ Sep 6 17:00 PM :MAX FR
-- Tennis: Maia Ilinca Burcescu vs Yael Saffar @ Sep 6 17:00 PM :MAX FR 25
-- Tennis: Mark Ceban vs Yoshihiro Sakurai @ Sep 6 22:00 PM :MAX FR 56
-- Tennis: Marta Kostyuk vs Linda Nosková @ Sep 6 19:30 PM :MAX FR 41
-- Tennis: Matias Reyniak vs Jamie Mackenzie @ Sep 7 00:30 AM :MAX FR 83
-- Tennis: Michael Antonius vs Leonardo Storck Franca @ Sep 6 17:00 PM :MAX FR 19
-- Tennis: N Fossa Huergo T Korpatsch vs C Hao Ching M Joint @ Sep 7 00:30 AM :MAX
-- Tennis: Navneet Raghuram vs Kai Thompson @ Sep 6 22:00 PM :MAX FR 63
-- Tennis: Ntungamili Raguin vs Simone Massellani @ Sep 6 19:30 PM :MAX FR 36
-- Tennis: Polina Berezina vs Chukwumelije Clarke @ Sep 7 00:30 AM :MAX FR 76
-- Tennis: R Ram J Salisbury vs T Arribage A Olivetti @ Sep 7 00:30 AM :MAX FR 78
-- Tennis: Raffaele Ciurnelli vs Jordan Lee @ Sep 6 19:30 PM :MAX FR 42
-- Tennis: Renee Alame vs Kristina Penickova @ Sep 6 17:00 PM :MAX FR 29
-- Tennis: Ruien Zhang vs Maria Valentina Pop @ Sep 7 03:00 AM :MAX FR 86
-- Tennis: Ryan Cozad vs Thilo Behrmann @ Sep 6 17:00 PM :MAX FR 17
-- Tennis: S Bolelli A Vavassori vs S Gillé S Verbeek @ Sep 7 00:30 AM :MAX FR 77
-- Tennis: Sol Ailin Larraya Guidi vs Natalie Kha @ Sep 6 22:00 PM :MAX FR 53
-- Tennis: T Maria Z Sönmez vs A Danilina A Krunic @ Sep 6 19:30 PM :MAX FR 48
-- Tennis: Tanishk Konduri vs Jakub Kusy @ Sep 6 17:00 PM :MAX FR 24
-- Tennis: Tereza Hermanova vs Paola Pinera Celorio @ Sep 6 17:00 PM :MAX FR 32
-- Tennis: Thara Gowda vs Emily Victoria Eigelsbach @ Sep 6 19:30 PM :MAX FR 44
-- Tennis: Tommy Paul vs Carlos Alcaraz @ Sep 6 20:00 PM :MAX FR 52
-- Tennis: Ui Su Jeong vs Hannah Ayrault @ Sep 7 03:00 AM :MAX FR 87
-- Tennis: US Open @ Sep 6 19:30 PM :MAX FR 49
-- Tennis: US Open: Multiview @ Sep 6 17:00 PM :MAX FR 23
-- Tennis: Vincent Jakob Reisach vs Vihaan Reddy @ Sep 6 22:00 PM :MAX FR 57
-- Tennis: Xinran Sun vs Alisa Terentyeva @ Sep 6 22:00 PM :MAX FR 61
-- Tennis: Yu Jun Lin vs Kokona Ishii @ Sep 6 17:00 PM :MAX FR 31
-- Tennis: Yushan Shao vs Sofia Meabe @ Sep 6 19:30 PM :MAX FR 40
 
 ### MX| DAZN PPV (101)
 
@@ -22664,110 +21841,6 @@ The published file is a supplement. It contains only channels the provider guide
 - Snooker: Xiao Guodong vs Chris Wakelin @ Aug 26 13:30 PM :MAX NL 05
 - Snooker: Zhao Xintong vs Barry Hawkins @ Aug 26 13:30 PM :MAX NL 08
 - Tennis: Tennis @ Aug 27 05:00 AM :MAX NL 11
-
-### PL| MAX PPV (101)
-
-- ####### MAX PPV #######
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 100
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 11
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 12
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 13
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 14
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 15
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 16
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 17
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 18
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 19
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 20
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 21
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 22
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 23
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 24
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 25
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 26
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 27
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 28
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 29
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 30
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 31
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 32
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 33
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 34
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 35
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 36
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 37
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 38
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 39
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 40
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 41
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 42
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 43
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 44
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 45
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 46
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 47
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 48
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 49
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 50
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 51
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 52
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 53
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 54
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 55
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 56
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 57
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 58
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 59
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 60
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 61
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 62
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 63
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 64
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 65
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 66
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 67
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 68
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 69
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 70
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 71
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 72
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 73
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 74
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 75
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 76
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 77
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 78
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 79
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 80
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 81
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 82
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 83
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 84
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 85
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 86
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 87
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 88
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 89
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 90
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 91
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 92
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 93
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 94
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 95
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 96
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 97
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 98
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 99
-- NEXT | MYLIN | SLALOM GIGANT RÓWNOLEGŁY | Sat 05 Dec 04:50 CET (PL) | 8K
-- NEXT | PEKIN | 1. DZIEŃ | Sat 05 Dec 07:00 CET (PL) | 8K EXCLUSIVE | PL: MAX
-- NEXT | PEKIN | BIG AIR | Sat 05 Dec 06:20 CET (PL) | 8K EXCLUSIVE | PL: MAX PPV
-- NEXT | TRONDHEIM | BIEG MASOWY DO KOMBINACJI KOBIET NA 5 KM | Sat 05 Dec 09:25
-- NEXT | TRONDHEIM | BIEG MASOWY DO KOMBINACJI MĘŻCZYZN NA 10 KM | Sat 05 Dec
-- NEXT | TRONDHEIM | FINAŁY SPRINTU STYLEM DOWOLNYM | Sat 05 Dec 12:30 CET (PL) |
-- NEXT | TRONDHEIM | KWALIFIKACJE SPRINTU STYLEM DOWOLNYM | Sat 05 Dec 10:10 CET
-- NEXT | WISŁA | 2. KONKURS KOBIET, HS 134 | Sat 05 Dec 12:35 CET (PL) | 8K
-- NEXT | WISŁA | STUDIO + 1. KONKURS, HS 134 | Sat 05 Dec 15:15 CET (PL) | 8K
-- NEXT | WISŁA | STUDIO + 2. KONKURS KOBIET, HS 134 | Sat 05 Dec 12:15 CET (PL) |
 
 ### SE| INNEBANDY PLAY PPV (101)
 
@@ -24121,315 +23194,6 @@ The published file is a supplement. It contains only channels the provider guide
 - AU (STAN 98) | Manchester United v Tottenham Hotspur WSL 2026/27 (2026-12-21
 - AU (STAN 99) | Bristol v Harlequins PREM Rugby Round 7 2026/27 (2026-12-21
 
-### AFR| DSTV VIP HD/4K (100)
-
-- ###### DSTV VIP HD/4K ######
-- DSTV: 1 MAGIC
-- DSTV: ABOL TV
-- DSTV: AFRICA MAGIC EPIC HD
-- DSTV: AFRICA MAGIC FAMILY HD
-- DSTV: AFRICA MAGIC HAUSA
-- DSTV: AFRICA MAGIC SHOWCASE HD
-- DSTV: AIT
-- DSTV: AKWAABA MAGIC
-- DSTV: AKWAABA MAGIC ABUSUA
-- DSTV: AL JAZEERA HD
-- DSTV: BBC UKTV HD
-- DSTV: BVN HD
-- DSTV: CGTN NEWS HD
-- DSTV: CHANNEL 10
-- DSTV: CHANNEL 44
-- DSTV: CINE MAGIC
-- DSTV: CNN INTERNATIONAL
-- DSTV: DAYSTAR HD
-- DSTV: DEUTSCHE WELLE HD
-- DSTV: EMMANUEL TV HD
-- DSTV: EMOVIES EXTRA HD
-- DSTV: EMOVIES HD
-- DSTV: ESPN 2 HD
-- DSTV: ETOONZ HD
-- DSTV: ETV NEWS
-- DSTV: EURONEWS
-- DSTV: FAMILY TV
-- DSTV: FLIEKNET
-- DSTV: FLIEKNET HD
-- DSTV: GTV
-- DSTV: ITV NETWORKS HD
-- DSTV: JIMJAM
-- DSTV: KBN TV
-- DSTV: KIX
-- DSTV: KTN NEWS
-- DSTV: KYKNET KWARANTYN
-- DSTV: KYKNET LEKKER!
-- DSTV: LIFETIME
-- DSTV: M-NET MOVIES 2
-- DSTV: M-NET MOVIES PREMIERE AFRICA
-- DSTV: M-NET MOVIES TOM CRUISE
-- DSTV: M-NET MOVIES ZONE
-- DSTV: M-NET PLUS 1 HD
-- DSTV: MAGIC YORUBA
-- DSTV: MAISHA MAGIC POA
-- DSTV: MAMBO MOTO
-- DSTV: MOJALOVE HD
-- DSTV: MTV BASE HD
-- DSTV: MTV MUSIC 24 HD
-- DSTV: MZANSI BIOSKOP
-- DSTV: MZANSI MAGIC MUSIC
-- DSTV: NETWORK TV
-- DSTV: NEWZROOM AFRIKA HD
-- DSTV: NICKELODEON
-- DSTV: NOVELA MAGIC
-- DSTV: NTA PARLIAMENT
-- DSTV: ONEZED
-- DSTV: PARLIAMENT TV ZAMBIA
-- DSTV: PARLIAMENTARY SERVICE HD
-- DSTV: PBS KIDS HD
-- DSTV: PEARL MAGIC PRIME
-- DSTV: POWER TV
-- DSTV: POWER TV HD
-- DSTV: PRIME TV
-- DSTV: RACING 240
-- DSTV: RAI ITALIA HD
-- DSTV: RUSSIA TODAY HD
-- DSTV: SALT TV
-- DSTV: STAR LIFE HD
-- DSTV: SUPERSPORT OTT 1
-- DSTV: SUPERSPORT OTT 2
-- DSTV: SUPERSPORT OTT 3
-- DSTV: SUPERSPORT OTT 4
-- DSTV: SUPERSPORT OTT 5
-- DSTV: SUPERSPORT OTT 6
-- DSTV: SUPERSPORT OTT 7
-- DSTV: SUPERSPORT OTT 8
-- DSTV: SUPERSPORT PLAY 1 HD
-- DSTV: SUPERSPORT PLAY 2 HD
-- DSTV: SUPERSPORT PLAY 3 HD
-- DSTV: SUPERSPORT PLAY 4 HD
-- DSTV: SUPERSPORT PLAY 5 HD
-- DSTV: SUPERSPORT PLAY 6 HD
-- DSTV: SUPERSPORT VARIETY 3 HD
-- DSTV: SUPERSPORT VARIETY 4 HD
-- DSTV: SUPERSPORTS ACTION HD
-- DSTV: TELLYTRACK HD
-- DSTV: THE HOME CHANNEL HD
-- DSTV: TV MALL HD
-- DSTV: TV MUNDIAL
-- DSTV: TV47
-- DSTV: TVN AFRICA
-- DSTV: UPENDO TV
-- DSTV: UTV
-- DSTV: VUZU
-- DSTV: WASAFI TV
-- DSTV: WWE SUPERSLAM HD
-- DSTV: YADAH TV
-- DSTV: ZNBC2
-
-### AT| DAZN PPV (100)
-
-- ####### DAZN PPV AT #######
-- Live | HOKA Chiang Mai Thailand by UTMB - Day 2 | UTMB Trail Running World
-- Live | Ischgl Trophy 2026 : Day 3 | Ischgl Trophy | 8K EXCLUSIVE | AT: DAZN PPV
-- Live | New Village Community Club vs. Devonshire Colts | Bermuda Premier
-- Live | PPL Miami | Tag 2 | Pro Padel League | 8K EXCLUSIVE | AT: DAZN PPV 18
-- Live | Thunder Bay, Ontario - Day 4: Draw 16 | Grand Slam of Curling | 8K
-- Next | Alkmaar - Eindhoven | Eredivisie | 2026-12-05 | 19:00 (GMT) | 8K
-- Next | Anse Reunion FC vs. La Passe FC | Premier League - Seychelles |
-- Next | Arnett Gardens FC vs. Proven Girls SC | Jamaica Women's Premier League |
-- Next | AS Armée vs. ASC Gendrim | Super D-1 | 2026-12-05 | 19:50 (GMT) | 8K
-- Next | ASC Police vs. Nouakchott Academie | Super D-1 | 2026-12-05 | 17:00
-- Next | ASKO vs. CS Bamako | Première Division - Mali | 2026-12-05 | 18:15 (GMT)
-- Next | Azerbaijan vs. Saudi Arabia | Länderspiele (Frauen) | 2026-12-05 | 11:00
-- Next | Bantu FC vs. Majantja FC | Lesotho Premier League | 2026-12-05 | 14:15
-- Next | Beaches FC vs. Cheshire Hall FC | Premier League - Turks and Caicos |
-- Next | Benavidez vs. Cieslak: Prelims | PBC | 2026-12-05 | 23:00 (GMT) | 8K
-- Next | Boys | Day 2: Pitch 1 | CAF African Schools Football Championship -
-- Next | Boys | Day 2: Pitch 2 | CAF African Schools Football Championship -
-- Next | Burayu vs. Arba Minch | Higher League - Ethiopia | 2026-12-05 | 13:00
-- Next | CFFEB vs. Real du Faso | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
-- Next | Chemal FC vs. Kaedi FC | Super D-1 | 2026-12-05 | 17:30 (GMT) | 8K
-- Next | Chinese Taipei vs. Ecuador | Women's WC Qualification Intercontinental
-- Next | Club Africain - Young Africans | CAF Champions League | 2026-12-05 |
-- Next | Creck Sporting FC vs. Masters FC | FDH Bank Premiership - Malawi |
-- Next | Debre Birhan vs. Addis Ketema | Higher League - Ethiopia | 2026-12-05 |
-- Next | Devils @ Penguins | NHL.TV | 2026-12-05 | 20:00 (GMT) | 8K EXCLUSIVE |
-- Next | Diamond Stars FC vs. Wusum Stars FC | Premier League - Sierra Leone |
-- Next | East End Lions FC vs. Bullom Stars FC | Premier League - Sierra Leone |
-- Next | ESPI vs. 2 Plateaux FC | Ligue 2 | 2026-12-05 | 15:30 (GMT) | 8K
-- Next | Estrella vs. Dakota | Division di Honor - Aruba | 2026-12-05 | 22:30
-- Next | FC Diarra vs. Afrique Football Elite | Première Division - Mali |
-- Next | FCB Nyasa Big Bullets vs. Kamuzu Barracks FC | FDH Bank Premiership -
-- Next | Flambeau du Centre vs. Ngozi City | Ligue A - Burundi | 2026-12-05 |
-- Next | FocuSport FC vs. ASF Bobo | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
-- Next | Forte Virtus vs. Al Dhaid | Division 1 - UAE | 2026-12-05 | 12:40 (GMT)
-- Next | Frazsiers Whip FC vs. UWI Women's FC | Jamaica Women's Premier League |
-- Next | Fujairah vs. Gulf United | Division 1 - UAE | 2026-12-05 | 12:40 (GMT) |
-- Next | Girls | Day 2: Pitch 1 | CAF African Schools Football Championship -
-- Next | Girls | Day 2: Pitch 2 | CAF African Schools Football Championship -
-- Next | Green City FC vs. Greenbay Hoppers FC | Antigua Premier League |
-- Next | Grenades FC vs. Pigotts Bullets SC | Antigua Premier League | 2026-12-05
-- Next | Hapoel Kfar Shalem vs. Hakoach Macabi Amidar Ramat Gan | Liga Noar
-- Next | Hekmeh SC vs. Akhaa Ahli | Premier League - Lebanon | 2026-12-05 | 12:15
-- Next | Inter Club vs. AS Vegas | Championnat National Direct Ligue 1 |
-- Next | JU Kintélé vs. RC Brazzaville | Championnat National Direct Ligue 1 |
-- Next | Karonga United vs. Blue Eagles | FDH Bank Premiership - Malawi |
-- Next | Kitwe United vs. Chambishi FC | ZPL Men's National League - Zambia |
-- Next | LCS FC vs. Lioli FC | Lesotho Premier League | 2026-12-05 | 08:00 (GMT)
-- Next | LDF FC vs. Linare FC | Lesotho Premier League | 2026-12-05 | 10:15 (GMT)
-- Next | Maghreb Fes - Al-Hilal Omdurman | CAF Champions League | 2026-12-05 |
-- Next | Majees vs. Al Wahda | First Division League - Oman | 2026-12-05 | 12:40
-- Next | Malawi U17 vs. Madagascar U17 | CAF U-17 Africa Cup Of Nations
-- Next | Matlama FC vs. Mzamane FC | Lesotho Premier League | 2026-12-05 | 12:30
-- Next | Mbuni FC vs. Bandari FC | Championship League - Tanzania | 2026-12-05 |
-- Next | Melka Nono vs. Bishoftu | Higher League - Ethiopia | 2026-12-05 | 12:30
-- Next | Mitundu Baptist vs. Moyale Barracks | FDH Bank Premiership - Malawi |
-- Next | MLTT - Week 7: Princeton Revolution vs. Bay Area Blasters | Major League
-- Next | MMA Bushido 106: Frankfurt, Germany | MMA Bushido | 2026-12-05 | 18:00
-- Next | Mozambique U17 vs. Lesotho U17 | CAF U-17 Africa Cup Of Nations
-- Next | Mrango vs. Komorozine | Comoros Division 1 - Comoros | 2026-12-05 |
-- Next | Muzinga vs. Inter Star | Ligue A - Burundi | 2026-12-05 | 13:00 (GMT) |
-- Next | National Havoc Robot League 2026 - Finals - KO Show | NHRL | 2026-12-05
-- Next | Neapel - Lecce | Serie A | 2026-12-05 | 19:45 (GMT) | 8K EXCLUSIVE | AT:
-- Next | Oklahoma vs. Michigan | NCAA Women's Basketball | 2026-12-05 | 19:00
-- Next | Old Edwardians FC vs. Wilberforce Strikers FC | Premier League - Sierra
-- Next | Orlando Pirates - Berkane | CAF Champions League | 2026-12-05 | 13:00
-- Next | Panthere Noir vs Vision FC | Ligue A - Burundi | 2026-12-05 | 13:00
-- Next | Papua New Guinea vs. Ghana | Women's WC Qualification Intercontinental
-- Next | PPL Miami | Tag 3 | Pro Padel League | 2026-12-05 | 21:00 (GMT) | 8K
-- Next | Prince Fahad Bin Jalawi Cup | Riyadh Season Horse Racing | 2026-12-05 |
-- Next | PVV vs. Flora | Major League - Suriname | 2026-12-05 | 21:30 (GMT) | 8K
-- Next | Rahimo FC vs. US Comoé | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
-- Next | RWS Superfight: Kan Nakamura vs. Samingdet | Rajadamnern World Series
-- Next | Sahel SC vs. AS UAM | Super Ligue | 2026-12-05 | 15:00 (GMT) | 8K
-- Next | Salitas FC vs. ASFA Yennenga | Ligue 1 - Burkina Faso | 2026-12-05 |
-- Next | SENSHI 34 Grand Prix | SENSHI Kickboxing | 2026-12-05 | 17:00 (GMT) | 8K
-- Next | Sobemap FC vs. Djèffa FC | Championnat National - Benin | 2026-12-05 |
-- Next | South Africa U17 vs. Botswana U17 | CAF U-17 Africa Cup Of Nations
-- Next | South Africa vs. Uzbekistan | Women's WC Qualification Intercontinental
-- Next | Sporting Cascades vs. Vitesse FC | Ligue 1 - Burkina Faso | 2026-12-05 |
-- Next | St Louis FC vs. Light Stars FC | Premier League - Seychelles |
-- Next | Stade Malien vs. Djoliba AC | Première Division - Mali | 2026-12-05 |
-- Next | Thunder Bay, ON - Day 5 - Men’s Quarter-Finals | Grand Slam of Curling |
-- Next | Thunder Bay, ON - Day 5 - Women’s Quarter-Finals | Grand Slam of Curling
-- Next | Tokyo World Finals | Manufacturers Cup Show | Gran Turismo World Series
-- Next | USFAS vs. Derby Academie | Première Division - Mali | 2026-12-05 | 16:00
-- Next | USGN vs. AS GNN | Super Ligue | 2026-12-05 | 15:00 (GMT) | 8K EXCLUSIVE
-- Next | USS Kraké vs. Dynamo FC | Championnat National - Benin | 2026-12-05 |
-- Next | Volcan Club vs. Atomic Ngome | Comoros Division 1 - Comoros | 2026-12-05
-- Next | Voorwaarts vs. Inter Wanica | Major League - Suriname | 2026-12-05 |
-- Next | Walker vs. Rocha: Prelims | Matchroom Boxing | 2026-12-05 | 17:00 (GMT)
-- Next | Yeka vs. Homosha Shenga | Higher League - Ethiopia | 2026-12-05 | 15:00
-- Next | Zambia U17 vs. Zimbabwe U17 | CAF U-17 Africa Cup Of Nations Qualifiers
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 10
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 11
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 2
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 3
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 7
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 8
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 9
-
-### BE| DAZN PPV (100)
-
-- ####### DAZN PPV BE #######
-- Live | BKFC Fight Night Hershey: Pague vs. Richman | BKFC Fight Night Hershey |
-- Live | Bubali vs. Nacional | Division di Honor - Aruba | 8K EXCLUSIVE | BE:
-- Live | HOKA Chiang Mai Thailand by UTMB - Day 2 | UTMB Trail Running World
-- Live | Ischgl Trophy 2026 : Day 3 | Ischgl Trophy | 8K EXCLUSIVE | BE: DAZN PPV
-- Live | MLTT - Week 7: Texas Smash vs. New York Slice | Major League Table
-- Live | New Village Community Club vs. Devonshire Colts | Bermuda Premier
-- Live | PPL Miami - Day 2 | Pro Padel League | 8K EXCLUSIVE | BE: DAZN PPV 19
-- Live | Thunder Bay, Ontario - Day 4: Draw 16 | Grand Slam of Curling | 8K
-- Next | Anse Reunion FC vs. La Passe FC | Premier League - Seychelles |
-- Next | ASC Police vs. Nouakchott Academie | Super D-1 | 2026-12-05 | 17:00
-- Next | Azerbaijan vs. Saudi Arabia | Amicaux (femmes) | 2026-12-05 | 11:00
-- Next | Bantu FC vs. Majantja FC | Lesotho Premier League | 2026-12-05 | 14:15
-- Next | Boulazac - Nancy | Betclic ÉLITE | 2026-12-05 | 17:30 (GMT) | 8K
-- Next | Boys | Day 2: Pitch 1 | CAF African Schools Football Championship -
-- Next | Boys | Day 2: Pitch 2 | CAF African Schools Football Championship -
-- Next | Braga vs. Benfica (Courtside) | LPB | 2026-12-05 | 18:00 (GMT) | 8K
-- Next | Burayu vs. Arba Minch | Higher League - Ethiopia | 2026-12-05 | 13:00
-- Next | CFFEB vs. Real du Faso | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
-- Next | Chemal FC vs. Kaedi FC | Super D-1 | 2026-12-05 | 17:30 (GMT) | 8K
-- Next | Chinese Taipei vs. Ecuador | Women's WC Qualification Intercontinental
-- Next | Creck Sporting FC vs. Masters FC | FDH Bank Premiership - Malawi |
-- Next | Debre Birhan vs. Addis Ketema | Higher League - Ethiopia | 2026-12-05 |
-- Next | Diamond Stars FC vs. Wusum Stars FC | Premier League - Sierra Leone |
-- Next | Dover Athletic - Leicester City | FA Cup | 2026-12-05 | 17:15 (GMT) | 8K
-- Next | East End Lions FC vs. Bullom Stars FC | Premier League - Sierra Leone |
-- Next | ESPI vs. 2 Plateaux FC | Ligue 2 | 2026-12-05 | 15:30 (GMT) | 8K
-- Next | FC Diarra vs. Afrique Football Elite | Première Division - Mali |
-- Next | FCB Nyasa Big Bullets vs. Kamuzu Barracks FC | FDH Bank Premiership -
-- Next | Flambeau du Centre vs. Ngozi City | Ligue A - Burundi | 2026-12-05 |
-- Next | FocuSport FC vs. ASF Bobo | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
-- Next | Forte Virtus vs. Al Dhaid | Division 1 - UAE | 2026-12-05 | 12:40 (GMT)
-- Next | Força Lleida - Tenerife | Liga ACB | 2026-12-05 | 17:00 (GMT) | 8K
-- Next | Frosinone - Inter (in italiano) | Serie A | 2026-12-05 | 17:00 (GMT) |
-- Next | Frosinone - Inter | Serie A | 2026-12-05 | 17:00 (GMT) | 8K EXCLUSIVE |
-- Next | Fujairah vs. Gulf United | Division 1 - UAE | 2026-12-05 | 12:40 (GMT) |
-- Next | Girls | Day 2: Pitch 1 | CAF African Schools Football Championship -
-- Next | Girls | Day 2: Pitch 2 | CAF African Schools Football Championship -
-- Next | Hapoel Kfar Shalem vs. Hakoach Macabi Amidar Ramat Gan | Liga Noar
-- Next | Hekmeh SC vs. Akhaa Ahli | Premier League - Lebanon | 2026-12-05 | 12:15
-- Next | Inter Club vs. AS Vegas | Championnat National Direct Ligue 1 |
-- Next | Jong Genk - Francs Borains | Challenger Pro League | 2026-12-05 | 15:00
-- Next | JU Kintélé vs. RC Brazzaville | Championnat National Direct Ligue 1 |
-- Next | Karonga United vs. Blue Eagles | FDH Bank Premiership - Malawi |
-- Next | Kitwe United vs. Chambishi FC | ZPL Men's National League - Zambia |
-- Next | LCS FC vs. Lioli FC | Lesotho Premier League | 2026-12-05 | 08:00 (GMT)
-- Next | LDF FC vs. Linare FC | Lesotho Premier League | 2026-12-05 | 10:15 (GMT)
-- Next | Le Mans - Chorale Roanne | Betclic ÉLITE | 2026-12-05 | 17:30 (GMT) | 8K
-- Next | Lierse - Sporting Hasselt | Challenger Pro League | 2026-12-05 | 15:00
-- Next | Lille - Auxerre | Ligue 1 | 2026-12-05 | 16:15 (GMT) | 8K EXCLUSIVE |
-- Next | Limoges - Cholet | Betclic ÉLITE | 2026-12-05 | 18:00 (GMT) | 8K
-- Next | Majees vs. Al Wahda | First Division League - Oman | 2026-12-05 | 12:40
-- Next | Malawi U17 vs. Madagascar U17 | CAF U-17 Africa Cup Of Nations
-- Next | Matlama FC vs. Mzamane FC | Lesotho Premier League | 2026-12-05 | 12:30
-- Next | Mbuni FC vs. Bandari FC | Championship League - Tanzania | 2026-12-05 |
-- Next | Melka Nono vs. Bishoftu | Higher League - Ethiopia | 2026-12-05 | 12:30
-- Next | Mitundu Baptist vs. Moyale Barracks | FDH Bank Premiership - Malawi |
-- Next | MLTT - Week 7: Princeton Revolution vs. Bay Area Blasters | Major League
-- Next | MMA Bushido 106: Frankfurt, Germany | MMA Bushido | 2026-12-05 | 18:00
-- Next | MMA Bushido: Vilnius, Lithuania | MMA Bushido | 2026-12-05 | 18:00 (GMT)
-- Next | Monza - Como (in italiano) | Serie A | 2026-12-05 | 14:00 (GMT) | 8K
-- Next | Mozambique U17 vs. Lesotho U17 | CAF U-17 Africa Cup Of Nations
-- Next | Mrango vs. Komorozine | Comoros Division 1 - Comoros | 2026-12-05 |
-- Next | Muzinga vs. Inter Star | Ligue A - Burundi | 2026-12-05 | 13:00 (GMT) |
-- Next | Nacional - Benfica | Primeira Liga | 2026-12-05 | 15:30 (GMT) | 8K
-- Next | National Havoc Robot League 2026 - Finals - KO Show | NHRL | 2026-12-05
-- Next | OKTAGON 99: Aras vs. Flores | Oktagon MMA | 2026-12-05 | 16:45 (GMT) |
-- Next | Old Edwardians FC vs. Wilberforce Strikers FC | Premier League - Sierra
-- Next | Ovarense vs. Esgueira (Courtside) | LPB | 2026-12-05 | 16:00 (GMT) | 8K
-- Next | Panthere Noir vs Vision FC | Ligue A - Burundi | 2026-12-05 | 13:00
-- Next | Papua New Guinea vs. Ghana | Women's WC Qualification Intercontinental
-- Next | Portimonense - CAB Madeira | LPB | 2026-12-05 | 11:00 (GMT) | 8K
-- Next | Prince Fahad Bin Jalawi Cup | Riyadh Season Horse Racing | 2026-12-05 |
-- Next | Rahimo FC vs. US Comoé | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
-- Next | Rayo Vallecano - Levante | LaLiga | 2026-12-05 | 15:15 (GMT) | 8K
-- Next | RWS Superfight: Kan Nakamura vs. Samingdet | RWS Muay Thai | 2026-12-05
-- Next | Sahel SC vs. AS UAM | Niger Super Ligue 1 - Nigeria | 2026-12-05 | 15:00
-- Next | Saint Quentin - Nanterre 92 | Betclic ÉLITE | 2026-12-05 | 17:00 (GMT) |
-- Next | Salitas FC vs. ASFA Yennenga | Ligue 1 - Burkina Faso | 2026-12-05 |
-- Next | Santa Clara - Porto | Primeira Liga | 2026-12-05 | 18:00 (GMT) | 8K
-- Next | Santander - Deportivo | LaLiga | 2026-12-05 | 13:00 (GMT) | 8K EXCLUSIVE
-- Next | SENSHI 34 Grand Prix | SENSHI Kickboxing | 2026-12-05 | 17:00 (GMT) | 8K
-- Next | Sobemap FC vs. Djèffa FC | Championnat National - Benin | 2026-12-05 |
-- Next | South Africa U17 vs. Botswana U17 | CAF U-17 Africa Cup Of Nations
-- Next | South Africa vs. Uzbekistan | Women's WC Qualification Intercontinental
-- Next | Sporting Cascades vs. Vitesse FC | Ligue 1 - Burkina Faso | 2026-12-05 |
-- Next | Sporting vs. Porto (Courtside) | LPB | 2026-12-05 | 15:00 (GMT) | 8K
-- Next | St Louis FC vs. Light Stars FC | Premier League - Seychelles |
-- Next | Stade Malien vs. Djoliba AC | Première Division - Mali | 2026-12-05 |
-- Next | Thunder Bay, ON - Day 5 - Men’s Quarter-Finals | Grand Slam of Curling |
-- Next | Tokyo World Finals - Manufacturers Cup Show | Gran Turismo World Series
-- Next | USFAS vs. Derby Academie | Première Division - Mali | 2026-12-05 | 16:00
-- Next | USGN vs. AS GNN | Niger Super Ligue 1 - Nigeria | 2026-12-05 | 15:00
-- Next | USS Kraké vs. Dynamo FC | Championnat National - Benin | 2026-12-05 |
-- Next | Villarreal - Real Sociedad | LaLiga | 2026-12-05 | 17:30 (GMT) | 8K
-- Next | Vitória Guimarães - CA Queluz | LPB | 2026-12-05 | 15:00 (GMT) | 8K
-- Next | Volcan Club vs. Atomic Ngome | Comoros Division 1 - Comoros | 2026-12-05
-- Next | Walker vs. Rocha: Prelims | Matchroom Boxing | 2026-12-05 | 17:00 (GMT)
-- Next | Yeka vs. Homosha Shenga | Higher League - Ethiopia | 2026-12-05 | 15:00
-- Next | Zambia U17 vs. Zimbabwe U17 | CAF U-17 Africa Cup Of Nations Qualifiers
-
 ### CA| DAZN PPV ⱽᴵᴾ (100)
 
 - ####### DAZN PPV CA #######
@@ -24739,109 +23503,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 98
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 99
 
-### IL| HEBREW ᵗᵛ ᴴᴰ/ᴿᴬᵂ (100)
-
-- ### HEBREW ᵗᵛ ᴴᴰ/ᴿᴬᵂ ###
-- TV: ASUTA DOC ᴿᴬᵂ
-- TV: CHANNEL 14 ᴿᴬᵂ
-- TV: EDU 23 ᴿᴬᵂ
-- TV: EREZ NEHEDERET ᴿᴬᵂ
-- TV: FREE GLOBAL ᴿᴬᵂ
-- TV: FREE ISRAELI MOVIES ᴿᴬᵂ
-- TV: FREE MOVIES 10 ᴿᴬᵂ
-- TV: FREE MOVIES ACTION ᴿᴬᵂ
-- TV: FREE MOVIES COMEDY ᴿᴬᵂ
-- TV: FREE MOVIES DRAMA ᴿᴬᵂ
-- TV: FREE MOVIES FAMILY ᴿᴬᵂ
-- TV: FREE MOVIES HORROR ᴿᴬᵂ
-- TV: FREE MOVIES ROMANCE ᴿᴬᵂ
-- TV: FREE MOVIES THRILLER ᴿᴬᵂ
-- TV: HATUNAMI POPUP ᴿᴬᵂ
-- TV: HOP PELE ᴿᴬᵂ
-- TV: HOT 8 ᴿᴬᵂ
-- TV: HOT BABY ᴿᴬᵂ
-- TV: HOT CHANNEL 10 ᴿᴬᵂ
-- TV: HOT CHANNEL 14 ᴿᴬᵂ
-- TV: HOT CINEMA 1 ᴿᴬᵂ
-- TV: HOT CINEMA 2 ᴿᴬᵂ
-- TV: HOT CINEMA 3 ᴿᴬᵂ
-- TV: HOT CINEMA FAMILY ᴿᴬᵂ
-- TV: HOT COMEDY CENTRAL ᴿᴬᵂ
-- TV: HOT DRAMA ᴿᴬᵂ
-- TV: HOT ENTERTAINMENT ᴿᴬᵂ
-- TV: HOT HOME PLUS ᴿᴬᵂ
-- TV: HOT HOP! CHILDHOOD ᴿᴬᵂ
-- TV: HOT NATIONAL-GEOGRAPHIC ᴿᴬᵂ
-- TV: HOT ONE 1 SPORT ᴿᴬᵂ
-- TV: HOT ONE 2 SPORT ᴿᴬᵂ
-- TV: HOT SPORT 5 LIVE ᴿᴬᵂ
-- TV: HOT SPORT 5 PLUS ᴿᴬᵂ
-- TV: HOT SPORT 5 STARES ᴿᴬᵂ
-- TV: HOT SPORT 5 ᴿᴬᵂ
-- TV: HOT TLC ᴿᴬᵂ
-- TV: HOT YOYO ᴿᴬᵂ
-- TV: HOT ZOOM ᴿᴬᵂ
-- TV: IMAGIN COMEDY ᴿᴬᵂ
-- TV: IMAGIN COOKING ᴿᴬᵂ
-- TV: IMAGIN DOCO ᴿᴬᵂ
-- TV: IMAGIN DRAMA ᴿᴬᵂ
-- TV: IMAGIN LIFESTYLE ᴿᴬᵂ
-- TV: KARAOKE ᴿᴬᵂ
-- TV: KIDS CHANNEL ᴿᴬᵂ
-- TV: KNESSET ᴿᴬᵂ
-- TV: MAKAN ᴿᴬᵂ
-- TV: MEIR TV ISRAEL ᴿᴬᵂ
-- TV: MUSIC IL ᴿᴬᵂ
-- TV: NINJA POPUP ᴿᴬᵂ
-- TV: ONE EDGE ᴿᴬᵂ
-- TV: SAVRI ᴿᴬᵂ
-- TV: SPORT 5 MAX ᴿᴬᵂ
-- TV: YALDUTI ᴿᴬᵂ
-- TV: YES 1+1 ᴿᴬᵂ
-- TV: YES 23 OUR ISRAEL ᴿᴬᵂ
-- TV: YES BIG BROTHER ᴿᴬᵂ
-- TV: YES CBS REALITY ᴿᴬᵂ
-- TV: YES CHANNAL 97 ᴿᴬᵂ
-- TV: YES CHANNAL 98 ᴿᴬᵂ
-- TV: YES CHANNEL 10 ᴿᴬᵂ
-- TV: YES CHANNEL 14 ᴿᴬᵂ
-- TV: YES CHANNEL 21 ᴿᴬᵂ
-- TV: YES CHANNEL 24 ᴿᴬᵂ
-- TV: YES CHANNEL 66 ᴿᴬᵂ
-- TV: YES CINEMA ᴿᴬᵂ
-- TV: YES CTC ᴿᴬᵂ
-- TV: YES DIAMONDS ᴿᴬᵂ
-- TV: YES DOM KINO ᴿᴬᵂ
-- TV: YES GOOD LIFE ᴿᴬᵂ
-- TV: YES HEALTH CHANNEL ᴿᴬᵂ
-- TV: YES HIDABROOT ᴿᴬᵂ
-- TV: YES HOME PLUS ᴿᴬᵂ
-- TV: YES HOP! CHILDHOOD ᴿᴬᵂ
-- TV: YES JIJI KIDS ᴿᴬᵂ
-- TV: YES KAN EDUCATION ᴿᴬᵂ
-- TV: YES KNEEST 33 ᴿᴬᵂ
-- TV: YES MEDIASET ᴿᴬᵂ
-- TV: YES MTV 00S ᴿᴬᵂ
-- TV: YES MTV MIX ᴿᴬᵂ
-- TV: YES MUSIC IL ᴿᴬᵂ
-- TV: YES NATIONAL GEOGRAPHIC ᴿᴬᵂ
-- TV: YES NTV MIR ᴿᴬᵂ
-- TV: YES PRO TV ᴿᴬᵂ
-- TV: YES RTR PLANETA ᴿᴬᵂ
-- TV: YES SAT 1 ᴿᴬᵂ
-- TV: YES SPORT 5 GOLD ᴿᴬᵂ
-- TV: YES SPORT 5 LIVE ᴿᴬᵂ
-- TV: YES SPORT 5 MAX ᴿᴬᵂ
-- TV: YES SPORT 5 PLUS ᴿᴬᵂ
-- TV: YES SPORT 5 STARS ᴿᴬᵂ
-- TV: YES SPORT 5 ᴿᴬᵂ
-- TV: YES SPORT 6 ᴿᴬᵂ
-- TV: YES TELECAFE ᴿᴬᵂ
-- TV: YES TLC ᴿᴬᵂ
-- TV: YES TVE ᴿᴬᵂ
-- TV: YES VREMYA ᴿᴬᵂ
-- TV: YES YAM TICHONI 25 ᴿᴬᵂ
-
 ### IT| DAZN PPV (100)
 
 - ####### DAZN PPV IT #######
@@ -24945,222 +23606,17 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 98
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 99
 
-### KU| KURDISH DVB-T ᶠ ᴴᴰ (100)
-
-- ####### KURDISH DVB-T ᶠ ᴴᴰ #######
-- DVB-T: 4 KURD TV ᶠ ᴴᴰ
-- DVB-T: AFARIN BAXCHA
-- DVB-T: AFARIN BAXCHA ᶠ ᴴᴰ
-- DVB-T: AFARIN ᶠ ᴴᴰ
-- DVB-T: ALL ᶠ ᴴᴰ
-- DVB-T: ANIMAL BOX ᶠ ᴴᴰ
-- DVB-T: ASMAN ᶠ ᴴᴰ
-- DVB-T: ASO SPORT ᶠ ᴴᴰ
-- DVB-T: ASTERA BABY ᶠ ᴴᴰ
-- DVB-T: ASTERA CULTURE ᶠ ᴴᴰ
-- DVB-T: ASTERA DOCUMENTARY ᶠ ᴴᴰ
-- DVB-T: ASTERA MOVIES ᶠ ᴴᴰ
-- DVB-T: ASTERA SHOW ᶠ ᴴᴰ
-- DVB-T: AVA SPORT ᶠ ᴴᴰ
-- DVB-T: Avar TV ᶠ ᴴᴰ
-- DVB-T: BARIN MOVIES ᶠ ᴿᴬᵂ
-- DVB-T: BARIN QURAN ᶠ ᴴᴰ
-- DVB-T: BARIN ᶠ ᴿᴬᵂ
-- DVB-T: BASK ᶠ ᴴᴰ
-- DVB-T: BMC ᶠ ᴴᴰ
-- DVB-T: BNAR MOVIES ᶠ ᴴᴰ
-- DVB-T: BNAR ᶠ ᴴᴰ
-- DVB-T: CANAL MOTOR ᶠ ᴴᴰ
-- DVB-T: DASINYA ᶠ ᴴᴰ
-- DVB-T: DERIN ᶠ ᴴᴰ
-- DVB-T: DUHOK TV ᶠ ᴴᴰ
-- DVB-T: DUHOK ᶠ ᴿᴬᵂ
-- DVB-T: DUNYA TV ᶠ ᴴᴰ
-- DVB-T: ESTA ᶠ ᴴᴰ
-- DVB-T: EURO KURD TV ᶠ ᴴᴰ
-- DVB-T: FOX ᶠ ᴴᴰ
-- DVB-T: GARYAN MEDIA ᶠ ᴴᴰ
-- DVB-T: iINFINITY TV ᶠ ᴴᴰ
-- DVB-T: IMK QURAN ᶠ ᴴᴰ
-- DVB-T: IMK TV ᶠ ᴴᴰ
-- DVB-T: IRIB KORDESTAN ᶠ ᴴᴰ
-- DVB-T: ISHTAR TV ᶠ ᴴᴰ
-- DVB-T: Istar Quran ᶠ ᴴᴰ
-- DVB-T: JUDY ᶠ ᴴᴰ
-- DVB-T: KALHUR TV ᶠ ᴴᴰ
-- DVB-T: KHAK ᶠ ᴴᴰ
-- DVB-T: KIDCO
-- DVB-T: KURDANA 4K TV ᶠ ᴴᴰ
-- DVB-T: KURDISTAN SPORT ᶠ ᴴᴰ
-- DVB-T: KURDMAX MUSIC ᶠ ᴿᴬᵂ
-- DVB-T: MAHABAD ᶠ ᴴᴰ
-- DVB-T: MIHRAB FM ᶠ ᴴᴰ
-- DVB-T: MIHRAB TV ᶠ ᴴᴰ
-- DVB-T: MINARA ᶠ ᴴᴰ
-- DVB-T: MIX KURDY ᶠ ᴴᴰ
-- DVB-T: MMN ACTION ᶠ ᴴᴰ
-- DVB-T: MMN CLASSIC MUSICAL ᶠ ᴴᴰ
-- DVB-T: MMN DOCUMENTARY ᶠ ᴴᴰ
-- DVB-T: MMN DRAMA ᶠ ᴴᴰ
-- DVB-T: MMN KIDS ᶠ ᴴᴰ
-- DVB-T: MMN MOVIES ᶠ ᴴᴰ
-- DVB-T: MMN NEWS ᶠ ᴴᴰ
-- DVB-T: MMN QURAN ᶠ ᴴᴰ
-- DVB-T: MMN SHOW ᶠ ᴴᴰ
-- DVB-T: MMN SPORT ᶠ ᴴᴰ
-- DVB-T: NEWLINE 1 ᶠ ᴴᴰ
-- DVB-T: NEWLINE 2 ᶠ ᴴᴰ
-- DVB-T: NIGA KIDS ᶠ ᴴᴰ
-- DVB-T: NIGA MOVIES ᶠ ᴴᴰ
-- DVB-T: NRT SPORT ᶠ ᴴᴰ
-- DVB-T: NUBER PLUS ᶠ ᴴᴰ
-- DVB-T: ONE PLUS TV ᶠ ᴴᴰ
-- DVB-T: ONE WORLD ᶠ ᴴᴰ
-- DVB-T: PARWARDAYI SLEMAN ᶠ ᴴᴰ
-- DVB-T: QELLAT ᶠ ᴴᴰ
-- DVB-T: RADIO KURDI
-- DVB-T: RADIO SORAN QURAN ᶠ ᴴᴰ
-- DVB-T: RAMAN ᶠ ᴿᴬᵂ
-- DVB-T: RASOULALLAH ᶠ ᴴᴰ
-- DVB-T: RAVAND ᶠ ᴴᴰ
-- DVB-T: RED TV ᶠ ᴴᴰ
-- DVB-T: RENG DOCUMENTARY ᶠ ᴴᴰ
-- DVB-T: RENG FAMILY ᶠ ᴴᴰ
-- DVB-T: RENG KIDS ᶠ ᴴᴰ
-- DVB-T: RENG MUSIC ᶠ ᴴᴰ
-- DVB-T: RENG SPORT ᶠ ᴴᴰ
-- DVB-T: REWI U KALLASHER
-- DVB-T: SADA TV ᶠ ᴴᴰ
-- DVB-T: SHAR TV ᶠ ᴴᴰ
-- DVB-T: SHNA TV ᶠ ᴴᴰ
-- DVB-T: SORAN ENTERTAINMENT ᶠ ᴴᴰ
-- DVB-T: SPEDA DRAMA ᶠ ᴴᴰ
-- DVB-T: SPI QURAN ᶠ ᴴᴰ
-- DVB-T: SPI TV ᶠ ᴴᴰ
-- DVB-T: SRUSHT ᶠ ᴴᴰ
-- DVB-T: SUPER ᶠ ᴴᴰ
-- DVB-T: SUPPER KIDS
-- DVB-T: TEBA TV
-- DVB-T: UTV ᶠ ᴴᴰ
-- DVB-T: WALLA TV ᶠ ᴴᴰ
-- DVB-T: ZAXO ᶠ ᴿᴬᵂ
-- DVB-T: ZED ᶠ ᴴᴰ
-- DVB-T: ZED+ ᶠ ᴴᴰ
-- DVB-T: ZHIN FILM ᶠ ᴴᴰ
-
-### NL| DAZN PPV (100)
-
-- ####### DAZN PPV NL #######
-- Live | HOKA Chiang Mai Thailand by UTMB - Day 2 | UTMB Trail Running World
-- Live | Ischgl Trophy 2026 : Day 3 | Ischgl Trophy | 8K EXCLUSIVE | NL: DAZN PPV
-- Live | New Village Community Club vs. Devonshire Colts | Premier League -
-- Live | PPL Miami - Day 2 | Pro Padel League | 8K EXCLUSIVE | NL: DAZN PPV 21
-- Live | Thunder Bay, Ontario - Day 4: Draw 16 | Grand Slam of Curling | 8K
-- Next | Anse Reunion FC vs. La Passe FC | Premier League - Seychelles |
-- Next | Arnett Gardens FC vs. Proven Girls SC | Jamaica Women's Premier League |
-- Next | AS Armée vs. ASC Gendrim | Premier League - Mauritania | 2026-12-05 |
-- Next | ASC Police vs. Nouakchott Academie | Premier League - Mauritania |
-- Next | ASKO vs. CS Bamako | Première Division - Mali | 2026-12-05 | 18:15 (GMT)
-- Next | Azerbaijan vs. Saudi Arabia | Women’s International Friendlies |
-- Next | Bantu FC vs. Majantja FC | Premier League - Lesotho | 2026-12-05 | 14:15
-- Next | Beaches FC vs. Cheshire Hall FC | Premier League - Turks and Caicos |
-- Next | Benavidez vs. Cieslak: Prelims | PBC | 2026-12-05 | 23:00 (GMT) | 8K
-- Next | Boys | Day 2: Pitch 1 | CAF African Schools Football Championship -
-- Next | Boys | Day 2: Pitch 2 | CAF African Schools Football Championship -
-- Next | Burayu vs. Arba Minch | Higher League - Ethiopia | 2026-12-05 | 13:00
-- Next | CFFEB vs. Real du Faso | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
-- Next | Chemal FC vs. Kaedi FC | Premier League - Mauritania | 2026-12-05 |
-- Next | Chinese Taipei vs. Ecuador | Women's WC Qualification Intercontinental
-- Next | Creck Sporting FC vs. Masters FC | FDH Bank Premiership - Malawi |
-- Next | Debre Birhan vs. Addis Ketema | Higher League - Ethiopia | 2026-12-05 |
-- Next | Diamond Stars FC vs. Wusum Stars FC | Premier League - Sierra Leone |
-- Next | East End Lions FC vs. Bullom Stars FC | Premier League - Sierra Leone |
-- Next | ESPI vs. 2 Plateaux FC | Ligue 2 - Côte d'Ivoire | 2026-12-05 | 15:30
-- Next | Estrella vs. Dakota | Division di Honor - Aruba | 2026-12-05 | 22:30
-- Next | FC Diarra vs. Afrique Football Elite | Première Division - Mali |
-- Next | FCB Nyasa Big Bullets vs. Kamuzu Barracks FC | FDH Bank Premiership -
-- Next | Flambeau du Centre vs. Ngozi City | Ligue A - Burundi | 2026-12-05 |
-- Next | FocuSport FC vs. ASF Bobo | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
-- Next | Forte Virtus vs. Al Dhaid | Division 1 - UAE | 2026-12-05 | 12:40 (GMT)
-- Next | Frazsiers Whip FC vs. UWI Women's FC | Jamaica Women's Premier League |
-- Next | Fujairah vs. Gulf United | Division 1 - UAE | 2026-12-05 | 12:40 (GMT) |
-- Next | Girls | Day 2: Pitch 1 | CAF African Schools Football Championship -
-- Next | Girls | Day 2: Pitch 2 | CAF African Schools Football Championship -
-- Next | Green City FC vs. Greenbay Hoppers FC | Premier League - Antigua |
-- Next | Grenades FC vs. Pigotts Bullets SC | Premier League - Antigua |
-- Next | Hapoel Kfar Shalem vs. Hakoach Macabi Amidar Ramat Gan | Liga Noar
-- Next | Hekmeh SC vs. Akhaa Ahli | Premier League - Lebanon | 2026-12-05 | 12:15
-- Next | Inter Club vs. AS Vegas | Championnat National Direct Ligue 1 |
-- Next | JU Kintélé vs. RC Brazzaville | Championnat National Direct Ligue 1 |
-- Next | Karonga United vs. Blue Eagles | FDH Bank Premiership - Malawi |
-- Next | Kitwe United vs. Chambishi FC | ZPL Men's National League - Zambia |
-- Next | LCS FC vs. Lioli FC | Premier League - Lesotho | 2026-12-05 | 08:00
-- Next | LDF FC vs. Linare FC | Premier League - Lesotho | 2026-12-05 | 10:15
-- Next | Majees vs. Al Wahda | First Division League - Oman | 2026-12-05 | 12:40
-- Next | Malawi U17 vs. Madagascar U17 | CAF U-17 Africa Cup Of Nations
-- Next | Matlama FC vs. Mzamane FC | Premier League - Lesotho | 2026-12-05 |
-- Next | Mbuni FC vs. Bandari FC | Championship League - Tanzania | 2026-12-05 |
-- Next | Melka Nono vs. Bishoftu | Higher League - Ethiopia | 2026-12-05 | 12:30
-- Next | Mitundu Baptist vs. Moyale Barracks | FDH Bank Premiership - Malawi |
-- Next | MLTT - Week 7: Princeton Revolution vs. Bay Area Blasters | Major League
-- Next | MMA Bushido 106: Frankfurt, Germany | MMA Bushido | 2026-12-05 | 18:00
-- Next | Mozambique U17 vs. Lesotho U17 | CAF U-17 Africa Cup Of Nations
-- Next | Mrango vs. Komorozine | Comoros Division 1 - Comoros | 2026-12-05 |
-- Next | Muzinga vs. Inter Star | Ligue A - Burundi | 2026-12-05 | 13:00 (GMT) |
-- Next | National Havoc Robot League 2026 - Finals - KO Show | NHRL | 2026-12-05
-- Next | Oklahoma vs. Michigan | NCAA Women's Basketball | 2026-12-05 | 19:00
-- Next | OKTAGON 99: Aras vs. Flores | OKTAGON MMA | 2026-12-05 | 16:45 (GMT) |
-- Next | Old Edwardians FC vs. Wilberforce Strikers FC | Premier League - Sierra
-- Next | Panthere Noir vs Vision FC | Ligue A - Burundi | 2026-12-05 | 13:00
-- Next | Papua New Guinea vs. Ghana | Women's WC Qualification Intercontinental
-- Next | PPL Miami - Day 3 | Pro Padel League | 2026-12-05 | 21:00 (GMT) | 8K
-- Next | Prince Fahad Bin Jalawi Cup | Riyadh Season Horse Racing | 2026-12-05 |
-- Next | PVV vs. Flora | Major League - Suriname | 2026-12-05 | 21:30 (GMT) | 8K
-- Next | Rahimo FC vs. US Comoé | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
-- Next | RWS Superfight: Kan Nakamura vs. Samingdet | RWS Muay Thai | 2026-12-05
-- Next | Sahel SC vs. AS UAM | Niger Super Ligue 1 - Niger | 2026-12-05 | 15:00
-- Next | Salitas FC vs. ASFA Yennenga | Ligue 1 - Burkina Faso | 2026-12-05 |
-- Next | SENSHI 34 | SENSHI Kickboxing | 2026-12-05 | 17:00 (GMT) | 8K EXCLUSIVE
-- Next | Sobemap FC vs. Djèffa FC | Championnat National - Benin | 2026-12-05 |
-- Next | South Africa U17 vs. Botswana U17 | CAF U-17 Africa Cup Of Nations
-- Next | South Africa vs. Uzbekistan | Women's WC Qualification Intercontinental
-- Next | Sporting Cascades vs. Vitesse FC | Ligue 1 - Burkina Faso | 2026-12-05 |
-- Next | St Louis FC vs. Light Stars FC | Premier League - Seychelles |
-- Next | Stade Malien vs. Djoliba AC | Première Division - Mali | 2026-12-05 |
-- Next | Thunder Bay, ON - Day 5 - Men’s Quarter-Finals | Grand Slam of Curling |
-- Next | Thunder Bay, ON - Day 5 - Women’s Quarter-Finals | Grand Slam of Curling
-- Next | Tokyo World Finals - Manufacturers Cup Show | Gran Turismo World Series
-- Next | USFAS vs. Derby Academie | Première Division - Mali | 2026-12-05 | 16:00
-- Next | USGN vs. AS GNN | Niger Super Ligue 1 - Niger | 2026-12-05 | 15:00 (GMT)
-- Next | USS Kraké vs. Dynamo FC | Championnat National - Benin | 2026-12-05 |
-- Next | Volcan Club vs. Atomic Ngome | Comoros Division 1 - Comoros | 2026-12-05
-- Next | Voorwaarts vs. Inter Wanica | Major League - Suriname | 2026-12-05 |
-- Next | Walker vs. Rocha: Prelims | Matchroom Boxing | 2026-12-05 | 17:00 (GMT)
-- Next | Yeka vs. Homosha Shenga | Higher League - Ethiopia | 2026-12-05 | 15:00
-- Next | Zambia U17 vs. Zimbabwe U17 | CAF U-17 Africa Cup Of Nations Qualifiers
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 10
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 11
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 12
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 2
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 3
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 6
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 8
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 9
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 96
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 97
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 98
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 99
-
 ### NL| SOCCER PPV (100)
 
 - ####### SOCCER PPV #######
-- End | 76ers vs. Hawks | all | 05-12-2026 | 01:00 (GMT) | 8K EXCLUSIVE | NL:
+- End | 76ers vs. Hawks | all | 05-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | NL:
 - End | Abu Dhabi Grand Prix, Practice 1 | all | 04-12-2026 | 00:00 (GMT) | 8K
 - End | Abu Dhabi Grand Prix, Practice 2 | all | 04-12-2026 | 00:00 (GMT) | 8K
 - End | Alpineskiën: Beaver Creek: Afdaling | all | 04-12-2026 | 18:59 (GMT) | 8K
 - End | Beaver Creek | Afdaling World Cup | Mannen | all | 04-12-2026 | 00:00
 - End | Biatlon: Wereldbeker, Hochfilzen: Sprint | all | 04-12-2026 | 00:00 (GMT)
 - End | Bielefeld vs. Dresden | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
+- End | Carolina Ascent FC vs. Lexington SC | all | 05-12-2026 | 01:00 (GMT) | 8K
 - End | Cavaliers vs. Bulls | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | NL:
 - End | Chang Bingyu - Mark Williams UK Championship | Kwartfinale | all |
 - End | English Championship Soccer | all | 04-12-2026 | 00:00 (GMT) | 8K
@@ -25173,6 +23629,7 @@ The published file is a supplement. It contains only channels the provider guide
 - End | Judd Trump - Ronnie O'Sullivan UK Championship | Kwartfinale | all |
 - End | Langlaufen: World Cup | all | 04-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
 - End | Noordse Combinatie World Cup-Noordse Combinatie: Seefeld Mannen 10km
+- End | Noordse Combinatie: Wereldkampioenschap Noordse Combinatie: 5km
 - End | Noordse Combinatie: World Cup | all | 04-12-2026 | 10:45 (GMT) | 8K
 - End | Noordse Combinatie: World Cup-Noordse Combinatie: Otepää Vrouwen 5km
 - End | Round 14: Yas Island, Qualifying | all | 04-12-2026 | 00:00 (GMT) | 8K
@@ -25198,7 +23655,6 @@ The published file is a supplement. It contains only channels the provider guide
 - Next | Beaver Creek | Super-G World Cup | Mannen | all | 05-12-2026 | 18:15
 - Next | Beijing | Big Air World Cup | all | 05-12-2026 | 06:20 (GMT) | 8K
 - Next | Biatlon: Wereldbeker, Hochfilzen: Pursuit | all | 05-12-2026 | 12:15
-- Next | Carolina Ascent FC vs. Lexington SC | all | 04-12-2026 | 01:00 (GMT) |
 - Next | Chelsea v Liverpool | all | 05-12-2026 | 13:00 (GMT) | 8K EXCLUSIVE |
 - Next | Hero World Challenge | Dag 3 PGA Tour | all | 05-12-2026 | 18:00 (GMT) |
 - Next | Hochfilzen | Pursuit Training World Cup | Mannen | all | 05-12-2026 |
@@ -25208,7 +23664,6 @@ The published file is a supplement. It contains only channels the provider guide
 - Next | Italy vs. Finland | all | 05-12-2026 | 21:10 (GMT) | 8K EXCLUSIVE | NL:
 - Next | Monaco vs. Angers | all | 05-12-2026 | 20:40 (GMT) | 8K EXCLUSIVE | NL:
 - Next | Mylin | Parallelreuzenslalom World Cup | Mannen en Vrouwen | all |
-- Next | Noordse Combinatie: Wereldkampioenschap Noordse Combinatie: 5km
 - Next | Nottingham Forest vs. Brighton | all | 05-12-2026 | 18:25 (GMT) | 8K
 - Next | Round 14: Yas Island, Sprint Race | all | 05-12-2026 | 13:10 (GMT) | 8K
 - Next | Spurs vs. Mavericks | all | 05-12-2026 | 03:30 (GMT) | 8K EXCLUSIVE |
@@ -25460,315 +23915,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NO: VIAPLAY PPV 98
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NO: VIAPLAY PPV 99
 
-### PT| DAZN PPV (100)
-
-- ####### DAZN PPV PT #######
-- Live | Dia 2 | Miami | Pro Padel League | 8K EXCLUSIVE | PT: DAZN PPV 13
-- Live | HOKA Chiang Mai Thailand by UTMB - Day 2 | UTMB Trail Running World
-- Live | Ischgl Trophy 2026 : Day 3 | Ischgl Trophy | 8K EXCLUSIVE | PT: DAZN PPV
-- Live | New Village Community Club vs. Devonshire Colts | Bermuda Premier
-- Live | Thunder Bay, Ontario - Day 4: Draw 16 | Grand Slam of Curling | 8K
-- Next | Anse Reunion FC vs. La Passe FC | Premier League - Seychelles |
-- Next | Arnett Gardens FC vs. Proven Girls SC | Jamaica Women's Premier League |
-- Next | AS Armée vs. ASC Gendrim | Super D-1 | 2026-12-05 | 19:50 (GMT) | 8K
-- Next | ASC Police vs. Nouakchott Academie | Super D-1 | 2026-12-05 | 17:00
-- Next | ASKO vs. CS Bamako | Première Division - Mali | 2026-12-05 | 18:15 (GMT)
-- Next | Azerbaijan vs. Saudi Arabia | Friendlies Women | 2026-12-05 | 11:00
-- Next | Bantu FC vs. Majantja FC | Lesotho Premier League | 2026-12-05 | 14:15
-- Next | Barcelona x Celta Vigo | LALIGA EA Sports | 2026-12-05 | 20:00 (GMT) |
-- Next | Boys | Day 2: Pitch 1 | CAF African Schools Football Championship -
-- Next | Boys | Day 2: Pitch 2 | CAF African Schools Football Championship -
-- Next | Burayu vs. Arba Minch | Higher League - Ethiopia | 2026-12-05 | 13:00
-- Next | CFFEB vs. Real du Faso | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
-- Next | Chemal FC vs. Kaedi FC | Super D-1 | 2026-12-05 | 17:30 (GMT) | 8K
-- Next | Chinese Taipei vs. Ecuador | Women's WC Qualification Intercontinental
-- Next | Corrida 1 | Estoril | Iberian Supercars | 2026-12-05 | 12:40 (GMT) | 8K
-- Next | Creck Sporting FC vs. Masters FC | FDH Bank Premiership - Malawi |
-- Next | Debre Birhan vs. Addis Ketema | Higher League - Ethiopia | 2026-12-05 |
-- Next | Devils vs. Penguins | NHL.TV | 2026-12-05 | 20:00 (GMT) | 8K EXCLUSIVE |
-- Next | Diamond Stars FC vs. Wusum Stars FC | Premier League - Sierra Leone |
-- Next | East End Lions FC vs. Bullom Stars FC | Premier League - Sierra Leone |
-- Next | ESPI vs. 2 Plateaux FC | Ligue 2 | 2026-12-05 | 15:30 (GMT) | 8K
-- Next | FC Diarra vs. Afrique Football Elite | Première Division - Mali |
-- Next | FCB Nyasa Big Bullets vs. Kamuzu Barracks FC | FDH Bank Premiership -
-- Next | Flambeau du Centre vs. Ngozi City | Ligue A - Burundi | 2026-12-05 |
-- Next | FocuSport FC vs. ASF Bobo | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
-- Next | Forte Virtus vs. Al Dhaid | Division 1 - UAE | 2026-12-05 | 12:40 (GMT)
-- Next | Força Lleida x Tenerife | Liga ACB | 2026-12-05 | 17:00 (GMT) | 8K
-- Next | Fujairah vs. Gulf United | Division 1 - UAE | 2026-12-05 | 12:40 (GMT) |
-- Next | Girls | Day 2: Pitch 1 | CAF African Schools Football Championship -
-- Next | Girls | Day 2: Pitch 2 | CAF African Schools Football Championship -
-- Next | Hannover x Hertha | 2. Bundesliga | 2026-12-05 | 19:30 (GMT) | 8K
-- Next | Hapoel Kfar Shalem vs. Hakoach Macabi Amidar Ramat Gan | Liga Noar
-- Next | Hekmeh SC vs. Akhaa Ahli | Premier League - Lebanon | 2026-12-05 | 12:15
-- Next | Inter Club vs. AS Vegas | Championnat National Direct Ligue 1 |
-- Next | JU Kintélé vs. RC Brazzaville | Championnat National Direct Ligue 1 |
-- Next | Kaiserslautern x Fürth | 2. Bundesliga | 2026-12-05 | 12:00 (GMT) | 8K
-- Next | Karlsruher x Kiel | 2. Bundesliga | 2026-12-05 | 12:00 (GMT) | 8K
-- Next | Karonga United vs. Blue Eagles | FDH Bank Premiership - Malawi |
-- Next | Kitwe United vs. Chambishi FC | ZPL Men's National League - Zambia |
-- Next | LCS FC vs. Lioli FC | Lesotho Premier League | 2026-12-05 | 08:00 (GMT)
-- Next | LDF FC vs. Linare FC | Lesotho Premier League | 2026-12-05 | 10:15 (GMT)
-- Next | Live Creators: Barcelona x Celta Vigo ft. Ricardo Maria & António
-- Next | Majees vs. Al Wahda | First Division League - Oman | 2026-12-05 | 12:40
-- Next | Malawi U17 vs. Madagascar U17 | CAF U-17 Africa Cup Of Nations
-- Next | Matlama FC vs. Mzamane FC | Lesotho Premier League | 2026-12-05 | 12:30
-- Next | Mbuni FC vs. Bandari FC | Championship League - Tanzania | 2026-12-05 |
-- Next | Melka Nono vs. Bishoftu | Higher League - Ethiopia | 2026-12-05 | 12:30
-- Next | Mitundu Baptist vs. Moyale Barracks | FDH Bank Premiership - Malawi |
-- Next | MLTT - Week 7: Princeton Revolution vs. Bay Area Blasters | Major League
-- Next | MMA Bushido 106: Frankfurt, Germany | MMA Bushido | 2026-12-05 | 18:00
-- Next | Mozambique U17 vs. Lesotho U17 | CAF U-17 Africa Cup Of Nations
-- Next | Mrango vs. Komorozine | Comoros Division 1 - Comoros | 2026-12-05 |
-- Next | Muzinga vs. Inter Star | Ligue A - Burundi | 2026-12-05 | 13:00 (GMT) |
-- Next | National Havoc Robot League 2026 - Finals - KO Show | NHRL | 2026-12-05
-- Next | Nott'm Forest x Brighton | Premier League | 2026-12-05 | 17:30 (GMT) |
-- Next | Nürnberg x Bochum | 2. Bundesliga | 2026-12-05 | 12:00 (GMT) | 8K
-- Next | Obradoiro x Bilbao | Liga ACB | 2026-12-05 | 18:30 (GMT) | 8K EXCLUSIVE
-- Next | Oklahoma vs. Michigan | NCAA Women's Basketball | 2026-12-05 | 19:00
-- Next | OKTAGON 99: Aras vs. Flores | OKTAGON MMA | 2026-12-05 | 16:45 (GMT) |
-- Next | Old Edwardians FC vs. Wilberforce Strikers FC | Premier League - Sierra
-- Next | Ovarense Gavex x Esgueira Aveiro Oli | Liga Betclic Masculina |
-- Next | Panthere Noir vs Vision FC | Ligue A - Burundi | 2026-12-05 | 13:00
-- Next | Papua New Guinea vs. Ghana | Women's WC Qualification Intercontinental
-- Next | Portimonense SC x CAB Madeira | Liga Betclic Masculina | 2026-12-05 |
-- Next | Prince Fahad Bin Jalawi Cup | Riyadh Season Horse Racing | 2026-12-05 |
-- Next | Qualificação | GP de Abu Dhabi | Formula 1 | 2026-12-05 | 14:00 (GMT) |
-- Next | Rahimo FC vs. US Comoé | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
-- Next | RWS Superfight: Kan Nakamura vs. Samingdet | Rajadamnern World Series
-- Next | Sahel SC vs. AS UAM | Niger Super Ligue 1 - Nigeria | 2026-12-05 | 15:00
-- Next | Salitas FC vs. ASFA Yennenga | Ligue 1 - Burkina Faso | 2026-12-05 |
-- Next | SC Braga x SL Benfica | Liga Betclic Masculina | 2026-12-05 | 18:00
-- Next | SC Coimbrões x GDRAR | Liga Betclic Feminina | 2026-12-05 | 16:00 (GMT)
-- Next | Senshi 34 Grand Prix | SENSHI Kickboxing | 2026-12-05 | 17:00 (GMT) | 8K
-- Next | Sobemap FC vs. Djèffa FC | Championnat National - Benin | 2026-12-05 |
-- Next | South Africa U17 vs. Botswana U17 | CAF U-17 Africa Cup Of Nations
-- Next | South Africa vs. Uzbekistan | Women's WC Qualification Intercontinental
-- Next | Sporting Cascades vs. Vitesse FC | Ligue 1 - Burkina Faso | 2026-12-05 |
-- Next | Sporting CP x FC Porto | Liga Betclic Masculina | 2026-12-05 | 15:00
-- Next | St Louis FC vs. Light Stars FC | Premier League - Seychelles |
-- Next | Stade Malien vs. Djoliba AC | Première Division - Mali | 2026-12-05 |
-- Next | Thunder Bay, ON - Day 5 - Men’s Quarter-Finals | Grand Slam of Curling |
-- Next | Treinos Livres 3 | GP de Abu Dhabi | Formula 1 | 2026-12-05 | 10:30
-- Next | USFAS vs. Derby Academie | Première Division - Mali | 2026-12-05 | 16:00
-- Next | USGN vs. AS GNN | Niger Super Ligue 1 - Nigeria | 2026-12-05 | 15:00
-- Next | USS Kraké vs. Dynamo FC | Championnat National - Benin | 2026-12-05 |
-- Next | Vitória SC x Queluz O Nosso Prego | Liga Betclic Masculina | 2026-12-05
-- Next | Volcan Club vs. Atomic Ngome | Comoros Division 1 - Comoros | 2026-12-05
-- Next | Voorwaarts vs. Inter Wanica | Major League - Suriname | 2026-12-05 |
-- Next | Walker vs. Rocha: Preliminares | Matchroom Boxing | 2026-12-05 | 17:00
-- Next | Yeka vs. Homosha Shenga | Higher League - Ethiopia | 2026-12-05 | 15:00
-- Next | Zambia U17 vs. Zimbabwe U17 | CAF U-17 Africa Cup Of Nations Qualifiers
-- Next | Zaragoza x Breogán | Liga ACB | 2026-12-05 | 20:00 (GMT) | 8K EXCLUSIVE
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 3
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 5
-
-### SE| DAZN PPV (100)
-
-- ####### DAZN PPV SE #######
-- Next | Anse Reunion FC vs. La Passe FC | Premier League - Seychelles |
-- Next | Arnett Gardens FC vs. Proven Girls SC | Jamaica Women's Premier League |
-- Next | AS Armée vs. ASC Gendrim | Premier League - Mauritania | 2026-12-05 |
-- Next | ASC Police vs. Nouakchott Academie | Premier League - Mauritania |
-- Next | ASKO vs. CS Bamako | Première Division - Mali | 2026-12-05 | 18:15 (GMT)
-- Next | Azerbaijan vs. Saudi Arabia | Women’s International Friendlies |
-- Next | Bantu FC vs. Majantja FC | Premier League - Lesotho | 2026-12-05 | 14:15
-- Next | Beaches FC vs. Cheshire Hall FC | Premier League - Turks and Caicos |
-- Next | Benavidez vs. Cieslak: Prelims | PBC | 2026-12-05 | 23:00 (GMT) | 8K
-- Next | Boys | Day 2: Pitch 1 | CAF African Schools Football Championship -
-- Next | Boys | Day 2: Pitch 2 | CAF African Schools Football Championship -
-- Next | Burayu vs. Arba Minch | Higher League - Ethiopia | 2026-12-05 | 13:00
-- Next | CFFEB vs. Real du Faso | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
-- Next | Chemal FC vs. Kaedi FC | Premier League - Mauritania | 2026-12-05 |
-- Next | Chinese Taipei vs. Ecuador | Women's WC Qualification Intercontinental
-- Next | Creck Sporting FC vs. Masters FC | FDH Bank Premiership - Malawi |
-- Next | Debre Birhan vs. Addis Ketema | Higher League - Ethiopia | 2026-12-05 |
-- Next | Diamond Stars FC vs. Wusum Stars FC | Premier League - Sierra Leone |
-- Next | East End Lions FC vs. Bullom Stars FC | Premier League - Sierra Leone |
-- Next | ESPI vs. 2 Plateaux FC | Ligue 2 - Côte d'Ivoire | 2026-12-05 | 15:30
-- Next | Estrella vs. Dakota | Division di Honor - Aruba | 2026-12-05 | 22:30
-- Next | FC Diarra vs. Afrique Football Elite | Première Division - Mali |
-- Next | FCB Nyasa Big Bullets vs. Kamuzu Barracks FC | FDH Bank Premiership -
-- Next | Flambeau du Centre vs. Ngozi City | Ligue A - Burundi | 2026-12-05 |
-- Next | FocuSport FC vs. ASF Bobo | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
-- Next | Forte Virtus vs. Al Dhaid | Division 1 - UAE | 2026-12-05 | 12:40 (GMT)
-- Next | Frazsiers Whip FC vs. UWI Women's FC | Jamaica Women's Premier League |
-- Next | Fujairah vs. Gulf United | Division 1 - UAE | 2026-12-05 | 12:40 (GMT) |
-- Next | Girls | Day 2: Pitch 1 | CAF African Schools Football Championship -
-- Next | Girls | Day 2: Pitch 2 | CAF African Schools Football Championship -
-- Next | Green City FC vs. Greenbay Hoppers FC | Premier League - Antigua |
-- Next | Grenades FC vs. Pigotts Bullets SC | Premier League - Antigua |
-- Next | Hapoel Kfar Shalem vs. Hakoach Macabi Amidar Ramat Gan | Liga Noar
-- Next | Hekmeh SC vs. Akhaa Ahli | Premier League - Lebanon | 2026-12-05 | 12:15
-- Next | Inter Club vs. AS Vegas | Championnat National Direct Ligue 1 |
-- Next | JU Kintélé vs. RC Brazzaville | Championnat National Direct Ligue 1 |
-- Next | Karonga United vs. Blue Eagles | FDH Bank Premiership - Malawi |
-- Next | Kitwe United vs. Chambishi FC | ZPL Men's National League - Zambia |
-- Next | LCS FC vs. Lioli FC | Premier League - Lesotho | 2026-12-05 | 08:00
-- Next | LDF FC vs. Linare FC | Premier League - Lesotho | 2026-12-05 | 10:15
-- Next | Majees vs. Al Wahda | First Division League - Oman | 2026-12-05 | 12:40
-- Next | Malawi U17 vs. Madagascar U17 | CAF U-17 Africa Cup Of Nations
-- Next | Matlama FC vs. Mzamane FC | Premier League - Lesotho | 2026-12-05 |
-- Next | Mbuni FC vs. Bandari FC | Championship League - Tanzania | 2026-12-05 |
-- Next | Melka Nono vs. Bishoftu | Higher League - Ethiopia | 2026-12-05 | 12:30
-- Next | Mitundu Baptist vs. Moyale Barracks | FDH Bank Premiership - Malawi |
-- Next | MLTT - Week 7: Princeton Revolution vs. Bay Area Blasters | Major League
-- Next | MMA Bushido 106: Frankfurt, Germany | MMA Bushido | 2026-12-05 | 18:00
-- Next | Mozambique U17 vs. Lesotho U17 | CAF U-17 Africa Cup Of Nations
-- Next | Mrango vs. Komorozine | Comoros Division 1 - Comoros | 2026-12-05 |
-- Next | Muzinga vs. Inter Star | Ligue A - Burundi | 2026-12-05 | 13:00 (GMT) |
-- Next | National Havoc Robot League 2026 - Finals - KO Show | NHRL | 2026-12-05
-- Next | Oklahoma vs. Michigan | NCAA Women's Basketball | 2026-12-05 | 19:00
-- Next | Old Edwardians FC vs. Wilberforce Strikers FC | Premier League - Sierra
-- Next | Panthere Noir vs Vision FC | Ligue A - Burundi | 2026-12-05 | 13:00
-- Next | Papua New Guinea vs. Ghana | Women's WC Qualification Intercontinental
-- Next | PPL Miami - Day 3 | Pro Padel League | 2026-12-05 | 21:00 (GMT) | 8K
-- Next | Prince Fahad Bin Jalawi Cup | Riyadh Season Horse Racing | 2026-12-05 |
-- Next | PVV vs. Flora | Major League - Suriname | 2026-12-05 | 21:30 (GMT) | 8K
-- Next | Rahimo FC vs. US Comoé | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
-- Next | RWS Superfight: Kan Nakamura vs. Samingdet | RWS Muay Thai | 2026-12-05
-- Next | Sahel SC vs. AS UAM | Niger Super Ligue 1 - Niger | 2026-12-05 | 15:00
-- Next | Salitas FC vs. ASFA Yennenga | Ligue 1 - Burkina Faso | 2026-12-05 |
-- Next | SENSHI 34 | SENSHI Kickboxing | 2026-12-05 | 17:00 (GMT) | 8K EXCLUSIVE
-- Next | Sobemap FC vs. Djèffa FC | Championnat National - Benin | 2026-12-05 |
-- Next | South Africa U17 vs. Botswana U17 | CAF U-17 Africa Cup Of Nations
-- Next | South Africa vs. Uzbekistan | Women's WC Qualification Intercontinental
-- Next | Sporting Cascades vs. Vitesse FC | Ligue 1 - Burkina Faso | 2026-12-05 |
-- Next | St Louis FC vs. Light Stars FC | Premier League - Seychelles |
-- Next | Stade Malien vs. Djoliba AC | Première Division - Mali | 2026-12-05 |
-- Next | Thunder Bay, ON - Day 5 - Men’s Quarter-Finals | Grand Slam of Curling |
-- Next | Thunder Bay, ON - Day 5 - Women’s Quarter-Finals | Grand Slam of Curling
-- Next | Tokyo World Finals - Manufacturers Cup Show | Gran Turismo World Series
-- Next | USFAS vs. Derby Academie | Première Division - Mali | 2026-12-05 | 16:00
-- Next | USGN vs. AS GNN | Niger Super Ligue 1 - Niger | 2026-12-05 | 15:00 (GMT)
-- Next | USS Kraké vs. Dynamo FC | Championnat National - Benin | 2026-12-05 |
-- Next | Volcan Club vs. Atomic Ngome | Comoros Division 1 - Comoros | 2026-12-05
-- Next | Voorwaarts vs. Inter Wanica | Major League - Suriname | 2026-12-05 |
-- Next | Walker vs. Rocha: Prelims | Matchroom Boxing | 2026-12-05 | 17:00 (GMT)
-- Next | Yeka vs. Homosha Shenga | Higher League - Ethiopia | 2026-12-05 | 15:00
-- Next | Zambia U17 vs. Zimbabwe U17 | CAF U-17 Africa Cup Of Nations Qualifiers
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 1
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 2
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 3
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 4
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 5
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 87
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 88
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 89
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 90
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 91
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 92
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 93
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 94
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 95
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 96
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 97
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 98
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 99
-
-### UK| DAZN PPV VIP (100)
-
-- ####### DAZN PPV GB #######
-- Next | Anse Reunion FC vs. La Passe FC | Premier League - Seychelles |
-- Next | Arnett Gardens FC vs. Proven Girls SC | Jamaica Women's Premier League |
-- Next | AS Armée vs. ASC Gendrim | Premier League - Mauritania | 2026-12-05 |
-- Next | ASC Police vs. Nouakchott Academie | Premier League - Mauritania |
-- Next | ASKO vs. CS Bamako | Première Division - Mali | 2026-12-05 | 18:15 (GMT)
-- Next | Azerbaijan vs. Saudi Arabia | Friendlies Women | 2026-12-05 | 11:00
-- Next | Bantu FC vs. Majantja FC | Premier League - Lesotho | 2026-12-05 | 14:15
-- Next | Beaches FC vs. Cheshire Hall FC | Premier League - Turks and Caicos |
-- Next | Benavidez vs. Cieslak: Prelims | PBC | 2026-12-05 | 23:00 (GMT) | 8K
-- Next | Boys | Day 2: Pitch 1 | CAF African Schools Football Championship -
-- Next | Boys | Day 2: Pitch 2 | CAF African Schools Football Championship -
-- Next | Braga vs. Benfica | Portuguese LPB | 2026-12-05 | 18:00 (GMT) | 8K
-- Next | Burayu vs. Arba Minch | Higher League - Ethiopia | 2026-12-05 | 13:00
-- Next | CFFEB vs. Real du Faso | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
-- Next | Chemal FC vs. Kaedi FC | Premier League - Mauritania | 2026-12-05 |
-- Next | Chinese Taipei vs. Ecuador | Women's WC Qualification Intercontinental
-- Next | Creck Sporting FC vs. Masters FC | FDH Bank Premiership - Malawi |
-- Next | Debre Birhan vs. Addis Ketema | Higher League - Ethiopia | 2026-12-05 |
-- Next | Devils @ Penguins | NHL.TV | 2026-12-05 | 20:00 (GMT) | 8K EXCLUSIVE |
-- Next | Diamond Stars FC vs. Wusum Stars FC | Premier League - Sierra Leone |
-- Next | East End Lions FC vs. Bullom Stars FC | Premier League - Sierra Leone |
-- Next | ESPI vs. 2 Plateaux FC | Ligue 2 - Côte d'Ivoire | 2026-12-05 | 15:30
-- Next | Estrella vs. Dakota | Division di Honor - Aruba | 2026-12-05 | 22:30
-- Next | FC Diarra vs. Afrique Football Elite | Première Division - Mali |
-- Next | FCB Nyasa Big Bullets vs. Kamuzu Barracks FC | FDH Bank Premiership -
-- Next | Flambeau du Centre vs. Ngozi City | Ligue A - Burundi | 2026-12-05 |
-- Next | FocuSport FC vs. ASF Bobo | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
-- Next | Forte Virtus vs. Al Dhaid | Division 1 - UAE | 2026-12-05 | 12:40 (GMT)
-- Next | Frazsiers Whip FC vs. UWI Women's FC | Jamaica Women's Premier League |
-- Next | Frosinone vs. Inter | Lega Serie A | 2026-12-05 | 17:15 (GMT) | 8K
-- Next | Fujairah vs. Gulf United | Division 1 - UAE | 2026-12-05 | 12:40 (GMT) |
-- Next | Girls | Day 2: Pitch 1 | CAF African Schools Football Championship -
-- Next | Girls | Day 2: Pitch 2 | CAF African Schools Football Championship -
-- Next | Green City FC vs. Greenbay Hoppers FC | Premier League - Antigua |
-- Next | Grenades FC vs. Pigotts Bullets SC | Premier League - Antigua |
-- Next | Hapoel Kfar Shalem vs. Hakoach Macabi Amidar Ramat Gan | Liga Noar
-- Next | Hekmeh SC vs. Akhaa Ahli | Premier League - Lebanon | 2026-12-05 | 12:15
-- Next | Inter Club vs. AS Vegas | Championnat National Direct Ligue 1 |
-- Next | JU Kintélé vs. RC Brazzaville | Championnat National Direct Ligue 1 |
-- Next | Karonga United vs. Blue Eagles | FDH Bank Premiership - Malawi |
-- Next | Kitwe United vs. Chambishi FC | ZPL Men's National League - Zambia |
-- Next | LCS FC vs. Lioli FC | Premier League - Lesotho | 2026-12-05 | 08:00
-- Next | LDF FC vs. Linare FC | Premier League - Lesotho | 2026-12-05 | 10:15
-- Next | Majees vs. Al Wahda | First Division League - Oman | 2026-12-05 | 12:40
-- Next | Malawi U17 vs. Madagascar U17 | CAF U-17 Africa Cup Of Nations
-- Next | Matlama FC vs. Mzamane FC | Premier League - Lesotho | 2026-12-05 |
-- Next | Mbuni FC vs. Bandari FC | Championship League - Tanzania | 2026-12-05 |
-- Next | Melka Nono vs. Bishoftu | Higher League - Ethiopia | 2026-12-05 | 12:30
-- Next | Mitundu Baptist vs. Moyale Barracks | FDH Bank Premiership - Malawi |
-- Next | MLTT - Week 7: Princeton Revolution vs. Bay Area Blasters | Major League
-- Next | MMA Bushido 106: Frankfurt, Germany | MMA Bushido | 2026-12-05 | 18:00
-- Next | Mozambique U17 vs. Lesotho U17 | CAF U-17 Africa Cup Of Nations
-- Next | Mrango vs. Komorozine | Comoros Division 1 - Comoros | 2026-12-05 |
-- Next | Muzinga vs. Inter Star | Ligue A - Burundi | 2026-12-05 | 13:00 (GMT) |
-- Next | Napoli vs. Lecce | Lega Serie A | 2026-12-05 | 19:45 (GMT) | 8K
-- Next | National Havoc Robot League 2026 - Finals - KO Show | NHRL | 2026-12-05
-- Next | Oklahoma vs. Michigan | NCAA Women's Basketball | 2026-12-05 | 19:00
-- Next | OKTAGON 99: Aras vs. Flores | Oktagon MMA | 2026-12-05 | 16:45 (GMT) |
-- Next | Oktagon Roma: 30 Years | Superfights by Oktagon | 2026-12-05 | 19:50
-- Next | Old Edwardians FC vs. Wilberforce Strikers FC | Premier League - Sierra
-- Next | Ovarense vs. Esgueira | Portuguese LPB | 2026-12-05 | 16:00 (GMT) | 8K
-- Next | Panthere Noir vs Vision FC | Ligue A - Burundi | 2026-12-05 | 13:00
-- Next | Papua New Guinea vs. Ghana | Women's WC Qualification Intercontinental
-- Next | Portimonense vs. CAB Madeira | Portuguese LPB | 2026-12-05 | 11:00 (GMT)
-- Next | PPL Miami - Day 3 | Pro Padel League | 2026-12-05 | 21:00 (GMT) | 8K
-- Next | Prince Fahad Bin Jalawi Cup | Riyadh Season Horse Racing | 2026-12-05 |
-- Next | PVV vs. Flora | Major League - Suriname | 2026-12-05 | 21:30 (GMT) | 8K
-- Next | Póvoa vs. Oliveirense | Portuguese LPB | 2026-12-05 | 21:00 (GMT) | 8K
-- Next | Rahimo FC vs. US Comoé | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
-- Next | RWS Superfight: Kan Nakamura vs. Samingdet | Rajadamnern World Series
-- Next | Sahel SC vs. AS UAM | Niger Super Ligue 1 - Niger | 2026-12-05 | 15:00
-- Next | Salitas FC vs. ASFA Yennenga | Ligue 1 - Burkina Faso | 2026-12-05 |
-- Next | SENSHI 34 | SENSHI Kickboxing | 2026-12-05 | 17:00 (GMT) | 8K EXCLUSIVE
-- Next | Sobemap FC vs. Djèffa FC | Championnat National - Benin | 2026-12-05 |
-- Next | South Africa U17 vs. Botswana U17 | CAF U-17 Africa Cup Of Nations
-- Next | South Africa vs. Uzbekistan | Women's WC Qualification Intercontinental
-- Next | Sporting Cascades vs. Vitesse FC | Ligue 1 - Burkina Faso | 2026-12-05 |
-- Next | Sporting vs. Porto | Portuguese LPB | 2026-12-05 | 15:00 (GMT) | 8K
-- Next | St Louis FC vs. Light Stars FC | Premier League - Seychelles |
-- Next | Stade Malien vs. Djoliba AC | Première Division - Mali | 2026-12-05 |
-- Next | Thunder Bay, ON - Day 5 - Men’s Quarter-Finals | Grand Slam of Curling |
-- Next | Thunder Bay, ON - Day 5 - Women’s Quarter-Finals | Grand Slam of Curling
-- Next | Tokyo World Finals - Manufacturers Cup Show | Gran Turismo World Series
-- Next | USFAS vs. Derby Academie | Première Division - Mali | 2026-12-05 | 16:00
-- Next | USGN vs. AS GNN | Niger Super Ligue 1 - Niger | 2026-12-05 | 15:00 (GMT)
-- Next | USS Kraké vs. Dynamo FC | Championnat National - Benin | 2026-12-05 |
-- Next | Vitória Guimarães vs. CA Queluz | Portuguese LPB | 2026-12-05 | 15:00
-- Next | Volcan Club vs. Atomic Ngome | Comoros Division 1 - Comoros | 2026-12-05
-- Next | Voorwaarts vs. Inter Wanica | Major League - Suriname | 2026-12-05 |
-- Next | Walker vs. Rocha | Matchroom Boxing | 2026-12-05 | 19:00 (GMT) | 8K
-- Next | Walker vs. Rocha: Prelims | Matchroom Boxing | 2026-12-05 | 17:00 (GMT)
-- Next | Yeka vs. Homosha Shenga | Higher League - Ethiopia | 2026-12-05 | 15:00
-- Next | Zambia U17 vs. Zimbabwe U17 | CAF U-17 Africa Cup Of Nations Qualifiers
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 1
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 2
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 3
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 4
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 5
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 99
-
 ### US| 24/7 PRIME VIDEO ᴿᴬᵂ ⁶⁰ᶠᵖˢ (100)
 
 - ### 24/7 PRIME VIDEO ᴿᴬᵂ ⁶⁰ᶠᵖˢ ###
@@ -25975,107 +24121,209 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 98
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 99
 
-### CH| DAZN PPV (99)
+### ES| DAZN PPV (99)
 
-- ####### DAZN PPV CH #######
-- Next | 1. FC Schweinfurt - Bayern Munich | Regionalliga | 2026-12-05 | 13:00
-- Next | Alkmaar - Eindhoven | Eredivisie | 2026-12-05 | 19:00 (GMT) | 8K
-- Next | ALL IN | Le best-of de la Bundesliga (Journée 12) | Bundesliga |
+- ####### DAZN PPV #######
 - Next | Anse Reunion FC vs. La Passe FC | Premier League - Seychelles |
+- Next | Arnett Gardens FC vs. Proven Girls SC | Jamaica Women's Premier League |
+- Next | AS Armée vs. ASC Gendrim | Premier League - Mauritania | 2026-12-05 |
 - Next | ASC Police vs. Nouakchott Academie | Premier League - Mauritania |
 - Next | ASKO vs. CS Bamako | Première Division - Mali | 2026-12-05 | 18:15 (GMT)
 - Next | Azerbaijan vs. Saudi Arabia | Women’s International Friendlies |
 - Next | Bantu FC vs. Majantja FC | Premier League - Lesotho | 2026-12-05 | 14:15
+- Next | Beaches FC vs. Cheshire Hall FC | Premier League - Turks and Caicos |
+- Next | Benavidez vs. Cieslak: Preliminares | PBC | 2026-12-05 | 23:00 (GMT) |
 - Next | Boys | Day 2: Pitch 1 | CAF African Schools Football Championship -
 - Next | Boys | Day 2: Pitch 2 | CAF African Schools Football Championship -
-- Next | Braga vs. Benfica (Courtside) | Portuguese LPB | 2026-12-05 | 18:00
+- Next | Braga - Benfica | Portuguese LPB | 2026-12-05 | 18:00 (GMT) | 8K
 - Next | Burayu vs. Arba Minch | Higher League - Ethiopia | 2026-12-05 | 13:00
+- Next | Carrera 1 | Estoril | Iberian Supercars | 2026-12-05 | 12:40 (GMT) | 8K
 - Next | CFFEB vs. Real du Faso | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
 - Next | Chemal FC vs. Kaedi FC | Premier League - Mauritania | 2026-12-05 |
 - Next | Chinese Taipei vs. Ecuador | Women's WC Qualification Intercontinental
-- Next | Conférence de la Bundesliga | Journée 12 | Bundesliga | 2026-12-05 |
-- Next | Creck Sporting FC vs. Masters FC | Super League - Malawi | 2026-12-05 |
+- Next | Creck Sporting FC vs. Masters FC | FDH Bank Premiership - Malawi |
 - Next | Debre Birhan vs. Addis Ketema | Higher League - Ethiopia | 2026-12-05 |
 - Next | Diamond Stars FC vs. Wusum Stars FC | Premier League - Sierra Leone |
-- Next | Dover Athletic - Leicester City | FA Cup | 2026-12-05 | 17:15 (GMT) | 8K
 - Next | East End Lions FC vs. Bullom Stars FC | Premier League - Sierra Leone |
 - Next | ESPI vs. 2 Plateaux FC | Ligue 2 - Côte d'Ivoire | 2026-12-05 | 15:30
+- Next | Estrella vs. Dakota | Division di Honor - Aruba | 2026-12-05 | 22:30
 - Next | FC Diarra vs. Afrique Football Elite | Première Division - Mali |
-- Next | FCB Nyasa Big Bullets vs. Kamuzu Barracks FC | Super League - Malawi |
+- Next | FCB Nyasa Big Bullets vs. Kamuzu Barracks FC | FDH Bank Premiership -
+- Next | Finales - Día 3 | Miami | Pro Padel League | 2026-12-05 | 21:00 (GMT) |
+- Next | Finales Tokio | Copa de fabricantes | Gran Turismo World Series |
 - Next | Flambeau du Centre vs. Ngozi City | Ligue A - Burundi | 2026-12-05 |
 - Next | FocuSport FC vs. ASF Bobo | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
 - Next | Forte Virtus vs. Al Dhaid | Division 1 - UAE | 2026-12-05 | 12:40 (GMT)
-- Next | Frosinone - Inter (Commentaire italien) | Serie A | 2026-12-05 | 16:00
-- Next | Frosinone - Inter | Serie A | 2026-12-05 | 17:00 (GMT) | 8K EXCLUSIVE |
+- Next | Frazsiers Whip FC vs. UWI Women's FC | Jamaica Women's Premier League |
 - Next | Fujairah vs. Gulf United | Division 1 - UAE | 2026-12-05 | 12:40 (GMT) |
+- Next | Gala FIM 2026 | MotoGP | 2026-12-05 | 21:00 (GMT) | 8K EXCLUSIVE | ES:
 - Next | Girls | Day 2: Pitch 1 | CAF African Schools Football Championship -
 - Next | Girls | Day 2: Pitch 2 | CAF African Schools Football Championship -
-- Next | Goals Show | 5 décembre | FA Cup | 2026-12-05 | 14:45 (GMT) | 8K
+- Next | Green City FC vs. Greenbay Hoppers FC | Premier League - Antigua |
+- Next | Grenades FC vs. Pigotts Bullets SC | Premier League - Antigua |
 - Next | Hapoel Kfar Shalem vs. Hakoach Macabi Amidar Ramat Gan | Liga Noar
 - Next | Hekmeh SC vs. Akhaa Ahli | Premier League - Lebanon | 2026-12-05 | 12:15
 - Next | Inter Club vs. AS Vegas | Championnat National Direct Ligue 1 |
-- Next | JU Kintélé vs. RC Brazzaville | Championnat National Direct Ligue 1 |
-- Next | Karonga United vs. Blue Eagles | Super League - Malawi | 2026-12-05 |
+- Next | Joventut Badalona - Obradoiro | Liga U | 2026-12-05 | 12:00 (GMT) | 8K
+- Next | Karonga United vs. Blue Eagles | FDH Bank Premiership - Malawi |
 - Next | Kitwe United vs. Chambishi FC | ZPL Men's National League - Zambia |
 - Next | LCS FC vs. Lioli FC | Premier League - Lesotho | 2026-12-05 | 08:00
 - Next | LDF FC vs. Linare FC | Premier League - Lesotho | 2026-12-05 | 10:15
-- Next | Lens - Le Havre | Ligue 1 | 2026-12-05 | 19:45 (GMT) | 8K EXCLUSIVE |
-- Next | Lille - Auxerre | Ligue 1 | 2026-12-05 | 16:15 (GMT) | 8K EXCLUSIVE |
 - Next | Majees vs. Al Wahda | First Division League - Oman | 2026-12-05 | 12:40
 - Next | Malawi U17 vs. Madagascar U17 | CAF U-17 Africa Cup Of Nations
 - Next | Matlama FC vs. Mzamane FC | Premier League - Lesotho | 2026-12-05 |
 - Next | Mbuni FC vs. Bandari FC | Championship League - Tanzania | 2026-12-05 |
 - Next | Melka Nono vs. Bishoftu | Higher League - Ethiopia | 2026-12-05 | 12:30
-- Next | Mitundu Baptist vs. Moyale Barracks | Super League - Malawi | 2026-12-05
-- Next | MLTT - Week 7: Princeton Revolution vs. Bay Area Blasters | Major League
+- Next | Mitundu Baptist vs. Moyale Barracks | FDH Bank Premiership - Malawi |
 - Next | MMA Bushido 106: Frankfurt, Germany | MMA Bushido | 2026-12-05 | 18:00
-- Next | Monaco - Angers | Ligue 1 | 2026-12-05 | 19:45 (GMT) | 8K EXCLUSIVE |
-- Next | Monza - Côme (Commentaire italien) | Serie A | 2026-12-05 | 13:30 (GMT)
-- Next | Monza - Côme | Serie A | 2026-12-05 | 14:00 (GMT) | 8K EXCLUSIVE | CH:
 - Next | Mozambique U17 vs. Lesotho U17 | CAF U-17 Africa Cup Of Nations
 - Next | Mrango vs. Komorozine | Comoros Division 1 - Comoros | 2026-12-05 |
 - Next | Muzinga vs. Inter Star | Ligue A - Burundi | 2026-12-05 | 13:00 (GMT) |
-- Next | Naples - Lecce (Commentaire italien) | Serie A | 2026-12-05 | 19:00
-- Next | Naples - Lecce | Serie A | 2026-12-05 | 19:45 (GMT) | 8K EXCLUSIVE | CH:
-- Next | National Havoc Robot League 2026 - Finals - KO Show | NHRL | 2026-12-05
-- Next | Oklahoma vs. Michigan | NCAA Women's Basketball | 2026-12-05 | 19:00
+- Next | National Havoc Robot League 2026 - Finals - KO Show | National Havoc
+- Next | Oklahoma vs. Michigan | Women's College Basketball | 2026-12-05 | 19:00
+- Next | OKTAGON 99: Aras vs. Flores | OKTAGON MMA | 2026-12-05 | 16:45 (GMT) |
 - Next | Old Edwardians FC vs. Wilberforce Strikers FC | Premier League - Sierra
-- Next | Ovarense vs. Esgueira (Courtside) | Portuguese LPB | 2026-12-05 | 16:00
+- Next | Ovarense - Esgueira | Portuguese LPB | 2026-12-05 | 16:00 (GMT) | 8K
 - Next | Panthere Noir vs Vision FC | Ligue A - Burundi | 2026-12-05 | 13:00
 - Next | Papua New Guinea vs. Ghana | Women's WC Qualification Intercontinental
-- Next | Paris FC - Le Mans | Ligue 1 | 2026-12-05 | 19:45 (GMT) | 8K EXCLUSIVE |
-- Next | Portimonense vs. CAB Madeira | Portuguese LPB | 2026-12-05 | 11:00 (GMT)
+- Next | Portimonense - CAB Madeira | Portuguese LPB | 2026-12-05 | 11:00 (GMT) |
 - Next | Prince Fahad Bin Jalawi Cup | Riyadh Season Horse Racing | 2026-12-05 |
+- Next | PVV vs. Flora | Major League - Suriname | 2026-12-05 | 21:30 (GMT) | 8K
+- Next | Póvoa - Oliveirense | Portuguese LPB | 2026-12-05 | 21:00 (GMT) | 8K
 - Next | Rahimo FC vs. US Comoé | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
-- Next | RWS Superfight: Kan Nakamura vs. Samingdet | Rajadamnern World Series
+- Next | RB Leipzig - Mainz 05 | Bundesliga | 2026-12-05 | 14:30 (GMT) | 8K
 - Next | Sahel SC vs. AS UAM | Niger Super Ligue 1 - Niger | 2026-12-05 | 15:00
 - Next | Salitas FC vs. ASFA Yennenga | Ligue 1 - Burkina Faso | 2026-12-05 |
-- Next | Santander - A Coruna | Primera División | 2026-12-05 | 13:00 (GMT) | 8K
 - Next | SENSHI 34 Grand Prix | SENSHI Kickboxing | 2026-12-05 | 17:00 (GMT) | 8K
 - Next | Sobemap FC vs. Djèffa FC | Championnat National - Benin | 2026-12-05 |
 - Next | South Africa U17 vs. Botswana U17 | CAF U-17 Africa Cup Of Nations
 - Next | South Africa vs. Uzbekistan | Women's WC Qualification Intercontinental
-- Next | Sport d'hiver Samedi | 5 décembre | Wintersports | 2026-12-05 | 08:25
+- Next | Sporting - Porto | Portuguese LPB | 2026-12-05 | 15:00 (GMT) | 8K
 - Next | Sporting Cascades vs. Vitesse FC | Ligue 1 - Burkina Faso | 2026-12-05 |
-- Next | Sporting vs. Porto (Courtside) | Portuguese LPB | 2026-12-05 | 15:00
 - Next | St Louis FC vs. Light Stars FC | Premier League - Seychelles |
 - Next | Stade Malien vs. Djoliba AC | Première Division - Mali | 2026-12-05 |
-- Next | Strasbourg - Lorient | Ligue 1 | 2026-12-05 | 19:45 (GMT) | 8K EXCLUSIVE
 - Next | Thunder Bay, ON - Day 5 - Men’s Quarter-Finals | Grand Slam of Curling |
-- Next | Tokyo World Finals | Manufacturers Cup Show | Gran Turismo World Series
-- Next | UFC Fight Night | Levan Chokheli vs Islam Dulatov (Main Card avec
+- Next | Thunder Bay, ON - Day 5 - Women’s Quarter-Finals | Grand Slam of Curling
 - Next | USFAS vs. Derby Academie | Première Division - Mali | 2026-12-05 | 16:00
 - Next | USGN vs. AS GNN | Niger Super Ligue 1 - Niger | 2026-12-05 | 15:00 (GMT)
 - Next | USS Kraké vs. Dynamo FC | Championnat National - Benin | 2026-12-05 |
-- Next | Vallecano - Levante | Primera División | 2026-12-05 | 15:15 (GMT) | 8K
-- Next | Villarreal - Real Sociedad | Primera División | 2026-12-05 | 17:30 (GMT)
-- Next | Vitória Guimarães vs. CA Queluz | Portuguese LPB | 2026-12-05 | 15:00
+- Next | Valencia Basket - Barça Atlètic | Liga U | 2026-12-05 | 11:00 (GMT) | 8K
+- Next | Vitória Guimarães - CA Queluz | Portuguese LPB | 2026-12-05 | 15:00
 - Next | Volcan Club vs. Atomic Ngome | Comoros Division 1 - Comoros | 2026-12-05
 - Next | Voorwaarts vs. Inter Wanica | Major League - Suriname | 2026-12-05 |
 - Next | Walker vs. Rocha | Matchroom Boxing | 2026-12-05 | 19:00 (GMT) | 8K
-- Next | Walker vs. Rocha: Combats Préliminaires | Matchroom Boxing | 2026-12-05
+- Next | Walker vs. Rocha: Preliminares | Matchroom Boxing | 2026-12-05 | 17:00
 - Next | Yeka vs. Homosha Shenga | Higher League - Ethiopia | 2026-12-05 | 15:00
 - Next | Zambia U17 vs. Zimbabwe U17 | CAF U-17 Africa Cup Of Nations Qualifiers
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: DAZN PPV 100
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: DAZN PPV 2
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: DAZN PPV 3
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: DAZN PPV 4
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: DAZN PPV 5
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: DAZN PPV 6
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: DAZN PPV 7
+
+### FR| MAX PPV ⱽᴵᴾ (99)
+
+- ####### MAX PPV ⱽᴵᴾ #######
+- :MAX FR 100
+- :MAX FR 89
+- :MAX FR 90
+- :MAX FR 91
+- :MAX FR 92
+- :MAX FR 93
+- :MAX FR 94
+- :MAX FR 95
+- :MAX FR 96
+- :MAX FR 97
+- :MAX FR 98
+- :MAX FR 99
+- Cyclisme: GP Industria & Artigianato @ Sep 6 14:30 PM :MAX FR 10
+- Cyclisme: La Vuelta: 15e étape @ Sep 6 14:45 PM :MAX FR 12
+- Cyclisme: Les Rois de la Pédale: Le débrief @ Sep 6 17:30 PM :MAX FR 34
+- Cyclisme: Pointe du Raz Classic F @ Sep 6 15:00 PM :MAX FR 13
+- Endurance Auto: Lone Star Le Mans: Course @ Sep 6 19:30 PM :MAX FR 43
+- Moto Racing: France: Course 2 @ Sep 6 10:05 AM :MAX FR 03
+- Motocross: Turquie: MX2 – Course 1 @ Sep 6 12:00 PM :MAX FR 05
+- Motocross: Turquie: MX2 – Course 2 @ Sep 6 15:00 PM :MAX FR 14
+- Motocross: Turquie: MXGP – Course 1 @ Sep 6 13:00 PM :MAX FR 07
+- Motocross: Turquie: MXGP – Course 2 @ Sep 6 16:00 PM :MAX FR 15
+- Snooker: Mark Selby vs Jak Jones @ Sep 6 20:00 PM :MAX FR 51
+- Sports équestres: Valkenswaard: Saut dobstacles @ Sep 6 13:37 PM :MAX FR 09
+- Superbike: France: Course 1 @ Sep 6 13:12 PM :MAX FR 08
+- Superbike: France: Sportbike – Course 2 @ Sep 6 14:42 PM :MAX FR 11
+- Superbike: France: SSP – Course 2 @ Sep 6 12:02 PM :MAX FR 06
+- Superbike: France: Superpole @ Sep 6 10:55 AM :MAX FR 04
+- Tennis: A Muhammad F Stollár vs E Hozumi A Klepac @ Sep 6 19:30 PM :MAX FR 45
+- Tennis: A Pavlásek P Rikl vs J Cash L Glasspool @ Sep 6 22:00 PM :MAX FR 54
+- Tennis: Alex Michelsen vs Tomás Etcheverry @ Sep 6 22:00 PM :MAX FR 65
+- Tennis: Alexander Zverev vs Alejandro Tabilo @ Sep 6 04:31 AM :MAX FR 02
+- Tennis: Allison Wang vs Mariia Makarova @ Sep 6 19:30 PM :MAX FR 50
+- Tennis: Andrew Johnson vs Arnav Vijay Paparkar @ Sep 6 17:00 PM :MAX FR 20
+- Tennis: Anna Pushkareva vs Shristi Selvan @ Sep 6 19:30 PM :MAX FR 47
+- Tennis: Annika Penickova vs Victoria Luiza Barros @ Sep 6 19:30 PM :MAX FR 35
+- Tennis: Antonina Sushkova vs Yu Chen Lin @ Sep 6 19:30 PM :MAX FR 37
+- Tennis: Aryna Sabalenka vs Taylor Townsend @ Sep 6 17:30 PM :MAX FR 33
+- Tennis: B Carpico N Filin vs M Melo J Peers @ Sep 6 17:00 PM :MAX FR 30
+- Tennis: Ben Shelton vs Stefanos Tsitsipas @ Sep 7 01:00 AM :MAX FR 85
+- Tennis: Clemence Mercier vs Anita Tu @ Sep 6 22:00 PM :MAX FR 60
+- Tennis: Connor Doig vs Teodor Davidov @ Sep 7 00:30 AM :MAX FR 81
+- Tennis: Courtside @ Sep 6 16:30 PM :MAX FR 16
+- Tennis: Courtside: Spécial night session @ Sep 7 00:45 AM :MAX FR 84
+- Tennis: Daniel Jade vs Mason Vaughan @ Sep 6 19:30 PM :MAX FR 38
+- Tennis: Daniel Jovanovski vs Dan Brand @ Sep 6 17:00 PM :MAX FR 18
+- Tennis: Daniil Medvedev vs Frances Tiafoe @ Sep 6 22:00 PM :MAX FR 64
+- Tennis: Dante Pagani vs Nicolas Baena @ Sep 6 19:30 PM :MAX FR 39
+- Tennis: Dusica Popovski vs Charo Esquiva Banuls @ Sep 7 00:30 AM :MAX FR 80
+- Tennis: Ekaterina Dotsenko vs Nadia Lagaev @ Sep 6 17:00 PM :MAX FR 26
+- Tennis: Eurosport Tennis Club @ Sep 6 23:00 PM :MAX FR 68
+- Tennis: Filippo Alfano vs Yannick Theodor Alexandrescou @ Sep 7 00:30 AM :MAX
+- Tennis: H Dart M Lumsden vs C Bucsa N Melichar Martinez @ Sep 6 22:00 PM :MAX
+- Tennis: H Heliövaara H Patten vs M Arnaldi vs J Struff @ Sep 6 17:00 PM :MAX FR
+- Tennis: H Su Wei J Ostapenko vs M Bouzková S Sorribes @ Sep 6 22:00 PM :MAX FR
+- Tennis: Ilary Pistola vs Anna Pircher @ Sep 6 22:00 PM :MAX FR 67
+- Tennis: J Xinyu Z Shuai vs E Chong Y Zhaoxuan @ Sep 7 00:30 AM :MAX FR 74
+- Tennis: Jack Kennedy vs Ryo Tabata @ Sep 7 03:00 AM :MAX FR 88
+- Tennis: Jack Secord vs Damir Zhalgasbay @ Sep 7 00:30 AM :MAX FR 82
+- Tennis: Jakub Mensik vs Learner Tien @ Sep 6 04:03 AM :MAX FR 01
+- Tennis: Jessica Pegula vs Sorana Cîrstea @ Sep 7 00:30 AM :MAX FR 70
+- Tennis: Jordyn Hazelitt vs Lujza Beviz @ Sep 6 17:00 PM :MAX FR 28
+- Tennis: Juan Miguel Bolivar Idarraga vs Valentin Gonzalez Galino @ Sep 6 22:00
+- Tennis: Kanta Watanabe vs Jerrid Gaines Jr @ Sep 7 00:30 AM :MAX FR 71
+- Tennis: Kayden Colombo vs Matei Victor Chelemen @ Sep 6 19:30 PM :MAX FR 46
+- Tennis: Ksenia Efremova vs Scarlett Fagan @ Sep 7 00:30 AM :MAX FR 75
+- Tennis: L Kichenok N Kichenok vs M Kato W Fang Hsien @ Sep 7 00:30 AM :MAX FR 73
+- Tennis: L Miedler M Polmans vs R Cash A Erler @ Sep 6 22:00 PM :MAX FR 55
+- Tennis: Luis Guto Miguel vs Daniel Malacek @ Sep 6 22:00 PM :MAX FR 66
+- Tennis: M González A Molteni vs P Nouza N Oberleitner @ Sep 6 17:00 PM :MAX FR
+- Tennis: Maia Ilinca Burcescu vs Yael Saffar @ Sep 6 17:00 PM :MAX FR 25
+- Tennis: Mark Ceban vs Yoshihiro Sakurai @ Sep 6 22:00 PM :MAX FR 56
+- Tennis: Marta Kostyuk vs Linda Nosková @ Sep 6 19:30 PM :MAX FR 41
+- Tennis: Matias Reyniak vs Jamie Mackenzie @ Sep 7 00:30 AM :MAX FR 83
+- Tennis: Michael Antonius vs Leonardo Storck Franca @ Sep 6 17:00 PM :MAX FR 19
+- Tennis: N Fossa Huergo T Korpatsch vs C Hao Ching M Joint @ Sep 7 00:30 AM :MAX
+- Tennis: Navneet Raghuram vs Kai Thompson @ Sep 6 22:00 PM :MAX FR 63
+- Tennis: Ntungamili Raguin vs Simone Massellani @ Sep 6 19:30 PM :MAX FR 36
+- Tennis: Polina Berezina vs Chukwumelije Clarke @ Sep 7 00:30 AM :MAX FR 76
+- Tennis: R Ram J Salisbury vs T Arribage A Olivetti @ Sep 7 00:30 AM :MAX FR 78
+- Tennis: Raffaele Ciurnelli vs Jordan Lee @ Sep 6 19:30 PM :MAX FR 42
+- Tennis: Renee Alame vs Kristina Penickova @ Sep 6 17:00 PM :MAX FR 29
+- Tennis: Ruien Zhang vs Maria Valentina Pop @ Sep 7 03:00 AM :MAX FR 86
+- Tennis: Ryan Cozad vs Thilo Behrmann @ Sep 6 17:00 PM :MAX FR 17
+- Tennis: S Bolelli A Vavassori vs S Gillé S Verbeek @ Sep 7 00:30 AM :MAX FR 77
+- Tennis: Sol Ailin Larraya Guidi vs Natalie Kha @ Sep 6 22:00 PM :MAX FR 53
+- Tennis: T Maria Z Sönmez vs A Danilina A Krunic @ Sep 6 19:30 PM :MAX FR 48
+- Tennis: Tanishk Konduri vs Jakub Kusy @ Sep 6 17:00 PM :MAX FR 24
+- Tennis: Tereza Hermanova vs Paola Pinera Celorio @ Sep 6 17:00 PM :MAX FR 32
+- Tennis: Thara Gowda vs Emily Victoria Eigelsbach @ Sep 6 19:30 PM :MAX FR 44
+- Tennis: Tommy Paul vs Carlos Alcaraz @ Sep 6 20:00 PM :MAX FR 52
+- Tennis: Ui Su Jeong vs Hannah Ayrault @ Sep 7 03:00 AM :MAX FR 87
+- Tennis: US Open @ Sep 6 19:30 PM :MAX FR 49
+- Tennis: US Open: Multiview @ Sep 6 17:00 PM :MAX FR 23
+- Tennis: Vincent Jakob Reisach vs Vihaan Reddy @ Sep 6 22:00 PM :MAX FR 57
+- Tennis: Xinran Sun vs Alisa Terentyeva @ Sep 6 22:00 PM :MAX FR 61
+- Tennis: Yu Jun Lin vs Kokona Ishii @ Sep 6 17:00 PM :MAX FR 31
+- Tennis: Yushan Shao vs Sofia Meabe @ Sep 6 19:30 PM :MAX FR 40
 
 ### SE| VIAPLAY PPV ˢᵘᵖᵉʳ (99)
 
@@ -26179,106 +24427,207 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: VIAPLAY PPV 98
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: VIAPLAY PPV 99
 
-### AT| JOYN ᴿᴬᵂ (98)
+### AT| DAZN PPV (98)
 
-- ##### JOYN ᴿᴬᵂ ᴬᵀ #####
-- JOYN: ARD PLUS LINDENSTRASSE ᴿᴬᵂ
-- JOYN: ATV 2 ᴿᴬᵂ
-- JOYN: ATV ᴿᴬᵂ
-- JOYN: BEST OF STAND UP COMEDY ᴿᴬᵂ
-- JOYN: BIG BROTHER CLASSICS ᴿᴬᵂ
-- JOYN: CNN INTERNATIONAL HD ᴿᴬᵂ
-- JOYN: COMEDY & SHOWS ᴿᴬᵂ
-- JOYN: COMEDY CENTRAL ᴿᴬᵂ
-- JOYN: CURIOSITY NOW ᴿᴬᵂ
-- JOYN: DAZN FAST ᴿᴬᵂ
-- JOYN: DAZN RISE ᴿᴬᵂ
-- JOYN: DEFA TV ᴿᴬᵂ
-- JOYN: DELUXE MUSIC ᴿᴬᵂ
-- JOYN: DMAX ᴿᴬᵂ
-- JOYN: DYN SPORT MIX ᴿᴬᵂ
-- JOYN: EURONEWS ᴿᴬᵂ
-- JOYN: EUROSPORT 1 ᴿᴬᵂ
-- JOYN: FARMLAND TV ᴿᴬᵂ
-- JOYN: FILMGOLD ᴿᴬᵂ
-- JOYN: FREE COMEDY ᴿᴬᵂ
-- JOYN: GRJNGO ᴿᴬᵂ
-- JOYN: HGTV ᴿᴬᵂ
-- JOYN: HIMMLISCHES KINO ᴿᴬᵂ
-- JOYN: JOYN EVENT 1 ᴿᴬᵂ
-- JOYN: JOYN EVENT 2 ᴿᴬᵂ
-- JOYN: JUST COOKING ᴿᴬᵂ
-- JOYN: JUST FISHING ᴿᴬᵂ
-- JOYN: KABEL EINS DOKU ᴿᴬᵂ
-- JOYN: KABEL EINS ᴿᴬᵂ
-- JOYN: KRONE.TV ᴿᴬᵂ
-- JOYN: KRONEHIT TV ᴿᴬᵂ
-- JOYN: KURIER TV ᴿᴬᵂ
-- JOYN: LANDLUST TV ᴿᴬᵂ
-- JOYN: LAOLA 1 ᴿᴬᵂ
-- JOYN: MEDIASHOP MEINE EINKAUFSWELT ᴿᴬᵂ
-- JOYN: MOTORVISION CLASSIC ᴿᴬᵂ
-- JOYN: MOTORVISION MORE THAN SPORTS ᴿᴬᵂ
-- JOYN: MOTORVISION ᴿᴬᵂ
-- JOYN: MOVIEDOME FAMILY ᴿᴬᵂ
-- JOYN: MOVIEDOME ᴿᴬᵂ
-- JOYN: MTV ᴿᴬᵂ
-- JOYN: N24 DOKU ᴿᴬᵂ
-- JOYN: NARUTO ᴿᴬᵂ
-- JOYN: NFL NETWORK ᴿᴬᵂ
-- JOYN: NICKELODEON ᴿᴬᵂ
-- JOYN: NÖN-TV ᴿᴬᵂ
-- JOYN: OKTO ᴿᴬᵂ
-- JOYN: ONE TERRA ᴿᴬᵂ
-- JOYN: ORF 2 BURGENLAND ᴿᴬᵂ
-- JOYN: ORF 2 KÄRNTEN ᴿᴬᵂ
-- JOYN: ORF 2 NIEDERÖSTERREICH ᴿᴬᵂ
-- JOYN: ORF 2 OBERÖSTERREICH ᴿᴬᵂ
-- JOYN: ORF 2 SALZBURG ᴿᴬᵂ
-- JOYN: ORF 2 STEIERMARK ᴿᴬᵂ
-- JOYN: ORF 2 TIROL ᴿᴬᵂ
-- JOYN: ORF 2 VORARLBERG ᴿᴬᵂ
-- JOYN: ORF III ᴿᴬᵂ
-- JOYN: ORF SPORT + ᴿᴬᵂ
-- JOYN: ORF1 ᴿᴬᵂ
-- JOYN: ORF2 ᴿᴬᵂ
-- JOYN: OUTTV ᴿᴬᵂ
-- JOYN: PARLAMENT TV ᴿᴬᵂ
-- JOYN: PROSIEBEN MAXX ᴿᴬᵂ
-- JOYN: PROSIEBEN ᴿᴬᵂ
-- JOYN: PULS 24 ᴿᴬᵂ
-- JOYN: PULS 4 ᴿᴬᵂ
-- JOYN: R9 ᴿᴬᵂ
-- JOYN: RED BULL TV ᴿᴬᵂ
-- JOYN: RIC ᴿᴬᵂ
-- JOYN: SAT.1 GOLD ᴿᴬᵂ
-- JOYN: SAT.1 ᴿᴬᵂ
-- JOYN: SCOOORE ᴿᴬᵂ
-- JOYN: SERIENKLASSIKER ᴿᴬᵂ
-- JOYN: SERVUSTV ᴿᴬᵂ
-- JOYN: SIXX ᴿᴬᵂ
-- JOYN: SPIEGEL TV KONFLIKTE ᴿᴬᵂ
-- JOYN: SPORT1 ᴿᴬᵂ
-- JOYN: STARS IN GEFAHR ᴿᴬᵂ
-- JOYN: TELE 5 ᴿᴬᵂ
-- JOYN: TENNIS CHANNEL ᴿᴬᵂ
-- JOYN: TERRA MATER WILD ᴿᴬᵂ
-- JOYN: TLC ᴿᴬᵂ
-- JOYN: TOP FILME ᴿᴬᵂ
-- JOYN: TOP SCI-FI ᴿᴬᵂ
-- JOYN: TOP SERIEN ᴿᴬᵂ
-- JOYN: TOP TRUE CRIME ᴿᴬᵂ
-- JOYN: TV1 ᴿᴬᵂ
-- JOYN: W24 ᴿᴬᵂ
-- JOYN: WEDOTV BIG STORIES ᴿᴬᵂ
-- JOYN: WEDOTV MOVIES ᴿᴬᵂ
-- JOYN: WEDOTV SPORTS ᴿᴬᵂ
-- JOYN: WELT ᴿᴬᵂ
-- JOYN: WETTERPANORAMA ᴿᴬᵂ
-- JOYN: WORLD OF FREESPORTS ᴿᴬᵂ
-- JOYN: XPLORE ᴿᴬᵂ
-- JOYN: YU-GI-OH ᴿᴬᵂ
-- JOYN: ZEE ONE ᴿᴬᵂ
+- ####### DAZN PPV AT #######
+- Live | HOKA Chiang Mai Thailand by UTMB - Day 2 | UTMB Trail Running World
+- Live | Ischgl Trophy 2026 : Day 3 | Ischgl Trophy | 8K EXCLUSIVE | AT: DAZN PPV
+- Live | MLTT - Week 7: Princeton Revolution vs. Bay Area Blasters | Major League
+- Live | New Village Community Club vs. Devonshire Colts | Bermuda Premier
+- Live | PPL Miami | Tag 2 | Pro Padel League | 8K EXCLUSIVE | AT: DAZN PPV 18
+- Live | Thunder Bay, Ontario - Day 4: Draw 16 | Grand Slam of Curling | 8K
+- Next | Alkmaar - Eindhoven | Eredivisie | 2026-12-05 | 19:00 (GMT) | 8K
+- Next | Anse Reunion FC vs. La Passe FC | Premier League - Seychelles |
+- Next | Arnett Gardens FC vs. Proven Girls SC | Jamaica Women's Premier League |
+- Next | AS Armée vs. ASC Gendrim | Super D-1 | 2026-12-05 | 19:50 (GMT) | 8K
+- Next | ASC Police vs. Nouakchott Academie | Super D-1 | 2026-12-05 | 17:00
+- Next | ASKO vs. CS Bamako | Première Division - Mali | 2026-12-05 | 18:15 (GMT)
+- Next | Azerbaijan vs. Saudi Arabia | Länderspiele (Frauen) | 2026-12-05 | 11:00
+- Next | Bantu FC vs. Majantja FC | Lesotho Premier League | 2026-12-05 | 14:15
+- Next | Beaches FC vs. Cheshire Hall FC | Premier League - Turks and Caicos |
+- Next | Benavidez vs. Cieslak: Prelims | PBC | 2026-12-05 | 23:00 (GMT) | 8K
+- Next | Boys | Day 2: Pitch 1 | CAF African Schools Football Championship -
+- Next | Boys | Day 2: Pitch 2 | CAF African Schools Football Championship -
+- Next | Burayu vs. Arba Minch | Higher League - Ethiopia | 2026-12-05 | 13:00
+- Next | CFFEB vs. Real du Faso | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
+- Next | Chemal FC vs. Kaedi FC | Super D-1 | 2026-12-05 | 17:30 (GMT) | 8K
+- Next | Chinese Taipei vs. Ecuador | Women's WC Qualification Intercontinental
+- Next | Club Africain - Young Africans | CAF Champions League | 2026-12-05 |
+- Next | Creck Sporting FC vs. Masters FC | FDH Bank Premiership - Malawi |
+- Next | Debre Birhan vs. Addis Ketema | Higher League - Ethiopia | 2026-12-05 |
+- Next | Devils @ Penguins | NHL.TV | 2026-12-05 | 20:00 (GMT) | 8K EXCLUSIVE |
+- Next | Diamond Stars FC vs. Wusum Stars FC | Premier League - Sierra Leone |
+- Next | East End Lions FC vs. Bullom Stars FC | Premier League - Sierra Leone |
+- Next | ESPI vs. 2 Plateaux FC | Ligue 2 | 2026-12-05 | 15:30 (GMT) | 8K
+- Next | Estrella vs. Dakota | Division di Honor - Aruba | 2026-12-05 | 22:30
+- Next | FC Diarra vs. Afrique Football Elite | Première Division - Mali |
+- Next | FCB Nyasa Big Bullets vs. Kamuzu Barracks FC | FDH Bank Premiership -
+- Next | Flambeau du Centre vs. Ngozi City | Ligue A - Burundi | 2026-12-05 |
+- Next | FocuSport FC vs. ASF Bobo | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
+- Next | Forte Virtus vs. Al Dhaid | Division 1 - UAE | 2026-12-05 | 12:40 (GMT)
+- Next | Frazsiers Whip FC vs. UWI Women's FC | Jamaica Women's Premier League |
+- Next | Fujairah vs. Gulf United | Division 1 - UAE | 2026-12-05 | 12:40 (GMT) |
+- Next | Girls | Day 2: Pitch 1 | CAF African Schools Football Championship -
+- Next | Girls | Day 2: Pitch 2 | CAF African Schools Football Championship -
+- Next | Green City FC vs. Greenbay Hoppers FC | Antigua Premier League |
+- Next | Grenades FC vs. Pigotts Bullets SC | Antigua Premier League | 2026-12-05
+- Next | Hapoel Kfar Shalem vs. Hakoach Macabi Amidar Ramat Gan | Liga Noar
+- Next | Hekmeh SC vs. Akhaa Ahli | Premier League - Lebanon | 2026-12-05 | 12:15
+- Next | Inter Club vs. AS Vegas | Championnat National Direct Ligue 1 |
+- Next | Karonga United vs. Blue Eagles | FDH Bank Premiership - Malawi |
+- Next | Kitwe United vs. Chambishi FC | ZPL Men's National League - Zambia |
+- Next | LCS FC vs. Lioli FC | Lesotho Premier League | 2026-12-05 | 08:00 (GMT)
+- Next | LDF FC vs. Linare FC | Lesotho Premier League | 2026-12-05 | 10:15 (GMT)
+- Next | Maghreb Fes - Al-Hilal Omdurman | CAF Champions League | 2026-12-05 |
+- Next | Majees vs. Al Wahda | First Division League - Oman | 2026-12-05 | 12:40
+- Next | Malawi U17 vs. Madagascar U17 | CAF U-17 Africa Cup Of Nations
+- Next | Matlama FC vs. Mzamane FC | Lesotho Premier League | 2026-12-05 | 12:30
+- Next | Mbuni FC vs. Bandari FC | Championship League - Tanzania | 2026-12-05 |
+- Next | Melka Nono vs. Bishoftu | Higher League - Ethiopia | 2026-12-05 | 12:30
+- Next | Mitundu Baptist vs. Moyale Barracks | FDH Bank Premiership - Malawi |
+- Next | MMA Bushido 106: Frankfurt, Germany | MMA Bushido | 2026-12-05 | 18:00
+- Next | Mozambique U17 vs. Lesotho U17 | CAF U-17 Africa Cup Of Nations
+- Next | Mrango vs. Komorozine | Comoros Division 1 - Comoros | 2026-12-05 |
+- Next | Muzinga vs. Inter Star | Ligue A - Burundi | 2026-12-05 | 13:00 (GMT) |
+- Next | National Havoc Robot League 2026 - Finals - KO Show | NHRL | 2026-12-05
+- Next | Neapel - Lecce | Serie A | 2026-12-05 | 19:45 (GMT) | 8K EXCLUSIVE | AT:
+- Next | Oklahoma vs. Michigan | NCAA Women's Basketball | 2026-12-05 | 19:00
+- Next | Old Edwardians FC vs. Wilberforce Strikers FC | Premier League - Sierra
+- Next | Orlando Pirates - Berkane | CAF Champions League | 2026-12-05 | 13:00
+- Next | Panthere Noir vs Vision FC | Ligue A - Burundi | 2026-12-05 | 13:00
+- Next | Papua New Guinea vs. Ghana | Women's WC Qualification Intercontinental
+- Next | PPL Miami | Tag 3 | Pro Padel League | 2026-12-05 | 21:00 (GMT) | 8K
+- Next | Prince Fahad Bin Jalawi Cup | Riyadh Season Horse Racing | 2026-12-05 |
+- Next | PVV vs. Flora | Major League - Suriname | 2026-12-05 | 21:30 (GMT) | 8K
+- Next | Rahimo FC vs. US Comoé | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
+- Next | Sahel SC vs. AS UAM | Super Ligue | 2026-12-05 | 15:00 (GMT) | 8K
+- Next | Salitas FC vs. ASFA Yennenga | Ligue 1 - Burkina Faso | 2026-12-05 |
+- Next | SENSHI 34 Grand Prix | SENSHI Kickboxing | 2026-12-05 | 17:00 (GMT) | 8K
+- Next | Sobemap FC vs. Djèffa FC | Championnat National - Benin | 2026-12-05 |
+- Next | South Africa U17 vs. Botswana U17 | CAF U-17 Africa Cup Of Nations
+- Next | South Africa vs. Uzbekistan | Women's WC Qualification Intercontinental
+- Next | Sporting Cascades vs. Vitesse FC | Ligue 1 - Burkina Faso | 2026-12-05 |
+- Next | St Louis FC vs. Light Stars FC | Premier League - Seychelles |
+- Next | Stade Malien vs. Djoliba AC | Première Division - Mali | 2026-12-05 |
+- Next | Thunder Bay, ON - Day 5 - Men’s Quarter-Finals | Grand Slam of Curling |
+- Next | Thunder Bay, ON - Day 5 - Women’s Quarter-Finals | Grand Slam of Curling
+- Next | Tokyo World Finals | Manufacturers Cup Show | Gran Turismo World Series
+- Next | USFAS vs. Derby Academie | Première Division - Mali | 2026-12-05 | 16:00
+- Next | USGN vs. AS GNN | Super Ligue | 2026-12-05 | 15:00 (GMT) | 8K EXCLUSIVE
+- Next | USS Kraké vs. Dynamo FC | Championnat National - Benin | 2026-12-05 |
+- Next | Volcan Club vs. Atomic Ngome | Comoros Division 1 - Comoros | 2026-12-05
+- Next | Voorwaarts vs. Inter Wanica | Major League - Suriname | 2026-12-05 |
+- Next | Walker vs. Rocha: Prelims | Matchroom Boxing | 2026-12-05 | 17:00 (GMT)
+- Next | Yeka vs. Homosha Shenga | Higher League - Ethiopia | 2026-12-05 | 15:00
+- Next | Zambia U17 vs. Zimbabwe U17 | CAF U-17 Africa Cup Of Nations Qualifiers
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 10
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 11
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 12
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 3
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 7
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 8
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 9
+
+### BE| DAZN PPV (98)
+
+- ####### DAZN PPV BE #######
+- Live | BKFC Fight Night Hershey: Pague vs. Richman | BKFC Fight Night Hershey |
+- Live | HOKA Chiang Mai Thailand by UTMB - Day 2 | UTMB Trail Running World
+- Live | Ischgl Trophy 2026 : Day 3 | Ischgl Trophy | 8K EXCLUSIVE | BE: DAZN PPV
+- Live | New Village Community Club vs. Devonshire Colts | Bermuda Premier
+- Live | PPL Miami - Day 2 | Pro Padel League | 8K EXCLUSIVE | BE: DAZN PPV 19
+- Live | Thunder Bay, Ontario - Day 4: Draw 16 | Grand Slam of Curling | 8K
+- Next | Anse Reunion FC vs. La Passe FC | Premier League - Seychelles |
+- Next | ASC Police vs. Nouakchott Academie | Super D-1 | 2026-12-05 | 17:00
+- Next | ASKO vs. CS Bamako | Première Division - Mali | 2026-12-05 | 18:15 (GMT)
+- Next | Azerbaijan vs. Saudi Arabia | Amicaux (femmes) | 2026-12-05 | 11:00
+- Next | Bantu FC vs. Majantja FC | Lesotho Premier League | 2026-12-05 | 14:15
+- Next | Boulazac - Nancy | Betclic ÉLITE | 2026-12-05 | 17:30 (GMT) | 8K
+- Next | Boys | Day 2: Pitch 1 | CAF African Schools Football Championship -
+- Next | Boys | Day 2: Pitch 2 | CAF African Schools Football Championship -
+- Next | Braga vs. Benfica (Courtside) | LPB | 2026-12-05 | 18:00 (GMT) | 8K
+- Next | Burayu vs. Arba Minch | Higher League - Ethiopia | 2026-12-05 | 13:00
+- Next | CFFEB vs. Real du Faso | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
+- Next | Chemal FC vs. Kaedi FC | Super D-1 | 2026-12-05 | 17:30 (GMT) | 8K
+- Next | Chinese Taipei vs. Ecuador | Women's WC Qualification Intercontinental
+- Next | Creck Sporting FC vs. Masters FC | FDH Bank Premiership - Malawi |
+- Next | Debre Birhan vs. Addis Ketema | Higher League - Ethiopia | 2026-12-05 |
+- Next | Diamond Stars FC vs. Wusum Stars FC | Premier League - Sierra Leone |
+- Next | Dover Athletic - Leicester City | FA Cup | 2026-12-05 | 17:15 (GMT) | 8K
+- Next | East End Lions FC vs. Bullom Stars FC | Premier League - Sierra Leone |
+- Next | ESPI vs. 2 Plateaux FC | Ligue 2 | 2026-12-05 | 15:30 (GMT) | 8K
+- Next | FC Diarra vs. Afrique Football Elite | Première Division - Mali |
+- Next | FCB Nyasa Big Bullets vs. Kamuzu Barracks FC | FDH Bank Premiership -
+- Next | Flambeau du Centre vs. Ngozi City | Ligue A - Burundi | 2026-12-05 |
+- Next | FocuSport FC vs. ASF Bobo | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
+- Next | Forte Virtus vs. Al Dhaid | Division 1 - UAE | 2026-12-05 | 12:40 (GMT)
+- Next | Força Lleida - Tenerife | Liga ACB | 2026-12-05 | 17:00 (GMT) | 8K
+- Next | Frosinone - Inter (in italiano) | Serie A | 2026-12-05 | 17:00 (GMT) |
+- Next | Frosinone - Inter | Serie A | 2026-12-05 | 17:00 (GMT) | 8K EXCLUSIVE |
+- Next | Fujairah vs. Gulf United | Division 1 - UAE | 2026-12-05 | 12:40 (GMT) |
+- Next | Girls | Day 2: Pitch 1 | CAF African Schools Football Championship -
+- Next | Girls | Day 2: Pitch 2 | CAF African Schools Football Championship -
+- Next | Gravelines-Dunkerque - Élan Chalon | Betclic ÉLITE | 2026-12-05 | 18:00
+- Next | Hapoel Kfar Shalem vs. Hakoach Macabi Amidar Ramat Gan | Liga Noar
+- Next | Hekmeh SC vs. Akhaa Ahli | Premier League - Lebanon | 2026-12-05 | 12:15
+- Next | Inter Club vs. AS Vegas | Championnat National Direct Ligue 1 |
+- Next | Jong Genk - Francs Borains | Challenger Pro League | 2026-12-05 | 15:00
+- Next | Karonga United vs. Blue Eagles | FDH Bank Premiership - Malawi |
+- Next | Kitwe United vs. Chambishi FC | ZPL Men's National League - Zambia |
+- Next | LCS FC vs. Lioli FC | Lesotho Premier League | 2026-12-05 | 08:00 (GMT)
+- Next | LDF FC vs. Linare FC | Lesotho Premier League | 2026-12-05 | 10:15 (GMT)
+- Next | Le Mans - Chorale Roanne | Betclic ÉLITE | 2026-12-05 | 17:30 (GMT) | 8K
+- Next | Lierse - Sporting Hasselt | Challenger Pro League | 2026-12-05 | 15:00
+- Next | Lille - Auxerre | Ligue 1 | 2026-12-05 | 16:15 (GMT) | 8K EXCLUSIVE |
+- Next | Limoges - Cholet | Betclic ÉLITE | 2026-12-05 | 18:00 (GMT) | 8K
+- Next | Majees vs. Al Wahda | First Division League - Oman | 2026-12-05 | 12:40
+- Next | Malawi U17 vs. Madagascar U17 | CAF U-17 Africa Cup Of Nations
+- Next | Matlama FC vs. Mzamane FC | Lesotho Premier League | 2026-12-05 | 12:30
+- Next | Mbuni FC vs. Bandari FC | Championship League - Tanzania | 2026-12-05 |
+- Next | Melka Nono vs. Bishoftu | Higher League - Ethiopia | 2026-12-05 | 12:30
+- Next | Mitundu Baptist vs. Moyale Barracks | FDH Bank Premiership - Malawi |
+- Next | MMA Bushido 106: Frankfurt, Germany | MMA Bushido | 2026-12-05 | 18:00
+- Next | MMA Bushido: Vilnius, Lithuania | MMA Bushido | 2026-12-05 | 18:00 (GMT)
+- Next | Monza - Como (in italiano) | Serie A | 2026-12-05 | 14:00 (GMT) | 8K
+- Next | Mozambique U17 vs. Lesotho U17 | CAF U-17 Africa Cup Of Nations
+- Next | Mrango vs. Komorozine | Comoros Division 1 - Comoros | 2026-12-05 |
+- Next | Muzinga vs. Inter Star | Ligue A - Burundi | 2026-12-05 | 13:00 (GMT) |
+- Next | Nacional - Benfica | Primeira Liga | 2026-12-05 | 15:30 (GMT) | 8K
+- Next | National Havoc Robot League 2026 - Finals - KO Show | NHRL | 2026-12-05
+- Next | OKTAGON 99: Aras vs. Flores | Oktagon MMA | 2026-12-05 | 16:45 (GMT) |
+- Next | Old Edwardians FC vs. Wilberforce Strikers FC | Premier League - Sierra
+- Next | Ovarense vs. Esgueira (Courtside) | LPB | 2026-12-05 | 16:00 (GMT) | 8K
+- Next | Panthere Noir vs Vision FC | Ligue A - Burundi | 2026-12-05 | 13:00
+- Next | Papua New Guinea vs. Ghana | Women's WC Qualification Intercontinental
+- Next | Portimonense - CAB Madeira | LPB | 2026-12-05 | 11:00 (GMT) | 8K
+- Next | Prince Fahad Bin Jalawi Cup | Riyadh Season Horse Racing | 2026-12-05 |
+- Next | Rahimo FC vs. US Comoé | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
+- Next | Rayo Vallecano - Levante | LaLiga | 2026-12-05 | 15:15 (GMT) | 8K
+- Next | Sahel SC vs. AS UAM | Niger Super Ligue 1 - Nigeria | 2026-12-05 | 15:00
+- Next | Saint Quentin - Nanterre 92 | Betclic ÉLITE | 2026-12-05 | 17:00 (GMT) |
+- Next | Salitas FC vs. ASFA Yennenga | Ligue 1 - Burkina Faso | 2026-12-05 |
+- Next | Santa Clara - Porto | Primeira Liga | 2026-12-05 | 18:00 (GMT) | 8K
+- Next | Santander - Deportivo | LaLiga | 2026-12-05 | 13:00 (GMT) | 8K EXCLUSIVE
+- Next | SENSHI 34 Grand Prix | SENSHI Kickboxing | 2026-12-05 | 17:00 (GMT) | 8K
+- Next | Sobemap FC vs. Djèffa FC | Championnat National - Benin | 2026-12-05 |
+- Next | South Africa U17 vs. Botswana U17 | CAF U-17 Africa Cup Of Nations
+- Next | South Africa vs. Uzbekistan | Women's WC Qualification Intercontinental
+- Next | Sporting Cascades vs. Vitesse FC | Ligue 1 - Burkina Faso | 2026-12-05 |
+- Next | Sporting vs. Porto (Courtside) | LPB | 2026-12-05 | 15:00 (GMT) | 8K
+- Next | St Louis FC vs. Light Stars FC | Premier League - Seychelles |
+- Next | Stade Malien vs. Djoliba AC | Première Division - Mali | 2026-12-05 |
+- Next | Thunder Bay, ON - Day 5 - Men’s Quarter-Finals | Grand Slam of Curling |
+- Next | Tokyo World Finals - Manufacturers Cup Show | Gran Turismo World Series
+- Next | USFAS vs. Derby Academie | Première Division - Mali | 2026-12-05 | 16:00
+- Next | USGN vs. AS GNN | Niger Super Ligue 1 - Nigeria | 2026-12-05 | 15:00
+- Next | USS Kraké vs. Dynamo FC | Championnat National - Benin | 2026-12-05 |
+- Next | Villarreal - Real Sociedad | LaLiga | 2026-12-05 | 17:30 (GMT) | 8K
+- Next | Vitória Guimarães - CA Queluz | LPB | 2026-12-05 | 15:00 (GMT) | 8K
+- Next | Volcan Club vs. Atomic Ngome | Comoros Division 1 - Comoros | 2026-12-05
+- Next | Walker vs. Rocha: Prelims | Matchroom Boxing | 2026-12-05 | 17:00 (GMT)
+- Next | Yeka vs. Homosha Shenga | Higher League - Ethiopia | 2026-12-05 | 15:00
+- Next | Zambia U17 vs. Zimbabwe U17 | CAF U-17 Africa Cup Of Nations Qualifiers
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 14
 
 ### DE| SPORT EUROPE PPV (98)
 
@@ -26373,13 +24722,13 @@ The published file is a supplement. It contains only channels the provider guide
 - ENDED | BV POOL 2000 HERNE E.V. I VS. BC STRÜNKEDE 02 – TISCH 3 | Fri 04 Dec
 - ENDED | BV POOL 2000 HERNE E.V. I VS. BC STRÜNKEDE 02 – TISCH 5 | Fri 04 Dec
 - ENDED | BV POOL 2000 HERNE E.V. III VS. PBC OBERSTEIGER HÖNTROP ´77 E.V. II –
+- ENDED | FC BAYERN BASKETBALL II VS. PORSCHE BBA LUDWIGSBURG | Fri 04 Dec 18:15
 - ENDED | OBERLIGA: SCIENCE CITY JENA 4 VS. CULTURE CITY WEIMAR 2 | Fri 04 Dec
 - ENDED | U17 TROSTBERG CHIEFS VS. SG DACHAU FÜRSTENFELDBRUCK | Fri 04 Dec 18:00
 - ENDED | UNI BASKETS MÜNSTER VS. TSV NEUSTADT TEMPS SHOOTERS | Fri 04 Dec 18:00
 - LIVE | BASKETS VILSBIBURG VS JAHN MÜNCHEN | Fri 04 Dec 18:45 CET (DE) | 8K
 - LIVE | BV POOL 2000 HERNE E.V. I VS. BC STRÜNKEDE 02 – TISCH 2 | Fri 04 Dec
 - LIVE | BV POOL 2000 HERNE E.V. III VS. PBC OBERSTEIGER HÖNTROP ´77 E.V. II –
-- LIVE | FC BAYERN BASKETBALL II VS. PORSCHE BBA LUDWIGSBURG | Fri 04 Dec 18:15
 
 ### DK| VIAPLAY PPV ˢᵘᵖᵉʳ (98)
 
@@ -26482,7 +24831,913 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: VIAPLAY PPV 98
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: VIAPLAY PPV 99
 
-### AL| FILMA HD/SERIALE (97)
+### KU| KURDISH DVB-T ᶠ ᴴᴰ (98)
+
+- ####### KURDISH DVB-T ᶠ ᴴᴰ #######
+- DVB-T: AFARIN BAXCHA
+- DVB-T: AFARIN BAXCHA ᶠ ᴴᴰ
+- DVB-T: AFARIN ᶠ ᴴᴰ
+- DVB-T: ALL ᶠ ᴴᴰ
+- DVB-T: ANIMAL BOX ᶠ ᴴᴰ
+- DVB-T: ASMAN ᶠ ᴴᴰ
+- DVB-T: ASO SPORT ᶠ ᴴᴰ
+- DVB-T: ASTERA BABY ᶠ ᴴᴰ
+- DVB-T: ASTERA CULTURE ᶠ ᴴᴰ
+- DVB-T: ASTERA DOCUMENTARY ᶠ ᴴᴰ
+- DVB-T: ASTERA MOVIES ᶠ ᴴᴰ
+- DVB-T: ASTERA SHOW ᶠ ᴴᴰ
+- DVB-T: AVA SPORT ᶠ ᴴᴰ
+- DVB-T: Avar TV ᶠ ᴴᴰ
+- DVB-T: BARIN MOVIES ᶠ ᴿᴬᵂ
+- DVB-T: BARIN QURAN ᶠ ᴴᴰ
+- DVB-T: BARIN ᶠ ᴿᴬᵂ
+- DVB-T: BASK ᶠ ᴴᴰ
+- DVB-T: BMC ᶠ ᴴᴰ
+- DVB-T: BNAR MOVIES ᶠ ᴴᴰ
+- DVB-T: BNAR ᶠ ᴴᴰ
+- DVB-T: CANAL MOTOR ᶠ ᴴᴰ
+- DVB-T: DASINYA ᶠ ᴴᴰ
+- DVB-T: DERIN ᶠ ᴴᴰ
+- DVB-T: DUHOK TV ᶠ ᴴᴰ
+- DVB-T: DUHOK ᶠ ᴿᴬᵂ
+- DVB-T: DUNYA TV ᶠ ᴴᴰ
+- DVB-T: ESTA ᶠ ᴴᴰ
+- DVB-T: FOX ᶠ ᴴᴰ
+- DVB-T: GARYAN MEDIA ᶠ ᴴᴰ
+- DVB-T: iINFINITY TV ᶠ ᴴᴰ
+- DVB-T: IMK QURAN ᶠ ᴴᴰ
+- DVB-T: IMK TV ᶠ ᴴᴰ
+- DVB-T: IRIB KORDESTAN ᶠ ᴴᴰ
+- DVB-T: ISHTAR TV ᶠ ᴴᴰ
+- DVB-T: Istar Quran ᶠ ᴴᴰ
+- DVB-T: JUDY ᶠ ᴴᴰ
+- DVB-T: KALHUR TV ᶠ ᴴᴰ
+- DVB-T: KHAK ᶠ ᴴᴰ
+- DVB-T: KIDCO
+- DVB-T: KURDANA 4K TV ᶠ ᴴᴰ
+- DVB-T: KURDISTAN SPORT ᶠ ᴴᴰ
+- DVB-T: KURDMAX MUSIC ᶠ ᴿᴬᵂ
+- DVB-T: MAHABAD ᶠ ᴴᴰ
+- DVB-T: MIHRAB FM ᶠ ᴴᴰ
+- DVB-T: MIHRAB TV ᶠ ᴴᴰ
+- DVB-T: MINARA ᶠ ᴴᴰ
+- DVB-T: MIX KURDY ᶠ ᴴᴰ
+- DVB-T: MMN ACTION ᶠ ᴴᴰ
+- DVB-T: MMN CLASSIC MUSICAL ᶠ ᴴᴰ
+- DVB-T: MMN DOCUMENTARY ᶠ ᴴᴰ
+- DVB-T: MMN DRAMA ᶠ ᴴᴰ
+- DVB-T: MMN KIDS ᶠ ᴴᴰ
+- DVB-T: MMN MOVIES ᶠ ᴴᴰ
+- DVB-T: MMN NEWS ᶠ ᴴᴰ
+- DVB-T: MMN QURAN ᶠ ᴴᴰ
+- DVB-T: MMN SHOW ᶠ ᴴᴰ
+- DVB-T: MMN SPORT ᶠ ᴴᴰ
+- DVB-T: NEWLINE 1 ᶠ ᴴᴰ
+- DVB-T: NEWLINE 2 ᶠ ᴴᴰ
+- DVB-T: NIGA KIDS ᶠ ᴴᴰ
+- DVB-T: NIGA MOVIES ᶠ ᴴᴰ
+- DVB-T: NRT SPORT ᶠ ᴴᴰ
+- DVB-T: NUBER PLUS ᶠ ᴴᴰ
+- DVB-T: ONE PLUS TV ᶠ ᴴᴰ
+- DVB-T: ONE WORLD ᶠ ᴴᴰ
+- DVB-T: PARWARDAYI SLEMAN ᶠ ᴴᴰ
+- DVB-T: QELLAT ᶠ ᴴᴰ
+- DVB-T: RADIO KURDI
+- DVB-T: RADIO SORAN QURAN ᶠ ᴴᴰ
+- DVB-T: RAMAN ᶠ ᴿᴬᵂ
+- DVB-T: RASOULALLAH ᶠ ᴴᴰ
+- DVB-T: RAVAND ᶠ ᴴᴰ
+- DVB-T: RED TV ᶠ ᴴᴰ
+- DVB-T: RENG DOCUMENTARY ᶠ ᴴᴰ
+- DVB-T: RENG FAMILY ᶠ ᴴᴰ
+- DVB-T: RENG KIDS ᶠ ᴴᴰ
+- DVB-T: RENG MUSIC ᶠ ᴴᴰ
+- DVB-T: RENG SPORT ᶠ ᴴᴰ
+- DVB-T: REWI U KALLASHER
+- DVB-T: SADA TV ᶠ ᴴᴰ
+- DVB-T: SHAR TV ᶠ ᴴᴰ
+- DVB-T: SHNA TV ᶠ ᴴᴰ
+- DVB-T: SORAN ENTERTAINMENT ᶠ ᴴᴰ
+- DVB-T: SPEDA DRAMA ᶠ ᴴᴰ
+- DVB-T: SPI QURAN ᶠ ᴴᴰ
+- DVB-T: SPI TV ᶠ ᴴᴰ
+- DVB-T: SRUSHT ᶠ ᴴᴰ
+- DVB-T: SUPER ᶠ ᴴᴰ
+- DVB-T: SUPPER KIDS
+- DVB-T: TEBA TV
+- DVB-T: UTV ᶠ ᴴᴰ
+- DVB-T: WALLA TV ᶠ ᴴᴰ
+- DVB-T: ZAXO ᶠ ᴿᴬᵂ
+- DVB-T: ZED ᶠ ᴴᴰ
+- DVB-T: ZED+ ᶠ ᴴᴰ
+- DVB-T: ZHIN FILM ᶠ ᴴᴰ
+
+### NL| DAZN PPV (98)
+
+- ####### DAZN PPV NL #######
+- Live | HOKA Chiang Mai Thailand by UTMB - Day 2 | UTMB Trail Running World
+- Live | Ischgl Trophy 2026 : Day 3 | Ischgl Trophy | 8K EXCLUSIVE | NL: DAZN PPV
+- Live | MLTT - Week 7: Princeton Revolution vs. Bay Area Blasters | Major League
+- Live | New Village Community Club vs. Devonshire Colts | Premier League -
+- Live | PPL Miami - Day 2 | Pro Padel League | 8K EXCLUSIVE | NL: DAZN PPV 21
+- Live | Thunder Bay, Ontario - Day 4: Draw 16 | Grand Slam of Curling | 8K
+- Next | Anse Reunion FC vs. La Passe FC | Premier League - Seychelles |
+- Next | Arnett Gardens FC vs. Proven Girls SC | Jamaica Women's Premier League |
+- Next | AS Armée vs. ASC Gendrim | Premier League - Mauritania | 2026-12-05 |
+- Next | ASC Police vs. Nouakchott Academie | Premier League - Mauritania |
+- Next | ASKO vs. CS Bamako | Première Division - Mali | 2026-12-05 | 18:15 (GMT)
+- Next | Azerbaijan vs. Saudi Arabia | Women’s International Friendlies |
+- Next | Bantu FC vs. Majantja FC | Premier League - Lesotho | 2026-12-05 | 14:15
+- Next | Beaches FC vs. Cheshire Hall FC | Premier League - Turks and Caicos |
+- Next | Benavidez vs. Cieslak: Prelims | PBC | 2026-12-05 | 23:00 (GMT) | 8K
+- Next | Boys | Day 2: Pitch 1 | CAF African Schools Football Championship -
+- Next | Boys | Day 2: Pitch 2 | CAF African Schools Football Championship -
+- Next | Burayu vs. Arba Minch | Higher League - Ethiopia | 2026-12-05 | 13:00
+- Next | CFFEB vs. Real du Faso | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
+- Next | Chemal FC vs. Kaedi FC | Premier League - Mauritania | 2026-12-05 |
+- Next | Chinese Taipei vs. Ecuador | Women's WC Qualification Intercontinental
+- Next | Creck Sporting FC vs. Masters FC | FDH Bank Premiership - Malawi |
+- Next | Debre Birhan vs. Addis Ketema | Higher League - Ethiopia | 2026-12-05 |
+- Next | Diamond Stars FC vs. Wusum Stars FC | Premier League - Sierra Leone |
+- Next | East End Lions FC vs. Bullom Stars FC | Premier League - Sierra Leone |
+- Next | ESPI vs. 2 Plateaux FC | Ligue 2 - Côte d'Ivoire | 2026-12-05 | 15:30
+- Next | Estrella vs. Dakota | Division di Honor - Aruba | 2026-12-05 | 22:30
+- Next | FC Diarra vs. Afrique Football Elite | Première Division - Mali |
+- Next | FCB Nyasa Big Bullets vs. Kamuzu Barracks FC | FDH Bank Premiership -
+- Next | Flambeau du Centre vs. Ngozi City | Ligue A - Burundi | 2026-12-05 |
+- Next | FocuSport FC vs. ASF Bobo | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
+- Next | Forte Virtus vs. Al Dhaid | Division 1 - UAE | 2026-12-05 | 12:40 (GMT)
+- Next | Frazsiers Whip FC vs. UWI Women's FC | Jamaica Women's Premier League |
+- Next | Fujairah vs. Gulf United | Division 1 - UAE | 2026-12-05 | 12:40 (GMT) |
+- Next | Girls | Day 2: Pitch 1 | CAF African Schools Football Championship -
+- Next | Girls | Day 2: Pitch 2 | CAF African Schools Football Championship -
+- Next | Green City FC vs. Greenbay Hoppers FC | Premier League - Antigua |
+- Next | Grenades FC vs. Pigotts Bullets SC | Premier League - Antigua |
+- Next | Hapoel Kfar Shalem vs. Hakoach Macabi Amidar Ramat Gan | Liga Noar
+- Next | Hekmeh SC vs. Akhaa Ahli | Premier League - Lebanon | 2026-12-05 | 12:15
+- Next | Inter Club vs. AS Vegas | Championnat National Direct Ligue 1 |
+- Next | Karonga United vs. Blue Eagles | FDH Bank Premiership - Malawi |
+- Next | Kitwe United vs. Chambishi FC | ZPL Men's National League - Zambia |
+- Next | LCS FC vs. Lioli FC | Premier League - Lesotho | 2026-12-05 | 08:00
+- Next | LDF FC vs. Linare FC | Premier League - Lesotho | 2026-12-05 | 10:15
+- Next | Majees vs. Al Wahda | First Division League - Oman | 2026-12-05 | 12:40
+- Next | Malawi U17 vs. Madagascar U17 | CAF U-17 Africa Cup Of Nations
+- Next | Matlama FC vs. Mzamane FC | Premier League - Lesotho | 2026-12-05 |
+- Next | Mbuni FC vs. Bandari FC | Championship League - Tanzania | 2026-12-05 |
+- Next | Melka Nono vs. Bishoftu | Higher League - Ethiopia | 2026-12-05 | 12:30
+- Next | Mitundu Baptist vs. Moyale Barracks | FDH Bank Premiership - Malawi |
+- Next | MMA Bushido 106: Frankfurt, Germany | MMA Bushido | 2026-12-05 | 18:00
+- Next | Mozambique U17 vs. Lesotho U17 | CAF U-17 Africa Cup Of Nations
+- Next | Mrango vs. Komorozine | Comoros Division 1 - Comoros | 2026-12-05 |
+- Next | Muzinga vs. Inter Star | Ligue A - Burundi | 2026-12-05 | 13:00 (GMT) |
+- Next | National Havoc Robot League 2026 - Finals - KO Show | NHRL | 2026-12-05
+- Next | Oklahoma vs. Michigan | NCAA Women's Basketball | 2026-12-05 | 19:00
+- Next | OKTAGON 99: Aras vs. Flores | OKTAGON MMA | 2026-12-05 | 16:45 (GMT) |
+- Next | Old Edwardians FC vs. Wilberforce Strikers FC | Premier League - Sierra
+- Next | Panthere Noir vs Vision FC | Ligue A - Burundi | 2026-12-05 | 13:00
+- Next | Papua New Guinea vs. Ghana | Women's WC Qualification Intercontinental
+- Next | PPL Miami - Day 3 | Pro Padel League | 2026-12-05 | 21:00 (GMT) | 8K
+- Next | Prince Fahad Bin Jalawi Cup | Riyadh Season Horse Racing | 2026-12-05 |
+- Next | PVV vs. Flora | Major League - Suriname | 2026-12-05 | 21:30 (GMT) | 8K
+- Next | Rahimo FC vs. US Comoé | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
+- Next | Sahel SC vs. AS UAM | Niger Super Ligue 1 - Niger | 2026-12-05 | 15:00
+- Next | Salitas FC vs. ASFA Yennenga | Ligue 1 - Burkina Faso | 2026-12-05 |
+- Next | SENSHI 34 | SENSHI Kickboxing | 2026-12-05 | 17:00 (GMT) | 8K EXCLUSIVE
+- Next | Sobemap FC vs. Djèffa FC | Championnat National - Benin | 2026-12-05 |
+- Next | South Africa U17 vs. Botswana U17 | CAF U-17 Africa Cup Of Nations
+- Next | South Africa vs. Uzbekistan | Women's WC Qualification Intercontinental
+- Next | Sporting Cascades vs. Vitesse FC | Ligue 1 - Burkina Faso | 2026-12-05 |
+- Next | St Louis FC vs. Light Stars FC | Premier League - Seychelles |
+- Next | Stade Malien vs. Djoliba AC | Première Division - Mali | 2026-12-05 |
+- Next | Thunder Bay, ON - Day 5 - Men’s Quarter-Finals | Grand Slam of Curling |
+- Next | Thunder Bay, ON - Day 5 - Women’s Quarter-Finals | Grand Slam of Curling
+- Next | Tokyo World Finals - Manufacturers Cup Show | Gran Turismo World Series
+- Next | USFAS vs. Derby Academie | Première Division - Mali | 2026-12-05 | 16:00
+- Next | USGN vs. AS GNN | Niger Super Ligue 1 - Niger | 2026-12-05 | 15:00 (GMT)
+- Next | USS Kraké vs. Dynamo FC | Championnat National - Benin | 2026-12-05 |
+- Next | Volcan Club vs. Atomic Ngome | Comoros Division 1 - Comoros | 2026-12-05
+- Next | Voorwaarts vs. Inter Wanica | Major League - Suriname | 2026-12-05 |
+- Next | Walker vs. Rocha: Prelims | Matchroom Boxing | 2026-12-05 | 17:00 (GMT)
+- Next | Yeka vs. Homosha Shenga | Higher League - Ethiopia | 2026-12-05 | 15:00
+- Next | Zambia U17 vs. Zimbabwe U17 | CAF U-17 Africa Cup Of Nations Qualifiers
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 10
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 11
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 12
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 13
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 3
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 6
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 8
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 9
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 96
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 97
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 98
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 99
+
+### PL| MAX PPV (98)
+
+- ####### MAX PPV #######
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 100
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 11
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 12
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 13
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 14
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 15
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 16
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 17
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 18
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 19
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 20
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 21
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 22
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 23
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 24
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 25
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 26
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 27
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 28
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 29
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 30
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 31
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 32
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 33
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 34
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 35
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 36
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 37
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 38
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 39
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 40
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 41
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 42
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 43
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 44
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 45
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 46
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 47
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 48
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 49
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 50
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 51
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 52
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 53
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 54
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 55
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 56
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 57
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 58
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 59
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 60
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 61
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 62
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 63
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 64
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 65
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 66
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 67
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 68
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 69
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 70
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 71
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 72
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 73
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 74
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 75
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 76
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 77
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 78
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 79
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 80
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 81
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 82
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 83
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 84
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 85
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 86
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 87
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 88
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 89
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 90
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 91
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 92
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 93
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 94
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 95
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 96
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 97
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 98
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 99
+- NEXT | MYLIN | SLALOM GIGANT RÓWNOLEGŁY | Sat 05 Dec 04:50 CET (PL) | 8K
+- NEXT | PEKIN | 1. DZIEŃ | Sat 05 Dec 07:00 CET (PL) | 8K EXCLUSIVE | PL: MAX
+- NEXT | PEKIN | BIG AIR | Sat 05 Dec 06:20 CET (PL) | 8K EXCLUSIVE | PL: MAX PPV
+- NEXT | TRONDHEIM | BIEG MASOWY DO KOMBINACJI KOBIET NA 5 KM | Sat 05 Dec 09:25
+- NEXT | TRONDHEIM | BIEG MASOWY DO KOMBINACJI MĘŻCZYZN NA 10 KM | Sat 05 Dec
+- NEXT | TRONDHEIM | FINAŁY SPRINTU STYLEM DOWOLNYM | Sat 05 Dec 12:30 CET (PL) |
+- NEXT | TRONDHEIM | KWALIFIKACJE SPRINTU STYLEM DOWOLNYM | Sat 05 Dec 10:10 CET
+
+### PT| DAZN PPV (98)
+
+- ####### DAZN PPV PT #######
+- Live | Dia 2 | Miami | Pro Padel League | 8K EXCLUSIVE | PT: DAZN PPV 13
+- Live | HOKA Chiang Mai Thailand by UTMB - Day 2 | UTMB Trail Running World
+- Live | Ischgl Trophy 2026 : Day 3 | Ischgl Trophy | 8K EXCLUSIVE | PT: DAZN PPV
+- Live | New Village Community Club vs. Devonshire Colts | Bermuda Premier
+- Live | Thunder Bay, Ontario - Day 4: Draw 16 | Grand Slam of Curling | 8K
+- Next | Anse Reunion FC vs. La Passe FC | Premier League - Seychelles |
+- Next | Arnett Gardens FC vs. Proven Girls SC | Jamaica Women's Premier League |
+- Next | AS Armée vs. ASC Gendrim | Super D-1 | 2026-12-05 | 19:50 (GMT) | 8K
+- Next | ASC Police vs. Nouakchott Academie | Super D-1 | 2026-12-05 | 17:00
+- Next | ASKO vs. CS Bamako | Première Division - Mali | 2026-12-05 | 18:15 (GMT)
+- Next | Azerbaijan vs. Saudi Arabia | Friendlies Women | 2026-12-05 | 11:00
+- Next | Bantu FC vs. Majantja FC | Lesotho Premier League | 2026-12-05 | 14:15
+- Next | Barcelona x Celta Vigo | LALIGA EA Sports | 2026-12-05 | 20:00 (GMT) |
+- Next | Boys | Day 2: Pitch 1 | CAF African Schools Football Championship -
+- Next | Boys | Day 2: Pitch 2 | CAF African Schools Football Championship -
+- Next | Burayu vs. Arba Minch | Higher League - Ethiopia | 2026-12-05 | 13:00
+- Next | CD Póvoa / Esc Online x UD Oliveirense | Liga Betclic Masculina |
+- Next | CFFEB vs. Real du Faso | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
+- Next | Chemal FC vs. Kaedi FC | Super D-1 | 2026-12-05 | 17:30 (GMT) | 8K
+- Next | Chinese Taipei vs. Ecuador | Women's WC Qualification Intercontinental
+- Next | Corrida 1 | Estoril | Iberian Supercars | 2026-12-05 | 12:40 (GMT) | 8K
+- Next | Creck Sporting FC vs. Masters FC | FDH Bank Premiership - Malawi |
+- Next | Debre Birhan vs. Addis Ketema | Higher League - Ethiopia | 2026-12-05 |
+- Next | Devils vs. Penguins | NHL.TV | 2026-12-05 | 20:00 (GMT) | 8K EXCLUSIVE |
+- Next | Diamond Stars FC vs. Wusum Stars FC | Premier League - Sierra Leone |
+- Next | East End Lions FC vs. Bullom Stars FC | Premier League - Sierra Leone |
+- Next | ESPI vs. 2 Plateaux FC | Ligue 2 | 2026-12-05 | 15:30 (GMT) | 8K
+- Next | FC Diarra vs. Afrique Football Elite | Première Division - Mali |
+- Next | FCB Nyasa Big Bullets vs. Kamuzu Barracks FC | FDH Bank Premiership -
+- Next | FIM Gala 2026 | MotoGP | 2026-12-05 | 21:00 (GMT) | 8K EXCLUSIVE | PT:
+- Next | Flambeau du Centre vs. Ngozi City | Ligue A - Burundi | 2026-12-05 |
+- Next | FocuSport FC vs. ASF Bobo | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
+- Next | Forte Virtus vs. Al Dhaid | Division 1 - UAE | 2026-12-05 | 12:40 (GMT)
+- Next | Força Lleida x Tenerife | Liga ACB | 2026-12-05 | 17:00 (GMT) | 8K
+- Next | Fujairah vs. Gulf United | Division 1 - UAE | 2026-12-05 | 12:40 (GMT) |
+- Next | Girls | Day 2: Pitch 1 | CAF African Schools Football Championship -
+- Next | Girls | Day 2: Pitch 2 | CAF African Schools Football Championship -
+- Next | Hannover x Hertha | 2. Bundesliga | 2026-12-05 | 19:30 (GMT) | 8K
+- Next | Hapoel Kfar Shalem vs. Hakoach Macabi Amidar Ramat Gan | Liga Noar
+- Next | Hekmeh SC vs. Akhaa Ahli | Premier League - Lebanon | 2026-12-05 | 12:15
+- Next | Inter Club vs. AS Vegas | Championnat National Direct Ligue 1 |
+- Next | Kaiserslautern x Fürth | 2. Bundesliga | 2026-12-05 | 12:00 (GMT) | 8K
+- Next | Karlsruher x Kiel | 2. Bundesliga | 2026-12-05 | 12:00 (GMT) | 8K
+- Next | Karonga United vs. Blue Eagles | FDH Bank Premiership - Malawi |
+- Next | Kitwe United vs. Chambishi FC | ZPL Men's National League - Zambia |
+- Next | LCS FC vs. Lioli FC | Lesotho Premier League | 2026-12-05 | 08:00 (GMT)
+- Next | LDF FC vs. Linare FC | Lesotho Premier League | 2026-12-05 | 10:15 (GMT)
+- Next | Live Creators: Barcelona x Celta Vigo ft. Ricardo Maria & António
+- Next | Majees vs. Al Wahda | First Division League - Oman | 2026-12-05 | 12:40
+- Next | Malawi U17 vs. Madagascar U17 | CAF U-17 Africa Cup Of Nations
+- Next | Matlama FC vs. Mzamane FC | Lesotho Premier League | 2026-12-05 | 12:30
+- Next | Mbuni FC vs. Bandari FC | Championship League - Tanzania | 2026-12-05 |
+- Next | Melka Nono vs. Bishoftu | Higher League - Ethiopia | 2026-12-05 | 12:30
+- Next | Mitundu Baptist vs. Moyale Barracks | FDH Bank Premiership - Malawi |
+- Next | MMA Bushido 106: Frankfurt, Germany | MMA Bushido | 2026-12-05 | 18:00
+- Next | Mozambique U17 vs. Lesotho U17 | CAF U-17 Africa Cup Of Nations
+- Next | Mrango vs. Komorozine | Comoros Division 1 - Comoros | 2026-12-05 |
+- Next | Muzinga vs. Inter Star | Ligue A - Burundi | 2026-12-05 | 13:00 (GMT) |
+- Next | National Havoc Robot League 2026 - Finals - KO Show | NHRL | 2026-12-05
+- Next | Nott'm Forest x Brighton | Premier League | 2026-12-05 | 17:30 (GMT) |
+- Next | Nürnberg x Bochum | 2. Bundesliga | 2026-12-05 | 12:00 (GMT) | 8K
+- Next | Obradoiro x Bilbao | Liga ACB | 2026-12-05 | 18:30 (GMT) | 8K EXCLUSIVE
+- Next | Oklahoma vs. Michigan | NCAA Women's Basketball | 2026-12-05 | 19:00
+- Next | OKTAGON 99: Aras vs. Flores | OKTAGON MMA | 2026-12-05 | 16:45 (GMT) |
+- Next | Old Edwardians FC vs. Wilberforce Strikers FC | Premier League - Sierra
+- Next | Ovarense Gavex x Esgueira Aveiro Oli | Liga Betclic Masculina |
+- Next | Panthere Noir vs Vision FC | Ligue A - Burundi | 2026-12-05 | 13:00
+- Next | Papua New Guinea vs. Ghana | Women's WC Qualification Intercontinental
+- Next | Portimonense SC x CAB Madeira | Liga Betclic Masculina | 2026-12-05 |
+- Next | Prince Fahad Bin Jalawi Cup | Riyadh Season Horse Racing | 2026-12-05 |
+- Next | Qualificação | GP de Abu Dhabi | Formula 1 | 2026-12-05 | 14:00 (GMT) |
+- Next | Rahimo FC vs. US Comoé | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
+- Next | Sahel SC vs. AS UAM | Niger Super Ligue 1 - Nigeria | 2026-12-05 | 15:00
+- Next | Salitas FC vs. ASFA Yennenga | Ligue 1 - Burkina Faso | 2026-12-05 |
+- Next | SC Braga x SL Benfica | Liga Betclic Masculina | 2026-12-05 | 18:00
+- Next | SC Coimbrões x GDRAR | Liga Betclic Feminina | 2026-12-05 | 16:00 (GMT)
+- Next | Senshi 34 Grand Prix | SENSHI Kickboxing | 2026-12-05 | 17:00 (GMT) | 8K
+- Next | Sobemap FC vs. Djèffa FC | Championnat National - Benin | 2026-12-05 |
+- Next | South Africa U17 vs. Botswana U17 | CAF U-17 Africa Cup Of Nations
+- Next | South Africa vs. Uzbekistan | Women's WC Qualification Intercontinental
+- Next | Sporting Cascades vs. Vitesse FC | Ligue 1 - Burkina Faso | 2026-12-05 |
+- Next | Sporting CP x FC Porto | Liga Betclic Masculina | 2026-12-05 | 15:00
+- Next | St Louis FC vs. Light Stars FC | Premier League - Seychelles |
+- Next | Stade Malien vs. Djoliba AC | Première Division - Mali | 2026-12-05 |
+- Next | Thunder Bay, ON - Day 5 - Men’s Quarter-Finals | Grand Slam of Curling |
+- Next | Treinos Livres 3 | GP de Abu Dhabi | Formula 1 | 2026-12-05 | 10:30
+- Next | USFAS vs. Derby Academie | Première Division - Mali | 2026-12-05 | 16:00
+- Next | USGN vs. AS GNN | Niger Super Ligue 1 - Nigeria | 2026-12-05 | 15:00
+- Next | USS Kraké vs. Dynamo FC | Championnat National - Benin | 2026-12-05 |
+- Next | Vitória SC x Queluz O Nosso Prego | Liga Betclic Masculina | 2026-12-05
+- Next | Volcan Club vs. Atomic Ngome | Comoros Division 1 - Comoros | 2026-12-05
+- Next | Voorwaarts vs. Inter Wanica | Major League - Suriname | 2026-12-05 |
+- Next | Walker vs. Rocha: Preliminares | Matchroom Boxing | 2026-12-05 | 17:00
+- Next | Yeka vs. Homosha Shenga | Higher League - Ethiopia | 2026-12-05 | 15:00
+- Next | Zambia U17 vs. Zimbabwe U17 | CAF U-17 Africa Cup Of Nations Qualifiers
+- Next | Zaragoza x Breogán | Liga ACB | 2026-12-05 | 20:00 (GMT) | 8K EXCLUSIVE
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 8
+
+### SE| DAZN PPV (98)
+
+- ####### DAZN PPV SE #######
+- Next | Anse Reunion FC vs. La Passe FC | Premier League - Seychelles |
+- Next | Arnett Gardens FC vs. Proven Girls SC | Jamaica Women's Premier League |
+- Next | AS Armée vs. ASC Gendrim | Premier League - Mauritania | 2026-12-05 |
+- Next | ASC Police vs. Nouakchott Academie | Premier League - Mauritania |
+- Next | ASKO vs. CS Bamako | Première Division - Mali | 2026-12-05 | 18:15 (GMT)
+- Next | Azerbaijan vs. Saudi Arabia | Women’s International Friendlies |
+- Next | Bantu FC vs. Majantja FC | Premier League - Lesotho | 2026-12-05 | 14:15
+- Next | Beaches FC vs. Cheshire Hall FC | Premier League - Turks and Caicos |
+- Next | Benavidez vs. Cieslak: Prelims | PBC | 2026-12-05 | 23:00 (GMT) | 8K
+- Next | Boys | Day 2: Pitch 1 | CAF African Schools Football Championship -
+- Next | Boys | Day 2: Pitch 2 | CAF African Schools Football Championship -
+- Next | Burayu vs. Arba Minch | Higher League - Ethiopia | 2026-12-05 | 13:00
+- Next | CFFEB vs. Real du Faso | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
+- Next | Chemal FC vs. Kaedi FC | Premier League - Mauritania | 2026-12-05 |
+- Next | Chinese Taipei vs. Ecuador | Women's WC Qualification Intercontinental
+- Next | Creck Sporting FC vs. Masters FC | FDH Bank Premiership - Malawi |
+- Next | Debre Birhan vs. Addis Ketema | Higher League - Ethiopia | 2026-12-05 |
+- Next | Diamond Stars FC vs. Wusum Stars FC | Premier League - Sierra Leone |
+- Next | East End Lions FC vs. Bullom Stars FC | Premier League - Sierra Leone |
+- Next | ESPI vs. 2 Plateaux FC | Ligue 2 - Côte d'Ivoire | 2026-12-05 | 15:30
+- Next | Estrella vs. Dakota | Division di Honor - Aruba | 2026-12-05 | 22:30
+- Next | FC Diarra vs. Afrique Football Elite | Première Division - Mali |
+- Next | FCB Nyasa Big Bullets vs. Kamuzu Barracks FC | FDH Bank Premiership -
+- Next | Flambeau du Centre vs. Ngozi City | Ligue A - Burundi | 2026-12-05 |
+- Next | FocuSport FC vs. ASF Bobo | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
+- Next | Forte Virtus vs. Al Dhaid | Division 1 - UAE | 2026-12-05 | 12:40 (GMT)
+- Next | Frazsiers Whip FC vs. UWI Women's FC | Jamaica Women's Premier League |
+- Next | Fujairah vs. Gulf United | Division 1 - UAE | 2026-12-05 | 12:40 (GMT) |
+- Next | Girls | Day 2: Pitch 1 | CAF African Schools Football Championship -
+- Next | Girls | Day 2: Pitch 2 | CAF African Schools Football Championship -
+- Next | Green City FC vs. Greenbay Hoppers FC | Premier League - Antigua |
+- Next | Grenades FC vs. Pigotts Bullets SC | Premier League - Antigua |
+- Next | Hapoel Kfar Shalem vs. Hakoach Macabi Amidar Ramat Gan | Liga Noar
+- Next | Hekmeh SC vs. Akhaa Ahli | Premier League - Lebanon | 2026-12-05 | 12:15
+- Next | Inter Club vs. AS Vegas | Championnat National Direct Ligue 1 |
+- Next | Karonga United vs. Blue Eagles | FDH Bank Premiership - Malawi |
+- Next | Kitwe United vs. Chambishi FC | ZPL Men's National League - Zambia |
+- Next | LCS FC vs. Lioli FC | Premier League - Lesotho | 2026-12-05 | 08:00
+- Next | LDF FC vs. Linare FC | Premier League - Lesotho | 2026-12-05 | 10:15
+- Next | Majees vs. Al Wahda | First Division League - Oman | 2026-12-05 | 12:40
+- Next | Malawi U17 vs. Madagascar U17 | CAF U-17 Africa Cup Of Nations
+- Next | Matlama FC vs. Mzamane FC | Premier League - Lesotho | 2026-12-05 |
+- Next | Mbuni FC vs. Bandari FC | Championship League - Tanzania | 2026-12-05 |
+- Next | Melka Nono vs. Bishoftu | Higher League - Ethiopia | 2026-12-05 | 12:30
+- Next | Mitundu Baptist vs. Moyale Barracks | FDH Bank Premiership - Malawi |
+- Next | MMA Bushido 106: Frankfurt, Germany | MMA Bushido | 2026-12-05 | 18:00
+- Next | Mozambique U17 vs. Lesotho U17 | CAF U-17 Africa Cup Of Nations
+- Next | Mrango vs. Komorozine | Comoros Division 1 - Comoros | 2026-12-05 |
+- Next | Muzinga vs. Inter Star | Ligue A - Burundi | 2026-12-05 | 13:00 (GMT) |
+- Next | National Havoc Robot League 2026 - Finals - KO Show | NHRL | 2026-12-05
+- Next | Oklahoma vs. Michigan | NCAA Women's Basketball | 2026-12-05 | 19:00
+- Next | Old Edwardians FC vs. Wilberforce Strikers FC | Premier League - Sierra
+- Next | Panthere Noir vs Vision FC | Ligue A - Burundi | 2026-12-05 | 13:00
+- Next | Papua New Guinea vs. Ghana | Women's WC Qualification Intercontinental
+- Next | PPL Miami - Day 3 | Pro Padel League | 2026-12-05 | 21:00 (GMT) | 8K
+- Next | Prince Fahad Bin Jalawi Cup | Riyadh Season Horse Racing | 2026-12-05 |
+- Next | PVV vs. Flora | Major League - Suriname | 2026-12-05 | 21:30 (GMT) | 8K
+- Next | Rahimo FC vs. US Comoé | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
+- Next | Sahel SC vs. AS UAM | Niger Super Ligue 1 - Niger | 2026-12-05 | 15:00
+- Next | Salitas FC vs. ASFA Yennenga | Ligue 1 - Burkina Faso | 2026-12-05 |
+- Next | SENSHI 34 | SENSHI Kickboxing | 2026-12-05 | 17:00 (GMT) | 8K EXCLUSIVE
+- Next | Sobemap FC vs. Djèffa FC | Championnat National - Benin | 2026-12-05 |
+- Next | South Africa U17 vs. Botswana U17 | CAF U-17 Africa Cup Of Nations
+- Next | South Africa vs. Uzbekistan | Women's WC Qualification Intercontinental
+- Next | Sporting Cascades vs. Vitesse FC | Ligue 1 - Burkina Faso | 2026-12-05 |
+- Next | St Louis FC vs. Light Stars FC | Premier League - Seychelles |
+- Next | Stade Malien vs. Djoliba AC | Première Division - Mali | 2026-12-05 |
+- Next | Thunder Bay, ON - Day 5 - Men’s Quarter-Finals | Grand Slam of Curling |
+- Next | Thunder Bay, ON - Day 5 - Women’s Quarter-Finals | Grand Slam of Curling
+- Next | Tokyo World Finals - Manufacturers Cup Show | Gran Turismo World Series
+- Next | USFAS vs. Derby Academie | Première Division - Mali | 2026-12-05 | 16:00
+- Next | USGN vs. AS GNN | Niger Super Ligue 1 - Niger | 2026-12-05 | 15:00 (GMT)
+- Next | USS Kraké vs. Dynamo FC | Championnat National - Benin | 2026-12-05 |
+- Next | Volcan Club vs. Atomic Ngome | Comoros Division 1 - Comoros | 2026-12-05
+- Next | Voorwaarts vs. Inter Wanica | Major League - Suriname | 2026-12-05 |
+- Next | Walker vs. Rocha: Prelims | Matchroom Boxing | 2026-12-05 | 17:00 (GMT)
+- Next | Yeka vs. Homosha Shenga | Higher League - Ethiopia | 2026-12-05 | 15:00
+- Next | Zambia U17 vs. Zimbabwe U17 | CAF U-17 Africa Cup Of Nations Qualifiers
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 1
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 2
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 3
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 4
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 5
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 6
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 87
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 88
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 89
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 90
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 91
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 92
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 93
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 94
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 95
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 96
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 97
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 98
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 99
+
+### UK| DAZN PPV VIP (98)
+
+- ####### DAZN PPV GB #######
+- Next | Anse Reunion FC vs. La Passe FC | Premier League - Seychelles |
+- Next | Arnett Gardens FC vs. Proven Girls SC | Jamaica Women's Premier League |
+- Next | AS Armée vs. ASC Gendrim | Premier League - Mauritania | 2026-12-05 |
+- Next | ASC Police vs. Nouakchott Academie | Premier League - Mauritania |
+- Next | ASKO vs. CS Bamako | Première Division - Mali | 2026-12-05 | 18:15 (GMT)
+- Next | Azerbaijan vs. Saudi Arabia | Friendlies Women | 2026-12-05 | 11:00
+- Next | Bantu FC vs. Majantja FC | Premier League - Lesotho | 2026-12-05 | 14:15
+- Next | Beaches FC vs. Cheshire Hall FC | Premier League - Turks and Caicos |
+- Next | Benavidez vs. Cieslak: Prelims | PBC | 2026-12-05 | 23:00 (GMT) | 8K
+- Next | Boys | Day 2: Pitch 1 | CAF African Schools Football Championship -
+- Next | Boys | Day 2: Pitch 2 | CAF African Schools Football Championship -
+- Next | Braga vs. Benfica | Portuguese LPB | 2026-12-05 | 18:00 (GMT) | 8K
+- Next | Burayu vs. Arba Minch | Higher League - Ethiopia | 2026-12-05 | 13:00
+- Next | CFFEB vs. Real du Faso | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
+- Next | Chemal FC vs. Kaedi FC | Premier League - Mauritania | 2026-12-05 |
+- Next | Chinese Taipei vs. Ecuador | Women's WC Qualification Intercontinental
+- Next | Creck Sporting FC vs. Masters FC | FDH Bank Premiership - Malawi |
+- Next | Debre Birhan vs. Addis Ketema | Higher League - Ethiopia | 2026-12-05 |
+- Next | Devils @ Penguins | NHL.TV | 2026-12-05 | 20:00 (GMT) | 8K EXCLUSIVE |
+- Next | Diamond Stars FC vs. Wusum Stars FC | Premier League - Sierra Leone |
+- Next | East End Lions FC vs. Bullom Stars FC | Premier League - Sierra Leone |
+- Next | ESPI vs. 2 Plateaux FC | Ligue 2 - Côte d'Ivoire | 2026-12-05 | 15:30
+- Next | Estrella vs. Dakota | Division di Honor - Aruba | 2026-12-05 | 22:30
+- Next | FC Diarra vs. Afrique Football Elite | Première Division - Mali |
+- Next | FCB Nyasa Big Bullets vs. Kamuzu Barracks FC | FDH Bank Premiership -
+- Next | Flambeau du Centre vs. Ngozi City | Ligue A - Burundi | 2026-12-05 |
+- Next | FocuSport FC vs. ASF Bobo | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
+- Next | Forte Virtus vs. Al Dhaid | Division 1 - UAE | 2026-12-05 | 12:40 (GMT)
+- Next | Frazsiers Whip FC vs. UWI Women's FC | Jamaica Women's Premier League |
+- Next | Frosinone vs. Inter | Lega Serie A | 2026-12-05 | 17:15 (GMT) | 8K
+- Next | Fujairah vs. Gulf United | Division 1 - UAE | 2026-12-05 | 12:40 (GMT) |
+- Next | Girls | Day 2: Pitch 1 | CAF African Schools Football Championship -
+- Next | Girls | Day 2: Pitch 2 | CAF African Schools Football Championship -
+- Next | Green City FC vs. Greenbay Hoppers FC | Premier League - Antigua |
+- Next | Grenades FC vs. Pigotts Bullets SC | Premier League - Antigua |
+- Next | Hapoel Kfar Shalem vs. Hakoach Macabi Amidar Ramat Gan | Liga Noar
+- Next | Hekmeh SC vs. Akhaa Ahli | Premier League - Lebanon | 2026-12-05 | 12:15
+- Next | Inter Club vs. AS Vegas | Championnat National Direct Ligue 1 |
+- Next | Karonga United vs. Blue Eagles | FDH Bank Premiership - Malawi |
+- Next | Kitwe United vs. Chambishi FC | ZPL Men's National League - Zambia |
+- Next | LCS FC vs. Lioli FC | Premier League - Lesotho | 2026-12-05 | 08:00
+- Next | LDF FC vs. Linare FC | Premier League - Lesotho | 2026-12-05 | 10:15
+- Next | Majees vs. Al Wahda | First Division League - Oman | 2026-12-05 | 12:40
+- Next | Malawi U17 vs. Madagascar U17 | CAF U-17 Africa Cup Of Nations
+- Next | Matlama FC vs. Mzamane FC | Premier League - Lesotho | 2026-12-05 |
+- Next | Mbuni FC vs. Bandari FC | Championship League - Tanzania | 2026-12-05 |
+- Next | Melka Nono vs. Bishoftu | Higher League - Ethiopia | 2026-12-05 | 12:30
+- Next | Mitundu Baptist vs. Moyale Barracks | FDH Bank Premiership - Malawi |
+- Next | MMA Bushido 106: Frankfurt, Germany | MMA Bushido | 2026-12-05 | 18:00
+- Next | Mozambique U17 vs. Lesotho U17 | CAF U-17 Africa Cup Of Nations
+- Next | Mrango vs. Komorozine | Comoros Division 1 - Comoros | 2026-12-05 |
+- Next | Muzinga vs. Inter Star | Ligue A - Burundi | 2026-12-05 | 13:00 (GMT) |
+- Next | Napoli vs. Lecce | Lega Serie A | 2026-12-05 | 19:45 (GMT) | 8K
+- Next | National Havoc Robot League 2026 - Finals - KO Show | NHRL | 2026-12-05
+- Next | Oklahoma vs. Michigan | NCAA Women's Basketball | 2026-12-05 | 19:00
+- Next | OKTAGON 99: Aras vs. Flores | Oktagon MMA | 2026-12-05 | 16:45 (GMT) |
+- Next | Oktagon Roma: 30 Years | Superfights by Oktagon | 2026-12-05 | 19:50
+- Next | Old Edwardians FC vs. Wilberforce Strikers FC | Premier League - Sierra
+- Next | Ovarense vs. Esgueira | Portuguese LPB | 2026-12-05 | 16:00 (GMT) | 8K
+- Next | Panthere Noir vs Vision FC | Ligue A - Burundi | 2026-12-05 | 13:00
+- Next | Papua New Guinea vs. Ghana | Women's WC Qualification Intercontinental
+- Next | Portimonense vs. CAB Madeira | Portuguese LPB | 2026-12-05 | 11:00 (GMT)
+- Next | PPL Miami - Day 3 | Pro Padel League | 2026-12-05 | 21:00 (GMT) | 8K
+- Next | Prince Fahad Bin Jalawi Cup | Riyadh Season Horse Racing | 2026-12-05 |
+- Next | PVV vs. Flora | Major League - Suriname | 2026-12-05 | 21:30 (GMT) | 8K
+- Next | Póvoa vs. Oliveirense | Portuguese LPB | 2026-12-05 | 21:00 (GMT) | 8K
+- Next | Rahimo FC vs. US Comoé | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
+- Next | Sahel SC vs. AS UAM | Niger Super Ligue 1 - Niger | 2026-12-05 | 15:00
+- Next | Salitas FC vs. ASFA Yennenga | Ligue 1 - Burkina Faso | 2026-12-05 |
+- Next | SENSHI 34 | SENSHI Kickboxing | 2026-12-05 | 17:00 (GMT) | 8K EXCLUSIVE
+- Next | Sobemap FC vs. Djèffa FC | Championnat National - Benin | 2026-12-05 |
+- Next | South Africa U17 vs. Botswana U17 | CAF U-17 Africa Cup Of Nations
+- Next | South Africa vs. Uzbekistan | Women's WC Qualification Intercontinental
+- Next | Sporting Cascades vs. Vitesse FC | Ligue 1 - Burkina Faso | 2026-12-05 |
+- Next | Sporting vs. Porto | Portuguese LPB | 2026-12-05 | 15:00 (GMT) | 8K
+- Next | St Louis FC vs. Light Stars FC | Premier League - Seychelles |
+- Next | Stade Malien vs. Djoliba AC | Première Division - Mali | 2026-12-05 |
+- Next | Thunder Bay, ON - Day 5 - Men’s Quarter-Finals | Grand Slam of Curling |
+- Next | Thunder Bay, ON - Day 5 - Women’s Quarter-Finals | Grand Slam of Curling
+- Next | Tokyo World Finals - Manufacturers Cup Show | Gran Turismo World Series
+- Next | USFAS vs. Derby Academie | Première Division - Mali | 2026-12-05 | 16:00
+- Next | USGN vs. AS GNN | Niger Super Ligue 1 - Niger | 2026-12-05 | 15:00 (GMT)
+- Next | USS Kraké vs. Dynamo FC | Championnat National - Benin | 2026-12-05 |
+- Next | Vitória Guimarães vs. CA Queluz | Portuguese LPB | 2026-12-05 | 15:00
+- Next | Volcan Club vs. Atomic Ngome | Comoros Division 1 - Comoros | 2026-12-05
+- Next | Voorwaarts vs. Inter Wanica | Major League - Suriname | 2026-12-05 |
+- Next | Walker vs. Rocha | Matchroom Boxing | 2026-12-05 | 19:00 (GMT) | 8K
+- Next | Walker vs. Rocha: Prelims | Matchroom Boxing | 2026-12-05 | 17:00 (GMT)
+- Next | Yeka vs. Homosha Shenga | Higher League - Ethiopia | 2026-12-05 | 15:00
+- Next | Zambia U17 vs. Zimbabwe U17 | CAF U-17 Africa Cup Of Nations Qualifiers
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 1
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 2
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 3
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 4
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 5
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 6
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 99
+
+### AFR| DSTV VIP HD/4K (97)
+
+- ###### DSTV VIP HD/4K ######
+- DSTV: 1 MAGIC
+- DSTV: ABOL TV
+- DSTV: AFRICA MAGIC EPIC HD
+- DSTV: AFRICA MAGIC FAMILY HD
+- DSTV: AFRICA MAGIC HAUSA
+- DSTV: AFRICA MAGIC SHOWCASE HD
+- DSTV: AIT
+- DSTV: AKWAABA MAGIC
+- DSTV: AKWAABA MAGIC ABUSUA
+- DSTV: AL JAZEERA HD
+- DSTV: BBC UKTV HD
+- DSTV: BVN HD
+- DSTV: CGTN NEWS HD
+- DSTV: CHANNEL 10
+- DSTV: CHANNEL 44
+- DSTV: CINE MAGIC
+- DSTV: CNN INTERNATIONAL
+- DSTV: DAYSTAR HD
+- DSTV: DEUTSCHE WELLE HD
+- DSTV: EMMANUEL TV HD
+- DSTV: EMOVIES EXTRA HD
+- DSTV: EMOVIES HD
+- DSTV: ESPN 2 HD
+- DSTV: ETOONZ HD
+- DSTV: ETV NEWS
+- DSTV: EURONEWS
+- DSTV: FAMILY TV
+- DSTV: FLIEKNET
+- DSTV: FLIEKNET HD
+- DSTV: GTV
+- DSTV: ITV NETWORKS HD
+- DSTV: JIMJAM
+- DSTV: KBN TV
+- DSTV: KYKNET KWARANTYN
+- DSTV: KYKNET LEKKER!
+- DSTV: LIFETIME
+- DSTV: M-NET MOVIES 2
+- DSTV: M-NET MOVIES PREMIERE AFRICA
+- DSTV: M-NET MOVIES TOM CRUISE
+- DSTV: M-NET MOVIES ZONE
+- DSTV: M-NET PLUS 1 HD
+- DSTV: MAGIC YORUBA
+- DSTV: MAISHA MAGIC POA
+- DSTV: MAMBO MOTO
+- DSTV: MOJALOVE HD
+- DSTV: MTV BASE HD
+- DSTV: MTV MUSIC 24 HD
+- DSTV: MZANSI BIOSKOP
+- DSTV: MZANSI MAGIC MUSIC
+- DSTV: NETWORK TV
+- DSTV: NEWZROOM AFRIKA HD
+- DSTV: NICKELODEON
+- DSTV: NOVELA MAGIC
+- DSTV: NTA PARLIAMENT
+- DSTV: ONEZED
+- DSTV: PARLIAMENT TV ZAMBIA
+- DSTV: PARLIAMENTARY SERVICE HD
+- DSTV: PBS KIDS HD
+- DSTV: PEARL MAGIC PRIME
+- DSTV: POWER TV
+- DSTV: POWER TV HD
+- DSTV: PRIME TV
+- DSTV: RACING 240
+- DSTV: RAI ITALIA HD
+- DSTV: RUSSIA TODAY HD
+- DSTV: SALT TV
+- DSTV: STAR LIFE HD
+- DSTV: SUPERSPORT OTT 1
+- DSTV: SUPERSPORT OTT 2
+- DSTV: SUPERSPORT OTT 3
+- DSTV: SUPERSPORT OTT 4
+- DSTV: SUPERSPORT OTT 5
+- DSTV: SUPERSPORT OTT 6
+- DSTV: SUPERSPORT OTT 7
+- DSTV: SUPERSPORT OTT 8
+- DSTV: SUPERSPORT PLAY 1 HD
+- DSTV: SUPERSPORT PLAY 2 HD
+- DSTV: SUPERSPORT PLAY 3 HD
+- DSTV: SUPERSPORT PLAY 4 HD
+- DSTV: SUPERSPORT PLAY 5 HD
+- DSTV: SUPERSPORT PLAY 6 HD
+- DSTV: SUPERSPORT VARIETY 3 HD
+- DSTV: SUPERSPORT VARIETY 4 HD
+- DSTV: SUPERSPORTS ACTION HD
+- DSTV: TELLYTRACK HD
+- DSTV: THE HOME CHANNEL HD
+- DSTV: TV MALL HD
+- DSTV: TV MUNDIAL
+- DSTV: TV47
+- DSTV: TVN AFRICA
+- DSTV: UPENDO TV
+- DSTV: UTV
+- DSTV: VUZU
+- DSTV: WASAFI TV
+- DSTV: YADAH TV
+- DSTV: ZNBC2
+
+### CH| DAZN PPV (97)
+
+- ####### DAZN PPV CH #######
+- Next | 1. FC Schweinfurt - Bayern Munich | Regionalliga | 2026-12-05 | 13:00
+- Next | Alkmaar - Eindhoven | Eredivisie | 2026-12-05 | 19:00 (GMT) | 8K
+- Next | ALL IN | Le best-of de la Bundesliga (Journée 12) | Bundesliga |
+- Next | Anse Reunion FC vs. La Passe FC | Premier League - Seychelles |
+- Next | ASC Police vs. Nouakchott Academie | Premier League - Mauritania |
+- Next | ASKO vs. CS Bamako | Première Division - Mali | 2026-12-05 | 18:15 (GMT)
+- Next | Azerbaijan vs. Saudi Arabia | Women’s International Friendlies |
+- Next | Bantu FC vs. Majantja FC | Premier League - Lesotho | 2026-12-05 | 14:15
+- Next | Boys | Day 2: Pitch 1 | CAF African Schools Football Championship -
+- Next | Boys | Day 2: Pitch 2 | CAF African Schools Football Championship -
+- Next | Braga vs. Benfica (Courtside) | Portuguese LPB | 2026-12-05 | 18:00
+- Next | Burayu vs. Arba Minch | Higher League - Ethiopia | 2026-12-05 | 13:00
+- Next | CFFEB vs. Real du Faso | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
+- Next | Chemal FC vs. Kaedi FC | Premier League - Mauritania | 2026-12-05 |
+- Next | Chinese Taipei vs. Ecuador | Women's WC Qualification Intercontinental
+- Next | Conférence de la Bundesliga | Journée 12 | Bundesliga | 2026-12-05 |
+- Next | Creck Sporting FC vs. Masters FC | Super League - Malawi | 2026-12-05 |
+- Next | Debre Birhan vs. Addis Ketema | Higher League - Ethiopia | 2026-12-05 |
+- Next | Diamond Stars FC vs. Wusum Stars FC | Premier League - Sierra Leone |
+- Next | Dover Athletic - Leicester City | FA Cup | 2026-12-05 | 17:15 (GMT) | 8K
+- Next | East End Lions FC vs. Bullom Stars FC | Premier League - Sierra Leone |
+- Next | ESPI vs. 2 Plateaux FC | Ligue 2 - Côte d'Ivoire | 2026-12-05 | 15:30
+- Next | FC Diarra vs. Afrique Football Elite | Première Division - Mali |
+- Next | FCB Nyasa Big Bullets vs. Kamuzu Barracks FC | Super League - Malawi |
+- Next | Flambeau du Centre vs. Ngozi City | Ligue A - Burundi | 2026-12-05 |
+- Next | FocuSport FC vs. ASF Bobo | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
+- Next | Forte Virtus vs. Al Dhaid | Division 1 - UAE | 2026-12-05 | 12:40 (GMT)
+- Next | Frosinone - Inter (Commentaire italien) | Serie A | 2026-12-05 | 16:00
+- Next | Frosinone - Inter | Serie A | 2026-12-05 | 17:00 (GMT) | 8K EXCLUSIVE |
+- Next | Fujairah vs. Gulf United | Division 1 - UAE | 2026-12-05 | 12:40 (GMT) |
+- Next | Girls | Day 2: Pitch 1 | CAF African Schools Football Championship -
+- Next | Girls | Day 2: Pitch 2 | CAF African Schools Football Championship -
+- Next | Goals Show | 5 décembre | FA Cup | 2026-12-05 | 14:45 (GMT) | 8K
+- Next | Hapoel Kfar Shalem vs. Hakoach Macabi Amidar Ramat Gan | Liga Noar
+- Next | Hekmeh SC vs. Akhaa Ahli | Premier League - Lebanon | 2026-12-05 | 12:15
+- Next | Inter Club vs. AS Vegas | Championnat National Direct Ligue 1 |
+- Next | Karonga United vs. Blue Eagles | Super League - Malawi | 2026-12-05 |
+- Next | Kitwe United vs. Chambishi FC | ZPL Men's National League - Zambia |
+- Next | LCS FC vs. Lioli FC | Premier League - Lesotho | 2026-12-05 | 08:00
+- Next | LDF FC vs. Linare FC | Premier League - Lesotho | 2026-12-05 | 10:15
+- Next | Lens - Le Havre | Ligue 1 | 2026-12-05 | 19:45 (GMT) | 8K EXCLUSIVE |
+- Next | Lille - Auxerre | Ligue 1 | 2026-12-05 | 16:15 (GMT) | 8K EXCLUSIVE |
+- Next | Majees vs. Al Wahda | First Division League - Oman | 2026-12-05 | 12:40
+- Next | Malawi U17 vs. Madagascar U17 | CAF U-17 Africa Cup Of Nations
+- Next | Matlama FC vs. Mzamane FC | Premier League - Lesotho | 2026-12-05 |
+- Next | Mbuni FC vs. Bandari FC | Championship League - Tanzania | 2026-12-05 |
+- Next | Melka Nono vs. Bishoftu | Higher League - Ethiopia | 2026-12-05 | 12:30
+- Next | Mitundu Baptist vs. Moyale Barracks | Super League - Malawi | 2026-12-05
+- Next | MLTT - Week 7: Princeton Revolution vs. Bay Area Blasters | Major League
+- Next | MMA Bushido 106: Frankfurt, Germany | MMA Bushido | 2026-12-05 | 18:00
+- Next | Monaco - Angers | Ligue 1 | 2026-12-05 | 19:45 (GMT) | 8K EXCLUSIVE |
+- Next | Monza - Côme (Commentaire italien) | Serie A | 2026-12-05 | 13:30 (GMT)
+- Next | Monza - Côme | Serie A | 2026-12-05 | 14:00 (GMT) | 8K EXCLUSIVE | CH:
+- Next | Mozambique U17 vs. Lesotho U17 | CAF U-17 Africa Cup Of Nations
+- Next | Mrango vs. Komorozine | Comoros Division 1 - Comoros | 2026-12-05 |
+- Next | Muzinga vs. Inter Star | Ligue A - Burundi | 2026-12-05 | 13:00 (GMT) |
+- Next | Naples - Lecce (Commentaire italien) | Serie A | 2026-12-05 | 19:00
+- Next | Naples - Lecce | Serie A | 2026-12-05 | 19:45 (GMT) | 8K EXCLUSIVE | CH:
+- Next | National Havoc Robot League 2026 - Finals - KO Show | NHRL | 2026-12-05
+- Next | Oklahoma vs. Michigan | NCAA Women's Basketball | 2026-12-05 | 19:00
+- Next | Old Edwardians FC vs. Wilberforce Strikers FC | Premier League - Sierra
+- Next | Ovarense vs. Esgueira (Courtside) | Portuguese LPB | 2026-12-05 | 16:00
+- Next | Panthere Noir vs Vision FC | Ligue A - Burundi | 2026-12-05 | 13:00
+- Next | Papua New Guinea vs. Ghana | Women's WC Qualification Intercontinental
+- Next | Paris FC - Le Mans | Ligue 1 | 2026-12-05 | 19:45 (GMT) | 8K EXCLUSIVE |
+- Next | Portimonense vs. CAB Madeira | Portuguese LPB | 2026-12-05 | 11:00 (GMT)
+- Next | Prince Fahad Bin Jalawi Cup | Riyadh Season Horse Racing | 2026-12-05 |
+- Next | Rahimo FC vs. US Comoé | Ligue 1 - Burkina Faso | 2026-12-05 | 15:30
+- Next | Sahel SC vs. AS UAM | Niger Super Ligue 1 - Niger | 2026-12-05 | 15:00
+- Next | Salitas FC vs. ASFA Yennenga | Ligue 1 - Burkina Faso | 2026-12-05 |
+- Next | Santander - A Coruna | Primera División | 2026-12-05 | 13:00 (GMT) | 8K
+- Next | SENSHI 34 Grand Prix | SENSHI Kickboxing | 2026-12-05 | 17:00 (GMT) | 8K
+- Next | Sobemap FC vs. Djèffa FC | Championnat National - Benin | 2026-12-05 |
+- Next | South Africa U17 vs. Botswana U17 | CAF U-17 Africa Cup Of Nations
+- Next | South Africa vs. Uzbekistan | Women's WC Qualification Intercontinental
+- Next | Sport d'hiver Samedi | 5 décembre | Wintersports | 2026-12-05 | 08:25
+- Next | Sporting Cascades vs. Vitesse FC | Ligue 1 - Burkina Faso | 2026-12-05 |
+- Next | Sporting vs. Porto (Courtside) | Portuguese LPB | 2026-12-05 | 15:00
+- Next | St Louis FC vs. Light Stars FC | Premier League - Seychelles |
+- Next | Stade Malien vs. Djoliba AC | Première Division - Mali | 2026-12-05 |
+- Next | Strasbourg - Lorient | Ligue 1 | 2026-12-05 | 19:45 (GMT) | 8K EXCLUSIVE
+- Next | Thunder Bay, ON - Day 5 - Men’s Quarter-Finals | Grand Slam of Curling |
+- Next | Tokyo World Finals | Manufacturers Cup Show | Gran Turismo World Series
+- Next | UFC Fight Night | Levan Chokheli vs Islam Dulatov (Main Card avec
+- Next | USFAS vs. Derby Academie | Première Division - Mali | 2026-12-05 | 16:00
+- Next | USGN vs. AS GNN | Niger Super Ligue 1 - Niger | 2026-12-05 | 15:00 (GMT)
+- Next | USS Kraké vs. Dynamo FC | Championnat National - Benin | 2026-12-05 |
+- Next | Vallecano - Levante | Primera División | 2026-12-05 | 15:15 (GMT) | 8K
+- Next | Villarreal - Real Sociedad | Primera División | 2026-12-05 | 17:30 (GMT)
+- Next | Vitória Guimarães vs. CA Queluz | Portuguese LPB | 2026-12-05 | 15:00
+- Next | Volcan Club vs. Atomic Ngome | Comoros Division 1 - Comoros | 2026-12-05
+- Next | Voorwaarts vs. Inter Wanica | Major League - Suriname | 2026-12-05 |
+- Next | Walker vs. Rocha | Matchroom Boxing | 2026-12-05 | 19:00 (GMT) | 8K
+- Next | Walker vs. Rocha: Combats Préliminaires | Matchroom Boxing | 2026-12-05
+- Next | Yeka vs. Homosha Shenga | Higher League - Ethiopia | 2026-12-05 | 15:00
+- Next | Zambia U17 vs. Zimbabwe U17 | CAF U-17 Africa Cup Of Nations Qualifiers
+
+### IL| HEBREW ᵗᵛ ᴴᴰ/ᴿᴬᵂ (97)
+
+- ### HEBREW ᵗᵛ ᴴᴰ/ᴿᴬᵂ ###
+- TV: ASUTA DOC ᴿᴬᵂ
+- TV: CHANNEL 14 ᴿᴬᵂ
+- TV: EDU 23 ᴿᴬᵂ
+- TV: EREZ NEHEDERET ᴿᴬᵂ
+- TV: FREE GLOBAL ᴿᴬᵂ
+- TV: FREE ISRAELI MOVIES ᴿᴬᵂ
+- TV: FREE MOVIES 10 ᴿᴬᵂ
+- TV: FREE MOVIES ACTION ᴿᴬᵂ
+- TV: FREE MOVIES COMEDY ᴿᴬᵂ
+- TV: FREE MOVIES DRAMA ᴿᴬᵂ
+- TV: FREE MOVIES FAMILY ᴿᴬᵂ
+- TV: FREE MOVIES HORROR ᴿᴬᵂ
+- TV: FREE MOVIES ROMANCE ᴿᴬᵂ
+- TV: FREE MOVIES THRILLER ᴿᴬᵂ
+- TV: HATUNAMI POPUP ᴿᴬᵂ
+- TV: HOP PELE ᴿᴬᵂ
+- TV: HOT 8 ᴿᴬᵂ
+- TV: HOT BABY ᴿᴬᵂ
+- TV: HOT CHANNEL 10 ᴿᴬᵂ
+- TV: HOT CHANNEL 14 ᴿᴬᵂ
+- TV: HOT CINEMA 1 ᴿᴬᵂ
+- TV: HOT CINEMA 2 ᴿᴬᵂ
+- TV: HOT CINEMA 3 ᴿᴬᵂ
+- TV: HOT CINEMA FAMILY ᴿᴬᵂ
+- TV: HOT COMEDY CENTRAL ᴿᴬᵂ
+- TV: HOT DRAMA ᴿᴬᵂ
+- TV: HOT ENTERTAINMENT ᴿᴬᵂ
+- TV: HOT HOME PLUS ᴿᴬᵂ
+- TV: HOT HOP! CHILDHOOD ᴿᴬᵂ
+- TV: HOT NATIONAL-GEOGRAPHIC ᴿᴬᵂ
+- TV: HOT ONE 1 SPORT ᴿᴬᵂ
+- TV: HOT ONE 2 SPORT ᴿᴬᵂ
+- TV: HOT SPORT 5 LIVE ᴿᴬᵂ
+- TV: HOT SPORT 5 PLUS ᴿᴬᵂ
+- TV: HOT SPORT 5 STARES ᴿᴬᵂ
+- TV: HOT SPORT 5 ᴿᴬᵂ
+- TV: HOT TLC ᴿᴬᵂ
+- TV: HOT YOYO ᴿᴬᵂ
+- TV: HOT ZOOM ᴿᴬᵂ
+- TV: IMAGIN COMEDY ᴿᴬᵂ
+- TV: IMAGIN COOKING ᴿᴬᵂ
+- TV: IMAGIN DOCO ᴿᴬᵂ
+- TV: IMAGIN DRAMA ᴿᴬᵂ
+- TV: IMAGIN LIFESTYLE ᴿᴬᵂ
+- TV: KARAOKE ᴿᴬᵂ
+- TV: KNESSET ᴿᴬᵂ
+- TV: MAKAN ᴿᴬᵂ
+- TV: MEIR TV ISRAEL ᴿᴬᵂ
+- TV: MUSIC IL ᴿᴬᵂ
+- TV: NINJA POPUP ᴿᴬᵂ
+- TV: ONE EDGE ᴿᴬᵂ
+- TV: SAVRI ᴿᴬᵂ
+- TV: SPORT 5 MAX ᴿᴬᵂ
+- TV: YALDUTI ᴿᴬᵂ
+- TV: YES 1+1 ᴿᴬᵂ
+- TV: YES 23 OUR ISRAEL ᴿᴬᵂ
+- TV: YES BIG BROTHER ᴿᴬᵂ
+- TV: YES CBS REALITY ᴿᴬᵂ
+- TV: YES CHANNAL 97 ᴿᴬᵂ
+- TV: YES CHANNAL 98 ᴿᴬᵂ
+- TV: YES CHANNEL 10 ᴿᴬᵂ
+- TV: YES CHANNEL 14 ᴿᴬᵂ
+- TV: YES CHANNEL 21 ᴿᴬᵂ
+- TV: YES CHANNEL 24 ᴿᴬᵂ
+- TV: YES CHANNEL 66 ᴿᴬᵂ
+- TV: YES CINEMA ᴿᴬᵂ
+- TV: YES CTC ᴿᴬᵂ
+- TV: YES DIAMONDS ᴿᴬᵂ
+- TV: YES GOOD LIFE ᴿᴬᵂ
+- TV: YES HEALTH CHANNEL ᴿᴬᵂ
+- TV: YES HIDABROOT ᴿᴬᵂ
+- TV: YES HOME PLUS ᴿᴬᵂ
+- TV: YES HOP! CHILDHOOD ᴿᴬᵂ
+- TV: YES JIJI KIDS ᴿᴬᵂ
+- TV: YES KNEEST 33 ᴿᴬᵂ
+- TV: YES MEDIASET ᴿᴬᵂ
+- TV: YES MTV 00S ᴿᴬᵂ
+- TV: YES MTV MIX ᴿᴬᵂ
+- TV: YES MUSIC IL ᴿᴬᵂ
+- TV: YES NATIONAL GEOGRAPHIC ᴿᴬᵂ
+- TV: YES NTV MIR ᴿᴬᵂ
+- TV: YES PRO TV ᴿᴬᵂ
+- TV: YES RTR PLANETA ᴿᴬᵂ
+- TV: YES SAT 1 ᴿᴬᵂ
+- TV: YES SPORT 5 GOLD ᴿᴬᵂ
+- TV: YES SPORT 5 LIVE ᴿᴬᵂ
+- TV: YES SPORT 5 MAX ᴿᴬᵂ
+- TV: YES SPORT 5 PLUS ᴿᴬᵂ
+- TV: YES SPORT 5 STARS ᴿᴬᵂ
+- TV: YES SPORT 5 ᴿᴬᵂ
+- TV: YES SPORT 6 ᴿᴬᵂ
+- TV: YES TELECAFE ᴿᴬᵂ
+- TV: YES TLC ᴿᴬᵂ
+- TV: YES TVE ᴿᴬᵂ
+- TV: YES VREMYA ᴿᴬᵂ
+- TV: YES YAM TICHONI 25 ᴿᴬᵂ
+
+### AL| FILMA HD/SERIALE (96)
 
 - #### FILMA HD/SERIALE ####
 - AL: CINE 1
@@ -26555,7 +25810,6 @@ The published file is a supplement. It contains only channels the provider guide
 - AL: JOLLY HD
 - AL: KANAL D DRAMA 4K
 - AL: KANAL D HD
-- AL: KINO 3 4K
 - AL: LIFE HD
 - AL: MAX HD
 - AL: RTSH FILM
@@ -26680,6 +25934,204 @@ The published file is a supplement. It contains only channels the provider guide
 - AR: وعدتني يا رفيقي
 - AR: يوميات مدير عام 1
 - AR: يوميات مدير عام 2
+
+### AT| JOYN ᴿᴬᵂ (96)
+
+- ##### JOYN ᴿᴬᵂ ᴬᵀ #####
+- JOYN: ARD PLUS LINDENSTRASSE ᴿᴬᵂ
+- JOYN: ATV 2 ᴿᴬᵂ
+- JOYN: ATV ᴿᴬᵂ
+- JOYN: BEST OF STAND UP COMEDY ᴿᴬᵂ
+- JOYN: BIG BROTHER CLASSICS ᴿᴬᵂ
+- JOYN: CNN INTERNATIONAL HD ᴿᴬᵂ
+- JOYN: COMEDY & SHOWS ᴿᴬᵂ
+- JOYN: COMEDY CENTRAL ᴿᴬᵂ
+- JOYN: CURIOSITY NOW ᴿᴬᵂ
+- JOYN: DAZN FAST ᴿᴬᵂ
+- JOYN: DAZN RISE ᴿᴬᵂ
+- JOYN: DEFA TV ᴿᴬᵂ
+- JOYN: DELUXE MUSIC ᴿᴬᵂ
+- JOYN: DMAX ᴿᴬᵂ
+- JOYN: DYN SPORT MIX ᴿᴬᵂ
+- JOYN: EURONEWS ᴿᴬᵂ
+- JOYN: EUROSPORT 1 ᴿᴬᵂ
+- JOYN: FARMLAND TV ᴿᴬᵂ
+- JOYN: FILMGOLD ᴿᴬᵂ
+- JOYN: FREE COMEDY ᴿᴬᵂ
+- JOYN: GRJNGO ᴿᴬᵂ
+- JOYN: HGTV ᴿᴬᵂ
+- JOYN: JOYN EVENT 1 ᴿᴬᵂ
+- JOYN: JOYN EVENT 2 ᴿᴬᵂ
+- JOYN: JUST COOKING ᴿᴬᵂ
+- JOYN: JUST FISHING ᴿᴬᵂ
+- JOYN: KABEL EINS DOKU ᴿᴬᵂ
+- JOYN: KABEL EINS ᴿᴬᵂ
+- JOYN: KRONE.TV ᴿᴬᵂ
+- JOYN: KRONEHIT TV ᴿᴬᵂ
+- JOYN: KURIER TV ᴿᴬᵂ
+- JOYN: LANDLUST TV ᴿᴬᵂ
+- JOYN: LAOLA 1 ᴿᴬᵂ
+- JOYN: MEDIASHOP MEINE EINKAUFSWELT ᴿᴬᵂ
+- JOYN: MOTORVISION CLASSIC ᴿᴬᵂ
+- JOYN: MOTORVISION MORE THAN SPORTS ᴿᴬᵂ
+- JOYN: MOTORVISION ᴿᴬᵂ
+- JOYN: MOVIEDOME FAMILY ᴿᴬᵂ
+- JOYN: MOVIEDOME ᴿᴬᵂ
+- JOYN: MTV ᴿᴬᵂ
+- JOYN: N24 DOKU ᴿᴬᵂ
+- JOYN: NARUTO ᴿᴬᵂ
+- JOYN: NFL NETWORK ᴿᴬᵂ
+- JOYN: NICKELODEON ᴿᴬᵂ
+- JOYN: NÖN-TV ᴿᴬᵂ
+- JOYN: OKTO ᴿᴬᵂ
+- JOYN: ONE TERRA ᴿᴬᵂ
+- JOYN: ORF 2 BURGENLAND ᴿᴬᵂ
+- JOYN: ORF 2 KÄRNTEN ᴿᴬᵂ
+- JOYN: ORF 2 NIEDERÖSTERREICH ᴿᴬᵂ
+- JOYN: ORF 2 OBERÖSTERREICH ᴿᴬᵂ
+- JOYN: ORF 2 SALZBURG ᴿᴬᵂ
+- JOYN: ORF 2 STEIERMARK ᴿᴬᵂ
+- JOYN: ORF 2 TIROL ᴿᴬᵂ
+- JOYN: ORF 2 VORARLBERG ᴿᴬᵂ
+- JOYN: ORF III ᴿᴬᵂ
+- JOYN: ORF SPORT + ᴿᴬᵂ
+- JOYN: ORF1 ᴿᴬᵂ
+- JOYN: ORF2 ᴿᴬᵂ
+- JOYN: OUTTV ᴿᴬᵂ
+- JOYN: PARLAMENT TV ᴿᴬᵂ
+- JOYN: PROSIEBEN MAXX ᴿᴬᵂ
+- JOYN: PROSIEBEN ᴿᴬᵂ
+- JOYN: PULS 24 ᴿᴬᵂ
+- JOYN: PULS 4 ᴿᴬᵂ
+- JOYN: R9 ᴿᴬᵂ
+- JOYN: RED BULL TV ᴿᴬᵂ
+- JOYN: RIC ᴿᴬᵂ
+- JOYN: SAT.1 GOLD ᴿᴬᵂ
+- JOYN: SAT.1 ᴿᴬᵂ
+- JOYN: SCOOORE ᴿᴬᵂ
+- JOYN: SERIENKLASSIKER ᴿᴬᵂ
+- JOYN: SERVUSTV ᴿᴬᵂ
+- JOYN: SIXX ᴿᴬᵂ
+- JOYN: SPIEGEL TV KONFLIKTE ᴿᴬᵂ
+- JOYN: SPORT1 ᴿᴬᵂ
+- JOYN: STARS IN GEFAHR ᴿᴬᵂ
+- JOYN: TELE 5 ᴿᴬᵂ
+- JOYN: TENNIS CHANNEL ᴿᴬᵂ
+- JOYN: TERRA MATER WILD ᴿᴬᵂ
+- JOYN: TLC ᴿᴬᵂ
+- JOYN: TOP FILME ᴿᴬᵂ
+- JOYN: TOP SCI-FI ᴿᴬᵂ
+- JOYN: TOP SERIEN ᴿᴬᵂ
+- JOYN: TOP TRUE CRIME ᴿᴬᵂ
+- JOYN: TV1 ᴿᴬᵂ
+- JOYN: W24 ᴿᴬᵂ
+- JOYN: WEDOTV BIG STORIES ᴿᴬᵂ
+- JOYN: WEDOTV MOVIES ᴿᴬᵂ
+- JOYN: WEDOTV SPORTS ᴿᴬᵂ
+- JOYN: WETTERPANORAMA ᴿᴬᵂ
+- JOYN: WORLD OF FREESPORTS ᴿᴬᵂ
+- JOYN: XPLORE ᴿᴬᵂ
+- JOYN: YU-GI-OH ᴿᴬᵂ
+- JOYN: ZEE ONE ᴿᴬᵂ
+
+### BR| FANATIZ PPV (96)
+
+- ##### FANATIZ PPV #####
+- (Fanatiz 001) | Durban City vs Azam (2026-12-04 11:00:00)
+- (Fanatiz 002) | Wieczysta Kraków vs Korona Kielce (2026-12-04 11:55:00)
+- (Fanatiz 003) | Galatasaray vs Rizespor (2026-12-04 11:55:05)
+- (Fanatiz 004) | MC Alger vs Zamalek (2026-12-04 14:00:00)
+- (Fanatiz 005) | Montpellier vs Nantes (2026-12-04 14:00:05)
+- (Fanatiz 007) | Toulouse vs Paris Saint_Germain (2026-12-04 14:45:00)
+- (Fanatiz 008) | Sporting CP vs Marítimo (2026-12-04 15:15:00)
+- (Fanatiz 009) | Olimpia vs Spvo. San Lorenzo (2026-12-04 15:30:00)
+- (Fanatiz 010) | Envigado vs Real Cartagena (2026-12-04 16:00:00)
+- (Fanatiz 011) | Los Leones vs Basket UdeC (2026-12-04 18:00:00)
+- (Fanatiz 012) | Club Guaraní vs Sportivo Trinidense (2026-12-04 18:00:05)
+- (Fanatiz 013) | Universitario vs Sport Huancayo (2026-12-04 20:30:00)
+- (Fanatiz 014) | Singida Black Stars vs Belouizdad (2026-12-05 08:00:00)
+- (Fanatiz 015) | Red Arrows vs Maniema Union (2026-12-05 08:00:05)
+- (Fanatiz 016) | Orlando Pirates vs RSB Berkane (2026-12-05 08:00:10)
+- (Fanatiz 017) | Cracovia vs Widzew Lodz (2026-12-05 08:40:00)
+- (Fanatiz 018) | Nacional vs Benfica (2026-12-05 10:30:00)
+- (Fanatiz 019) | İstanbul Başakşehir vs Fenerbahçe (2026-12-05 10:55:00)
+- (Fanatiz 020) | 1º de Agosto vs Raja Casablanca (2026-12-05 11:00:00)
+- (Fanatiz 021) | Club Africain vs Young Africans (2026-12-05 11:00:05)
+- (Fanatiz 022) | Lille vs Auxerre (2026-12-05 11:15:00)
+- (Fanatiz 023) | Santa Clara vs Porto (2026-12-05 13:00:00)
+- (Fanatiz 024) | Strasbourg vs Lorient (2026-12-05 14:45:00)
+- (Fanatiz 025) | Paris FC vs Le Mans (2026-12-05 14:45:05)
+- (Fanatiz 026) | Lens vs Le Havre (2026-12-05 14:45:10)
+- (Fanatiz 027) | Saint_Étienne vs Nancy (2026-12-05 14:45:15)
+- (Fanatiz 028) | Monaco vs Angers (2026-12-05 14:45:20)
+- (Fanatiz 029) | 2 de Mayo vs Nacional (2026-12-05 16:00:00)
+- (Fanatiz 030) | Sportivo Ameliano vs Libertad (2026-12-05 16:00:05)
+- (Fanatiz 031) | Magnus vs Joinville (2026-12-05 17:00:00)
+- (Fanatiz 032) | Los Leones vs Basket UdeC (2026-12-05 18:00:00)
+- (Fanatiz 033) | Atlético Bucaramanga vs Millonarios (2026-12-05 19:00:00)
+- (Fanatiz 034) | Deportivo Cali vs América de Cali (2026-12-05 19:00:05)
+- (Fanatiz 035) | RKS Radomiak Radom vs Rakow Czestochowa (2026-12-06 06:10:00)
+- (Fanatiz 036) | Beşiktaş vs Samsunspor (2026-12-06 07:55:00)
+- (Fanatiz 037) | Black Bulls Maputo vs USM Alger (2026-12-06 08:00:00)
+- (Fanatiz 038) | Pogon Szczecin vs Gornik Zabrze (2026-12-06 08:40:00)
+- (Fanatiz 039) | Troyes vs Olympique Lyonnais (2026-12-06 09:00:00)
+- (Fanatiz 040) | Trabzonspor vs Çorum FK (2026-12-06 10:55:00)
+- (Fanatiz 042) | Wiliete vs Petro de Luanda (2026-12-06 11:00:05)
+- (Fanatiz 043) | Horoya vs Pyramids (2026-12-06 11:00:10)
+- (Fanatiz 044) | Rennes vs Brest (2026-12-06 11:15:00)
+- (Fanatiz 045) | Vasco vs Chopinzinho (2026-12-06 12:00:00)
+- (Fanatiz 046) | Nouadhibou vs ES Tunis (2026-12-06 14:00:00)
+- (Fanatiz 047) | Olympique Marseille vs Nice (2026-12-06 14:45:00)
+- (Fanatiz 048) | River Plate vs Independiente (2026-12-06 17:00:00)
+- (Fanatiz 049) | Once Caldas vs Independiente Santa Fe (2026-12-06 18:30:00)
+- (Fanatiz 050) | Independiente Medellín vs Atlético Nacional (2026-12-06
+- (Fanatiz 051) | Rosario Central vs Boca Juniors (2026-12-06 20:00:00)
+- (Fanatiz 053) | Millonarios vs Deportivo Cali (2026-12-08 20:15:00)
+- (Fanatiz 054) | América de Cali vs Atlético Bucaramanga (2026-12-08 20:15:05)
+- (Fanatiz 055) | Independiente Santa Fe vs Independiente Medellín (2026-12-09
+- (Fanatiz 056) | Atlético Nacional vs Once Caldas (2026-12-09 19:30:05)
+- (Fanatiz 057) | Çorum FK vs AMED Sportif (2026-12-11 11:55:00)
+- (Fanatiz 058) | Wisla Plock vs Rakow Czestochowa (2026-12-11 11:55:05)
+- (Fanatiz 059) | Legia Warszawa vs Pogon Szczecin (2026-12-11 14:25:00)
+- (Fanatiz 060) | Auxerre vs Toulouse (2026-12-11 14:45:00)
+- (Fanatiz 061) | Pau vs Saint_Étienne (2026-12-12 08:00:00)
+- (Fanatiz 062) | Wieczysta Kraków vs RKS Radomiak Radom (2026-12-12 08:40:00)
+- (Fanatiz 063) | Eyüpspor vs Galatasaray (2026-12-12 10:55:00)
+- (Fanatiz 064) | Paris Saint_Germain vs Paris FC (2026-12-12 11:15:00)
+- (Fanatiz 065) | Motor Lublin vs Widzew Lodz (2026-12-12 11:25:00)
+- (Fanatiz 067) | Angers vs Strasbourg (2026-12-12 14:45:00)
+- (Fanatiz 068) | Nice vs Lens (2026-12-12 14:45:05)
+- (Fanatiz 069) | Le Havre vs Le Mans (2026-12-12 14:45:10)
+- (Fanatiz 070) | Brest vs Troyes (2026-12-12 14:45:15)
+- (Fanatiz 071) | Gil Vicente vs Sporting CP (2026-12-12 15:30:00)
+- (Fanatiz 072) | Korona Kielce vs Jagiellonia Bialystok (2026-12-13 06:10:00)
+- (Fanatiz 073) | Cracovia vs Lech Poznan (2026-12-13 08:40:00)
+- (Fanatiz 074) | Lorient vs Lille (2026-12-13 09:00:00)
+- (Fanatiz 075) | Fenerbahçe vs Trabzonspor (2026-12-13 10:55:00)
+- (Fanatiz 076) | Rennes vs Monaco (2026-12-13 11:15:00)
+- (Fanatiz 078) | Olympique Lyonnais vs Olympique Marseille (2026-12-13 14:45:00)
+- (Fanatiz 079) | Porto vs Estrela (2026-12-13 15:30:00)
+- (Fanatiz 080) | Brest vs Olympique Marseille (2027-01-02 11:00:00)
+- (Fanatiz 081) | Troyes vs Rennes (2027-01-02 15:00:00)
+- (Fanatiz 082) | Toulouse vs Angers (2027-01-02 15:00:05)
+- (Fanatiz 083) | Monaco vs Nice (2027-01-02 15:00:10)
+- (Fanatiz 084) | Lorient vs Auxerre (2027-01-02 15:00:15)
+- (Fanatiz 085) | Le Mans vs Olympique Lyonnais (2027-01-03 09:00:00)
+- (Fanatiz 086) | Lille vs Strasbourg (2027-01-03 11:15:00)
+- (Fanatiz 087) | Paris FC vs Le Havre (2027-01-03 11:15:05)
+- (Fanatiz 088) | Lens vs Paris Saint_Germain (2027-01-03 14:45:00)
+- (Fanatiz 089) | Olympique Marseille vs Lille (2027-01-15 14:45:00)
+- (Fanatiz 090) | Angers vs Paris Saint_Germain (2027-01-16 11:15:00)
+- (Fanatiz 091) | Nice vs Le Havre (2027-01-16 14:45:00)
+- (Fanatiz 092) | Strasbourg vs Le Mans (2027-01-16 14:45:05)
+- (Fanatiz 093) | Rennes vs Lens (2027-01-16 14:45:10)
+- (Fanatiz 094) | Auxerre vs Troyes (2027-01-16 14:45:15)
+- (Fanatiz 095) | Paris FC vs Toulouse (2027-01-17 09:00:00)
+- (Fanatiz 096) | Monaco vs Brest (2027-01-17 11:15:00)
+- (Fanatiz 097) | Olympique Lyonnais vs Lorient (2027-01-17 14:45:00)
+- (Fanatiz 098) | Troyes vs Monaco (2027-01-22 14:45:00)
+- (Fanatiz 099) | Lille vs Paris FC (2027-01-23 11:15:00)
+- (Fanatiz 100) | Lens vs Brest (2027-01-23 14:45:00)
 
 ### IT| SERIE A/B/C (96)
 
@@ -26879,6 +26331,105 @@ The published file is a supplement. It contains only channels the provider guide
 - T2: WOS RADIO ᴿᴬᵂ
 - T2: ZFM RADIO ᴿᴬᵂ
 
+### SR| SERBIA ᴴᴰ/ᴿᴬᵂ (96)
+
+- RS: 24 Kitchen
+- RS: 24kitchen HD
+- RS: Amc
+- RS: Amc HD
+- RS: Arena Sport 1 PREMIUM 4K
+- RS: Arena Sport 2 PREMIUM 4K
+- RS: Arena Sport 3 PREMIUM 4K
+- RS: Axn Adria
+- RS: B92
+- RS: Balkan Trip TV HD
+- RS: BBC EARHT HD
+- RS: Bbc Earth
+- RS: Blic TV 4K
+- RS: Cbs Reality
+- RS: Cinema 1
+- RS: Cinemax 1 HD
+- RS: Cinemax 2 HD
+- RS: Cinestar TV
+- RS: Crime & Investigation Network
+- RS: Discovery ID
+- RS: Discovery Showcase HD
+- RS: Discovery World
+- RS: Discovery Xtra
+- RS: DISCOVERY_DTX
+- RS: Disney Channel
+- RS: Diva
+- RS: Dm Sat
+- RS: Docu Box
+- RS: Dr. Fit
+- RS: Duga Tv
+- RS: Enterteiment
+- RS: Esp 1 HD
+- RS: Esp 2 HD
+- RS: Fight Network
+- RS: FilmBox Premium
+- RS: FilmBoxPlus
+- RS: Fine Living
+- RS: Food Network
+- RS: Grand Narodna Tv
+- RS: Happy :) Parovi Uzivo 24h Kanal 1
+- RS: HISTORY H2 HD
+- RS: IDJT TV
+- RS: Informer TV
+- RS: K1
+- RS: Kurir HD
+- RS: Leskovac TV
+- RS: Life Holiday
+- RS: Mtv Adria
+- RS: Mtv Dance
+- RS: Mtv Hits
+- RS: N1 Info
+- RS: NARODNA TV HD
+- RS: National Geo Wild
+- RS: Ngc HD
+- RS: Ngc Wild HD
+- RS: Novi Pazar
+- RS: Ntv Jata
+- RS: Pick Box
+- RS: Pink 2
+- RS: Pink 3 Info
+- RS: Pink Bravo
+- RS: Pink Family
+- RS: Pink Folk
+- RS: Pink Folk 2
+- RS: Pink HAHA
+- RS: Pink Hits
+- RS: Pink Hits 2
+- RS: Pink Koncert
+- RS: Pink LoL
+- RS: Pink Music 2
+- RS: Pink Roll
+- RS: Pink World
+- RS: Planet Earth HD
+- RS: Podrinje TV
+- RS: Prva Max
+- RS: Prva World
+- RS: Roma TV
+- RS: Rtcg Sat
+- RS: Rts Drama
+- RS: Rts Trezor
+- RS: RTV AS
+- RS: Sandzak TV
+- RS: Simic Tv
+- RS: SuperStar 2 TV HD
+- RS: SuperStar TV HD
+- RS: SyFy
+- RS: TANJUG 4K
+- RS: Toxictv
+- RS: Travel Channel
+- RS: TV BELLE AMIE HD
+- RS: TV-Istok
+- RS: Woman
+- RS: Zadruga 1
+- RS: Zadruga 2
+- RS: Zadruga 3
+- RS: Zadruga 4
+
 ### US| 24/7 CARTOON ᴿᴬᵂ ⁶⁰ᶠᵖˢ (95)
 
 - ## 24/7 CARTOON ᴿᴬᵂ ⁶⁰ᶠᵖˢ ##
@@ -26977,105 +26528,7 @@ The published file is a supplement. It contains only channels the provider guide
 - 24/7: VIXEN
 - 24/7: ZENIMATION
 
-### US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ (95)
-
-- TV: 20/20 ᴿᴬᵂ
-- TV: A3 NEW YORK 02 WCBS CBS ᴿᴬᵂ
-- TV: A3 NEW YORK 04 WNBC NBC ᴿᴬᵂ
-- TV: A3 NEW YORK 05 WNYW FOX ᴿᴬᵂ
-- TV: A3 NEW YORK 07 WABC ABC ᴿᴬᵂ
-- TV: ABC LOCALISH ᴿᴬᵂ
-- TV: ABC7 NEW YORK ᴿᴬᵂ
-- TV: AMERICA'S FUNNIEST HOME VIDEOS ᴿᴬᵂ
-- TV: AMERICA'S GOT TALENT ᴿᴬᵂ
-- TV: BEACH DAY ᴿᴬᵂ
-- TV: BIG 12 ᴿᴬᵂ
-- TV: BIG TEN NETWORK OVERFLOW 2 ᴿᴬᵂ
-- TV: BIG TEN NETWORK OVERFLOW 3 ᴿᴬᵂ
-- TV: BIG TEN NETWORK OVERFLOW 4 ᴿᴬᵂ
-- TV: BOB ROSS CHANNEL ᴿᴬᵂ
-- TV: CAR CHASE CHANNEL ᴿᴬᵂ
-- TV: CHICAGO SPORTS NETWORK PLUS ᴿᴬᵂ
-- TV: CHICAGO SPORTS NETWORK ᴿᴬᵂ
-- TV: CINEMÁX ᴿᴬᵂ
-- TV: CNNI ᴿᴬᵂ
-- TV: COLD CASE FILES ᴿᴬᵂ
-- TV: COMEDY CENTRAL WEST ᴿᴬᵂ
-- TV: CONFESS BY NOSEY ᴿᴬᵂ
-- TV: DATELINE 24/7 ᴿᴬᵂ
-- TV: DAYSTAR ESPANOL ᴿᴬᵂ
-- TV: DEAL ZONE ᴿᴬᵂ
-- TV: DUCK DYNASTY ᴿᴬᵂ
-- TV: EBONY TV ᴿᴬᵂ
-- TV: ESPN+ 1 ᴿᴬᵂ
-- TV: ESPN+ 2 ᴿᴬᵂ
-- TV: ESPN+ 3 ᴿᴬᵂ
-- TV: ESPN+ 4 ᴿᴬᵂ
-- TV: ESPN+ 5 ᴿᴬᵂ
-- TV: ESPN+ 6 ᴿᴬᵂ
-- TV: ESPN+ 7 ᴿᴬᵂ
-- TV: F1 ᴿᴬᵂ
-- TV: GALAVISION ᴿᴬᵂ
-- TV: GEM SHOPPING NETWORK ᴿᴬᵂ
-- TV: GUSTO TV ᴿᴬᵂ
-- TV: HERSPHERE ᴿᴬᵂ
-- TV: I (ALMOST) GOT AWAY WITH IT ᴿᴬᵂ
-- TV: IN TOUCH + ᴿᴬᵂ
-- TV: INFAST ᴿᴬᵂ
-- TV: INSP WESTERN BOUND ᴿᴬᵂ
-- TV: JAMIE OLIVER ᴿᴬᵂ
-- TV: JOEL OSTEEN ᴿᴬᵂ
-- TV: LET'S MAKE A DEAL ᴿᴬᵂ
-- TV: LIONSGATE COLLECTION ᴿᴬᵂ
-- TV: LOVE AFTER LOCKUP ᴿᴬᵂ
-- TV: MADISON SQUARE GARDEN ᴿᴬᵂ
-- TV: MASN ᴿᴬᵂ
-- TV: MASN2 ᴿᴬᵂ
-- TV: MEATEATER ᴿᴬᵂ
-- TV: MILITARY HEROES ᴿᴬᵂ
-- TV: MLB NETWORK ALT. 213-1 ᴿᴬᵂ
-- TV: MLB STRIKE ZONE ᴿᴬᵂ
-- TV: MODERN MARVELS ᴿᴬᵂ
-- TV: MOVIE FAVORITES BY LIFETIME ᴿᴬᵂ
-- TV: MSG ALT-1 ᴿᴬᵂ
-- TV: MSG ALT-3 ᴿᴬᵂ
-- TV: MSG SPORTSNET ᴿᴬᵂ
-- TV: NBA FAST CHANNEL ᴿᴬᵂ
-- TV: NBC SPORTS CALIFORNIA PLUS 2 ᴿᴬᵂ
-- TV: NESN PLUS ᴿᴬᵂ
-- TV: NET MOVIES ᴿᴬᵂ
-- TV: NEW YORK, NY WEDW PBS 49 A3 ᴿᴬᵂ
-- TV: NEW YORK, NY WNET PBS 13 A3 ᴿᴬᵂ
-- TV: NEW YORK, NY WNJN PBS 50 A3 ᴿᴬᵂ
-- TV: NOSEY ᴿᴬᵂ
-- TV: PLAYERS TV ᴿᴬᵂ
-- TV: RVTV ᴿᴬᵂ
-- TV: SCIENTOLOGY NETWORK ᴿᴬᵂ
-- TV: SOMOS NOVELAS ᴿᴬᵂ
-- TV: SPECTRUM SPORTSNET ᴿᴬᵂ
-- TV: SPORTS ILLUSTRATED ᴿᴬᵂ
-- TV: STADIUM STREAM ᴿᴬᵂ
-- TV: SURF CINEMA ᴿᴬᵂ
-- TV: SYFYHD ᴿᴬᵂ
-- TV: THE FIRST 48 ᴿᴬᵂ
-- TV: THE MASKED SINGER ᴿᴬᵂ
-- TV: THE MLB CHANNEL ᴿᴬᵂ
-- TV: THE MOVIE CHANNEL XTRA ᴿᴬᵂ
-- TV: THE PRICE IS RIGHT: DREW CAREY ᴿᴬᵂ
-- TV: THE PRICE IS RIGHT: THE BARKER ERA ᴿᴬᵂ
-- TV: THREE STOOGES ᴿᴬᵂ
-- TV: TNA ᴿᴬᵂ
-- TV: TODAY ALL DAY ᴿᴬᵂ
-- TV: TORQUE BY HISTORY ᴿᴬᵂ
-- TV: TRUE CRMZ ᴿᴬᵂ
-- TV: WILLOW 2 ᴿᴬᵂ
-- TV: WILLOW ᴿᴬᵂ
-- TV: WNBA ON ION 1 ᴿᴬᵂ
-- TV: WNBA ON ION 2 ᴿᴬᵂ
-- TV: WNBA ON ION 3 ᴿᴬᵂ
-- TV: ZONA TUDN ᴿᴬᵂ
-
-### AL| ALBANIA ᴾᴿᴱᴹᴵᵁᴹ ᴿᴬᵂ (93)
+### AL| ALBANIA ᴾᴿᴱᴹᴵᵁᴹ ᴿᴬᵂ (90)
 
 - ### ALBANIA ᴾᴿᴱᴹᴵᵁᴹ ᴿᴬᵂ ###
 - SAT: 20 DIGITALB ᴿᴬᵂ
@@ -27114,9 +26567,6 @@ The published file is a supplement. It contains only channels the provider guide
 - SAT: KANAL D DRAMA ᴿᴬᵂ
 - SAT: KANALI 10 ᴿᴬᵂ
 - SAT: KIDS ᴿᴬᵂ
-- SAT: KLAN MUSIC ᴿᴬᵂ
-- SAT: KLAN PLUS ᴿᴬᵂ
-- SAT: KLAN ᴿᴬᵂ
 - SAT: LIVING ᴿᴬᵂ
 - SAT: MAX ᴿᴬᵂ
 - SAT: MCN TV ᴿᴬᵂ
@@ -27171,7 +26621,7 @@ The published file is a supplement. It contains only channels the provider guide
 - SAT: TV KUKESI ᴿᴬᵂ
 - SAT: VIZION PLUS ᴿᴬᵂ
 
-### TR| DIZILER 4K (91)
+### TR| DIZILER 4K (89)
 
 - ##### DIZILER 4K #####
 - TR: 50 m² 4K
@@ -27251,13 +26701,11 @@ The published file is a supplement. It contains only channels the provider guide
 - TR: Suits Sezon 8 4K
 - TR: Suits Sezon 9 4K
 - TR: Teşkilat 4K
-- TR: The Man Who Fell to Earth 4K
 - TR: Titans Sezon 1 4K
 - TR: Titans Sezon 2 4K
 - TR: Titans Sezon 3 4K
 - TR: Top Boy Sezon 1 4K
 - TR: Top Boy Sezon 2 4K
-- TR: V Wars 4K
 - TR: Var Bunlar 4K
 - TR: Vikings Valhalla 4K
 - TR: Yakamoz S-245 4K
@@ -27265,98 +26713,7 @@ The published file is a supplement. It contains only channels the provider guide
 - TR: Öğretmen 4K
 - TR: Üç Kuruş 4K
 
-### AFR| AZAM NETWORK (88)
-
-- ###### AZAM NETWORK ######
-- AZ: AFRICA NEWS ᴿᴬᵂ
-- AZ: AL HUDA TV ᴿᴬᵂ
-- AZ: AL JAZEERA ᴿᴬᵂ
-- AZ: AMC MOVIES ᴿᴬᵂ
-- AZ: ARISE AND SHINE ᴿᴬᵂ
-- AZ: AZAM ONE ᴿᴬᵂ
-- AZ: AZAM SPORTS 1 ᴿᴬᵂ
-- AZ: AZAM SPORTS 2 ᴿᴬᵂ
-- AZ: AZAM SPORTS 3 ᴿᴬᵂ
-- AZ: AZAM SPORTS 4 ᴿᴬᵂ
-- AZ: AZAM TWO ᴿᴬᵂ
-- AZ: BABY TV ᴿᴬᵂ
-- AZ: BBC NEWS ᴿᴬᵂ
-- AZ: BBS TV ᴿᴬᵂ
-- AZ: BCN ᴿᴬᵂ
-- AZ: BLOOMBERG ᴿᴬᵂ
-- AZ: BOING ᴿᴬᵂ
-- AZ: CARTOON NETWORK ᴿᴬᵂ
-- AZ: CARTOONITO ᴿᴬᵂ
-- AZ: CBEEBIES ᴿᴬᵂ
-- AZ: CGTN DOCUMENTARY ᴿᴬᵂ
-- AZ: CGTN FRANÇAIS ᴿᴬᵂ
-- AZ: CGTN ᴿᴬᵂ
-- AZ: CHAMUKA ᴿᴬᵂ
-- AZ: CHANNEL 44 ᴿᴬᵂ
-- AZ: CNN ᴿᴬᵂ
-- AZ: COLORS MENA ᴿᴬᵂ
-- AZ: COLOURS RISHTEY ᴿᴬᵂ
-- AZ: CROWN TV ᴿᴬᵂ
-- AZ: DISCOVERY AFRICA ᴿᴬᵂ
-- AZ: ESPN 2 ᴿᴬᵂ
-- AZ: ESPN ᴿᴬᵂ
-- AZ: FIX & FOXI ᴿᴬᵂ
-- AZ: FOODIES ᴿᴬᵂ
-- AZ: HISTORY ᴿᴬᵂ
-- AZ: HOPE TV ᴿᴬᵂ
-- AZ: HORIZONTV ᴿᴬᵂ
-- AZ: ID ᴿᴬᵂ
-- AZ: KBS TV ᴿᴬᵂ
-- AZ: KEYONA TV ᴿᴬᵂ
-- AZ: KIX MOVIES ᴿᴬᵂ
-- AZ: KSTV ᴿᴬᵂ
-- AZ: KTV ᴿᴬᵂ
-- AZ: LFC TV ᴿᴬᵂ
-- AZ: MAHAASIN TV ᴿᴬᵂ
-- AZ: MBC 2 ᴿᴬᵂ
-- AZ: MBC 3 ᴿᴬᵂ
-- AZ: MBC 4 ᴿᴬᵂ
-- AZ: MBC ACTION ᴿᴬᵂ
-- AZ: MBC DRAMA ᴿᴬᵂ
-- AZ: MBC MALAWI ᴿᴬᵂ
-- AZ: MBC MAX ᴿᴬᵂ
-- AZ: MBC PLUS POWER ᴿᴬᵂ
-- AZ: MU TV ᴿᴬᵂ
-- AZ: MUSIC BOX DANCE ᴿᴬᵂ
-- AZ: MUSIC BOX HITS ᴿᴬᵂ
-- AZ: NATGEO WILD ᴿᴬᵂ
-- AZ: NATIONAL GEOGRAPHIC ᴿᴬᵂ
-- AZ: NENYON TV ᴿᴬᵂ
-- AZ: NICKELODEON ᴿᴬᵂ
-- AZ: NINA TV ᴿᴬᵂ
-- AZ: NOLLY AFRICA ᴿᴬᵂ
-- AZ: NTV UGANDA ᴿᴬᵂ
-- AZ: REAL TIME ᴿᴬᵂ
-- AZ: ROMANZA AFRICA ᴿᴬᵂ
-- AZ: SALT TV ᴿᴬᵂ
-- AZ: SINEMA ZETU ᴿᴬᵂ
-- AZ: SONY ENTERTAINMENT ᴿᴬᵂ
-- AZ: SONY MAX ᴿᴬᵂ
-- AZ: SONY SAB ᴿᴬᵂ
-- AZ: STAR GOLD ᴿᴬᵂ
-- AZ: TOP TV ᴿᴬᵂ
-- AZ: TRAVELXP ᴿᴬᵂ
-- AZ: TTV ᴿᴬᵂ
-- AZ: TV IMAAN ᴿᴬᵂ
-- AZ: TV WEST ᴿᴬᵂ
-- AZ: TV3 SPORTS ᴿᴬᵂ
-- AZ: TV47 ᴿᴬᵂ
-- AZ: UTV ᴿᴬᵂ
-- AZ: WANASAH ᴿᴬᵂ
-- AZ: WASAFI TV ᴿᴬᵂ
-- AZ: WERU TV ᴿᴬᵂ
-- AZ: ZAMARADI TV ᴿᴬᵂ
-- AZ: ZBC 2 ᴿᴬᵂ
-- AZ: ZBC ᴿᴬᵂ
-- AZ: ZODIAK TV ᴿᴬᵂ
-- AZ: ZOOM ᴿᴬᵂ
-
-### RO| FOCUS SAT VIP (88)
+### RO| FOCUS SAT VIP (87)
 
 - ####### FOCUS SAT VIP #######
 - SAT: 360TUNEBOX ᴿᴬᵂ
@@ -27443,99 +26800,8 @@ The published file is a supplement. It contains only channels the provider guide
 - SAT: TVR SPORT ᴿᴬᵂ
 - SAT: VIASAT EXPLORE ᴿᴬᵂ
 - SAT: VIASAT HISTORY ᴿᴬᵂ
-- SAT: VIASAT KINO ᴿᴬᵂ
 - SAT: VIASAT NATURE ᴿᴬᵂ
 - SAT: WARNER TV ᴿᴬᵂ
-
-### IT| CINEMA VIP HD/4K (87)
-
-- ###### CINEMA VIP ######
-- IT: AVENGERS GRIMM CHANNEL UHD
-- IT: DISNEY PLUS FILM 2 HD
-- IT: DISNEY PLUS FILM HD
-- IT: EAGLE CINEMA 007 HD
-- IT: EAGLE CINEMA AVVENTURA UHD
-- IT: EAGLE CINEMA AZIONE UHD
-- IT: EAGLE CINEMA BIOGRAFICO UHD
-- IT: EAGLE CINEMA BUD SPENCER HD
-- IT: EAGLE CINEMA COMMEDIA UHD
-- IT: EAGLE CINEMA DRAMMATICO UHD
-- IT: EAGLE CINEMA FAMIGLIA UHD
-- IT: EAGLE CINEMA FANTASCIENZA UHD
-- IT: EAGLE CINEMA FANTASTICO UHD
-- IT: EAGLE CINEMA FILM IN SALA HD (QUALITA CAMERA)
-- IT: EAGLE CINEMA HORROR UHD
-- IT: EAGLE CINEMA MITOLOGIA HD
-- IT: EAGLE CINEMA PASSIONE UHD
-- IT: EAGLE CINEMA PRIMA VISIONE UHD
-- IT: EAGLE CINEMA RELIGION HD
-- IT: EAGLE CINEMA SORRISO UHD
-- IT: EAGLE CINEMA SPAGHETTI WESTERN UHD
-- IT: EAGLE CINEMA STORICO UHD
-- IT: EAGLE CINEMA THRILLER UHD
-- IT: EAGLE CINEMA WESTERN UHD
-- IT: EAGLE CINEPANETTONE HD
-- IT: EAGLE GOMORRA STAGIONE 1 HEVC
-- IT: EAGLE GOMORRA STAGIONE 2 HEVC
-- IT: EAGLE GOMORRA STAGIONE 3 HEVC
-- IT: EAGLE GOMORRA STAGIONE 4 HEVC (FINALE)
-- IT: FAST AND FURIOUS CHANNEL UHD
-- IT: G.I.JOE CHANNEL UHD
-- IT: GHOST ADVENTURES-CACCIATORI DI FANTASMI CHANNEL
-- IT: HARRY POTTER CHANNEL UHD
-- IT: HOW I MET YOU MOTHER UHD
-- IT: HUNGER GAMES CHANNEL UHD
-- IT: I MERCENARI-THE EXPENDABLES CHANNEL UHD
-- IT: IL RE SCORPIONE CHANNEL UHD
-- IT: IL SIGNORE DEGLI ANELLI CHANNEL UHD
-- IT: IL TRONO DI SPADE STAGIONE 8 UHD (FINALE)
-- IT: INDIANA JONES CHANNEL UHD
-- IT: IP MAN CHANNEL UHD
-- IT: JEAN CLAUDE VAN DAMME CHANNEL UHD
-- IT: KARATE KID CHANNEL UHD
-- IT: LO HOBBIT CHANNEL UHD
-- IT: ME-CONTRO-TE CHANNEL HD
-- IT: MEN IN BLACK CHANNEL UHD
-- IT: MISSION IMPOSSIBLE CHANNEL UHD
-- IT: PIRATI DEI CARAIBI CHANNEL 4K
-- IT: PIRATI DEI CARAIBI CHANNEL UHD
-- IT: RAMBO CHANNEL UHD
-- IT: ROCKY CHANNEL UHD
-- IT: SKY PRIMAFILA 1 4K
-- IT: SKY PRIMAFILA 2 4K
-- IT: SKY PRIMAFILA 3 4K
-- IT: SKY PRIMAFILA 4 4K
-- IT: SKY PRIMAFILA 5 4K
-- IT: SKY PRIMAFILA 6 4K
-- IT: SKY PRIMAFILA 7 4K
-- IT: SKY PRIMAFILA 8 4K
-- IT: SKY PRIMAFILA 9 4K
-- IT: SKY PRIMAFILA PREMIERE 1 UHD
-- IT: SKY PRIMAFILA PREMIERE 10 UHD
-- IT: SKY PRIMAFILA PREMIERE 11 UHD
-- IT: SKY PRIMAFILA PREMIERE 12 UHD
-- IT: SKY PRIMAFILA PREMIERE 13 UHD
-- IT: SKY PRIMAFILA PREMIERE 14 UHD
-- IT: SKY PRIMAFILA PREMIERE 15 UHD
-- IT: SKY PRIMAFILA PREMIERE 16 UHD
-- IT: SKY PRIMAFILA PREMIERE 17 UHD
-- IT: SKY PRIMAFILA PREMIERE 18 UHD
-- IT: SKY PRIMAFILA PREMIERE 2 UHD
-- IT: SKY PRIMAFILA PREMIERE 3 UHD
-- IT: SKY PRIMAFILA PREMIERE 4 UHD
-- IT: SKY PRIMAFILA PREMIERE 5 UHD
-- IT: SKY PRIMAFILA PREMIERE 6 UHD
-- IT: SKY PRIMAFILA PREMIERE 7 UHD
-- IT: SKY PRIMAFILA PREMIERE 8 UHD
-- IT: SKY PRIMAFILA PREMIERE 9 UHD
-- IT: STAR WARS CHANNEL UHD
-- IT: TERMINATOR CHANNEL UHD
-- IT: THE BIG BANG THEORY UHD
-- IT: THE BOURNE CHANNEL UHD
-- IT: TWILIGHT CHANNEL UHD
-- IT: UNDERWORLD CHANNEL UHD
-- IT: VETRINA SKY PRIMAFILA PREMIERE HD
-- IT: VETRINA SKY PRIMAFILA4K 4K
 
 ### AR| KIDS 4K ▶ أطفال (86)
 
@@ -27625,6 +26891,95 @@ The published file is a supplement. It contains only channels the provider guide
 - AR: ماوكلي فتى الأدغال
 - AR: مغامرات سندباد
 - AR: هدهد
+
+### IT| CINEMA VIP HD/4K (86)
+
+- ###### CINEMA VIP ######
+- IT: AVENGERS GRIMM CHANNEL UHD
+- IT: DISNEY PLUS FILM 2 HD
+- IT: DISNEY PLUS FILM HD
+- IT: EAGLE CINEMA 007 HD
+- IT: EAGLE CINEMA AVVENTURA UHD
+- IT: EAGLE CINEMA AZIONE UHD
+- IT: EAGLE CINEMA BIOGRAFICO UHD
+- IT: EAGLE CINEMA BUD SPENCER HD
+- IT: EAGLE CINEMA COMMEDIA UHD
+- IT: EAGLE CINEMA DRAMMATICO UHD
+- IT: EAGLE CINEMA FAMIGLIA UHD
+- IT: EAGLE CINEMA FANTASCIENZA UHD
+- IT: EAGLE CINEMA FANTASTICO UHD
+- IT: EAGLE CINEMA FILM IN SALA HD (QUALITA CAMERA)
+- IT: EAGLE CINEMA HORROR UHD
+- IT: EAGLE CINEMA MITOLOGIA HD
+- IT: EAGLE CINEMA PASSIONE UHD
+- IT: EAGLE CINEMA PRIMA VISIONE UHD
+- IT: EAGLE CINEMA RELIGION HD
+- IT: EAGLE CINEMA SORRISO UHD
+- IT: EAGLE CINEMA SPAGHETTI WESTERN UHD
+- IT: EAGLE CINEMA STORICO UHD
+- IT: EAGLE CINEMA THRILLER UHD
+- IT: EAGLE CINEMA WESTERN UHD
+- IT: EAGLE CINEPANETTONE HD
+- IT: EAGLE GOMORRA STAGIONE 1 HEVC
+- IT: EAGLE GOMORRA STAGIONE 2 HEVC
+- IT: EAGLE GOMORRA STAGIONE 3 HEVC
+- IT: EAGLE GOMORRA STAGIONE 4 HEVC (FINALE)
+- IT: FAST AND FURIOUS CHANNEL UHD
+- IT: G.I.JOE CHANNEL UHD
+- IT: GHOST ADVENTURES-CACCIATORI DI FANTASMI CHANNEL
+- IT: HARRY POTTER CHANNEL UHD
+- IT: HOW I MET YOU MOTHER UHD
+- IT: HUNGER GAMES CHANNEL UHD
+- IT: I MERCENARI-THE EXPENDABLES CHANNEL UHD
+- IT: IL RE SCORPIONE CHANNEL UHD
+- IT: IL SIGNORE DEGLI ANELLI CHANNEL UHD
+- IT: IL TRONO DI SPADE STAGIONE 8 UHD (FINALE)
+- IT: INDIANA JONES CHANNEL UHD
+- IT: IP MAN CHANNEL UHD
+- IT: JEAN CLAUDE VAN DAMME CHANNEL UHD
+- IT: KARATE KID CHANNEL UHD
+- IT: LO HOBBIT CHANNEL UHD
+- IT: ME-CONTRO-TE CHANNEL HD
+- IT: MEN IN BLACK CHANNEL UHD
+- IT: MISSION IMPOSSIBLE CHANNEL UHD
+- IT: PIRATI DEI CARAIBI CHANNEL 4K
+- IT: PIRATI DEI CARAIBI CHANNEL UHD
+- IT: RAMBO CHANNEL UHD
+- IT: ROCKY CHANNEL UHD
+- IT: SKY PRIMAFILA 1 4K
+- IT: SKY PRIMAFILA 2 4K
+- IT: SKY PRIMAFILA 3 4K
+- IT: SKY PRIMAFILA 4 4K
+- IT: SKY PRIMAFILA 5 4K
+- IT: SKY PRIMAFILA 6 4K
+- IT: SKY PRIMAFILA 7 4K
+- IT: SKY PRIMAFILA 8 4K
+- IT: SKY PRIMAFILA 9 4K
+- IT: SKY PRIMAFILA PREMIERE 1 UHD
+- IT: SKY PRIMAFILA PREMIERE 10 UHD
+- IT: SKY PRIMAFILA PREMIERE 11 UHD
+- IT: SKY PRIMAFILA PREMIERE 12 UHD
+- IT: SKY PRIMAFILA PREMIERE 13 UHD
+- IT: SKY PRIMAFILA PREMIERE 14 UHD
+- IT: SKY PRIMAFILA PREMIERE 15 UHD
+- IT: SKY PRIMAFILA PREMIERE 16 UHD
+- IT: SKY PRIMAFILA PREMIERE 17 UHD
+- IT: SKY PRIMAFILA PREMIERE 18 UHD
+- IT: SKY PRIMAFILA PREMIERE 2 UHD
+- IT: SKY PRIMAFILA PREMIERE 3 UHD
+- IT: SKY PRIMAFILA PREMIERE 4 UHD
+- IT: SKY PRIMAFILA PREMIERE 5 UHD
+- IT: SKY PRIMAFILA PREMIERE 6 UHD
+- IT: SKY PRIMAFILA PREMIERE 7 UHD
+- IT: SKY PRIMAFILA PREMIERE 8 UHD
+- IT: SKY PRIMAFILA PREMIERE 9 UHD
+- IT: TERMINATOR CHANNEL UHD
+- IT: THE BIG BANG THEORY UHD
+- IT: THE BOURNE CHANNEL UHD
+- IT: TWILIGHT CHANNEL UHD
+- IT: UNDERWORLD CHANNEL UHD
+- IT: VETRINA SKY PRIMAFILA PREMIERE HD
+- IT: VETRINA SKY PRIMAFILA4K 4K
 
 ### US| NCAAF PPV (86)
 
@@ -27804,93 +27159,92 @@ The published file is a supplement. It contains only channels the provider guide
 - US: TUDN EXTRA 9 ᴿᴬᵂ
 - US: Z CLASSIC
 
-### AT| CANAL+ ONLINE UNTERHALTUNG ᴿᴬᵂ (85)
+### AFR| AZAM NETWORK (84)
 
-- ### CANAL+ ONLINE UNTERHALTUNG ᴿᴬᵂ ###
-- PLAY+: 13TH STREET ᴿᴬᵂ
-- PLAY+: 3SAT ᴿᴬᵂ
-- PLAY+: AL JAZEERA ENGLISH ᴿᴬᵂ
-- PLAY+: ARD-ALPHA ᴿᴬᵂ
-- PLAY+: ARTE ᴿᴬᵂ
-- PLAY+: BBC NEWS ᴿᴬᵂ
-- PLAY+: BERGBLICK ᴿᴬᵂ
-- PLAY+: BIBEL TV ᴿᴬᵂ
-- PLAY+: BLOOMBERG ᴿᴬᵂ
-- PLAY+: BR SÜD ᴿᴬᵂ
-- PLAY+: C-MUSIC ᴿᴬᵂ
-- PLAY+: CANAL+ ACTION ᴿᴬᵂ
-- PLAY+: CLUB MTV ᴿᴬᵂ
-- PLAY+: COMEDY CENTRAL AUSTRIA ᴿᴬᵂ
-- PLAY+: CRIME+INVESTIGATION ᴿᴬᵂ
-- PLAY+: DAS ERSTE ᴿᴬᵂ
-- PLAY+: DELUXE MUSIC AUSTRIA ᴿᴬᵂ
-- PLAY+: DF1 ᴿᴬᵂ
-- PLAY+: DISNEY CHANNEL ᴿᴬᵂ
-- PLAY+: DUCK TV ᴿᴬᵂ
-- PLAY+: EURO NEWS ᴿᴬᵂ
-- PLAY+: FIX & FOXI ᴿᴬᵂ
-- PLAY+: FRANCE 24 (IN ENGLISH) ᴿᴬᵂ
-- PLAY+: GUTE LAUNE TV ᴿᴬᵂ
-- PLAY+: HEIMATKANAL ᴿᴬᵂ
-- PLAY+: HISTORY CHANNEL ᴿᴬᵂ
-- PLAY+: HR-FERNSEHEN ᴿᴬᵂ
-- PLAY+: KIKA ᴿᴬᵂ
-- PLAY+: KINOWELTTV ᴿᴬᵂ
-- PLAY+: LOVE NATURE ᴿᴬᵂ
-- PLAY+: MARCO POLO ᴿᴬᵂ
-- PLAY+: MDR SACHSEN ᴿᴬᵂ
-- PLAY+: MEZZO LIVE ᴿᴬᵂ
-- PLAY+: MEZZO ᴿᴬᵂ
-- PLAY+: MTV 00S ᴿᴬᵂ
-- PLAY+: MTV 80S ᴿᴬᵂ
-- PLAY+: MTV 90S ᴿᴬᵂ
-- PLAY+: MTV AUSTRIA ᴿᴬᵂ
-- PLAY+: MTV HITS ᴿᴬᵂ
-- PLAY+: NATIONAL GEOGRAPHIC WILD ᴿᴬᵂ
-- PLAY+: NATIONAL GEOGRAPHIC ᴿᴬᵂ
-- PLAY+: NAUTICAL CHANNEL ᴿᴬᵂ
-- PLAY+: NDR FS NDS ᴿᴬᵂ
-- PLAY+: NEWSMAX ᴿᴬᵂ
-- PLAY+: NICK JR. ᴿᴬᵂ
-- PLAY+: NICK MUSIC ᴿᴬᵂ
-- PLAY+: NITRO AUSTRIA ᴿᴬᵂ
-- PLAY+: NITRO ᴿᴬᵂ
-- PLAY+: NTV ᴿᴬᵂ
-- PLAY+: OE24.TV ᴿᴬᵂ
-- PLAY+: ONE ᴿᴬᵂ
-- PLAY+: ORF 2 BURGENLAND ᴿᴬᵂ
-- PLAY+: ORF 2 KÄRNTEN ᴿᴬᵂ
-- PLAY+: ORF 2 NIEDERÖSTERREICH ᴿᴬᵂ
-- PLAY+: ORF 2 OBERÖSTERREICH ᴿᴬᵂ
-- PLAY+: ORF 2 SALZBURG ᴿᴬᵂ
-- PLAY+: ORF 2 STEIERMARK ᴿᴬᵂ
-- PLAY+: ORF 2 TIROL ᴿᴬᵂ
-- PLAY+: ORF 2 VORARLBERG ᴿᴬᵂ
-- PLAY+: ORF 2 WIEN ᴿᴬᵂ
-- PLAY+: ORF EINS ᴿᴬᵂ
-- PLAY+: ORF III ᴿᴬᵂ
-- PLAY+: PHOENIX ᴿᴬᵂ
-- PLAY+: RBB BERLIN ᴿᴬᵂ
-- PLAY+: ROMANCE TV ᴿᴬᵂ
-- PLAY+: RTL AUSTRIA ᴿᴬᵂ
-- PLAY+: RTL LIVING ᴿᴬᵂ
-- PLAY+: RTL SUPER AUSTRIA ᴿᴬᵂ
-- PLAY+: RTL SUPER ᴿᴬᵂ
-- PLAY+: RTL UP AUSTRIA ᴿᴬᵂ
-- PLAY+: RTLZWEI AUSTRIA ᴿᴬᵂ
-- PLAY+: SERVUS TV ÖSTERREICH ᴿᴬᵂ
-- PLAY+: SWR BW ᴿᴬᵂ
-- PLAY+: SYFY ᴿᴬᵂ
-- PLAY+: TAGESSCHAU 24 ᴿᴬᵂ
-- PLAY+: TELE 5 AUSTRIA ᴿᴬᵂ
-- PLAY+: TV5 MONDE EUROPE ᴿᴬᵂ
-- PLAY+: UNIVERSAL TV ᴿᴬᵂ
-- PLAY+: VOX AUSTRIA ᴿᴬᵂ
-- PLAY+: WDR KÖLN ᴿᴬᵂ
-- PLAY+: WELT ᴿᴬᵂ
-- PLAY+: ZDF INFO ᴿᴬᵂ
-- PLAY+: ZDF NEO ᴿᴬᵂ
-- PLAY+: ZDF ᴿᴬᵂ
+- ###### AZAM NETWORK ######
+- AZ: AFRICA NEWS ᴿᴬᵂ
+- AZ: AL HUDA TV ᴿᴬᵂ
+- AZ: AL JAZEERA ᴿᴬᵂ
+- AZ: AMC MOVIES ᴿᴬᵂ
+- AZ: ARISE AND SHINE ᴿᴬᵂ
+- AZ: AZAM ONE ᴿᴬᵂ
+- AZ: AZAM SPORTS 1 ᴿᴬᵂ
+- AZ: AZAM SPORTS 2 ᴿᴬᵂ
+- AZ: AZAM SPORTS 3 ᴿᴬᵂ
+- AZ: AZAM SPORTS 4 ᴿᴬᵂ
+- AZ: AZAM TWO ᴿᴬᵂ
+- AZ: BABY TV ᴿᴬᵂ
+- AZ: BBC NEWS ᴿᴬᵂ
+- AZ: BBS TV ᴿᴬᵂ
+- AZ: BCN ᴿᴬᵂ
+- AZ: BLOOMBERG ᴿᴬᵂ
+- AZ: BOING ᴿᴬᵂ
+- AZ: CARTOON NETWORK ᴿᴬᵂ
+- AZ: CARTOONITO ᴿᴬᵂ
+- AZ: CBEEBIES ᴿᴬᵂ
+- AZ: CGTN DOCUMENTARY ᴿᴬᵂ
+- AZ: CGTN FRANÇAIS ᴿᴬᵂ
+- AZ: CGTN ᴿᴬᵂ
+- AZ: CHAMUKA ᴿᴬᵂ
+- AZ: CHANNEL 44 ᴿᴬᵂ
+- AZ: CNN ᴿᴬᵂ
+- AZ: COLORS MENA ᴿᴬᵂ
+- AZ: COLOURS RISHTEY ᴿᴬᵂ
+- AZ: CROWN TV ᴿᴬᵂ
+- AZ: DISCOVERY AFRICA ᴿᴬᵂ
+- AZ: ESPN 2 ᴿᴬᵂ
+- AZ: ESPN ᴿᴬᵂ
+- AZ: FIX & FOXI ᴿᴬᵂ
+- AZ: FOODIES ᴿᴬᵂ
+- AZ: HISTORY ᴿᴬᵂ
+- AZ: HOPE TV ᴿᴬᵂ
+- AZ: HORIZONTV ᴿᴬᵂ
+- AZ: ID ᴿᴬᵂ
+- AZ: KEYONA TV ᴿᴬᵂ
+- AZ: KSTV ᴿᴬᵂ
+- AZ: LFC TV ᴿᴬᵂ
+- AZ: MAHAASIN TV ᴿᴬᵂ
+- AZ: MBC 2 ᴿᴬᵂ
+- AZ: MBC 3 ᴿᴬᵂ
+- AZ: MBC 4 ᴿᴬᵂ
+- AZ: MBC ACTION ᴿᴬᵂ
+- AZ: MBC DRAMA ᴿᴬᵂ
+- AZ: MBC MALAWI ᴿᴬᵂ
+- AZ: MBC MAX ᴿᴬᵂ
+- AZ: MBC PLUS POWER ᴿᴬᵂ
+- AZ: MU TV ᴿᴬᵂ
+- AZ: MUSIC BOX DANCE ᴿᴬᵂ
+- AZ: MUSIC BOX HITS ᴿᴬᵂ
+- AZ: NATGEO WILD ᴿᴬᵂ
+- AZ: NATIONAL GEOGRAPHIC ᴿᴬᵂ
+- AZ: NENYON TV ᴿᴬᵂ
+- AZ: NICKELODEON ᴿᴬᵂ
+- AZ: NINA TV ᴿᴬᵂ
+- AZ: NOLLY AFRICA ᴿᴬᵂ
+- AZ: NTV UGANDA ᴿᴬᵂ
+- AZ: REAL TIME ᴿᴬᵂ
+- AZ: ROMANZA AFRICA ᴿᴬᵂ
+- AZ: SALT TV ᴿᴬᵂ
+- AZ: SINEMA ZETU ᴿᴬᵂ
+- AZ: SONY ENTERTAINMENT ᴿᴬᵂ
+- AZ: SONY MAX ᴿᴬᵂ
+- AZ: SONY SAB ᴿᴬᵂ
+- AZ: STAR GOLD ᴿᴬᵂ
+- AZ: TOP TV ᴿᴬᵂ
+- AZ: TRAVELXP ᴿᴬᵂ
+- AZ: TTV ᴿᴬᵂ
+- AZ: TV IMAAN ᴿᴬᵂ
+- AZ: TV WEST ᴿᴬᵂ
+- AZ: TV3 SPORTS ᴿᴬᵂ
+- AZ: TV47 ᴿᴬᵂ
+- AZ: UTV ᴿᴬᵂ
+- AZ: WANASAH ᴿᴬᵂ
+- AZ: WASAFI TV ᴿᴬᵂ
+- AZ: ZAMARADI TV ᴿᴬᵂ
+- AZ: ZBC 2 ᴿᴬᵂ
+- AZ: ZBC ᴿᴬᵂ
+- AZ: ZODIAK TV ᴿᴬᵂ
+- AZ: ZOOM ᴿᴬᵂ
 
 ### UK| BBC IPLAYER ᴿᴬᵂ (84)
 
@@ -28066,178 +27420,92 @@ The published file is a supplement. It contains only channels the provider guide
 - 24/7: WANDER OVER YONDER
 - 24/7: YOUNG DRACULA
 
-### US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ (84)
+### US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ (84)
 
-- ####### NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ #######
-- US: BURLINGTON, VT WPTZ NBC 5 (A) ᴿᴬᵂ
-- US: CHARLESTON, WV WSAZ NBC 3 (A) ᴿᴬᵂ
-- US: FORT MYERS, FL WBBH NBC 20 (A) ᴿᴬᵂ
-- US: GREENSBORO, NC WXII NBC 12 (A) ᴿᴬᵂ
-- US: KNOXVILLE, TN WBIR NBC 10 (A) ᴿᴬᵂ
-- US: LANSING, MI WILX NBC 10 (A) ᴿᴬᵂ
-- US: LINCOLN, NE KSNB NBC 4 (A) ᴿᴬᵂ
-- US: LITTLE ROCK, AR KARK NBC 4 (A) ᴿᴬᵂ
-- US: LOUISVILLE, KY WAVE NBC 3 (A) ᴿᴬᵂ
-- US: LUBBOCK, TX KCBD NBC 11 (A) ᴿᴬᵂ
-- US: MACON, GA WMGT NBC 41 (A) ᴿᴬᵂ
-- US: MADISON, WI WMTV NBC 15 (A) ᴿᴬᵂ
-- US: MEDFORD, OR KOBI NBC 5 (A) ᴿᴬᵂ
-- US: MISSOULA, MT KECI NBC 13 (A) ᴿᴬᵂ
-- US: MONTEREY, CA KSBW NBC 8 (A) ᴿᴬᵂ
-- US: MONTGOMERY, AL WSFA NBC 12 (A) ᴿᴬᵂ
-- US: MYRTLE BEACH, SC WMBF NBC 32 (A) ᴿᴬᵂ
-- US: NBC (KING) SEATTLE, WA (D) ᴿᴬᵂ
-- US: NBC (WOOD) GRAND RAPIDS, MI (D) ᴿᴬᵂ
-- US: NBC 10 (WGEM-DT) QUINCY (H) ᴿᴬᵂ
-- US: NBC 12 (KBMT-DT2) BEAUMONT/PORT ARTHUR (H) ᴿᴬᵂ
-- US: NBC 16 (WPBI-LD2) LAFAYETTE (H) ᴿᴬᵂ
-- US: NBC 2 (WLBZ/WCSH) BANGOR / PORTLAND, ME (D) ᴿᴬᵂ
-- US: NBC 24 (KNVNDT) CHICO (H) ᴿᴬᵂ
-- US: NBC 24 (KNVNDT) CHICO/REDDING (D) ᴿᴬᵂ
-- US: NBC 25 (WEEK) PEORIA (D) ᴿᴬᵂ
-- US: NBC 25 (WEEK) PEORIA (H) ᴿᴬᵂ
-- US: NBC 30 (WGBC-DT2) MERIDIAN (H) ᴿᴬᵂ
-- US: NBC 40 (WTWC-DT) TALLAHASSEE (H) ᴿᴬᵂ
-- US: NBC 5 (KING) SEATTLE (A) ᴿᴬᵂ
-- US: NBC 5 (KING) SEATTLE (H) ᴿᴬᵂ
-- US: NBC 5 (KING) SEATTLE, WA (D) ᴿᴬᵂ
-- US: NBC 8 (WOOD) GRAND RAPIDS (H) ᴿᴬᵂ
-- US: NBC BOSTON NEWS (PC) ᴿᴬᵂ
-- US: NBC BRAVO (EAST) (D) ᴿᴬᵂ
-- US: NBC BRAVO (WEST) (D) ᴿᴬᵂ
-- US: NBC CHICAGO NEWS (PC) ᴿᴬᵂ
-- US: NBC CNBC ᴿᴬᵂ
-- US: NBC E! (EAST) ᴿᴬᵂ
-- US: NBC E! (WEST) ᴿᴬᵂ
-- US: NBC GOLF CHANNEL (H) ᴿᴬᵂ
-- US: NBC GOLF ᴿᴬᵂ
-- US: NBC KOMU (A) ᴿᴬᵂ
-- US: NBC KSHB (A) ᴿᴬᵂ
-- US: NBC LOS ANGELES NEWS (PC) ᴿᴬᵂ
-- US: NBC LX HOME (PC) ᴿᴬᵂ
-- US: NBC MS NOW ᴿᴬᵂ
-- US: NBC NEW ENGLAND CABLE NEWS (NECN) (D) ᴿᴬᵂ
-- US: NBC NEW YORK NEWS (PC) ᴿᴬᵂ
-- US: NBC OXYGEN (WEST) ᴿᴬᵂ
-- US: NBC PHILADELPHIA NEWS (PC) ᴿᴬᵂ
-- US: NBC SOUTH FLORIDA NEWS (PC) ᴿᴬᵂ
-- US: NBC SPORTS CALIFORNIA PLUS 2 (A) ᴿᴬᵂ
-- US: NBC SPORTS CHICAGO (A) ᴿᴬᵂ
-- US: NBC SPORTS CHICAGO PLUS (A) ᴿᴬᵂ
-- US: NBC SYFY (EAST) ᴿᴬᵂ
-- US: NBC SYFY (WEST) ᴿᴬᵂ
-- US: NBC UNIVERSO (EAST) (D) ᴿᴬᵂ
-- US: NBC USA NETWORK (EAST) ᴿᴬᵂ
-- US: NBC WNDU (A) ᴿᴬᵂ
-- US: NBC WPTV (A) ᴿᴬᵂ
-- US: NEW ORLEANS, LA WDSU NBC 6 (A) ᴿᴬᵂ
-- US: PADUCAH, KY WPSD NBC 6 (A) ᴿᴬᵂ
-- US: PHILADELPHIA, PA WCAU NBC 10 (A) ᴿᴬᵂ
-- US: PITTSBURGH, PA WPXI NBC 11 (A) ᴿᴬᵂ
-- US: PORTLAND, OR KGW NBC 8 (A) ᴿᴬᵂ
-- US: ROCHESTER, NY WHEC NBC 10 (A) ᴿᴬᵂ
-- US: SAN ANTONIO, TX WOAI NBC 4 (A) ᴿᴬᵂ
-- US: SAVANNAH, GA WSAV NBC 3 (A) ᴿᴬᵂ
-- US: SEATTLE, WA KING NBC 5 (A) ᴿᴬᵂ
-- US: SIOUX FALLS, SD KDLT NBC 46 (A) ᴿᴬᵂ
-- US: SPOKANE, WA KHQ NBC 6 (A) ᴿᴬᵂ
-- US: SPRINGFIELD, MA WWLP NBC 22 (A) ᴿᴬᵂ
-- US: SPRINGFIELD, MO KYTV NBC 3 (A) ᴿᴬᵂ
-- US: SYRACUSE, NY WSTM NBC 3 (A) ᴿᴬᵂ
-- US: TAMPA, FL WFLA NBC 8 (A) ᴿᴬᵂ
-- US: TRAVERSE CITY, MI WPBN NBC 7 (A) ᴿᴬᵂ
-- US: TYLER, TX KETK NBC 56 (A) ᴿᴬᵂ
-- US: WACO, TX KCEN NBC 6 (A) ᴿᴬᵂ
-- US: WAUSAU, WI WJFW NBC 12 (A) ᴿᴬᵂ
-- US: WICHITA, KS KSNW NBC 3 (A) ᴿᴬᵂ
-- US: WILKES BARRE, PA WBRE NBC 28 (A) ᴿᴬᵂ
-- US: YOUNGSTOWN, OH WFMJ NBC 21 (A) ᴿᴬᵂ
-
-### ASIA| 24/7 PUNJABI (83)
-
-- ##### 24/7 PUNJABI #####
-- IN-PREM| PUNJABI 1
-- IN-PREM| PUNJABI 2
-- IN-PREM| PUNJABI 3
-- IN-PREM| PUNJABI 4
-- IN-PREM| PUNJABI 5
-- PB-PREM: 2020-2022 CINEMA HD
-- PB-PREM: AKHIL 4K
-- PB-PREM: AMBERDEEP SINGH CINEMA HD
-- PB-PREM: AMMY VIRK 4K
-- PB-PREM: AMMY VIRK HD
-- PB-PREM: AMRINDER GILL
-- PB-PREM: AMRINDER GILL 4K
-- PB-PREM: AMRINDER GILL CINEMA HD
-- PB-PREM: AMRIT MAAN 4K
-- PB-PREM: AP DHILLON 4K
-- PB-PREM: B N SHARMA CINEMA HD
-- PB-PREM: B N SHARMA HD
-- PB-PREM: B PRAAK 4K
-- PB-PREM: BABA SEHGAL 4K
-- PB-PREM: BABBU MAAN 4K
-- PB-PREM: BINNU DHILLON HD
-- PB-PREM: BOHEMIA 4K
-- PB-PREM: BOXOFFICE CINEMA HD
-- PB-PREM: COMEDY CLIP
-- PB-PREM: DALER MEHNDI 4K
-- PB-PREM: DEEP JANDU 4K
-- PB-PREM: DILJIT DOSANJH
-- PB-PREM: DILJIT DOSANJH 4K
-- PB-PREM: DILJIT DOSANJH HD
-- PB-PREM: DR ZEUS 4K
-- PB-PREM: GARRY SANDHU 4K
-- PB-PREM: GIPPY GREWAL
-- PB-PREM: GIPPY GREWAL 4K
-- PB-PREM: GIPPY GREWAL CINEMA HD
-- PB-PREM: GUGU GILL CINEMA HD
-- PB-PREM: GURBANI CHANNEL 1
-- PB-PREM: GURBANI CHANNEL 2
-- PB-PREM: GURDAS MAAN 4K
-- PB-PREM: GURI 4K
-- PB-PREM: GURNAM BHULLAR 4K
-- PB-PREM: GURPREET GHUGGI
-- PB-PREM: GURSHABAD 4K
-- PB-PREM: GURU RANDHAWA
-- PB-PREM: HANS RAJ HANS 4K
-- PB-PREM: HAPPY RAIKOTI 4K
-- PB-PREM: HARBHAJAN MAAN 4K
-- PB-PREM: HARDY SANDHU 4K
-- PB-PREM: HARISH VERMA CINEMA HD
-- PB-PREM: HISTORY CINEMA HD
-- PB-PREM: HOBBY DHALIWAL CINEMA HD
-- PB-PREM: IMRAN KHAN
-- PB-PREM: JASBIR JASSI 4K
-- PB-PREM: JASMINE SANDLAS 4K
-- PB-PREM: JASS MANAK
-- PB-PREM: JASSI GILL 4K
-- PB-PREM: JASSI SIDHU 4K
-- PB-PREM: JAZZY B
-- PB-PREM: JIMMY SHERGILL CINEMA HD
-- PB-PREM: JORDAN SANDHU 4K
-- PB-PREM: KAKA 4K
-- PB-PREM: KARAN AUJLA 4K
-- PB-PREM: KAUR B 4K
-- PB-PREM: KULWINDER BILLA 4K
-- PB-PREM: MANINDER BUTTAR 4K
-- PB-PREM: MICKEY SINGH 4K
-- PB-PREM: MIKA SINGH 4K
-- PB-PREM: MISS POOJA 4K
-- PB-PREM: NIMRAT KHAIRA 4K
-- PB-PREM: NINJA PARDEEP MALAK
-- PB-PREM: PAV DHARIA 4K
-- PB-PREM: PREMIUM ACTORS 1
-- PB-PREM: PREMIUM MOVIES 1
-- PB-PREM: PREMIUM MOVIES 2
-- PB-PREM: PREMIUM MOVIES 3
-- PB-PREM: PUNJABI MALE SINGER 1 HD
-- PB-PREM: RANA RANBIR
-- PB-PREM: ROSHAN PRINCE 4K
-- PB-PREM: SHARRY MANN 4K
-- PB-PREM: SIDHU MOOSE WALA
-- PB-PREM: SUKHWINDER SINGH 4K
-- PB-PREM: SUNANDA SHARMA 4K
-- PB-PREM: YO YO HONEY SINGH 4K
+- TV: 20/20 ᴿᴬᵂ
+- TV: ABC LOCALISH ᴿᴬᵂ
+- TV: AMERICA'S FUNNIEST HOME VIDEOS ᴿᴬᵂ
+- TV: AMERICA'S GOT TALENT ᴿᴬᵂ
+- TV: BEACH DAY ᴿᴬᵂ
+- TV: BIG 12 ᴿᴬᵂ
+- TV: BIG TEN NETWORK OVERFLOW 2 ᴿᴬᵂ
+- TV: BIG TEN NETWORK OVERFLOW 3 ᴿᴬᵂ
+- TV: BIG TEN NETWORK OVERFLOW 4 ᴿᴬᵂ
+- TV: BOB ROSS CHANNEL ᴿᴬᵂ
+- TV: CAR CHASE CHANNEL ᴿᴬᵂ
+- TV: CHICAGO SPORTS NETWORK PLUS ᴿᴬᵂ
+- TV: CHICAGO SPORTS NETWORK ᴿᴬᵂ
+- TV: CINEMÁX ᴿᴬᵂ
+- TV: CNNI ᴿᴬᵂ
+- TV: COLD CASE FILES ᴿᴬᵂ
+- TV: COMEDY CENTRAL WEST ᴿᴬᵂ
+- TV: CONFESS BY NOSEY ᴿᴬᵂ
+- TV: DATELINE 24/7 ᴿᴬᵂ
+- TV: DAYSTAR ESPANOL ᴿᴬᵂ
+- TV: DEAL ZONE ᴿᴬᵂ
+- TV: DUCK DYNASTY ᴿᴬᵂ
+- TV: EBONY TV ᴿᴬᵂ
+- TV: ESPN+ 1 ᴿᴬᵂ
+- TV: ESPN+ 2 ᴿᴬᵂ
+- TV: ESPN+ 3 ᴿᴬᵂ
+- TV: ESPN+ 4 ᴿᴬᵂ
+- TV: ESPN+ 5 ᴿᴬᵂ
+- TV: ESPN+ 6 ᴿᴬᵂ
+- TV: ESPN+ 7 ᴿᴬᵂ
+- TV: F1 ᴿᴬᵂ
+- TV: GALAVISION ᴿᴬᵂ
+- TV: GEM SHOPPING NETWORK ᴿᴬᵂ
+- TV: GUSTO TV ᴿᴬᵂ
+- TV: HERSPHERE ᴿᴬᵂ
+- TV: I (ALMOST) GOT AWAY WITH IT ᴿᴬᵂ
+- TV: IN TOUCH + ᴿᴬᵂ
+- TV: INFAST ᴿᴬᵂ
+- TV: INSP WESTERN BOUND ᴿᴬᵂ
+- TV: JAMIE OLIVER ᴿᴬᵂ
+- TV: JOEL OSTEEN ᴿᴬᵂ
+- TV: LET'S MAKE A DEAL ᴿᴬᵂ
+- TV: LIONSGATE COLLECTION ᴿᴬᵂ
+- TV: LOVE AFTER LOCKUP ᴿᴬᵂ
+- TV: MADISON SQUARE GARDEN ᴿᴬᵂ
+- TV: MASN ᴿᴬᵂ
+- TV: MASN2 ᴿᴬᵂ
+- TV: MEATEATER ᴿᴬᵂ
+- TV: MILITARY HEROES ᴿᴬᵂ
+- TV: MLB NETWORK ALT. 213-1 ᴿᴬᵂ
+- TV: MLB STRIKE ZONE ᴿᴬᵂ
+- TV: MODERN MARVELS ᴿᴬᵂ
+- TV: MOVIE FAVORITES BY LIFETIME ᴿᴬᵂ
+- TV: MSG ALT-1 ᴿᴬᵂ
+- TV: MSG ALT-3 ᴿᴬᵂ
+- TV: MSG SPORTSNET ᴿᴬᵂ
+- TV: NBA FAST CHANNEL ᴿᴬᵂ
+- TV: NBC SPORTS CALIFORNIA PLUS 2 ᴿᴬᵂ
+- TV: NESN PLUS ᴿᴬᵂ
+- TV: NET MOVIES ᴿᴬᵂ
+- TV: NOSEY ᴿᴬᵂ
+- TV: PLAYERS TV ᴿᴬᵂ
+- TV: RVTV ᴿᴬᵂ
+- TV: SCIENTOLOGY NETWORK ᴿᴬᵂ
+- TV: SOMOS NOVELAS ᴿᴬᵂ
+- TV: SPECTRUM SPORTSNET ᴿᴬᵂ
+- TV: SPORTS ILLUSTRATED ᴿᴬᵂ
+- TV: STADIUM STREAM ᴿᴬᵂ
+- TV: SURF CINEMA ᴿᴬᵂ
+- TV: SYFYHD ᴿᴬᵂ
+- TV: THE FIRST 48 ᴿᴬᵂ
+- TV: THE MASKED SINGER ᴿᴬᵂ
+- TV: THE MLB CHANNEL ᴿᴬᵂ
+- TV: THE MOVIE CHANNEL XTRA ᴿᴬᵂ
+- TV: THE PRICE IS RIGHT: DREW CAREY ᴿᴬᵂ
+- TV: THE PRICE IS RIGHT: THE BARKER ERA ᴿᴬᵂ
+- TV: THREE STOOGES ᴿᴬᵂ
+- TV: TNA ᴿᴬᵂ
+- TV: TODAY ALL DAY ᴿᴬᵂ
+- TV: TORQUE BY HISTORY ᴿᴬᵂ
+- TV: TRUE CRMZ ᴿᴬᵂ
+- TV: WILLOW 2 ᴿᴬᵂ
+- TV: WILLOW ᴿᴬᵂ
+- TV: ZONA TUDN ᴿᴬᵂ
 
 ### ASIA| PUNJABI (83)
 
@@ -28411,92 +27679,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NL: VIDEOLAND SCI-FI ᴿᴬᵂ
 - NL: XENA
 
-### UK| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ (83)
-
-- PRIME: AMERICAN CRIMES ᴿᴬᵂ
-- PRIME: ARE WE THERE YET? ᴿᴬᵂ
-- PRIME: AX MEN ᴿᴬᵂ
-- PRIME: BAYWATCH ᴿᴬᵂ
-- PRIME: BEYOND BELIEF: FACT OR FICTION ᴿᴬᵂ
-- PRIME: BIONIC WOMAN ᴿᴬᵂ
-- PRIME: BLOODLINE DETECTIVES ᴿᴬᵂ
-- PRIME: BLOOMBERG ORIGINALS ᴿᴬᵂ
-- PRIME: BLOOMBERG TV+ ᴿᴬᵂ
-- PRIME: BONDI RESCUE ᴿᴬᵂ
-- PRIME: CHEATERS ᴿᴬᵂ
-- PRIME: CNN HEADLINES ᴿᴬᵂ
-- PRIME: CNN INTERNATIONAL ᴿᴬᵂ
-- PRIME: DATELINE 24/7 ᴿᴬᵂ
-- PRIME: DEADLY WOMEN ᴿᴬᵂ
-- PRIME: DEAL MASTERS ᴿᴬᵂ
-- PRIME: DOG THE BOUNTY HUNTER ᴿᴬᵂ
-- PRIME: DP WORLD TOUR ᴿᴬᵂ
-- PRIME: DR. G: MEDICAL EXAMINER ᴿᴬᵂ
-- PRIME: DUCK DYNASTY ᴿᴬᵂ
-- PRIME: EURO CRIME ᴿᴬᵂ
-- PRIME: EURONEWS ᴿᴬᵂ
-- PRIME: FAIL ARMY ᴿᴬᵂ
-- PRIME: FIFA+ ᴿᴬᵂ
-- PRIME: FIFTH GEAR ᴿᴬᵂ
-- PRIME: GHOST HUNTERS ᴿᴬᵂ
-- PRIME: GRAHAM NORTON SHOW ᴿᴬᵂ
-- PRIME: HE-MAN & MASTERS OF THE UNIVERSE ᴿᴬᵂ
-- PRIME: HEARTLAND ᴿᴬᵂ
-- PRIME: HIGHWAY THRU HELL ᴿᴬᵂ
-- PRIME: HISTORY HUNTERS ᴿᴬᵂ
-- PRIME: HOARDERS ᴿᴬᵂ
-- PRIME: HOMES UNDER THE HAMMER ᴿᴬᵂ
-- PRIME: I SURVIVED... ᴿᴬᵂ
-- PRIME: IN THE HEAT OF THE NIGHT ᴿᴬᵂ
-- PRIME: INSIDE CRIME ᴿᴬᵂ
-- PRIME: INTERVENTION ᴿᴬᵂ
-- PRIME: JAIL ᴿᴬᵂ
-- PRIME: JUDY JUSTICE ᴿᴬᵂ
-- PRIME: LALIGATV ᴿᴬᵂ
-- PRIME: MARRIED TO MEDICINE ᴿᴬᵂ
-- PRIME: MODERN MARVELS ᴿᴬᵂ
-- PRIME: MOVIESPHERE BY LIONSGATE ᴿᴬᵂ
-- PRIME: MR BEAN ANIMATED ᴿᴬᵂ
-- PRIME: MR BEAN LIVE ACTION ᴿᴬᵂ
-- PRIME: MYSTERY TV ᴿᴬᵂ
-- PRIME: MYTHBUSTERS ᴿᴬᵂ
-- PRIME: MYTIME MOVIE NETWORK ᴿᴬᵂ
-- PRIME: NBC NEWS NOW ᴿᴬᵂ
-- PRIME: NEIGHBOURS LOOKING BACK ᴿᴬᵂ
-- PRIME: NINJA WARRIOR ᴿᴬᵂ
-- PRIME: NORTHERN EXPOSURE ᴿᴬᵂ
-- PRIME: PATERNITY COURT ᴿᴬᵂ
-- PRIME: PGA TOUR ᴿᴬᵂ
-- PRIME: PINK PANTHER ᴿᴬᵂ
-- PRIME: PREMIER SPORTS 1 ᴿᴬᵂ
-- PRIME: PREMIER SPORTS 2 ᴿᴬᵂ
-- PRIME: REAL CRIME ᴿᴬᵂ
-- PRIME: RED BULL TV ᴿᴬᵂ
-- PRIME: RIVER MONSTERS ᴿᴬᵂ
-- PRIME: ROOKIE BLUE ᴿᴬᵂ
-- PRIME: SO...REAL ᴿᴬᵂ
-- PRIME: TALKTV ᴿᴬᵂ
-- PRIME: TERRA MATER WILD ᴿᴬᵂ
-- PRIME: THE ADDAMS FAMILY ᴿᴬᵂ
-- PRIME: THE BIGGEST LOSER ᴿᴬᵂ
-- PRIME: THE OUTER LIMITS ᴿᴬᵂ
-- PRIME: THE REAL HOUSEWIVES ᴿᴬᵂ
-- PRIME: THE SIX MILLION DOLLAR MAN ᴿᴬᵂ
-- PRIME: THIS OLD HOUSE ᴿᴬᵂ
-- PRIME: TINY HOUSE NATION ᴿᴬᵂ
-- PRIME: TNT SPORTS 4 ᴿᴬᵂ
-- PRIME: TRUE CRIME NOW ᴿᴬᵂ
-- PRIME: TRUE CRIME UK ᴿᴬᵂ
-- PRIME: U&LAUGHS ᴿᴬᵂ
-- PRIME: U&REAL HEROES ᴿᴬᵂ
-- PRIME: U&THE PAST ᴿᴬᵂ
-- PRIME: U&TRANSPORT ᴿᴬᵂ
-- PRIME: UNIVERSAL WESTERNS ᴿᴬᵂ
-- PRIME: UNSOLVED MYSTERIES ᴿᴬᵂ
-- PRIME: WORLD WAR TV ᴿᴬᵂ
-- PRIME: XENA WARRIOR PRINCESS ᴿᴬᵂ
-- PRIME: YU-GI-OH! ᴿᴬᵂ
-
 ### AR| BEIN SPORTS ᴺᴹ ⚽ (82)
 
 - ##### beIN SP⚽RTS LQ #####
@@ -28582,90 +27764,175 @@ The published file is a supplement. It contains only channels the provider guide
 - NM: beIN SP⚽RTS ᴴᴰ
 - NM: beIN SP⚽RTS ᴿᴬᵂ
 
-### ASIA| PAKISTAN (82)
+### ASIA| 24/7 PUNJABI (82)
 
-- PK: 8XM
-- PK: A - SPORTS
-- PK: A - SPORTS HD
-- PK: AAJ ENTERTAINMENT
-- PK: AAJ NEWS
-- PK: AAP NEWS HD
-- PK: ABB TAKK
-- PK: ABN NEWS HD
-- PK: AHLEBAIT TV EU
-- PK: AHLULBAYT TV EU
-- PK: AJJ ENTER
-- PK: APNA CHANNEL
-- PK: ARY MUSIK
-- PK: ARY NEWS (NA)
-- PK: ARY QTV
-- PK: ARY QTV (NA)
-- PK: ARY ZINDAGI
-- PK: AVT KHYBER
-- PK: BOL ENTERTAINMENT
-- PK: BOL NEWS HD
-- PK: CAPITAL TV
-- PK: CARTOON NETWORK
-- PK: CHANNEL 24 4K
-- PK: CITY 41
-- PK: CITY 42
-- PK: CITY 44 UK
-- PK: DISCOVER PAKISTAN
-- PK: DUNYA TV (NA)
-- PK: EXPRESS NEWS
-- PK: FILM WORLD
-- PK: GEO KAHANI
-- PK: GEO SUPER
-- PK: GEO TV
-- PK: GEO TV (NA)
-- PK: GEO TV HD
-- PK: GEO TV HD EU
-- PK: GNN
-- PK: GTV NEWS 4K
-- PK: HADI TV 1
-- PK: HADI TV 2
-- PK: HADI TV 3
-- PK: HADI TV 5
-- PK: HADI TV 6
-- PK: HADI TV 7 HD
-- PK: HIDAYAT TV EU
-- PK: HUM HD
-- PK: HUM NEWS HD
-- PK: HUM PASHTO
-- PK: HYDER TV
-- PK: IMAN
-- PK: IQRA TV
-- PK: ISLAM CH URDU EU
-- PK: ISLAM CHANNEL EU
-- PK: JALWA
-- PK: K21
-- PK: KANSHI TV EU
-- PK: KASHISH
-- PK: KHYBER NEWS
-- PK: KOHENOOR TV
-- PK: KTN
-- PK: LAHORE NEWS
-- PK: LAHORE RUNG HD
-- PK: MADANI CHNL BANGLA
-- PK: MADANI CHNL URDU
-- PK: MTA-MUSLIM TV
-- PK: NEO NEWS 4K
-- PK: NICK
-- PK: PAIGAAM TV
-- PK: PEACE TV ENG
-- PK: PEACE TV URD
-- PK: PLAY TV
-- PK: PTV HOME
-- PK: PTV NATIONAL
-- PK: PTV NEWS
-- PK: PTV SPORTS
-- PK: PUBLIC NEWS
-- PK: SAMAA NEWS
-- PK: SINDH NEWS
-- PK: SINDH TV
-- PK: TENS SPORTS
-- PK: UK 44
-- PK: URDU 1
+- ##### 24/7 PUNJABI #####
+- IN-PREM| PUNJABI 1
+- IN-PREM| PUNJABI 2
+- IN-PREM| PUNJABI 3
+- IN-PREM| PUNJABI 4
+- IN-PREM| PUNJABI 5
+- PB-PREM: 2020-2022 CINEMA HD
+- PB-PREM: AKHIL 4K
+- PB-PREM: AMBERDEEP SINGH CINEMA HD
+- PB-PREM: AMMY VIRK 4K
+- PB-PREM: AMMY VIRK HD
+- PB-PREM: AMRINDER GILL
+- PB-PREM: AMRINDER GILL 4K
+- PB-PREM: AMRINDER GILL CINEMA HD
+- PB-PREM: AMRIT MAAN 4K
+- PB-PREM: AP DHILLON 4K
+- PB-PREM: B N SHARMA CINEMA HD
+- PB-PREM: B N SHARMA HD
+- PB-PREM: B PRAAK 4K
+- PB-PREM: BABA SEHGAL 4K
+- PB-PREM: BABBU MAAN 4K
+- PB-PREM: BINNU DHILLON HD
+- PB-PREM: BOHEMIA 4K
+- PB-PREM: BOXOFFICE CINEMA HD
+- PB-PREM: COMEDY CLIP
+- PB-PREM: DALER MEHNDI 4K
+- PB-PREM: DEEP JANDU 4K
+- PB-PREM: DILJIT DOSANJH
+- PB-PREM: DILJIT DOSANJH 4K
+- PB-PREM: DILJIT DOSANJH HD
+- PB-PREM: DR ZEUS 4K
+- PB-PREM: GARRY SANDHU 4K
+- PB-PREM: GIPPY GREWAL
+- PB-PREM: GIPPY GREWAL 4K
+- PB-PREM: GIPPY GREWAL CINEMA HD
+- PB-PREM: GUGU GILL CINEMA HD
+- PB-PREM: GURBANI CHANNEL 1
+- PB-PREM: GURBANI CHANNEL 2
+- PB-PREM: GURDAS MAAN 4K
+- PB-PREM: GURI 4K
+- PB-PREM: GURNAM BHULLAR 4K
+- PB-PREM: GURPREET GHUGGI
+- PB-PREM: GURSHABAD 4K
+- PB-PREM: GURU RANDHAWA
+- PB-PREM: HANS RAJ HANS 4K
+- PB-PREM: HAPPY RAIKOTI 4K
+- PB-PREM: HARBHAJAN MAAN 4K
+- PB-PREM: HARDY SANDHU 4K
+- PB-PREM: HARISH VERMA CINEMA HD
+- PB-PREM: HISTORY CINEMA HD
+- PB-PREM: HOBBY DHALIWAL CINEMA HD
+- PB-PREM: IMRAN KHAN
+- PB-PREM: JASBIR JASSI 4K
+- PB-PREM: JASMINE SANDLAS 4K
+- PB-PREM: JASS MANAK
+- PB-PREM: JASSI GILL 4K
+- PB-PREM: JASSI SIDHU 4K
+- PB-PREM: JAZZY B
+- PB-PREM: JIMMY SHERGILL CINEMA HD
+- PB-PREM: JORDAN SANDHU 4K
+- PB-PREM: KAKA 4K
+- PB-PREM: KARAN AUJLA 4K
+- PB-PREM: KAUR B 4K
+- PB-PREM: KULWINDER BILLA 4K
+- PB-PREM: MANINDER BUTTAR 4K
+- PB-PREM: MICKEY SINGH 4K
+- PB-PREM: MIKA SINGH 4K
+- PB-PREM: MISS POOJA 4K
+- PB-PREM: NIMRAT KHAIRA 4K
+- PB-PREM: NINJA PARDEEP MALAK
+- PB-PREM: PAV DHARIA 4K
+- PB-PREM: PREMIUM ACTORS 1
+- PB-PREM: PREMIUM MOVIES 1
+- PB-PREM: PREMIUM MOVIES 2
+- PB-PREM: PREMIUM MOVIES 3
+- PB-PREM: PUNJABI MALE SINGER 1 HD
+- PB-PREM: RANA RANBIR
+- PB-PREM: ROSHAN PRINCE 4K
+- PB-PREM: SHARRY MANN 4K
+- PB-PREM: SUKHWINDER SINGH 4K
+- PB-PREM: SUNANDA SHARMA 4K
+- PB-PREM: YO YO HONEY SINGH 4K
+
+### AT| CANAL+ ONLINE UNTERHALTUNG ᴿᴬᵂ (82)
+
+- ### CANAL+ ONLINE UNTERHALTUNG ᴿᴬᵂ ###
+- PLAY+: 13TH STREET ᴿᴬᵂ
+- PLAY+: 3SAT ᴿᴬᵂ
+- PLAY+: AL JAZEERA ENGLISH ᴿᴬᵂ
+- PLAY+: ARD-ALPHA ᴿᴬᵂ
+- PLAY+: ARTE ᴿᴬᵂ
+- PLAY+: BBC NEWS ᴿᴬᵂ
+- PLAY+: BERGBLICK ᴿᴬᵂ
+- PLAY+: BIBEL TV ᴿᴬᵂ
+- PLAY+: BLOOMBERG ᴿᴬᵂ
+- PLAY+: BR SÜD ᴿᴬᵂ
+- PLAY+: C-MUSIC ᴿᴬᵂ
+- PLAY+: CANAL+ ACTION ᴿᴬᵂ
+- PLAY+: CLUB MTV ᴿᴬᵂ
+- PLAY+: COMEDY CENTRAL AUSTRIA ᴿᴬᵂ
+- PLAY+: CRIME+INVESTIGATION ᴿᴬᵂ
+- PLAY+: DAS ERSTE ᴿᴬᵂ
+- PLAY+: DELUXE MUSIC AUSTRIA ᴿᴬᵂ
+- PLAY+: DF1 ᴿᴬᵂ
+- PLAY+: DISNEY CHANNEL ᴿᴬᵂ
+- PLAY+: DUCK TV ᴿᴬᵂ
+- PLAY+: EURO NEWS ᴿᴬᵂ
+- PLAY+: FIX & FOXI ᴿᴬᵂ
+- PLAY+: FRANCE 24 (IN ENGLISH) ᴿᴬᵂ
+- PLAY+: GUTE LAUNE TV ᴿᴬᵂ
+- PLAY+: HEIMATKANAL ᴿᴬᵂ
+- PLAY+: HISTORY CHANNEL ᴿᴬᵂ
+- PLAY+: HR-FERNSEHEN ᴿᴬᵂ
+- PLAY+: KINOWELTTV ᴿᴬᵂ
+- PLAY+: LOVE NATURE ᴿᴬᵂ
+- PLAY+: MARCO POLO ᴿᴬᵂ
+- PLAY+: MDR SACHSEN ᴿᴬᵂ
+- PLAY+: MEZZO LIVE ᴿᴬᵂ
+- PLAY+: MEZZO ᴿᴬᵂ
+- PLAY+: MTV 00S ᴿᴬᵂ
+- PLAY+: MTV 80S ᴿᴬᵂ
+- PLAY+: MTV 90S ᴿᴬᵂ
+- PLAY+: MTV AUSTRIA ᴿᴬᵂ
+- PLAY+: MTV HITS ᴿᴬᵂ
+- PLAY+: NATIONAL GEOGRAPHIC WILD ᴿᴬᵂ
+- PLAY+: NATIONAL GEOGRAPHIC ᴿᴬᵂ
+- PLAY+: NAUTICAL CHANNEL ᴿᴬᵂ
+- PLAY+: NDR FS NDS ᴿᴬᵂ
+- PLAY+: NEWSMAX ᴿᴬᵂ
+- PLAY+: NICK JR. ᴿᴬᵂ
+- PLAY+: NICK MUSIC ᴿᴬᵂ
+- PLAY+: NITRO AUSTRIA ᴿᴬᵂ
+- PLAY+: NITRO ᴿᴬᵂ
+- PLAY+: NTV ᴿᴬᵂ
+- PLAY+: OE24.TV ᴿᴬᵂ
+- PLAY+: ONE ᴿᴬᵂ
+- PLAY+: ORF 2 BURGENLAND ᴿᴬᵂ
+- PLAY+: ORF 2 KÄRNTEN ᴿᴬᵂ
+- PLAY+: ORF 2 NIEDERÖSTERREICH ᴿᴬᵂ
+- PLAY+: ORF 2 OBERÖSTERREICH ᴿᴬᵂ
+- PLAY+: ORF 2 SALZBURG ᴿᴬᵂ
+- PLAY+: ORF 2 STEIERMARK ᴿᴬᵂ
+- PLAY+: ORF 2 TIROL ᴿᴬᵂ
+- PLAY+: ORF 2 VORARLBERG ᴿᴬᵂ
+- PLAY+: ORF 2 WIEN ᴿᴬᵂ
+- PLAY+: ORF EINS ᴿᴬᵂ
+- PLAY+: ORF III ᴿᴬᵂ
+- PLAY+: PHOENIX ᴿᴬᵂ
+- PLAY+: RBB BERLIN ᴿᴬᵂ
+- PLAY+: ROMANCE TV ᴿᴬᵂ
+- PLAY+: RTL AUSTRIA ᴿᴬᵂ
+- PLAY+: RTL LIVING ᴿᴬᵂ
+- PLAY+: RTL SUPER AUSTRIA ᴿᴬᵂ
+- PLAY+: RTL SUPER ᴿᴬᵂ
+- PLAY+: RTL UP AUSTRIA ᴿᴬᵂ
+- PLAY+: RTLZWEI AUSTRIA ᴿᴬᵂ
+- PLAY+: SERVUS TV ÖSTERREICH ᴿᴬᵂ
+- PLAY+: SWR BW ᴿᴬᵂ
+- PLAY+: SYFY ᴿᴬᵂ
+- PLAY+: TAGESSCHAU 24 ᴿᴬᵂ
+- PLAY+: TELE 5 AUSTRIA ᴿᴬᵂ
+- PLAY+: TV5 MONDE EUROPE ᴿᴬᵂ
+- PLAY+: UNIVERSAL TV ᴿᴬᵂ
+- PLAY+: VOX AUSTRIA ᴿᴬᵂ
+- PLAY+: ZDF INFO ᴿᴬᵂ
+- PLAY+: ZDF NEO ᴿᴬᵂ
+- PLAY+: ZDF ᴿᴬᵂ
 
 ### BR| BRAZIL ᴴᴰ/ᴿᴬᵂ (82)
 
@@ -28751,6 +28018,175 @@ The published file is a supplement. It contains only channels the provider guide
 - BR: TRAVEL BOX HD
 - BR: VH1 MEGA HITS
 - BR: ZOOMOO
+
+### UK| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ (82)
+
+- PRIME: AMERICAN CRIMES ᴿᴬᵂ
+- PRIME: ARE WE THERE YET? ᴿᴬᵂ
+- PRIME: AX MEN ᴿᴬᵂ
+- PRIME: BAYWATCH ᴿᴬᵂ
+- PRIME: BEYOND BELIEF: FACT OR FICTION ᴿᴬᵂ
+- PRIME: BIONIC WOMAN ᴿᴬᵂ
+- PRIME: BLOODLINE DETECTIVES ᴿᴬᵂ
+- PRIME: BLOOMBERG ORIGINALS ᴿᴬᵂ
+- PRIME: BLOOMBERG TV+ ᴿᴬᵂ
+- PRIME: BONDI RESCUE ᴿᴬᵂ
+- PRIME: CHEATERS ᴿᴬᵂ
+- PRIME: CNN HEADLINES ᴿᴬᵂ
+- PRIME: CNN INTERNATIONAL ᴿᴬᵂ
+- PRIME: DATELINE 24/7 ᴿᴬᵂ
+- PRIME: DEADLY WOMEN ᴿᴬᵂ
+- PRIME: DEAL MASTERS ᴿᴬᵂ
+- PRIME: DOG THE BOUNTY HUNTER ᴿᴬᵂ
+- PRIME: DP WORLD TOUR ᴿᴬᵂ
+- PRIME: DR. G: MEDICAL EXAMINER ᴿᴬᵂ
+- PRIME: DUCK DYNASTY ᴿᴬᵂ
+- PRIME: EURO CRIME ᴿᴬᵂ
+- PRIME: EURONEWS ᴿᴬᵂ
+- PRIME: FAIL ARMY ᴿᴬᵂ
+- PRIME: FIFA+ ᴿᴬᵂ
+- PRIME: FIFTH GEAR ᴿᴬᵂ
+- PRIME: GHOST HUNTERS ᴿᴬᵂ
+- PRIME: GRAHAM NORTON SHOW ᴿᴬᵂ
+- PRIME: HE-MAN & MASTERS OF THE UNIVERSE ᴿᴬᵂ
+- PRIME: HEARTLAND ᴿᴬᵂ
+- PRIME: HIGHWAY THRU HELL ᴿᴬᵂ
+- PRIME: HISTORY HUNTERS ᴿᴬᵂ
+- PRIME: HOARDERS ᴿᴬᵂ
+- PRIME: HOMES UNDER THE HAMMER ᴿᴬᵂ
+- PRIME: I SURVIVED... ᴿᴬᵂ
+- PRIME: IN THE HEAT OF THE NIGHT ᴿᴬᵂ
+- PRIME: INSIDE CRIME ᴿᴬᵂ
+- PRIME: INTERVENTION ᴿᴬᵂ
+- PRIME: JAIL ᴿᴬᵂ
+- PRIME: JUDY JUSTICE ᴿᴬᵂ
+- PRIME: LALIGATV ᴿᴬᵂ
+- PRIME: MARRIED TO MEDICINE ᴿᴬᵂ
+- PRIME: MODERN MARVELS ᴿᴬᵂ
+- PRIME: MOVIESPHERE BY LIONSGATE ᴿᴬᵂ
+- PRIME: MR BEAN ANIMATED ᴿᴬᵂ
+- PRIME: MR BEAN LIVE ACTION ᴿᴬᵂ
+- PRIME: MYSTERY TV ᴿᴬᵂ
+- PRIME: MYTHBUSTERS ᴿᴬᵂ
+- PRIME: MYTIME MOVIE NETWORK ᴿᴬᵂ
+- PRIME: NBC NEWS NOW ᴿᴬᵂ
+- PRIME: NEIGHBOURS LOOKING BACK ᴿᴬᵂ
+- PRIME: NINJA WARRIOR ᴿᴬᵂ
+- PRIME: NORTHERN EXPOSURE ᴿᴬᵂ
+- PRIME: PATERNITY COURT ᴿᴬᵂ
+- PRIME: PGA TOUR ᴿᴬᵂ
+- PRIME: PINK PANTHER ᴿᴬᵂ
+- PRIME: PREMIER SPORTS 1 ᴿᴬᵂ
+- PRIME: PREMIER SPORTS 2 ᴿᴬᵂ
+- PRIME: REAL CRIME ᴿᴬᵂ
+- PRIME: RED BULL TV ᴿᴬᵂ
+- PRIME: RIVER MONSTERS ᴿᴬᵂ
+- PRIME: ROOKIE BLUE ᴿᴬᵂ
+- PRIME: SO...REAL ᴿᴬᵂ
+- PRIME: TALKTV ᴿᴬᵂ
+- PRIME: TERRA MATER WILD ᴿᴬᵂ
+- PRIME: THE ADDAMS FAMILY ᴿᴬᵂ
+- PRIME: THE BIGGEST LOSER ᴿᴬᵂ
+- PRIME: THE OUTER LIMITS ᴿᴬᵂ
+- PRIME: THE REAL HOUSEWIVES ᴿᴬᵂ
+- PRIME: THE SIX MILLION DOLLAR MAN ᴿᴬᵂ
+- PRIME: THIS OLD HOUSE ᴿᴬᵂ
+- PRIME: TINY HOUSE NATION ᴿᴬᵂ
+- PRIME: TNT SPORTS 4 ᴿᴬᵂ
+- PRIME: TRUE CRIME NOW ᴿᴬᵂ
+- PRIME: TRUE CRIME UK ᴿᴬᵂ
+- PRIME: U&LAUGHS ᴿᴬᵂ
+- PRIME: U&REAL HEROES ᴿᴬᵂ
+- PRIME: U&THE PAST ᴿᴬᵂ
+- PRIME: U&TRANSPORT ᴿᴬᵂ
+- PRIME: UNIVERSAL WESTERNS ᴿᴬᵂ
+- PRIME: UNSOLVED MYSTERIES ᴿᴬᵂ
+- PRIME: XENA WARRIOR PRINCESS ᴿᴬᵂ
+- PRIME: YU-GI-OH! ᴿᴬᵂ
+
+### ASIA| PAKISTAN (81)
+
+- PK: 8XM
+- PK: A - SPORTS
+- PK: A - SPORTS HD
+- PK: AAJ ENTERTAINMENT
+- PK: AAJ NEWS
+- PK: AAP NEWS HD
+- PK: ABB TAKK
+- PK: ABN NEWS HD
+- PK: AHLEBAIT TV EU
+- PK: AHLULBAYT TV EU
+- PK: AJJ ENTER
+- PK: APNA CHANNEL
+- PK: ARY MUSIK
+- PK: ARY NEWS (NA)
+- PK: ARY QTV
+- PK: ARY QTV (NA)
+- PK: ARY ZINDAGI
+- PK: AVT KHYBER
+- PK: BOL ENTERTAINMENT
+- PK: BOL NEWS HD
+- PK: CAPITAL TV
+- PK: CARTOON NETWORK
+- PK: CHANNEL 24 4K
+- PK: CITY 41
+- PK: CITY 42
+- PK: CITY 44 UK
+- PK: DISCOVER PAKISTAN
+- PK: DUNYA TV (NA)
+- PK: EXPRESS NEWS
+- PK: FILM WORLD
+- PK: GEO KAHANI
+- PK: GEO SUPER
+- PK: GEO TV
+- PK: GEO TV (NA)
+- PK: GEO TV HD
+- PK: GEO TV HD EU
+- PK: GNN
+- PK: GTV NEWS 4K
+- PK: HADI TV 1
+- PK: HADI TV 2
+- PK: HADI TV 3
+- PK: HADI TV 5
+- PK: HADI TV 6
+- PK: HADI TV 7 HD
+- PK: HIDAYAT TV EU
+- PK: HUM HD
+- PK: HUM NEWS HD
+- PK: HUM PASHTO
+- PK: HYDER TV
+- PK: IMAN
+- PK: IQRA TV
+- PK: ISLAM CH URDU EU
+- PK: ISLAM CHANNEL EU
+- PK: JALWA
+- PK: K21
+- PK: KANSHI TV EU
+- PK: KASHISH
+- PK: KHYBER NEWS
+- PK: KOHENOOR TV
+- PK: LAHORE NEWS
+- PK: LAHORE RUNG HD
+- PK: MADANI CHNL BANGLA
+- PK: MADANI CHNL URDU
+- PK: MTA-MUSLIM TV
+- PK: NEO NEWS 4K
+- PK: NICK
+- PK: PAIGAAM TV
+- PK: PEACE TV ENG
+- PK: PEACE TV URD
+- PK: PLAY TV
+- PK: PTV HOME
+- PK: PTV NATIONAL
+- PK: PTV NEWS
+- PK: PTV SPORTS
+- PK: PUBLIC NEWS
+- PK: SAMAA NEWS
+- PK: SINDH NEWS
+- PK: SINDH TV
+- PK: TENS SPORTS
+- PK: UK 44
+- PK: URDU 1
 
 ### MA| MALTA VIP (81)
 
@@ -29334,7 +28770,7 @@ The published file is a supplement. It contains only channels the provider guide
 - VROOOOOM @ Dec 4 10:25 PM :Viaplay NL 13
 - Yas Island @ Dec 4 11:55 AM :Viaplay NL 01
 
-### AR| GOBX PLATINUM 4K (78)
+### AR| GOBX PLATINUM 4K (77)
 
 - ####### GOBX #######
 - GOBX: AL HOSN ᴴᴰ
@@ -29354,7 +28790,6 @@ The published file is a supplement. It contains only channels the provider guide
 - GOBX: HORSE ᴴᴰ
 - GOBX: INSIGHTTV ᴴᴰ
 - GOBX: JAM JIM ᴴᴰ
-- GOBX: KIDZ ZONE MAX ᴴᴰ
 - GOBX: MBC 1 ᴴᴰ
 - GOBX: MBC 1 ᴿᴬᵂ
 - GOBX: MBC 2 ᴴᴰ
@@ -29414,245 +28849,6 @@ The published file is a supplement. It contains only channels the provider guide
 - GOBX: TRAVEL XP ᴴᴰ
 - GOBX: UFC ARABIC ᴴᴰ
 - GOBX: ZOOMOO ᴴᴰ
-
-### IL| HEBREW SDAROT 24/7 ᴿᴬᵂ (77)
-
-- #### HEBREW SDAROT 24/7 ᴿᴬᵂ ####
-- IL: 9-1-1 ᴿᴬᵂ
-- IL: A SHOP FOR KILLERS ᴿᴬᵂ
-- IL: ABBOTT ELEMENTARY ᴿᴬᵂ
-- IL: ADULTS ᴿᴬᵂ
-- IL: AHSOKA ᴿᴬᵂ
-- IL: AMERICAN SPORTS STORY ᴿᴬᵂ
-- IL: BABY DADDY ᴿᴬᵂ
-- IL: BIG SKY ᴿᴬᵂ
-- IL: BLACK-ISH ᴿᴬᵂ
-- IL: CHAD POWERS ᴿᴬᵂ
-- IL: CRIMINAL MINDS ᴿᴬᵂ
-- IL: DAREDEVIL BORN AGAIN ᴿᴬᵂ
-- IL: DOCTOR ODYSSEY ᴿᴬᵂ
-- IL: DOCTOR WHO ᴿᴬᵂ
-- IL: DYING FOR SEX ᴿᴬᵂ
-- IL: ECHO ᴿᴬᵂ
-- IL: EMERGENCE ᴿᴬᵂ
-- IL: ENGLISH TEACHER ᴿᴬᵂ
-- IL: EXTRAORDINARY ᴿᴬᵂ
-- IL: GODFATHER OF HARLEM ᴿᴬᵂ
-- IL: GOOD AMERICAN FAMILY ᴿᴬᵂ
-- IL: GROWN-ISH ᴿᴬᵂ
-- IL: HIGH POTENTIAL ᴿᴬᵂ
-- IL: HOMELAND ᴿᴬᵂ
-- IL: HOW I MET YOUR FATHER ᴿᴬᵂ
-- IL: HOW I MET YOUR MOTHER ᴿᴬᵂ
-- IL: IRONHEART ᴿᴬᵂ
-- IL: LOKI ᴿᴬᵂ
-- IL: LOST ᴿᴬᵂ
-- IL: MAD MEN ᴿᴬᵂ
-- IL: MALCOLM IN THE MIDDLE ᴿᴬᵂ
-- IL: MARVELS LUKE CAGE ᴿᴬᵂ
-- IL: MARVELS THE DEFENDERS ᴿᴬᵂ
-- IL: MARVELS THE PUNISHER ᴿᴬᵂ
-- IL: MODREN FAMILY ᴿᴬᵂ
-- IL: MR INBTWEEN ᴿᴬᵂ
-- IL: MS MARVEL ᴿᴬᵂ
-- IL: MY NAME IS EARL ᴿᴬᵂ
-- IL: NEW GIRL ᴿᴬᵂ
-- IL: NEXT ᴿᴬᵂ
-- IL: ONLY MURDERS IN THE BUILDING ᴿᴬᵂ
-- IL: PARADISE ᴿᴬᵂ
-- IL: PRISON BREAK ᴿᴬᵂ
-- IL: QUANTICO ᴿᴬᵂ
-- IL: R J DECKER ᴿᴬᵂ
-- IL: REASONABLE DOUBT ᴿᴬᵂ
-- IL: REMINDER ᴿᴬᵂ
-- IL: RIVALS ᴿᴬᵂ
-- IL: SAY NOTHING ᴿᴬᵂ
-- IL: SCANDAL ᴿᴬᵂ
-- IL: SCRUBS 2026 ᴿᴬᵂ
-- IL: SHOGUN ᴿᴬᵂ
-- IL: SONS OF ANARCHY ᴿᴬᵂ
-- IL: STAR WARS SKELETON CREW ᴿᴬᵂ
-- IL: STATION 19 ᴿᴬᵂ
-- IL: TELL ME LIES ᴿᴬᵂ
-- IL: THE AMERICANS ᴿᴬᵂ
-- IL: THE ARTFUL DODGER ᴿᴬᵂ
-- IL: THE BEAR ᴿᴬᵂ
-- IL: THE DISAPPEARANCE OF KIMMY DIORE ᴿᴬᵂ
-- IL: THE FALCON AND THE WINTER SOLDIER ᴿᴬᵂ
-- IL: THE KILLING ᴿᴬᵂ
-- IL: THE LAST MAN ON EARTH ᴿᴬᵂ
-- IL: THE LOWDOWN ᴿᴬᵂ
-- IL: THE MANDALORIAN ᴿᴬᵂ
-- IL: THE RESIDENT ᴿᴬᵂ
-- IL: THE STOLEN GIRL ᴿᴬᵂ
-- IL: THE VEIL ᴿᴬᵂ
-- IL: THE WALKING DEAD ᴿᴬᵂ
-- IL: TRACKER ᴿᴬᵂ
-- IL: WASHINGTON BLACK ᴿᴬᵂ
-- IL: WATCHING YOU ᴿᴬᵂ
-- IL: WHAT WE DO IN THE SHADOWS ᴿᴬᵂ
-- IL: WILL TRENT ᴿᴬᵂ
-- IL: WONDER MAN ᴿᴬᵂ
-- IL: YOUNG SHELDON ᴿᴬᵂ
-
-### MX| VIX ᴿᴬᵂ (77)
-
-- ####### VIX ᴿᴬᵂ #######
-- VIX: 40 Y 20 ᴿᴬᵂ
-- VIX: ACAPULCO SHORE ᴿᴬᵂ
-- VIX: AMOR REAL ᴿᴬᵂ
-- VIX: AMORES VERDADEROS ᴿᴬᵂ
-- VIX: ANGELIQUE ᴿᴬᵂ
-- VIX: AQUÍ Y AHORA ᴿᴬᵂ
-- VIX: BEIN SPORTS XTRA ᴿᴬᵂ
-- VIX: CANAL VIX ᴿᴬᵂ
-- VIX: CINE CLUB ᴿᴬᵂ
-- VIX: CINE DE ORO ᴿᴬᵂ
-- VIX: CINE EXTREMO ᴿᴬᵂ
-- VIX: CINE HOLLYWOOD ᴿᴬᵂ
-- VIX: CINE RETRO ᴿᴬᵂ
-- VIX: COCINA TV ᴿᴬᵂ
-- VIX: COLUNGA LOVERS ᴿᴬᵂ
-- VIX: COMO DICE EL DICHO ᴿᴬᵂ
-- VIX: COPS EN ESPAÑOL ᴿᴬᵂ
-- VIX: EL CHAVO ᴿᴬᵂ
-- VIX: EL REINO INFANTIL ᴿᴬᵂ
-- VIX: EL SALVADOR 24 ᴿᴬᵂ
-- VIX: ESTA HISTORIA ME SUENA ᴿᴬᵂ
-- VIX: EURO NEWS ᴿᴬᵂ
-- VIX: GALANES ᴿᴬᵂ
-- VIX: GRANDES PAREJAS ᴿᴬᵂ
-- VIX: HASTA QUE EL DINERO NOS SEPARE ᴿᴬᵂ
-- VIX: HISTORIAS DE ULTRATUMBA ᴿᴬᵂ
-- VIX: JAJAJA ᴿᴬᵂ
-- VIX: LA FAMILIA P. LUCHE ᴿᴬᵂ
-- VIX: LA FEA MAS BELLA ᴿᴬᵂ
-- VIX: LA QUE NO PODIA AMAR ᴿᴬᵂ
-- VIX: LA ROSA DE GUADALUPE ᴿᴬᵂ
-- VIX: LAS 3 MARIAS ᴿᴬᵂ
-- VIX: LO MEJOR DE LIGA MX ᴿᴬᵂ
-- VIX: LO QUE LA VIDA ME ROBO ᴿᴬᵂ
-- VIX: LOS ARCHIVOS DEL FBI ᴿᴬᵂ
-- VIX: MEJIJICO ᴿᴬᵂ
-- VIX: MI CORAZON ES TUYO ᴿᴬᵂ
-- VIX: MINUTO PARA GANAR ᴿᴬᵂ
-- VIX: MOOVIMEX ᴿᴬᵂ
-- VIX: N+ GUADALAJARA ᴿᴬᵂ
-- VIX: N+ MEDIA ᴿᴬᵂ
-- VIX: N+ MONTERREY ᴿᴬᵂ
-- VIX: N+ ᴿᴬᵂ
-- VIX: NOSOTROS LOS GUAPOS ᴿᴬᵂ
-- VIX: NOTICIAS UNIVISION 24/7 ᴿᴬᵂ
-- VIX: NOTICIAS UNIVISION 24/7 – LOS ANGELES ᴿᴬᵂ
-- VIX: NOTICIAS UNIVISION 24/7 – NUEVA YORK ᴿᴬᵂ
-- VIX: NOVELAS DE ORO ᴿᴬᵂ
-- VIX: NOVELAS DE ROMANCE ᴿᴬᵂ
-- VIX: NOVELAS EN FAMILIA ᴿᴬᵂ
-- VIX: PEQUEÑOS GIGANTES ᴿᴬᵂ
-- VIX: RCN NOTICIAS ᴿᴬᵂ
-- VIX: RCN+ ᴿᴬᵂ
-- VIX: REAL MADRID TV ᴿᴬᵂ
-- VIX: REBELDE ᴿᴬᵂ
-- VIX: RED BULL TV ᴿᴬᵂ
-- VIX: RISA PICANTE ᴿᴬᵂ
-- VIX: RISAS DE ORO ᴿᴬᵂ
-- VIX: SALA DE EMERGENCIAS ᴿᴬᵂ
-- VIX: SHARK TANK LATINO ᴿᴬᵂ
-- VIX: SONY ONE COMPETENCIAS ᴿᴬᵂ
-- VIX: SORTILEGIO ᴿᴬᵂ
-- VIX: TERESA ᴿᴬᵂ
-- VIX: TIGO SPORTS LATINO ᴿᴬᵂ
-- VIX: TODO NOVELAS, MÁS PASIONES ᴿᴬᵂ
-- VIX: TOP BARÇA ᴿᴬᵂ
-- VIX: TRIUNFO DEL AMOR ᴿᴬᵂ
-- VIX: TU CLÍO ᴿᴬᵂ
-- VIX: UNA FAMILIA CON SUERTE ᴿᴬᵂ
-- VIX: UNA FAMILIA DE DIEZ ᴿᴬᵂ
-- VIX: VECINOS ᴿᴬᵂ
-- VIX: VILLANOS DE NOVELA ᴿᴬᵂ
-- VIX: VIX MÚSICA ᴿᴬᵂ
-- VIX: WAPA+ ᴿᴬᵂ
-- VIX: ZONA TUDN ᴿᴬᵂ
-- VIX: ¿QUÉ CULPA TIENE FATMAGÜL? ᴿᴬᵂ
-
-### HR| CROATIA ⱽᴵᴾ ᴿᴬᵂ (76)
-
-- ##### CROATIA ⱽᴵᴾ ᴿᴬᵂ #####
-- HR: 24KITCHEN ⱽᴵᴾ ᴿᴬᵂ
-- HR: AL JAZEERA BALKANS ⱽᴵᴾ ᴿᴬᵂ
-- HR: AMC BALKAN ⱽᴵᴾ ᴿᴬᵂ
-- HR: ARENA ESPORT ⱽᴵᴾ ᴿᴬᵂ
-- HR: ARENA FIGHT ⱽᴵᴾ ᴿᴬᵂ
-- HR: AURORA TV ⱽᴵᴾ ᴿᴬᵂ
-- HR: BABYTV ⱽᴵᴾ ᴿᴬᵂ
-- HR: BBC EARTH ⱽᴵᴾ ᴿᴬᵂ
-- HR: BBC FIRST ⱽᴵᴾ ᴿᴬᵂ
-- HR: BLOOMBERG ADRIA ⱽᴵᴾ ᴿᴬᵂ
-- HR: CGTN ⱽᴵᴾ ᴿᴬᵂ
-- HR: CINEMAX 2 ⱽᴵᴾ ᴿᴬᵂ
-- HR: CINESTAR PREMIERE 1 ⱽᴵᴾ ᴿᴬᵂ
-- HR: CINESTAR PREMIERE 2 ⱽᴵᴾ ᴿᴬᵂ
-- HR: CINESTAR TV 1 ⱽᴵᴾ ᴿᴬᵂ
-- HR: CINESTAR TV 2 ⱽᴵᴾ ᴿᴬᵂ
-- HR: CINESTAR TV ACTION & THRILLER ⱽᴵᴾ ᴿᴬᵂ
-- HR: CINESTAR TV FANTASY ⱽᴵᴾ ᴿᴬᵂ
-- HR: CMC ⱽᴵᴾ ᴿᴬᵂ
-- HR: CRIME AND INVESTIGATION ⱽᴵᴾ ᴿᴬᵂ
-- HR: DIADORA TV ⱽᴵᴾ ᴿᴬᵂ
-- HR: DISCOVERY ⱽᴵᴾ ᴿᴬᵂ
-- HR: DISNEY CHANNEL ⱽᴵᴾ ᴿᴬᵂ
-- HR: E! ENTERTAINMENT ⱽᴵᴾ ᴿᴬᵂ
-- HR: EXTRA TV ⱽᴵᴾ ᴿᴬᵂ
-- HR: FAST&FUN BOX ⱽᴵᴾ ᴿᴬᵂ
-- HR: FIGHTBOX ⱽᴵᴾ ᴿᴬᵂ
-- HR: HISTORY 2 ⱽᴵᴾ ᴿᴬᵂ
-- HR: HISTORY ⱽᴵᴾ ᴿᴬᵂ
-- HR: HIT TV ⱽᴵᴾ ᴿᴬᵂ
-- HR: HRT 1 ⱽᴵᴾ ᴿᴬᵂ
-- HR: HRT 2 ⱽᴵᴾ ᴿᴬᵂ
-- HR: HRT 3 ⱽᴵᴾ ᴿᴬᵂ
-- HR: HRT 4 ⱽᴵᴾ ᴿᴬᵂ
-- HR: HRT INTERNATIONAL ⱽᴵᴾ ᴿᴬᵂ
-- HR: ICTBUSINESS TV ⱽᴵᴾ ᴿᴬᵂ
-- HR: JIM JAM ⱽᴵᴾ ᴿᴬᵂ
-- HR: KINO TV ⱽᴵᴾ ᴿᴬᵂ
-- HR: KLAPE I TAMBURE ⱽᴵᴾ ᴿᴬᵂ
-- HR: LAUDATO TV ⱽᴵᴾ ᴿᴬᵂ
-- HR: LIBERTAS TV ⱽᴵᴾ ᴿᴬᵂ
-- HR: M1 FILM ⱽᴵᴾ ᴿᴬᵂ
-- HR: M1 GOLD ⱽᴵᴾ ᴿᴬᵂ
-- HR: MARIA VISION MEĐUGORJE ⱽᴵᴾ ᴿᴬᵂ
-- HR: MREŽA TV ⱽᴵᴾ ᴿᴬᵂ
-- HR: MTV 00S ⱽᴵᴾ ᴿᴬᵂ
-- HR: MTV 80S ⱽᴵᴾ ᴿᴬᵂ
-- HR: NICK JR. HRVATSKI ⱽᴵᴾ ᴿᴬᵂ
-- HR: NICKTOONS ⱽᴵᴾ ᴿᴬᵂ
-- HR: NOVA FAMILY ⱽᴵᴾ ᴿᴬᵂ
-- HR: NOVA WORLD ⱽᴵᴾ ᴿᴬᵂ
-- HR: OSJEČKA ⱽᴵᴾ ᴿᴬᵂ
-- HR: OTV ⱽᴵᴾ ᴿᴬᵂ
-- HR: PICKBOX TV ⱽᴵᴾ ᴿᴬᵂ
-- HR: PLAVA VINKOVAČKA ⱽᴵᴾ ᴿᴬᵂ
-- HR: RTL 1 ⱽᴵᴾ ᴿᴬᵂ
-- HR: RTL 2 ⱽᴵᴾ ᴿᴬᵂ
-- HR: RTL ADRIA ⱽᴵᴾ ᴿᴬᵂ
-- HR: RTL CROATIA WORLD ⱽᴵᴾ ᴿᴬᵂ
-- HR: SABORSKA TV ⱽᴵᴾ ᴿᴬᵂ
-- HR: SCI-FI ⱽᴵᴾ ᴿᴬᵂ
-- HR: SPORT 1 ⱽᴵᴾ ᴿᴬᵂ
-- HR: SPORT KLUB 11 ⱽᴵᴾ ᴿᴬᵂ
-- HR: SPORT KLUB 12 ⱽᴵᴾ ᴿᴬᵂ
-- HR: SPORT KLUB 6 ⱽᴵᴾ ᴿᴬᵂ
-- HR: SPORT KLUB 9 ⱽᴵᴾ ᴿᴬᵂ
-- HR: SPORT KLUB FIGHT ⱽᴵᴾ ᴿᴬᵂ
-- HR: STAR ⱽᴵᴾ ᴿᴬᵂ
-- HR: TELEVIZIJA ZAPAD ⱽᴵᴾ ᴿᴬᵂ
-- HR: TREND TV ⱽᴵᴾ ᴿᴬᵂ
-- HR: TV BANOVINA ⱽᴵᴾ ᴿᴬᵂ
-- HR: TV DALMACIJA ⱽᴵᴾ ᴿᴬᵂ
-- HR: TV NOVA PULA ⱽᴵᴾ ᴿᴬᵂ
-- HR: VIASAT TRUE CRIME ⱽᴵᴾ ᴿᴬᵂ
-- HR: VTV ⱽᴵᴾ ᴿᴬᵂ
 
 ### MX| MEXICO (76)
 
@@ -29732,6 +28928,163 @@ The published file is a supplement. It contains only channels the provider guide
 - MX: VIX DEPORTES 2
 - MX: VIX DEPORTES 3
 - MX: VIX DEPORTES 4
+
+### MX| VIX ᴿᴬᵂ (76)
+
+- ####### VIX ᴿᴬᵂ #######
+- VIX: 40 Y 20 ᴿᴬᵂ
+- VIX: ACAPULCO SHORE ᴿᴬᵂ
+- VIX: AMOR REAL ᴿᴬᵂ
+- VIX: AMORES VERDADEROS ᴿᴬᵂ
+- VIX: ANGELIQUE ᴿᴬᵂ
+- VIX: AQUÍ Y AHORA ᴿᴬᵂ
+- VIX: BEIN SPORTS XTRA ᴿᴬᵂ
+- VIX: CANAL VIX ᴿᴬᵂ
+- VIX: CINE CLUB ᴿᴬᵂ
+- VIX: CINE DE ORO ᴿᴬᵂ
+- VIX: CINE EXTREMO ᴿᴬᵂ
+- VIX: CINE HOLLYWOOD ᴿᴬᵂ
+- VIX: CINE RETRO ᴿᴬᵂ
+- VIX: COCINA TV ᴿᴬᵂ
+- VIX: COLUNGA LOVERS ᴿᴬᵂ
+- VIX: COMO DICE EL DICHO ᴿᴬᵂ
+- VIX: COPS EN ESPAÑOL ᴿᴬᵂ
+- VIX: EL CHAVO ᴿᴬᵂ
+- VIX: EL REINO INFANTIL ᴿᴬᵂ
+- VIX: EL SALVADOR 24 ᴿᴬᵂ
+- VIX: ESTA HISTORIA ME SUENA ᴿᴬᵂ
+- VIX: EURO NEWS ᴿᴬᵂ
+- VIX: GALANES ᴿᴬᵂ
+- VIX: GRANDES PAREJAS ᴿᴬᵂ
+- VIX: HASTA QUE EL DINERO NOS SEPARE ᴿᴬᵂ
+- VIX: HISTORIAS DE ULTRATUMBA ᴿᴬᵂ
+- VIX: JAJAJA ᴿᴬᵂ
+- VIX: LA FAMILIA P. LUCHE ᴿᴬᵂ
+- VIX: LA FEA MAS BELLA ᴿᴬᵂ
+- VIX: LA QUE NO PODIA AMAR ᴿᴬᵂ
+- VIX: LA ROSA DE GUADALUPE ᴿᴬᵂ
+- VIX: LAS 3 MARIAS ᴿᴬᵂ
+- VIX: LO MEJOR DE LIGA MX ᴿᴬᵂ
+- VIX: LO QUE LA VIDA ME ROBO ᴿᴬᵂ
+- VIX: LOS ARCHIVOS DEL FBI ᴿᴬᵂ
+- VIX: MEJIJICO ᴿᴬᵂ
+- VIX: MI CORAZON ES TUYO ᴿᴬᵂ
+- VIX: MINUTO PARA GANAR ᴿᴬᵂ
+- VIX: MOOVIMEX ᴿᴬᵂ
+- VIX: N+ GUADALAJARA ᴿᴬᵂ
+- VIX: N+ MEDIA ᴿᴬᵂ
+- VIX: N+ MONTERREY ᴿᴬᵂ
+- VIX: N+ ᴿᴬᵂ
+- VIX: NOSOTROS LOS GUAPOS ᴿᴬᵂ
+- VIX: NOTICIAS UNIVISION 24/7 ᴿᴬᵂ
+- VIX: NOTICIAS UNIVISION 24/7 – LOS ANGELES ᴿᴬᵂ
+- VIX: NOTICIAS UNIVISION 24/7 – NUEVA YORK ᴿᴬᵂ
+- VIX: NOVELAS DE ORO ᴿᴬᵂ
+- VIX: NOVELAS DE ROMANCE ᴿᴬᵂ
+- VIX: NOVELAS EN FAMILIA ᴿᴬᵂ
+- VIX: PEQUEÑOS GIGANTES ᴿᴬᵂ
+- VIX: RCN NOTICIAS ᴿᴬᵂ
+- VIX: RCN+ ᴿᴬᵂ
+- VIX: REAL MADRID TV ᴿᴬᵂ
+- VIX: REBELDE ᴿᴬᵂ
+- VIX: RED BULL TV ᴿᴬᵂ
+- VIX: RISA PICANTE ᴿᴬᵂ
+- VIX: RISAS DE ORO ᴿᴬᵂ
+- VIX: SALA DE EMERGENCIAS ᴿᴬᵂ
+- VIX: SHARK TANK LATINO ᴿᴬᵂ
+- VIX: SONY ONE COMPETENCIAS ᴿᴬᵂ
+- VIX: SORTILEGIO ᴿᴬᵂ
+- VIX: TERESA ᴿᴬᵂ
+- VIX: TIGO SPORTS LATINO ᴿᴬᵂ
+- VIX: TODO NOVELAS, MÁS PASIONES ᴿᴬᵂ
+- VIX: TOP BARÇA ᴿᴬᵂ
+- VIX: TRIUNFO DEL AMOR ᴿᴬᵂ
+- VIX: TU CLÍO ᴿᴬᵂ
+- VIX: UNA FAMILIA CON SUERTE ᴿᴬᵂ
+- VIX: UNA FAMILIA DE DIEZ ᴿᴬᵂ
+- VIX: VECINOS ᴿᴬᵂ
+- VIX: VILLANOS DE NOVELA ᴿᴬᵂ
+- VIX: VIX MÚSICA ᴿᴬᵂ
+- VIX: ZONA TUDN ᴿᴬᵂ
+- VIX: ¿QUÉ CULPA TIENE FATMAGÜL? ᴿᴬᵂ
+
+### IL| HEBREW SDAROT 24/7 ᴿᴬᵂ (75)
+
+- #### HEBREW SDAROT 24/7 ᴿᴬᵂ ####
+- IL: 9-1-1 ᴿᴬᵂ
+- IL: A SHOP FOR KILLERS ᴿᴬᵂ
+- IL: ABBOTT ELEMENTARY ᴿᴬᵂ
+- IL: ADULTS ᴿᴬᵂ
+- IL: AHSOKA ᴿᴬᵂ
+- IL: AMERICAN SPORTS STORY ᴿᴬᵂ
+- IL: BABY DADDY ᴿᴬᵂ
+- IL: BIG SKY ᴿᴬᵂ
+- IL: BLACK-ISH ᴿᴬᵂ
+- IL: CHAD POWERS ᴿᴬᵂ
+- IL: CRIMINAL MINDS ᴿᴬᵂ
+- IL: DAREDEVIL BORN AGAIN ᴿᴬᵂ
+- IL: DOCTOR ODYSSEY ᴿᴬᵂ
+- IL: DYING FOR SEX ᴿᴬᵂ
+- IL: ECHO ᴿᴬᵂ
+- IL: EMERGENCE ᴿᴬᵂ
+- IL: ENGLISH TEACHER ᴿᴬᵂ
+- IL: EXTRAORDINARY ᴿᴬᵂ
+- IL: GODFATHER OF HARLEM ᴿᴬᵂ
+- IL: GOOD AMERICAN FAMILY ᴿᴬᵂ
+- IL: GROWN-ISH ᴿᴬᵂ
+- IL: HIGH POTENTIAL ᴿᴬᵂ
+- IL: HOMELAND ᴿᴬᵂ
+- IL: HOW I MET YOUR FATHER ᴿᴬᵂ
+- IL: HOW I MET YOUR MOTHER ᴿᴬᵂ
+- IL: IRONHEART ᴿᴬᵂ
+- IL: LOKI ᴿᴬᵂ
+- IL: LOST ᴿᴬᵂ
+- IL: MAD MEN ᴿᴬᵂ
+- IL: MALCOLM IN THE MIDDLE ᴿᴬᵂ
+- IL: MARVELS LUKE CAGE ᴿᴬᵂ
+- IL: MARVELS THE DEFENDERS ᴿᴬᵂ
+- IL: MARVELS THE PUNISHER ᴿᴬᵂ
+- IL: MODREN FAMILY ᴿᴬᵂ
+- IL: MR INBTWEEN ᴿᴬᵂ
+- IL: MS MARVEL ᴿᴬᵂ
+- IL: MY NAME IS EARL ᴿᴬᵂ
+- IL: NEW GIRL ᴿᴬᵂ
+- IL: NEXT ᴿᴬᵂ
+- IL: ONLY MURDERS IN THE BUILDING ᴿᴬᵂ
+- IL: PARADISE ᴿᴬᵂ
+- IL: PRISON BREAK ᴿᴬᵂ
+- IL: QUANTICO ᴿᴬᵂ
+- IL: R J DECKER ᴿᴬᵂ
+- IL: REASONABLE DOUBT ᴿᴬᵂ
+- IL: REMINDER ᴿᴬᵂ
+- IL: RIVALS ᴿᴬᵂ
+- IL: SAY NOTHING ᴿᴬᵂ
+- IL: SCANDAL ᴿᴬᵂ
+- IL: SCRUBS 2026 ᴿᴬᵂ
+- IL: SHOGUN ᴿᴬᵂ
+- IL: SONS OF ANARCHY ᴿᴬᵂ
+- IL: STATION 19 ᴿᴬᵂ
+- IL: TELL ME LIES ᴿᴬᵂ
+- IL: THE AMERICANS ᴿᴬᵂ
+- IL: THE ARTFUL DODGER ᴿᴬᵂ
+- IL: THE BEAR ᴿᴬᵂ
+- IL: THE DISAPPEARANCE OF KIMMY DIORE ᴿᴬᵂ
+- IL: THE FALCON AND THE WINTER SOLDIER ᴿᴬᵂ
+- IL: THE KILLING ᴿᴬᵂ
+- IL: THE LAST MAN ON EARTH ᴿᴬᵂ
+- IL: THE LOWDOWN ᴿᴬᵂ
+- IL: THE MANDALORIAN ᴿᴬᵂ
+- IL: THE RESIDENT ᴿᴬᵂ
+- IL: THE STOLEN GIRL ᴿᴬᵂ
+- IL: THE VEIL ᴿᴬᵂ
+- IL: THE WALKING DEAD ᴿᴬᵂ
+- IL: TRACKER ᴿᴬᵂ
+- IL: WASHINGTON BLACK ᴿᴬᵂ
+- IL: WATCHING YOU ᴿᴬᵂ
+- IL: WHAT WE DO IN THE SHADOWS ᴿᴬᵂ
+- IL: WILL TRENT ᴿᴬᵂ
+- IL: WONDER MAN ᴿᴬᵂ
+- IL: YOUNG SHELDON ᴿᴬᵂ
 
 ### DK| VIAPLAY PPV ⱽᴵᴾ (72)
 
@@ -29882,151 +29235,78 @@ The published file is a supplement. It contains only channels the provider guide
 - UK: SKY SPORTS+ EVENT 8
 - UK: SKY SPORTS+ EVENT 9
 
-### AR| GOBX ᴮᴱ (70)
+### HR| CROATIA ⱽᴵᴾ ᴿᴬᵂ (70)
 
-- ####### GOBX ᴴᴰ #######
-- ####### GOBX ᴿᴬᵂ #######
-- BE: GOBX 24 SPORT KSA ᴴᴰ
-- BE: GOBX ADB ᴴᴰ
-- BE: GOBX AL LIQAA MIN AL SIFR ᴴᴰ
-- BE: GOBX ARABS GOT TALENT ᴴᴰ
-- BE: GOBX ASHARQ DOCUMENTARY ᴴᴰ
-- BE: GOBX ASILI WAHASRI ᴴᴰ
-- BE: GOBX BIG WORLD ᴴᴰ
-- BE: GOBX DAZAN NASSR ᴴᴰ
-- BE: GOBX DISENY JR ᴴᴰ
-- BE: GOBX DISENY ᴴᴰ
-- BE: GOBX DRAMA TURKEY ᴴᴰ
-- BE: GOBX FASHION TV ᴴᴰ
-- BE: GOBX FIGHT NETWORK ᴴᴰ
-- BE: GOBX GULI BIL ARABIC ᴴᴰ
-- BE: GOBX HORSE ᴴᴰ
-- BE: GOBX INSIGHTTV ᴴᴰ
-- BE: GOBX KIDZ ZONE MAX ᴴᴰ
-- BE: GOBX MBC 1 ᴴᴰ
-- BE: GOBX MBC 1 ᴿᴬᵂ
-- BE: GOBX MBC 2 ᴴᴰ
-- BE: GOBX MBC 2 ᴿᴬᵂ
-- BE: GOBX MBC 3 ᴴᴰ
-- BE: GOBX MBC 3 ᴿᴬᵂ
-- BE: GOBX MBC 4 ᴴᴰ
-- BE: GOBX MBC 4 ᴿᴬᵂ
-- BE: GOBX MBC 5 ᴴᴰ
-- BE: GOBX MBC 5 ᴿᴬᵂ
-- BE: GOBX MBC ACTION ᴴᴰ
-- BE: GOBX MBC ACTION ᴿᴬᵂ
-- BE: GOBX MBC BOLLYWOOD ᴿᴬᵂ
-- BE: GOBX MBC DRAMA ᴴᴰ
-- BE: GOBX MBC DRAMA ᴿᴬᵂ
-- BE: GOBX MBC DRAMA+ ᴴᴰ
-- BE: GOBX MBC DRAMA+ ᴿᴬᵂ
-- BE: GOBX MBC ELIFE ᴴᴰ
-- BE: GOBX MBC FM ᴴᴰ
-- BE: GOBX MBC GAMING ᴴᴰ
-- BE: GOBX MBC IRAQ ᴴᴰ
-- BE: GOBX MBC IRAQ ᴿᴬᵂ
-- BE: GOBX MBC MASR 1 ᴴᴰ
-- BE: GOBX MBC MASR 1 ᴿᴬᵂ
-- BE: GOBX MBC MASR 2 ᴴᴰ
-- BE: GOBX MBC MASR 2 ᴿᴬᵂ
-- BE: GOBX MBC MAX ᴴᴰ
-- BE: GOBX MBC PERSIA ᴴᴰ
-- BE: GOBX MBC VARIETY ᴴᴰ
-- BE: GOBX MBC VARIETY ᴿᴬᵂ
-- BE: GOBX MOTORVISION ᴴᴰ
-- BE: GOBX NATURE TIME ᴴᴰ
-- BE: GOBX RED BULL TV ᴴᴰ
-- BE: GOBX ROTANA AFLAM+ ᴴᴰ
-- BE: GOBX ROTANA CINEMA +FR ᴴᴰ
-- BE: GOBX ROTANA CINEMA +US ᴴᴰ
-- BE: GOBX ROTANA KIDS ᴴᴰ
-- BE: GOBX ROTANA M+ ᴴᴰ
-- BE: GOBX ROTANA+ ᴴᴰ
-- BE: GOBX SMART ZONE ᴴᴰ
-- BE: GOBX STC DRAMA ᴴᴰ
-- BE: GOBX STC FAMILY ᴴᴰ
-- BE: GOBX STC SPORT 1 ᴴᴰ
-- BE: GOBX STC SPORT 2 ᴴᴰ
-- BE: GOBX STC TV CINEMA ᴴᴰ
-- BE: GOBX THAQAFEYYAH ᴴᴰ
-- BE: GOBX THEKHAYAL ᴴᴰ
-- BE: GOBX TIJI ᴴᴰ
-- BE: GOBX TRACE SPORT STARS ᴴᴰ
-- BE: GOBX TRACE URBAN ᴴᴰ
-- BE: GOBX ZOOMOO ᴴᴰ
-
-### EXYU| 24/7 ᴿᴬᵂ (70)
-
-- #### FILMS 24/7 ᴿᴬᵂ ####
-- #### KIDS 24/7 ᴿᴬᵂ ####
-- #### MUSIC 24/7 ᴿᴬᵂ ####
-- #### SERIES 24/7 ᴿᴬᵂ ####
-- EXYU: A NIGHTMARE ON ELM STREET ᴿᴬᵂ
-- EXYU: AFTER ᴿᴬᵂ
-- EXYU: BAD BOYS ᴿᴬᵂ
-- EXYU: BALKAN MUSIC FOLK 1 ᴿᴬᵂ
-- EXYU: BALKAN MUSIC FOLK 2 ᴿᴬᵂ
-- EXYU: BALKAN MUSIC FOLK 3 ᴿᴬᵂ
-- EXYU: BALKAN MUSIC MIX 1 ᴿᴬᵂ
-- EXYU: BALKAN MUSIC MIX 2 ᴿᴬᵂ
-- EXYU: BALKAN MUSIC MIX 3 ᴿᴬᵂ
-- EXYU: BALKAN MUSIC POP ROCK 1 ᴿᴬᵂ
-- EXYU: BALKAN MUSIC POP ROCK 2 ᴿᴬᵂ
-- EXYU: BALKAN MUSIC POP ROCK 3 ᴿᴬᵂ
-- EXYU: BELA LADA ᴿᴬᵂ
-- EXYU: BEVERLY HILLS COP ᴿᴬᵂ
-- EXYU: BLUEY ᴿᴬᵂ
-- EXYU: BOLJI ZIVOT ᴿᴬᵂ
-- EXYU: DC COLLECTION ᴿᴬᵂ
-- EXYU: DIE HARD ᴿᴬᵂ
-- EXYU: DOBRO JUTRO KOMSIJA ᴿᴬᵂ
-- EXYU: FAST AND FURIOUS SPY RACERS ᴿᴬᵂ
-- EXYU: FINAL DESTINATION ᴿᴬᵂ
-- EXYU: FRIENDS ᴿᴬᵂ
-- EXYU: GAME OF THRONES ᴿᴬᵂ
-- EXYU: HAJDE DA SE VOLIMO ᴿᴬᵂ
-- EXYU: HARRY POTTER ᴿᴬᵂ
-- EXYU: HEY KIDS ᴿᴬᵂ
-- EXYU: IP MAN ᴿᴬᵂ
-- EXYU: JAMES BOND ᴿᴬᵂ
-- EXYU: JURASSIC PARK ᴿᴬᵂ
-- EXYU: JUZIN VETAR ᴿᴬᵂ
-- EXYU: KAFANSKO VECE 2 ᴿᴬᵂ
-- EXYU: KAFANSKO VECE ᴿᴬᵂ
-- EXYU: LOONEY TUNES ᴿᴬᵂ
-- EXYU: LUD ZBUNJEN NORMALAN ᴿᴬᵂ
-- EXYU: LUDE GODINE ᴿᴬᵂ
-- EXYU: MARVEL ᴿᴬᵂ
-- EXYU: MATRIX ᴿᴬᵂ
-- EXYU: MICKEY MOUSE CLUBHOUSE ᴿᴬᵂ
-- EXYU: MISSION IMPOSSIBLE ᴿᴬᵂ
-- EXYU: MR. BEAN ᴿᴬᵂ
-- EXYU: PAW PATROL ᴿᴬᵂ
-- EXYU: PCELICA MAJA ᴿᴬᵂ
-- EXYU: PEPPA PIG ᴿᴬᵂ
-- EXYU: PIRATES OF THE CARIBBEAN ᴿᴬᵂ
-- EXYU: POLICE ACADEMY ᴿᴬᵂ
-- EXYU: RAMBO ᴿᴬᵂ
-- EXYU: RISE OF THE FOOTSOLDIER ᴿᴬᵂ
-- EXYU: ROCKY ᴿᴬᵂ
-- EXYU: SAW ᴿᴬᵂ
-- EXYU: SELO GORI A BABA SE CESLJA ᴿᴬᵂ
-- EXYU: SRECNI LJUDI ᴿᴬᵂ
-- EXYU: STAR TREK ᴿᴬᵂ
-- EXYU: STAR WARS ᴿᴬᵂ
-- EXYU: STRUMFOV ᴿᴬᵂ
-- EXYU: TERMINATOR ᴿᴬᵂ
-- EXYU: TESNA KOZA ᴿᴬᵂ
-- EXYU: THE BLACKLIST ᴿᴬᵂ
-- EXYU: THE FAST AND FURIOUS ᴿᴬᵂ
-- EXYU: THE GODFATHER ᴿᴬᵂ
-- EXYU: TOM AND JERRY SHOW ᴿᴬᵂ
-- EXYU: TOM AND JERRY ᴿᴬᵂ
-- EXYU: TURTLES ᴿᴬᵂ
-- EXYU: UNDISPUTEDv
-- EXYU: UZIVOTEKA ᴿᴬᵂ
-- EXYU: VIKINGS VALHALLA ᴿᴬᵂ
-- EXYU: VIKINGS ᴿᴬᵂ
+- ##### CROATIA ⱽᴵᴾ ᴿᴬᵂ #####
+- HR: 24KITCHEN ⱽᴵᴾ ᴿᴬᵂ
+- HR: AL JAZEERA BALKANS ⱽᴵᴾ ᴿᴬᵂ
+- HR: AMC BALKAN ⱽᴵᴾ ᴿᴬᵂ
+- HR: ARENA ESPORT ⱽᴵᴾ ᴿᴬᵂ
+- HR: ARENA FIGHT ⱽᴵᴾ ᴿᴬᵂ
+- HR: AURORA TV ⱽᴵᴾ ᴿᴬᵂ
+- HR: BABYTV ⱽᴵᴾ ᴿᴬᵂ
+- HR: BBC EARTH ⱽᴵᴾ ᴿᴬᵂ
+- HR: BBC FIRST ⱽᴵᴾ ᴿᴬᵂ
+- HR: BLOOMBERG ADRIA ⱽᴵᴾ ᴿᴬᵂ
+- HR: CGTN ⱽᴵᴾ ᴿᴬᵂ
+- HR: CINEMAX 2 ⱽᴵᴾ ᴿᴬᵂ
+- HR: CINESTAR PREMIERE 1 ⱽᴵᴾ ᴿᴬᵂ
+- HR: CINESTAR PREMIERE 2 ⱽᴵᴾ ᴿᴬᵂ
+- HR: CINESTAR TV 1 ⱽᴵᴾ ᴿᴬᵂ
+- HR: CINESTAR TV 2 ⱽᴵᴾ ᴿᴬᵂ
+- HR: CINESTAR TV ACTION & THRILLER ⱽᴵᴾ ᴿᴬᵂ
+- HR: CINESTAR TV FANTASY ⱽᴵᴾ ᴿᴬᵂ
+- HR: CMC ⱽᴵᴾ ᴿᴬᵂ
+- HR: CRIME AND INVESTIGATION ⱽᴵᴾ ᴿᴬᵂ
+- HR: DIADORA TV ⱽᴵᴾ ᴿᴬᵂ
+- HR: DISCOVERY ⱽᴵᴾ ᴿᴬᵂ
+- HR: DISNEY CHANNEL ⱽᴵᴾ ᴿᴬᵂ
+- HR: E! ENTERTAINMENT ⱽᴵᴾ ᴿᴬᵂ
+- HR: EXTRA TV ⱽᴵᴾ ᴿᴬᵂ
+- HR: FAST&FUN BOX ⱽᴵᴾ ᴿᴬᵂ
+- HR: FIGHTBOX ⱽᴵᴾ ᴿᴬᵂ
+- HR: HISTORY 2 ⱽᴵᴾ ᴿᴬᵂ
+- HR: HISTORY ⱽᴵᴾ ᴿᴬᵂ
+- HR: HIT TV ⱽᴵᴾ ᴿᴬᵂ
+- HR: HRT 1 ⱽᴵᴾ ᴿᴬᵂ
+- HR: HRT 2 ⱽᴵᴾ ᴿᴬᵂ
+- HR: HRT 3 ⱽᴵᴾ ᴿᴬᵂ
+- HR: HRT 4 ⱽᴵᴾ ᴿᴬᵂ
+- HR: HRT INTERNATIONAL ⱽᴵᴾ ᴿᴬᵂ
+- HR: ICTBUSINESS TV ⱽᴵᴾ ᴿᴬᵂ
+- HR: JIM JAM ⱽᴵᴾ ᴿᴬᵂ
+- HR: KLAPE I TAMBURE ⱽᴵᴾ ᴿᴬᵂ
+- HR: LAUDATO TV ⱽᴵᴾ ᴿᴬᵂ
+- HR: LIBERTAS TV ⱽᴵᴾ ᴿᴬᵂ
+- HR: M1 FILM ⱽᴵᴾ ᴿᴬᵂ
+- HR: M1 GOLD ⱽᴵᴾ ᴿᴬᵂ
+- HR: MARIA VISION MEĐUGORJE ⱽᴵᴾ ᴿᴬᵂ
+- HR: MREŽA TV ⱽᴵᴾ ᴿᴬᵂ
+- HR: MTV 00S ⱽᴵᴾ ᴿᴬᵂ
+- HR: MTV 80S ⱽᴵᴾ ᴿᴬᵂ
+- HR: NICK JR. HRVATSKI ⱽᴵᴾ ᴿᴬᵂ
+- HR: NICKTOONS ⱽᴵᴾ ᴿᴬᵂ
+- HR: NOVA FAMILY ⱽᴵᴾ ᴿᴬᵂ
+- HR: NOVA WORLD ⱽᴵᴾ ᴿᴬᵂ
+- HR: OSJEČKA ⱽᴵᴾ ᴿᴬᵂ
+- HR: OTV ⱽᴵᴾ ᴿᴬᵂ
+- HR: PICKBOX TV ⱽᴵᴾ ᴿᴬᵂ
+- HR: PLAVA VINKOVAČKA ⱽᴵᴾ ᴿᴬᵂ
+- HR: RTL 1 ⱽᴵᴾ ᴿᴬᵂ
+- HR: RTL 2 ⱽᴵᴾ ᴿᴬᵂ
+- HR: RTL ADRIA ⱽᴵᴾ ᴿᴬᵂ
+- HR: RTL CROATIA WORLD ⱽᴵᴾ ᴿᴬᵂ
+- HR: SABORSKA TV ⱽᴵᴾ ᴿᴬᵂ
+- HR: SCI-FI ⱽᴵᴾ ᴿᴬᵂ
+- HR: SPORT 1 ⱽᴵᴾ ᴿᴬᵂ
+- HR: STAR ⱽᴵᴾ ᴿᴬᵂ
+- HR: TELEVIZIJA ZAPAD ⱽᴵᴾ ᴿᴬᵂ
+- HR: TREND TV ⱽᴵᴾ ᴿᴬᵂ
+- HR: TV BANOVINA ⱽᴵᴾ ᴿᴬᵂ
+- HR: TV DALMACIJA ⱽᴵᴾ ᴿᴬᵂ
+- HR: TV NOVA PULA ⱽᴵᴾ ᴿᴬᵂ
+- HR: VIASAT TRUE CRIME ⱽᴵᴾ ᴿᴬᵂ
+- HR: VTV ⱽᴵᴾ ᴿᴬᵂ
 
 ### UK| PPV EVENT ⁽ᴮᴷ⁾ (70)
 
@@ -30173,6 +29453,149 @@ The published file is a supplement. It contains only channels the provider guide
 - PPV EVENT 68
 - PPV EVENT 69
 - PPV EVENT 70
+
+### EXYU| 24/7 ᴿᴬᵂ (69)
+
+- #### FILMS 24/7 ᴿᴬᵂ ####
+- #### KIDS 24/7 ᴿᴬᵂ ####
+- #### MUSIC 24/7 ᴿᴬᵂ ####
+- #### SERIES 24/7 ᴿᴬᵂ ####
+- EXYU: A NIGHTMARE ON ELM STREET ᴿᴬᵂ
+- EXYU: AFTER ᴿᴬᵂ
+- EXYU: BAD BOYS ᴿᴬᵂ
+- EXYU: BALKAN MUSIC FOLK 1 ᴿᴬᵂ
+- EXYU: BALKAN MUSIC FOLK 2 ᴿᴬᵂ
+- EXYU: BALKAN MUSIC FOLK 3 ᴿᴬᵂ
+- EXYU: BALKAN MUSIC MIX 1 ᴿᴬᵂ
+- EXYU: BALKAN MUSIC MIX 2 ᴿᴬᵂ
+- EXYU: BALKAN MUSIC MIX 3 ᴿᴬᵂ
+- EXYU: BALKAN MUSIC POP ROCK 1 ᴿᴬᵂ
+- EXYU: BALKAN MUSIC POP ROCK 2 ᴿᴬᵂ
+- EXYU: BALKAN MUSIC POP ROCK 3 ᴿᴬᵂ
+- EXYU: BELA LADA ᴿᴬᵂ
+- EXYU: BEVERLY HILLS COP ᴿᴬᵂ
+- EXYU: BLUEY ᴿᴬᵂ
+- EXYU: BOLJI ZIVOT ᴿᴬᵂ
+- EXYU: DC COLLECTION ᴿᴬᵂ
+- EXYU: DIE HARD ᴿᴬᵂ
+- EXYU: DOBRO JUTRO KOMSIJA ᴿᴬᵂ
+- EXYU: FAST AND FURIOUS SPY RACERS ᴿᴬᵂ
+- EXYU: FINAL DESTINATION ᴿᴬᵂ
+- EXYU: FRIENDS ᴿᴬᵂ
+- EXYU: GAME OF THRONES ᴿᴬᵂ
+- EXYU: HAJDE DA SE VOLIMO ᴿᴬᵂ
+- EXYU: HARRY POTTER ᴿᴬᵂ
+- EXYU: HEY KIDS ᴿᴬᵂ
+- EXYU: IP MAN ᴿᴬᵂ
+- EXYU: JAMES BOND ᴿᴬᵂ
+- EXYU: JURASSIC PARK ᴿᴬᵂ
+- EXYU: JUZIN VETAR ᴿᴬᵂ
+- EXYU: KAFANSKO VECE 2 ᴿᴬᵂ
+- EXYU: KAFANSKO VECE ᴿᴬᵂ
+- EXYU: LOONEY TUNES ᴿᴬᵂ
+- EXYU: LUD ZBUNJEN NORMALAN ᴿᴬᵂ
+- EXYU: LUDE GODINE ᴿᴬᵂ
+- EXYU: MARVEL ᴿᴬᵂ
+- EXYU: MATRIX ᴿᴬᵂ
+- EXYU: MICKEY MOUSE CLUBHOUSE ᴿᴬᵂ
+- EXYU: MISSION IMPOSSIBLE ᴿᴬᵂ
+- EXYU: MR. BEAN ᴿᴬᵂ
+- EXYU: PAW PATROL ᴿᴬᵂ
+- EXYU: PCELICA MAJA ᴿᴬᵂ
+- EXYU: PEPPA PIG ᴿᴬᵂ
+- EXYU: PIRATES OF THE CARIBBEAN ᴿᴬᵂ
+- EXYU: POLICE ACADEMY ᴿᴬᵂ
+- EXYU: RAMBO ᴿᴬᵂ
+- EXYU: RISE OF THE FOOTSOLDIER ᴿᴬᵂ
+- EXYU: ROCKY ᴿᴬᵂ
+- EXYU: SAW ᴿᴬᵂ
+- EXYU: SELO GORI A BABA SE CESLJA ᴿᴬᵂ
+- EXYU: SRECNI LJUDI ᴿᴬᵂ
+- EXYU: STAR TREK ᴿᴬᵂ
+- EXYU: STRUMFOV ᴿᴬᵂ
+- EXYU: TERMINATOR ᴿᴬᵂ
+- EXYU: TESNA KOZA ᴿᴬᵂ
+- EXYU: THE BLACKLIST ᴿᴬᵂ
+- EXYU: THE FAST AND FURIOUS ᴿᴬᵂ
+- EXYU: THE GODFATHER ᴿᴬᵂ
+- EXYU: TOM AND JERRY SHOW ᴿᴬᵂ
+- EXYU: TOM AND JERRY ᴿᴬᵂ
+- EXYU: TURTLES ᴿᴬᵂ
+- EXYU: UNDISPUTEDv
+- EXYU: UZIVOTEKA ᴿᴬᵂ
+- EXYU: VIKINGS VALHALLA ᴿᴬᵂ
+- EXYU: VIKINGS ᴿᴬᵂ
+
+### AR| GOBX ᴮᴱ (68)
+
+- ####### GOBX ᴴᴰ #######
+- ####### GOBX ᴿᴬᵂ #######
+- BE: GOBX ADB ᴴᴰ
+- BE: GOBX AL LIQAA MIN AL SIFR ᴴᴰ
+- BE: GOBX ARABS GOT TALENT ᴴᴰ
+- BE: GOBX ASHARQ DOCUMENTARY ᴴᴰ
+- BE: GOBX ASILI WAHASRI ᴴᴰ
+- BE: GOBX BIG WORLD ᴴᴰ
+- BE: GOBX DAZAN NASSR ᴴᴰ
+- BE: GOBX DISENY JR ᴴᴰ
+- BE: GOBX DISENY ᴴᴰ
+- BE: GOBX DRAMA TURKEY ᴴᴰ
+- BE: GOBX FASHION TV ᴴᴰ
+- BE: GOBX FIGHT NETWORK ᴴᴰ
+- BE: GOBX GULI BIL ARABIC ᴴᴰ
+- BE: GOBX HORSE ᴴᴰ
+- BE: GOBX INSIGHTTV ᴴᴰ
+- BE: GOBX MBC 1 ᴴᴰ
+- BE: GOBX MBC 1 ᴿᴬᵂ
+- BE: GOBX MBC 2 ᴴᴰ
+- BE: GOBX MBC 2 ᴿᴬᵂ
+- BE: GOBX MBC 3 ᴴᴰ
+- BE: GOBX MBC 3 ᴿᴬᵂ
+- BE: GOBX MBC 4 ᴴᴰ
+- BE: GOBX MBC 4 ᴿᴬᵂ
+- BE: GOBX MBC 5 ᴴᴰ
+- BE: GOBX MBC 5 ᴿᴬᵂ
+- BE: GOBX MBC ACTION ᴴᴰ
+- BE: GOBX MBC ACTION ᴿᴬᵂ
+- BE: GOBX MBC BOLLYWOOD ᴿᴬᵂ
+- BE: GOBX MBC DRAMA ᴴᴰ
+- BE: GOBX MBC DRAMA ᴿᴬᵂ
+- BE: GOBX MBC DRAMA+ ᴴᴰ
+- BE: GOBX MBC DRAMA+ ᴿᴬᵂ
+- BE: GOBX MBC ELIFE ᴴᴰ
+- BE: GOBX MBC FM ᴴᴰ
+- BE: GOBX MBC GAMING ᴴᴰ
+- BE: GOBX MBC IRAQ ᴴᴰ
+- BE: GOBX MBC IRAQ ᴿᴬᵂ
+- BE: GOBX MBC MASR 1 ᴴᴰ
+- BE: GOBX MBC MASR 1 ᴿᴬᵂ
+- BE: GOBX MBC MASR 2 ᴴᴰ
+- BE: GOBX MBC MASR 2 ᴿᴬᵂ
+- BE: GOBX MBC MAX ᴴᴰ
+- BE: GOBX MBC PERSIA ᴴᴰ
+- BE: GOBX MBC VARIETY ᴴᴰ
+- BE: GOBX MBC VARIETY ᴿᴬᵂ
+- BE: GOBX MOTORVISION ᴴᴰ
+- BE: GOBX NATURE TIME ᴴᴰ
+- BE: GOBX RED BULL TV ᴴᴰ
+- BE: GOBX ROTANA AFLAM+ ᴴᴰ
+- BE: GOBX ROTANA CINEMA +FR ᴴᴰ
+- BE: GOBX ROTANA CINEMA +US ᴴᴰ
+- BE: GOBX ROTANA KIDS ᴴᴰ
+- BE: GOBX ROTANA M+ ᴴᴰ
+- BE: GOBX ROTANA+ ᴴᴰ
+- BE: GOBX SMART ZONE ᴴᴰ
+- BE: GOBX STC DRAMA ᴴᴰ
+- BE: GOBX STC FAMILY ᴴᴰ
+- BE: GOBX STC SPORT 1 ᴴᴰ
+- BE: GOBX STC SPORT 2 ᴴᴰ
+- BE: GOBX STC TV CINEMA ᴴᴰ
+- BE: GOBX THAQAFEYYAH ᴴᴰ
+- BE: GOBX THEKHAYAL ᴴᴰ
+- BE: GOBX TIJI ᴴᴰ
+- BE: GOBX TRACE SPORT STARS ᴴᴰ
+- BE: GOBX TRACE URBAN ᴴᴰ
+- BE: GOBX ZOOMOO ᴴᴰ
 
 ### NL| CANAL+ ONLINE VERMAAK ᴴᴰ (68)
 
@@ -30661,73 +30084,6 @@ The published file is a supplement. It contains only channels the provider guide
 - TM-PREM: VIJAYAKANTH CINEMA HD
 - TM-PREM: VIKRAM CINEMA HD
 
-### AR| ARABIC SPORT 4K ▶ رياضه ⚽️ (64)
-
-- ###### SPORT 4K ######
-- SPO: Abu Dhabi Sport TV 4K
-- SPO: Abu Dhabi Sport TV HD
-- SPO: Al Ahly TV 4K
-- SPO: Al Fajer 1 HD
-- SPO: Al Fajer 2 HD
-- SPO: Al Fajer 3 HD
-- SPO: Al Fajer 4 HD
-- SPO: Al Fajer 5 HD
-- SPO: Al Kass 1 HD
-- SPO: Al Kass 10 4K
-- SPO: Al Kass 6 4K (LIVE EVENT ONLY)
-- SPO: Al Kass 7 4K (LIVE EVENT ONLY)
-- SPO: Al Kass 7 HD (LIVE EVENT ONLY)
-- SPO: Al Kass 8 4K
-- SPO: Al Kass 9 4K
-- SPO: Al Rabiaa Sport 4K
-- SPO: Al Rabiaa Sport HD
-- SPO: Bahrain Sport 1 4K
-- SPO: Bahrain Sport 2 4K (LIVE EVENT)
-- SPO: DIWAN SPORT 1 ◉ ᴴᴰ
-- SPO: DIWAN SPORT 2 ◉ ᴴᴰ
-- SPO: Dubai Racing 1 TV 4K
-- SPO: Dubai Racing 1 TV HD
-- SPO: Dubai Racing 2 4K
-- SPO: Dubai Racing 3 4K
-- SPO: Iraqia Sport 4K
-- SPO: Iraqia Sport HD
-- SPO: Jordan Sport 4K
-- SPO: Jordan Sport HD
-- SPO: KAS Sport 1 Plus
-- SPO: Kuwait Sport 1 4K
-- SPO: Libya Sport 1 4K
-- SPO: Libya Sport 1 HD
-- SPO: Libya Sport 2 4K
-- SPO: Libya Sport 2 HD
-- SPO: Nile Sport
-- SPO: ON SPORT PLUS 4K
-- SPO: ON SPORT PLUS HD
-- SPO: Palestine Sport HD
-- SPO: PROGRAMME NATIONAL HD
-- SPO: Saudia Sport 1 4K
-- SPO: Saudia Sport 1 HD
-- SPO: Saudia Sport 2 4K
-- SPO: Saudia Sport 3 4K
-- SPO: Saudia Sport 3 HD
-- SPO: SHARJAH SPORT 2 4K
-- SPO: SHARJAH SPORT 4K
-- SPO: SHARJAH SPORT HD
-- SPO: SHOOF 3 4K
-- SPO: SPORT 1 ᴴᴰ
-- SPO: SPORT 1 ᴿᴬᵂ
-- SPO: SPORT 2 ᴴᴰ
-- SPO: SPORT 2 ᴿᴬᵂ
-- SPO: SPORT-5-ARABIC-EVENT
-- SPO: STC 1 ᴿᴬᵂ
-- SPO: STC 2 ᴿᴬᵂ
-- SPO: STC 3 ᴿᴬᵂ
-- SPO: STC 4 ᴿᴬᵂ
-- SPO: STC SPORT 1 GOBX ᴿᴬᵂ
-- SPO: STC SPORT 2 GOBX ᴿᴬᵂ
-- SPO: Yas Sport 4K
-- SPO: Yas Sport HD
-- SPO: Zamalek Sports
-
 ### AR| OSN PLATINUM ᴿᴬᵂ (64)
 
 - ##### OSN PLATINUM ᴿᴬᵂ #####
@@ -30862,73 +30218,6 @@ The published file is a supplement. It contains only channels the provider guide
 - GOLD: VIASAT HISTORY ᴿᴬᵂ
 - GOLD: VIASAT NATURE ᴿᴬᵂ
 
-### KU| KURDISH GENERAL HD/4K (64)
-
-- #### KURDISH GENERAL HD/4K ####
-- DVB-T: RAWSHAN HD
-- KU: A TV 4K
-- KU: ALLA 4K
-- KU: ANIMAL BOX
-- KU: ARYEN TV
-- KU: ASTERA DOCUMENTARY
-- KU: ASTERA FAMILY HD
-- KU: ASTERA MOVIES HD
-- KU: ASTERA SHOW HD
-- KU: BABOLY HD
-- KU: BANGAWAZ
-- KU: BASK 4K
-- KU: BEFRIN HD
-- KU: CHANNEL 8 KURD
-- KU: CIRA TV
-- KU: CIRA TV HD
-- KU: DERWAZE 4K
-- KU: DIMAN HD
-- KU: DUHOK TV
-- KU: ESRA HD
-- KU: Euro Kurd
-- KU: Ezdan 4K
-- KU: ISHTAR TV 4K
-- KU: JIN TV HD
-- KU: KANI 4K
-- KU: KURD MAX SHOW HD
-- KU: KURD MOVIES 4K
-- KU: KURDCINEMA ACTION HD2
-- KU: KURDCINEMA ACTION HD3
-- KU: KURDMAX HD KURMANJI
-- KU: KURDMAX HD SORANI
-- KU: KURDMAX SHOW HD
-- KU: KURDMAX SHOW HD SORANI
-- KU: LAWAN HD
-- KU: MED MUSIC TV
-- KU: MIHRAD
-- KU: MINARA TV
-- KU: MINHRAB HD
-- KU: NEW MAX BOX
-- KU: NOOR 4K
-- KU: ONE PLUS
-- KU: PESHANG HD
-- KU: RANYA HD
-- KU: RASAN HD
-- KU: RENG DOCUMENT HD
-- KU: RENG HD
-- KU: RONAHI 4K
-- KU: RUDWA HD
-- KU: SAHAR KURDI
-- KU: SAHAR TV
-- KU: SAUDI SUNNAH
-- KU: SHAR TV
-- KU: STERK TV
-- KU: TASAWF 4K
-- KU: U TV HD
-- KU: WAAR TV 4K
-- KU: WAAR TV HD
-- KU: WALLA TV HD
-- KU: WELAT TV
-- KU: ZAGROS 24 HD
-- KU: ZAGROS TV 4K
-- KU: ZAXO 4K
-- KU: ZNAR 4K
-
 ### TR| FIMLER 4K (64)
 
 - ###### FIMLER 4K ######
@@ -31062,72 +30351,6 @@ The published file is a supplement. It contains only channels the provider guide
 - ARG: TVE ᴿᴬᵂ
 - ARG: VOLVER ᴿᴬᵂ
 
-### CR| HAITI (63)
-
-- ####### HAITI #######
-- HT: AFROBEATS ᴴᴰ
-- HT: BBLACK AFRICA ᴴᴰ
-- HT: BBLACK CARIBBEAN ᴴᴰ
-- HT: BBLACK CLASSIK... ᴴᴰ
-- HT: BPX TV ᴴᴰ
-- HT: CANAL BLEU ᴴᴰ
-- HT: CINE PAM 1 ᴴᴰ
-- HT: ETV GUADELOUPE ᴴᴰ
-- HT: EVANDIS TV ᴴᴰ
-- HT: FRANCE 24 ᴴᴰ
-- HT: FREQUENCE NOVELAS ᴴᴰ
-- HT: FUSION TV... ᴴᴰ
-- HT: GUADELOUPE 1ERE ᴴᴰ
-- HT: GUADELOUPE 4 TV ᴴᴰ
-- HT: GUYANE 1ERE ᴴᴰ
-- HT: HAITI NEWS TV ᴴᴰ
-- HT: HMI PROMZ NEWS ᴴᴰ
-- HT: ISLAND TV ᴴᴰ
-- HT: JUNO 7 TV ᴴᴰ
-- HT: KAJOU TV ᴴᴰ
-- HT: KANAVAL LAKAY ᴴᴰ
-- HT: KTO TELE CATHOLIQUE ᴴᴰ
-- HT: MADRAS FM TV ᴴᴰ
-- HT: MARTINIQUE 1ERE ᴴᴰ
-- HT: NAGO TV ᴴᴰ
-- HT: NETALKOLE TV ᴴᴰ
-- HT: NOVELAS TV 1 ᴴᴰ
-- HT: NOVELAS TV 2 ᴴᴰ
-- HT: PASSION NOVELAS ᴴᴰ
-- HT: PLANET HAITI ᴴᴰ
-- HT: RTH2000 TV ᴴᴰ
-- HT: RTNH ᴴᴰ
-- HT: SCOOP TV ᴴᴰ
-- HT: SNL TELEVISION ᴴᴰ
-- HT: TELE 4VEH ᴴᴰ
-- HT: TELE 6 UNIVERS ᴴᴰ
-- HT: TELE CARAIBES ᴴᴰ
-- HT: TELE ECLAIR ᴴᴰ
-- HT: TELE GINEN ᴴᴰ
-- HT: TELE HIRONDELLE ᴴᴰ
-- HT: TELE KISKEYA ᴴᴰ
-- HT: TELE LOUANGE ᴴᴰ
-- HT: TELE METROPOLE ᴴᴰ
-- HT: TELE MONOPOLE ᴴᴰ
-- HT: TELE PACIFIC ᴴᴰ
-- HT: TELE PAM ᴴᴰ
-- HT: TELE PLURIEL ᴴᴰ
-- HT: TELE SIGNAL ᴴᴰ
-- HT: TELE SOLEIL. ᴴᴰ
-- HT: TELE SUPER STAR ᴴᴰ
-- HT: TELEMIX ᴴᴰ
-- HT: TMA CARAIBES ᴴᴰ
-- HT: TOTAL MIX SPORTS 1 ᴴᴰ
-- HT: TRACE BRASIL ᴴᴰ
-- HT: TRACE LATINA ᴴᴰ
-- HT: TRACE URBAN ᴴᴰ
-- HT: TRIPOTAY LAKAY ᴴᴰ
-- HT: TROPICAL GROOVE ᴴᴰ
-- HT: TROPIK TV ᴴᴰ
-- HT: TV5 MONDE ᴴᴰ
-- HT: TVA 30 ᴴᴰ
-- HT: VA STUDIO ᴴᴰ
-
 ### ASIA| 24/7 INDIAN ACTORS (62)
 
 - ##### 24/7 INDIAN ACTORS #####
@@ -31192,6 +30415,71 @@ The published file is a supplement. It contains only channels the provider guide
 - IN-PREM: VIDYUT JAMMWAL CINEMA HD
 - IN-PREM: VINOD KHANNA CINEMA HD
 - IN-PREM: VIVEK OBEROI CINEMA HD
+
+### CR| HAITI (62)
+
+- ####### HAITI #######
+- HT: AFROBEATS ᴴᴰ
+- HT: BBLACK AFRICA ᴴᴰ
+- HT: BBLACK CARIBBEAN ᴴᴰ
+- HT: BBLACK CLASSIK... ᴴᴰ
+- HT: BPX TV ᴴᴰ
+- HT: CANAL BLEU ᴴᴰ
+- HT: CINE PAM 1 ᴴᴰ
+- HT: ETV GUADELOUPE ᴴᴰ
+- HT: EVANDIS TV ᴴᴰ
+- HT: FRANCE 24 ᴴᴰ
+- HT: FREQUENCE NOVELAS ᴴᴰ
+- HT: FUSION TV... ᴴᴰ
+- HT: GUADELOUPE 1ERE ᴴᴰ
+- HT: GUADELOUPE 4 TV ᴴᴰ
+- HT: GUYANE 1ERE ᴴᴰ
+- HT: HAITI NEWS TV ᴴᴰ
+- HT: HMI PROMZ NEWS ᴴᴰ
+- HT: ISLAND TV ᴴᴰ
+- HT: JUNO 7 TV ᴴᴰ
+- HT: KAJOU TV ᴴᴰ
+- HT: KANAVAL LAKAY ᴴᴰ
+- HT: MADRAS FM TV ᴴᴰ
+- HT: MARTINIQUE 1ERE ᴴᴰ
+- HT: NAGO TV ᴴᴰ
+- HT: NETALKOLE TV ᴴᴰ
+- HT: NOVELAS TV 1 ᴴᴰ
+- HT: NOVELAS TV 2 ᴴᴰ
+- HT: PASSION NOVELAS ᴴᴰ
+- HT: PLANET HAITI ᴴᴰ
+- HT: RTH2000 TV ᴴᴰ
+- HT: RTNH ᴴᴰ
+- HT: SCOOP TV ᴴᴰ
+- HT: SNL TELEVISION ᴴᴰ
+- HT: TELE 4VEH ᴴᴰ
+- HT: TELE 6 UNIVERS ᴴᴰ
+- HT: TELE CARAIBES ᴴᴰ
+- HT: TELE ECLAIR ᴴᴰ
+- HT: TELE GINEN ᴴᴰ
+- HT: TELE HIRONDELLE ᴴᴰ
+- HT: TELE KISKEYA ᴴᴰ
+- HT: TELE LOUANGE ᴴᴰ
+- HT: TELE METROPOLE ᴴᴰ
+- HT: TELE MONOPOLE ᴴᴰ
+- HT: TELE PACIFIC ᴴᴰ
+- HT: TELE PAM ᴴᴰ
+- HT: TELE PLURIEL ᴴᴰ
+- HT: TELE SIGNAL ᴴᴰ
+- HT: TELE SOLEIL. ᴴᴰ
+- HT: TELE SUPER STAR ᴴᴰ
+- HT: TELEMIX ᴴᴰ
+- HT: TMA CARAIBES ᴴᴰ
+- HT: TOTAL MIX SPORTS 1 ᴴᴰ
+- HT: TRACE BRASIL ᴴᴰ
+- HT: TRACE LATINA ᴴᴰ
+- HT: TRACE URBAN ᴴᴰ
+- HT: TRIPOTAY LAKAY ᴴᴰ
+- HT: TROPICAL GROOVE ᴴᴰ
+- HT: TROPIK TV ᴴᴰ
+- HT: TV5 MONDE ᴴᴰ
+- HT: TVA 30 ᴴᴰ
+- HT: VA STUDIO ᴴᴰ
 
 ### UK| PPV EVENT (62)
 
@@ -31641,131 +30929,6 @@ The published file is a supplement. It contains only channels the provider guide
 - IN-PREM: THILAKAN CINEMA HD-nn
 - IN-PREM: THRILLER CINEMA HD
 
-### US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ (60)
-
-- US: FOX (KRQEDT2) ALBUQUERQUE NEW MEXICO
-- US: FOX (WEVV2) OWENSBORO HD
-- US: FOX 10 XTRA HD [PHOENIX]
-- US: FOX 13 HD [ALBUQUERQUE]
-- US: FOX 13 HD [SEATTLE]
-- US: FOX 14 HD [JACKSON]
-- US: FOX 19 HD [CINCINNATI]
-- US: FOX 2 HD [SAN FRANCISCO]
-- US: FOX 21 HD [ASHEVILLE]
-- US: FOX 21 HD [GREENVILLE SC]
-- US: FOX 24 HD [FORT SMITH]
-- US: FOX 30 HD [MERIDIAN MS]
-- US: FOX 35 PLUS HD [ORLANDO]
-- US: FOX 41 HD [YAKIMA]
-- US: FOX 43 HD [HARRISBURG]
-- US: FOX 44 HD [EVANSVILLE]
-- US: FOX 46 HD [CHARLOTTE]
-- US: FOX 5 PLUS HD [WASHINGTON]
-- US: FOX 50 HD
-- US: FOX 51 HD [GAINESVILLE]
-- US: FOX 54 WXTX
-- US: FOX 56 WOLF HD
-- US: FOX 61 HD [HARTFORD]
-- US: FOX 62 HD [YOUNGSTOWN]
-- US: FOX 64 HD [PROVIDENCE]
-- US: FOX 7 HD [AUSTIN]
-- US: FOX 9 PLUS HD [MINNEAPOLIS]
-- US: FOX NET [ABILENE TX]
-- US: FOX NET [APLENA]
-- US: FOX NET [BINGHAMPTON NY]
-- US: FOX NET [CHARLES LA]
-- US: FOX NET [CHARLOTTESVILLE VA]
-- US: FOX NET [CLARKSBURG WV]
-- US: FOX NET [DOTHAN AL]
-- US: FOX NET [HARRISONBURG VA]
-- US: FOX NET [LUBBOCK TX]
-- US: FOX NET [MARQUETTE MI]
-- US: FOX NET [MEDFORD OR]
-- US: FOX NET [MINOT MD]
-- US: FOX NET [PANAMA CITY FL]
-- US: FOX NET [PARKERSBURG]
-- US: FOX NET [PRESQUE ISLE ME]
-- US: FOX NET [RAPID CITY]
-- US: FOX NET [SAN ANGELO TX]
-- US: FOX NET [SHERMAN TX]
-- US: FOX NET [WAUSAU]
-- US: FOX NET [WILMINGTON NC]
-- US: FOX SPORTS COLLEGE ATLANTIC HD
-- US: FOX SPORTS COLLEGE CENTRAL HD
-- US: FOX SPORTS COLLEGE PACIFIC HD
-- US: FOX SPORTS DEPORTES
-- US: FOX SPORTS KANSAS CITY HD
-- US: FOX SPORTS KANSAS CITY PL HD
-- US: FOX SPORTS NETBASE HD
-- US: FOX SPORTS OHIO HD
-- US: FOX SPORTS SOCCER HD
-- US: FOX SPORTS SOUTHWEST PL HD
-- US: FOX SPORTS SPORTSTIME OHIO HD
-- US: FOX SPORTS TENNESSEE HD
-- US: FOX SPORTS YES NETWORK HD
-
-### IT| DAZN VIP HD/4K (59)
-
-- ###### DAZN VIP HD/4K ######
-- IT: DAZN DIRETTA GOL EUROPA LEAGUE
-- IT: DAZN DIRETTA GOL EUROPA LEAGUE 4K
-- IT: DAZN DIRETTA GOL EUROPA LEAGUE HD
-- IT: DAZN DIRETTA GOL SERIE A
-- IT: DAZN DIRETTA GOL SERIE A 4K
-- IT: DAZN DIRETTA GOL SERIE A HD
-- IT: DAZN DIRETTA GOL SERIE B
-- IT: DAZN DIRETTA GOL SERIE B 4K
-- IT: DAZN DIRETTA GOL SERIE B HD
-- IT: DAZN NFL
-- IT: DAZN REDBULL 4K
-- IT: DAZN WEB 1
-- IT: DAZN WEB 1 4K
-- IT: DAZN WEB 1 HD
-- IT: DAZN WEB 10
-- IT: DAZN WEB 10 4K
-- IT: DAZN WEB 10 HD
-- IT: DAZN WEB 11
-- IT: DAZN WEB 11 4K
-- IT: DAZN WEB 11 HD
-- IT: DAZN WEB 12
-- IT: DAZN WEB 12 4K
-- IT: DAZN WEB 12 HD
-- IT: DAZN WEB 13
-- IT: DAZN WEB 13 4K
-- IT: DAZN WEB 13 HD
-- IT: DAZN WEB 14
-- IT: DAZN WEB 14 4K
-- IT: DAZN WEB 14 HD
-- IT: DAZN WEB 15
-- IT: DAZN WEB 15 4K
-- IT: DAZN WEB 15 HD
-- IT: DAZN WEB 2
-- IT: DAZN WEB 2 4K
-- IT: DAZN WEB 2 HD
-- IT: DAZN WEB 3
-- IT: DAZN WEB 3 4K
-- IT: DAZN WEB 3 HD
-- IT: DAZN WEB 4
-- IT: DAZN WEB 4 4K
-- IT: DAZN WEB 4 HD
-- IT: DAZN WEB 5
-- IT: DAZN WEB 5 4K
-- IT: DAZN WEB 5 HD
-- IT: DAZN WEB 6
-- IT: DAZN WEB 6 4K
-- IT: DAZN WEB 6 HD
-- IT: DAZN WEB 7
-- IT: DAZN WEB 7 4K
-- IT: DAZN WEB 7 HD
-- IT: DAZN WEB 8
-- IT: DAZN WEB 8 4K
-- IT: DAZN WEB 8 HD
-- IT: DAZN WEB 9
-- IT: DAZN WEB 9 4K
-- IT: DAZN WEB 9 HD
-- IT: DIRETTA PRO ELEVEN SPORTS
-- IT: VETRINA DAZN
-
 ### ASIA| 24/7 PAKISTAN (58)
 
 - ##### 24/7 PAKISTAN #####
@@ -31949,124 +31112,186 @@ The published file is a supplement. It contains only channels the provider guide
 - VD: U-CHANNEL TV
 - VD: ZOOMOO
 
-### US| LATIN UNIVISION ᴿᴬᵂ ⁶⁰ᶠᵖˢ (57)
+### KU| KURDISH GENERAL HD/4K (58)
 
-- ##### LATIN UNIVISION ᴿᴬᵂ ⁶⁰ᶠᵖˢ #####
-- AR: FAYETTEVILLE: UNIVISION 14 KWNL-CD ᴿᴬᵂ
-- AR: LITTLE ROCK: UNIVISION 20 KLRA-CD ᴿᴬᵂ
-- AZ: PHOENIX: UNIVISION 33 KTVW-DT ᴿᴬᵂ
-- AZ: TUCSON: UNIVISION 46 KUVE-DT ᴿᴬᵂ
-- AZ: YUMA: UNIVISION 7 KVYE ᴿᴬᵂ
-- CA: BAKERSFIELD: UNIVISION 39 KABE-CD ᴿᴬᵂ
-- CA: CHICO-REDDING: UNIVISION 27 KUCO-LD ᴿᴬᵂ
-- CA: EUREKA: UNIVISION 35 KEUV-LD ᴿᴬᵂ
-- CA: FRESNO-VISALIA: UNIVISION 21 KFTV ᴿᴬᵂ
-- CA: LOS ANGELES: UNIVISION 34 KMEX ᴿᴬᵂ
-- CA: MONTEREY-SALINAS: UNIVISION 67 KSMS ᴿᴬᵂ
-- CA: PALM SPRINGS: UNIVISION 41 KVER-CD ᴿᴬᵂ
-- CA: SACRAMENTO: UNIVISION 19 KUVS ᴿᴬᵂ
-- CA: SAN DIEGO: UNIVISION 17 KBNT-CD ᴿᴬᵂ
-- CA: SAN FRANCISCO: UNIVISION 14 KDTV-DT ᴿᴬᵂ
-- CA: SANTA BARBARA: UNIVISION 38 KPMR ᴿᴬᵂ
-- CO: COLORADO SPRINGS: UNIVISION 48 KVSN-DT ᴿᴬᵂ
-- CO: DENVER: UNIVISION 14 KCEC ᴿᴬᵂ
-- CT: HARTFORD-NEW HAVEN: UNIVISION 18 WUVN ᴿᴬᵂ
-- DC: WASHINGTON: UNIVISION 14 WFDC-DT ᴿᴬᵂ
-- FL: MIAMI-FORT LAUDERDALE: UNIVISION 23 WLTV-DT ᴿᴬᵂ
-- FL: ORLANDO: UNIVISION 43 WVEN-TV ᴿᴬᵂ
-- FL: PANAMA CITY: UNIVISION 20 WSDW-LD ᴿᴬᵂ
-- FL: TALLAHASSEE: UNIVISION 36 WXTL-LD ᴿᴬᵂ
-- FL: TAMPA: UNIVISION 50 WVEA ᴿᴬᵂ
-- GA: ATLANTA: UNIVISION 34 WUVG ᴿᴬᵂ
-- ID: BOISE: UNIVISION 34 KEVA-LD ᴿᴬᵂ
-- IL: CHICAGO: UNIVISION 66 WGBO ᴿᴬᵂ
-- IN: INDIANAPOLIS: UNIVISION 40 WHMB-TV ᴿᴬᵂ
-- IN: SOUTH BEND: UNIVISION 46 WHME-TV ᴿᴬᵂ
-- KS: WICHITA: UNIVISION 46 KDCU-DT ᴿᴬᵂ
-- MA: BOSTON: UNIVISION 66 WUNI ᴿᴬᵂ
-- MA: SPRINGFIELD: UNIVISION 43 WHTX-LD ᴿᴬᵂ
-- MN: MINNEAPOLIS-ST. PAUL: UNIVISION 21 WUMN-LD ᴿᴬᵂ
-- MO: KANSAS CITY: UNIVISION 14 KUKC-LD ᴿᴬᵂ
-- NC: RALEIGH-DURHAM: UNIVISION 40 WUVC-DT ᴿᴬᵂ
-- NM: ALBUQUERQUE-SANTA FE: UNIVISION 14 KLUZ ᴿᴬᵂ
-- NV: LAS VEGAS: UNIVISION 15 KINC ᴿᴬᵂ
-- NV: RENO: UNIVISION 27 KREN-TV ᴿᴬᵂ
-- NY: NEW YORK CITY: UNIVISION 41 WXTV ᴿᴬᵂ
-- OH: CLEVELAND: UNIVISION 61 (WQHS-DT) ᴿᴬᵂ
-- OH: COLUMBUS: UNIVISION 25 WXOH-LD ᴿᴬᵂ
-- OK: OKLAHOMA CITY: UNIVISION 36 KUOK-CD ᴿᴬᵂ
-- PA: PHILADELPHIA: UNIVISION 65 WUVP ᴿᴬᵂ
-- TX: AUSTIN: UNIVISION 62 KAKW-DT ᴿᴬᵂ
-- TX: CORPUS CHRISTI: UNIVISION 28 KORO ᴿᴬᵂ
-- TX: DALLAS-FORT WORTH: UNIVISION 23 KUVN-DT ᴿᴬᵂ
-- TX: EL PASO: UNIVISION KINT ᴿᴬᵂ
-- TX: HOUSTON: UNIVISION 45 KXLN ᴿᴬᵂ
-- TX: LAREDO: UNIVISION 27 KLDO-TV ᴿᴬᵂ
-- TX: MCALLEN-HARLINGEN: UNIVISION 48 KNVO ᴿᴬᵂ
-- TX: MIDLAND-ODESSA: UNIVISION 18 KUPB ᴿᴬᵂ
-- TX: SAN ANTONIO: UNIVISION 41 KWEX-DT ᴿᴬᵂ
-- UT: SALT LAKE CITY: UNIVISION 32 KUTH-DT ᴿᴬᵂ
-- WA: SEATTLE-BELLINGHAM: UNIVISION 12 KVOS-TV ᴿᴬᵂ
-- WA: YAKIMA: UNIVISION 2 KUNW-CD ᴿᴬᵂ
+- #### KURDISH GENERAL HD/4K ####
+- DVB-T: RAWSHAN HD
+- KU: A TV 4K
+- KU: ALLA 4K
+- KU: ANIMAL BOX
+- KU: ARYEN TV
+- KU: ASTERA DOCUMENTARY
+- KU: ASTERA FAMILY HD
+- KU: ASTERA MOVIES HD
+- KU: ASTERA SHOW HD
+- KU: BABOLY HD
+- KU: BANGAWAZ
+- KU: BASK 4K
+- KU: BEFRIN HD
+- KU: CIRA TV
+- KU: CIRA TV HD
+- KU: DERWAZE 4K
+- KU: DIMAN HD
+- KU: DUHOK TV
+- KU: ESRA HD
+- KU: Ezdan 4K
+- KU: ISHTAR TV 4K
+- KU: JIN TV HD
+- KU: KANI 4K
+- KU: KURDCINEMA ACTION HD2
+- KU: KURDCINEMA ACTION HD3
+- KU: KURDMAX HD KURMANJI
+- KU: KURDMAX HD SORANI
+- KU: KURDMAX SHOW HD
+- KU: KURDMAX SHOW HD SORANI
+- KU: LAWAN HD
+- KU: MED MUSIC TV
+- KU: MIHRAD
+- KU: MINARA TV
+- KU: MINHRAB HD
+- KU: NEW MAX BOX
+- KU: NOOR 4K
+- KU: ONE PLUS
+- KU: PESHANG HD
+- KU: RANYA HD
+- KU: RASAN HD
+- KU: RENG DOCUMENT HD
+- KU: RENG HD
+- KU: RONAHI 4K
+- KU: RUDWA HD
+- KU: SAHAR KURDI
+- KU: SAHAR TV
+- KU: SAUDI SUNNAH
+- KU: SHAR TV
+- KU: STERK TV
+- KU: TASAWF 4K
+- KU: U TV HD
+- KU: WALLA TV HD
+- KU: WELAT TV
+- KU: ZAGROS 24 HD
+- KU: ZAGROS TV 4K
+- KU: ZAXO 4K
+- KU: ZNAR 4K
 
-### AR| OSN ᶠ ᴴᴰ (56)
+### US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ (58)
 
-- ####### OSN ᶠ ᴴᴰ #######
-- OSN: ACTION ᶠ ᴴᴰ
-- OSN: ALFA AL SAFWA ᶠ ᴴᴰ
-- OSN: ALFA ALFANN ᶠ ᴴᴰ
-- OSN: ALFA ALYOUM ᶠ ᴴᴰ
-- OSN: ALFA CINEMA 1 ᶠ ᴴᴰ
-- OSN: ALFA CINEMA 2 ᶠ ᴴᴰ
-- OSN: ALFA MUSALSALAT 2 ᶠ ᴴᴰ
-- OSN: ALFA MUSALSALAT ᶠ ᴴᴰ
-- OSN: ALFA MUSIC NOW ᶠ ᴴᴰ
-- OSN: ANIMAL ᶠ ᴴᴰ
-- OSN: ART AFLAM 1 ᶠ ᴴᴰ
-- OSN: ART AFLAM 2 ᶠ ᴴᴰ
-- OSN: ART CINEMA ᶠ ᴴᴰ
-- OSN: ART HEKAYAT 1 ᶠ ᴴᴰ
-- OSN: ART HEKAYAT 2 ᶠ ᴴᴰ
-- OSN: CARTOON NETWORK ᶠ ᴴᴰ
-- OSN: COMEDY ᶠ ᴴᴰ
-- OSN: CRIME INVESTIGATION ᶠ ᴴᴰ
-- OSN: CRIME ᶠ ᴴᴰ
-- OSN: DISCOVERY ID ᶠ ᴴᴰ
-- OSN: DISCOVERY ᶠ ᴴᴰ
-- OSN: E! ᶠ ᴴᴰ
-- OSN: FAMILY ᶠ ᴴᴰ
-- OSN: FATAFEAT ᶠ ᴴᴰ
-- OSN: H2 ᶠ ᴴᴰ
-- OSN: HISTORY ᶠ ᴴᴰ
-- OSN: KIDS ZONE ᶠ ᴴᴰ
-- OSN: KIDS ᶠ ᴴᴰ
-- OSN: MEEZZE ᶠ ᴴᴰ
-- OSN: MOONBUG KIDS ᶠ ᴴᴰ
-- OSN: MOVIES HOLLYWOOD ᶠ ᴴᴰ
-- OSN: MOVIES PREMIERE ᶠ ᴴᴰ
-- OSN: NETFLIX ᶠ ᴴᴰ
-- OSN: NEWS ᶠ ᴴᴰ
-- OSN: NICK JR ᶠ ᴴᴰ
-- OSN: NICK TOON ᶠ ᴴᴰ
-- OSN: NICKELODEON ᶠ ᴴᴰ
-- OSN: NOW ᶠ ᴴᴰ
-- OSN: ON DEMAND ᶠ ᴴᴰ
-- OSN: PLAY CINEMA 1 ᶠ ᴴᴰ
-- OSN: PLAY CINEMA 2 ᶠ ᴴᴰ
-- OSN: PLAY CINEMA 3 ᶠ ᴴᴰ
-- OSN: PLAY CINEMA 4 ᶠ ᴴᴰ
-- OSN: PLAY MOVIES 1 ᶠ ᴴᴰ
-- OSN: PLAY MOVIES 2 ᶠ ᴴᴰ
-- OSN: PLAY MOVIES 3 ᶠ ᴴᴰ
-- OSN: PLAY MOVIES 4 ᶠ ᴴᴰ
-- OSN: SHOWCASE CLASSIC ᶠ ᴴᴰ
-- OSN: SHOWCASE ᶠ ᴴᴰ
-- OSN: TLC ᶠ ᴴᴰ
-- OSN: TV ONE ᶠ ᴴᴰ
-- OSN: WWE ᶠ ᴴᴰ
-- OSN: YAHALA AFLAM ᶠ ᴴᴰ
-- OSN: YAHALA BIL ARABI ᶠ ᴴᴰ
-- OSN: YAHALA ᶠ ᴴᴰ
+- US: FOX (KRQEDT2) ALBUQUERQUE NEW MEXICO
+- US: FOX 10 XTRA HD [PHOENIX]
+- US: FOX 13 HD [ALBUQUERQUE]
+- US: FOX 13 HD [SEATTLE]
+- US: FOX 14 HD [JACKSON]
+- US: FOX 19 HD [CINCINNATI]
+- US: FOX 2 HD [SAN FRANCISCO]
+- US: FOX 21 HD [ASHEVILLE]
+- US: FOX 21 HD [GREENVILLE SC]
+- US: FOX 24 HD [FORT SMITH]
+- US: FOX 30 HD [MERIDIAN MS]
+- US: FOX 35 PLUS HD [ORLANDO]
+- US: FOX 41 HD [YAKIMA]
+- US: FOX 43 HD [HARRISBURG]
+- US: FOX 44 HD [EVANSVILLE]
+- US: FOX 46 HD [CHARLOTTE]
+- US: FOX 5 PLUS HD [WASHINGTON]
+- US: FOX 50 HD
+- US: FOX 51 HD [GAINESVILLE]
+- US: FOX 56 WOLF HD
+- US: FOX 61 HD [HARTFORD]
+- US: FOX 62 HD [YOUNGSTOWN]
+- US: FOX 64 HD [PROVIDENCE]
+- US: FOX 7 HD [AUSTIN]
+- US: FOX 9 PLUS HD [MINNEAPOLIS]
+- US: FOX NET [ABILENE TX]
+- US: FOX NET [APLENA]
+- US: FOX NET [BINGHAMPTON NY]
+- US: FOX NET [CHARLES LA]
+- US: FOX NET [CHARLOTTESVILLE VA]
+- US: FOX NET [CLARKSBURG WV]
+- US: FOX NET [DOTHAN AL]
+- US: FOX NET [HARRISONBURG VA]
+- US: FOX NET [LUBBOCK TX]
+- US: FOX NET [MARQUETTE MI]
+- US: FOX NET [MEDFORD OR]
+- US: FOX NET [MINOT MD]
+- US: FOX NET [PANAMA CITY FL]
+- US: FOX NET [PARKERSBURG]
+- US: FOX NET [PRESQUE ISLE ME]
+- US: FOX NET [RAPID CITY]
+- US: FOX NET [SAN ANGELO TX]
+- US: FOX NET [SHERMAN TX]
+- US: FOX NET [WAUSAU]
+- US: FOX NET [WILMINGTON NC]
+- US: FOX SPORTS COLLEGE ATLANTIC HD
+- US: FOX SPORTS COLLEGE CENTRAL HD
+- US: FOX SPORTS COLLEGE PACIFIC HD
+- US: FOX SPORTS DEPORTES
+- US: FOX SPORTS KANSAS CITY HD
+- US: FOX SPORTS KANSAS CITY PL HD
+- US: FOX SPORTS NETBASE HD
+- US: FOX SPORTS OHIO HD
+- US: FOX SPORTS SOCCER HD
+- US: FOX SPORTS SOUTHWEST PL HD
+- US: FOX SPORTS SPORTSTIME OHIO HD
+- US: FOX SPORTS TENNESSEE HD
+- US: FOX SPORTS YES NETWORK HD
+
+### AR| ARABIC SPORT 4K ▶ رياضه ⚽️ (56)
+
+- ###### SPORT 4K ######
+- SPO: Abu Dhabi Sport TV 4K
+- SPO: Abu Dhabi Sport TV HD
+- SPO: Al Ahly TV 4K
+- SPO: Al Fajer 1 HD
+- SPO: Al Fajer 2 HD
+- SPO: Al Fajer 3 HD
+- SPO: Al Fajer 4 HD
+- SPO: Al Fajer 5 HD
+- SPO: Al Rabiaa Sport 4K
+- SPO: Al Rabiaa Sport HD
+- SPO: Bahrain Sport 1 4K
+- SPO: Bahrain Sport 2 4K (LIVE EVENT)
+- SPO: DIWAN SPORT 1 ◉ ᴴᴰ
+- SPO: DIWAN SPORT 2 ◉ ᴴᴰ
+- SPO: Dubai Racing 1 TV 4K
+- SPO: Dubai Racing 1 TV HD
+- SPO: Dubai Racing 2 4K
+- SPO: Dubai Racing 3 4K
+- SPO: Iraqia Sport 4K
+- SPO: Iraqia Sport HD
+- SPO: Jordan Sport 4K
+- SPO: Jordan Sport HD
+- SPO: Kuwait Sport 1 4K
+- SPO: Libya Sport 1 4K
+- SPO: Libya Sport 1 HD
+- SPO: Libya Sport 2 4K
+- SPO: Libya Sport 2 HD
+- SPO: Nile Sport
+- SPO: ON SPORT PLUS 4K
+- SPO: ON SPORT PLUS HD
+- SPO: Palestine Sport HD
+- SPO: PROGRAMME NATIONAL HD
+- SPO: Saudia Sport 1 4K
+- SPO: Saudia Sport 1 HD
+- SPO: Saudia Sport 2 4K
+- SPO: Saudia Sport 3 4K
+- SPO: Saudia Sport 3 HD
+- SPO: SHARJAH SPORT 2 4K
+- SPO: SHARJAH SPORT 4K
+- SPO: SHARJAH SPORT HD
+- SPO: SHOOF 3 4K
+- SPO: SPORT 1 ᴴᴰ
+- SPO: SPORT 1 ᴿᴬᵂ
+- SPO: SPORT 2 ᴴᴰ
+- SPO: SPORT 2 ᴿᴬᵂ
+- SPO: SPORT-5-ARABIC-EVENT
+- SPO: STC 1 ᴿᴬᵂ
+- SPO: STC 2 ᴿᴬᵂ
+- SPO: STC 3 ᴿᴬᵂ
+- SPO: STC 4 ᴿᴬᵂ
+- SPO: STC SPORT 1 GOBX ᴿᴬᵂ
+- SPO: STC SPORT 2 GOBX ᴿᴬᵂ
+- SPO: Yas Sport 4K
+- SPO: Yas Sport HD
+- SPO: Zamalek Sports
 
 ### DE| 24/7 PRIME VIDEO ᴿᴬᵂ (56)
 
@@ -32127,6 +31352,64 @@ The published file is a supplement. It contains only channels the provider guide
 - DE: UPLOAD ᴿᴬᵂ
 - DE: WE WERE LIARS ᴿᴬᵂ
 
+### AR| OSN ᶠ ᴴᴰ (55)
+
+- ####### OSN ᶠ ᴴᴰ #######
+- OSN: ACTION ᶠ ᴴᴰ
+- OSN: ALFA AL SAFWA ᶠ ᴴᴰ
+- OSN: ALFA ALFANN ᶠ ᴴᴰ
+- OSN: ALFA ALYOUM ᶠ ᴴᴰ
+- OSN: ALFA CINEMA 1 ᶠ ᴴᴰ
+- OSN: ALFA CINEMA 2 ᶠ ᴴᴰ
+- OSN: ALFA MUSALSALAT 2 ᶠ ᴴᴰ
+- OSN: ALFA MUSALSALAT ᶠ ᴴᴰ
+- OSN: ALFA MUSIC NOW ᶠ ᴴᴰ
+- OSN: ANIMAL ᶠ ᴴᴰ
+- OSN: ART AFLAM 1 ᶠ ᴴᴰ
+- OSN: ART AFLAM 2 ᶠ ᴴᴰ
+- OSN: ART CINEMA ᶠ ᴴᴰ
+- OSN: ART HEKAYAT 1 ᶠ ᴴᴰ
+- OSN: ART HEKAYAT 2 ᶠ ᴴᴰ
+- OSN: CARTOON NETWORK ᶠ ᴴᴰ
+- OSN: COMEDY ᶠ ᴴᴰ
+- OSN: CRIME INVESTIGATION ᶠ ᴴᴰ
+- OSN: CRIME ᶠ ᴴᴰ
+- OSN: DISCOVERY ID ᶠ ᴴᴰ
+- OSN: DISCOVERY ᶠ ᴴᴰ
+- OSN: E! ᶠ ᴴᴰ
+- OSN: FAMILY ᶠ ᴴᴰ
+- OSN: FATAFEAT ᶠ ᴴᴰ
+- OSN: H2 ᶠ ᴴᴰ
+- OSN: HISTORY ᶠ ᴴᴰ
+- OSN: KIDS ZONE ᶠ ᴴᴰ
+- OSN: KIDS ᶠ ᴴᴰ
+- OSN: MEEZZE ᶠ ᴴᴰ
+- OSN: MOONBUG KIDS ᶠ ᴴᴰ
+- OSN: MOVIES HOLLYWOOD ᶠ ᴴᴰ
+- OSN: MOVIES PREMIERE ᶠ ᴴᴰ
+- OSN: NETFLIX ᶠ ᴴᴰ
+- OSN: NEWS ᶠ ᴴᴰ
+- OSN: NICK JR ᶠ ᴴᴰ
+- OSN: NICK TOON ᶠ ᴴᴰ
+- OSN: NICKELODEON ᶠ ᴴᴰ
+- OSN: NOW ᶠ ᴴᴰ
+- OSN: ON DEMAND ᶠ ᴴᴰ
+- OSN: PLAY CINEMA 1 ᶠ ᴴᴰ
+- OSN: PLAY CINEMA 2 ᶠ ᴴᴰ
+- OSN: PLAY CINEMA 3 ᶠ ᴴᴰ
+- OSN: PLAY CINEMA 4 ᶠ ᴴᴰ
+- OSN: PLAY MOVIES 1 ᶠ ᴴᴰ
+- OSN: PLAY MOVIES 2 ᶠ ᴴᴰ
+- OSN: PLAY MOVIES 3 ᶠ ᴴᴰ
+- OSN: PLAY MOVIES 4 ᶠ ᴴᴰ
+- OSN: SHOWCASE CLASSIC ᶠ ᴴᴰ
+- OSN: SHOWCASE ᶠ ᴴᴰ
+- OSN: TLC ᶠ ᴴᴰ
+- OSN: TV ONE ᶠ ᴴᴰ
+- OSN: YAHALA AFLAM ᶠ ᴴᴰ
+- OSN: YAHALA BIL ARABI ᶠ ᴴᴰ
+- OSN: YAHALA ᶠ ᴴᴰ
+
 ### DE| 24/7 SKY GO FILME PPV 4K (55)
 
 - ##### SKY GO FILME PPV 4K #####
@@ -32185,64 +31468,6 @@ The published file is a supplement. It contains only channels the provider guide
 - DE: Sky Go Filme 9 4K
 - DE: Sky Go Filme Hitman 4K
 
-### MK| MACEDONIA ᴴᴰ/ᴿᴬᵂ (55)
-
-- ###### MACEDONIA VIP ######
-- MK: 24 VESTI HD
-- MK: ALSAT M HD
-- MK: ANIMAL PLANET [Multi-Sub]
-- MK: ARENA M1 PREMIUM
-- MK: ARENA M2 PREMIUM
-- MK: ARENA M3 PREMIUM
-- MK: BALKAN MUSIC HD
-- MK: CINEPLEX HD
-- MK: CINESTAR TV PREMIERE 1
-- MK: CINESTAR TV PREMIERE 2
-- MK: DISCOVERY CHANNEL [Multi-Sub]
-- MK: FILM BOX PLUS
-- MK: FOLK HD
-- MK: FOLK KLUB TV HD
-- MK: FOX HD
-- MK: FOX LIFE
-- MK: HBO 2 FHD
-- MK: HBO 3 FHD
-- MK: HBO FHD
-- MK: HOBBY LOV
-- MK: HUGO TV HD
-- MK: INTV AVSTRALIJA HD
-- MK: K3
-- MK: KAFANSKA HD
-- MK: KANAL 21 TV
-- MK: KANAL 5 PLUS HD
-- MK: KANAL 8
-- MK: KLAN MACEDONIA
-- MK: KOHA TV HD
-- MK: KTV KAVADARCI
-- MK: MAKEDONSKA TV
-- MK: MEGA BITOLA HD
-- MK: MPT 1 4K
-- MK: MPT 2 HD
-- MK: MPT 3
-- MK: NASHA TV
-- MK: O2 OHRID HD
-- MK: PLANETA TV HD
-- MK: ROMA TV
-- MK: RTV21 HD
-- MK: SKY FOLK HD
-- MK: SKYFOLK MK
-- MK: SPORTSKA TV
-- MK: SUTEL TV
-- MK: TLC
-- MK: TV 1000
-- MK: TV NOVA
-- MK: TV PLUS
-- MK: TV SONCE
-- MK: TV TERA BITOLA HD
-- MK: TV+ KUMANOVO
-- MK: TV2 GOSTIVAR
-- MK: VIASAT EXPLORE
-- MK: VIASAT HISTORY
-
 ### AR| BEIN SPORTS F ⚽ (54)
 
 - ####### beIN SP⚽RTS SD #######
@@ -32299,63 +31524,6 @@ The published file is a supplement. It contains only channels the provider guide
 - F: beIN SP⚽RTS GLOBAL ᴴᴰ
 - F: beIN SP⚽RTS NBA ᴴᴰ
 - F: beIN SP⚽RTS NEWS ᴴᴰ
-
-### ASIA| 24/7 INDIAN SERIES (54)
-
-- ##### 24/7 INDIAN SERIES #####
-- IN-PREM: AARYA HD
-- IN-PREM: AASHRAM HD
-- IN-PREM: ALT BALAJI HD
-- IN-PREM: AMAZON PRIME HD
-- IN-PREM: AMAZON PRIME HD.
-- IN-PREM: BAARISH HD
-- IN-PREM: BABBAR KA TABBAR HD.
-- IN-PREM: BREATH INTO THE SHADOWS HD
-- IN-PREM: BROKEN BUT BEAUTIFUL HD
-- IN-PREM: CHACHA VIDHAYAK HAIN HUMARE HD
-- IN-PREM: CHAHENGE TUMHE ITNA HD
-- IN-PREM: COLLEGE ROMANCE HD
-- IN-PREM: CRIMES AJ KAL HD
-- IN-PREM: CRUSHED HD
-- IN-PREM: DATE WITH SAIE HD
-- IN-PREM: DEHATI LADKE HD
-- IN-PREM: EK THI BEGUM HD
-- IN-PREM: EROSNOW HD.
-- IN-PREM: FARZI MUSHAIRA HD
-- IN-PREM: HAQ SE HD
-- IN-PREM: HELLO MINI HD
-- IN-PREM: HOME HD
-- IN-PREM: HOSTEL DAZE HD
-- IN-PREM: INSIDE EDGE HD
-- IN-PREM: ISHQ AAJ KAL HD
-- IN-PREM: JAMTARA - SABKA NUMDER AYEGA HD
-- IN-PREM: KARLE TU BHI MUHABBAT HD
-- IN-PREM: LAAKHON MEIN EK HD
-- IN-PREM: LAKHAN LEELA BHARGAVA HD
-- IN-PREM: MADE IN HEAVEN HD
-- IN-PREM: MAHARANI HD
-- IN-PREM: MERE PAPA HERO HIRALAL HD
-- IN-PREM: MIRZAPUR HD
-- IN-PREM: MUMBAI DIARIES HD
-- IN-PREM: MXPLAYER HD.
-- IN-PREM: NETFLIX HD.
-- IN-PREM: PHONE A FRIEND HD
-- IN-PREM: PHONE A FRIEND HD.
-- IN-PREM: POISION HD.
-- IN-PREM: POISON HD
-- IN-PREM: RANGBAAZ HD.
-- IN-PREM: ROOHANIYAT HD
-- IN-PREM: SACRED GAMES HD
-- IN-PREM: SELECTION DAY HD
-- IN-PREM: SONYLIV HD
-- IN-PREM: SUNFLOWERS HD.
-- IN-PREM: THE BROKEN NEWS HD.
-- IN-PREM: THE LEGEND OF HANUMAN HD
-- IN-PREM: THINKISTAN HD
-- IN-PREM: TUJHPE MAIN FIDA HD
-- IN-PREM: UP65 HD
-- IN-PREM: ZEE5 HD.
-- IN-PREM: ZINDABAD HD
 
 ### ASIA| 24/7 SINGER (54)
 
@@ -32414,63 +31582,6 @@ The published file is a supplement. It contains only channels the provider guide
 - IN-PREM: VISHAL DADLANI 4K
 - IN-PREM: ZUBEEN GARG 4K
 
-### KR| SOUTH KOREA (54)
-
-- ####### SOUTH KOREA #######
-- KR: ARIRANG (NA)
-- KR: ARTE
-- KR: BBS TV
-- KR: CCHANNEL
-- KR: CTS
-- KR: CTS (NA)
-- KR: EBS (NA)
-- KR: EBS 2 HD
-- KR: EBS E HD
-- KR: EBS FM HD
-- KR: EBS FM2 HD
-- KR: EBS I HD
-- KR: EBS KIDS HD
-- KR: EBS1 HD
-- KR: EBS2 HD
-- KR: EDAILY TV
-- KR: FGTV
-- KR: GCN
-- KR: GOOD TV
-- KR: GS MY SHOP
-- KR: GS SHOP
-- KR: HOME & SHOPPING
-- KR: HYUNDAI HMALL
-- KR: IM SHOPPING
-- KR: KBS WORLD (NA)
-- KR: KBS1 TV
-- KR: KBS2
-- KR: KCTV CH05
-- KR: KCTV CH07
-- KR: KCTV CH20
-- KR: KCTV CH21
-- KR: KFN TV
-- KR: KTV
-- KR: LOTTE HOMESHOPPING
-- KR: M20 TV
-- KR: MBC (NA)
-- KR: MBC SPORTS TV
-- KR: MBN (NA)
-- KR: MTN
-- KR: NATGEO (NA)
-- KR: NS HOME SHOPPING
-- KR: OBS GYEONGIN TV
-- KR: OBS W
-- KR: OCN TV
-- KR: R TOMATO TV
-- KR: RUTC TV
-- KR: SBS (NA)
-- KR: SBS PLUS (NA)
-- KR: TAN (NA)
-- KR: TVN (NA)
-- KR: TVN SPORT
-- KR: YES TV
-- KR: YTN (NA)
-
 ### NL| VIAPLAY PPV (53)
 
 - ##### VIAPLAY PPV #####
@@ -32526,6 +31637,61 @@ The published file is a supplement. It contains only channels the provider guide
 - NEXT | PREMIER LEAGUE NOTTINGHAM FOREST - BRIGHTON | Sat 05 Dec 18:20 CET (NL)
 - NL: VIAPLAY TV 24/7 ᴿᴬᵂ
 - NL: VIAPLAY TV+ 24/7 ᴿᴬᵂ
+
+### ASIA| 24/7 INDIAN SERIES (52)
+
+- ##### 24/7 INDIAN SERIES #####
+- IN-PREM: AARYA HD
+- IN-PREM: AASHRAM HD
+- IN-PREM: ALT BALAJI HD
+- IN-PREM: AMAZON PRIME HD
+- IN-PREM: AMAZON PRIME HD.
+- IN-PREM: BAARISH HD
+- IN-PREM: BABBAR KA TABBAR HD.
+- IN-PREM: BREATH INTO THE SHADOWS HD
+- IN-PREM: BROKEN BUT BEAUTIFUL HD
+- IN-PREM: CHACHA VIDHAYAK HAIN HUMARE HD
+- IN-PREM: CHAHENGE TUMHE ITNA HD
+- IN-PREM: COLLEGE ROMANCE HD
+- IN-PREM: CRUSHED HD
+- IN-PREM: DATE WITH SAIE HD
+- IN-PREM: DEHATI LADKE HD
+- IN-PREM: EK THI BEGUM HD
+- IN-PREM: EROSNOW HD.
+- IN-PREM: FARZI MUSHAIRA HD
+- IN-PREM: HAQ SE HD
+- IN-PREM: HELLO MINI HD
+- IN-PREM: HOME HD
+- IN-PREM: HOSTEL DAZE HD
+- IN-PREM: INSIDE EDGE HD
+- IN-PREM: JAMTARA - SABKA NUMDER AYEGA HD
+- IN-PREM: KARLE TU BHI MUHABBAT HD
+- IN-PREM: LAAKHON MEIN EK HD
+- IN-PREM: LAKHAN LEELA BHARGAVA HD
+- IN-PREM: MADE IN HEAVEN HD
+- IN-PREM: MAHARANI HD
+- IN-PREM: MERE PAPA HERO HIRALAL HD
+- IN-PREM: MIRZAPUR HD
+- IN-PREM: MUMBAI DIARIES HD
+- IN-PREM: MXPLAYER HD.
+- IN-PREM: NETFLIX HD.
+- IN-PREM: PHONE A FRIEND HD
+- IN-PREM: PHONE A FRIEND HD.
+- IN-PREM: POISION HD.
+- IN-PREM: POISON HD
+- IN-PREM: RANGBAAZ HD.
+- IN-PREM: ROOHANIYAT HD
+- IN-PREM: SACRED GAMES HD
+- IN-PREM: SELECTION DAY HD
+- IN-PREM: SONYLIV HD
+- IN-PREM: SUNFLOWERS HD.
+- IN-PREM: THE BROKEN NEWS HD.
+- IN-PREM: THE LEGEND OF HANUMAN HD
+- IN-PREM: THINKISTAN HD
+- IN-PREM: TUJHPE MAIN FIDA HD
+- IN-PREM: UP65 HD
+- IN-PREM: ZEE5 HD.
+- IN-PREM: ZINDABAD HD
 
 ### CA| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ (52)
 
@@ -32639,8 +31805,6 @@ The published file is a supplement. It contains only channels the provider guide
 ### CA| CANADA WEST PPV (51)
 
 - ####### CANADA WEST PPV #######
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | CA: CANADA WEST PPV 34
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | CA: CANADA WEST PPV 35
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | CA: CANADA WEST PPV 36
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | CA: CANADA WEST PPV 37
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | CA: CANADA WEST PPV 38
@@ -32656,13 +31820,13 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | CA: CANADA WEST PPV 48
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | CA: CANADA WEST PPV 49
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | CA: CANADA WEST PPV 50
+- ENDED | LET @ GMU BASKETBALL MEN | Fri 04 Dec 15:50 NST (CA) | 8K EXCLUSIVE |
 - ENDED | LET @ GMU BASKETBALL WOMEN | Fri 04 Dec 13:50 NST (CA) | 8K EXCLUSIVE |
 - LIVE | ALB @ MRU HOCKEY WOMEN | Fri 04 Dec 21:15 NST (CA) | 8K EXCLUSIVE | CA:
 - LIVE | CGY @ ALB BASKETBALL MEN | Fri 04 Dec 22:25 NST (CA) | 8K EXCLUSIVE |
 - LIVE | CGY @ ALB BASKETBALL WOMEN | Fri 04 Dec 20:25 NST (CA) | 8K EXCLUSIVE |
 - LIVE | CGY @ GMU HOCKEY MEN | Fri 04 Dec 21:20 NST (CA) | 8K EXCLUSIVE | CA:
 - LIVE | GMU @ CGY HOCKEY WOMEN | Fri 04 Dec 21:25 NST (CA) | 8K EXCLUSIVE | CA:
-- LIVE | LET @ GMU BASKETBALL MEN | Fri 04 Dec 15:50 NST (CA) | 8K EXCLUSIVE |
 - LIVE | MAN @ BDN BASKETBALL MEN | Fri 04 Dec 21:20 NST (CA) | 8K EXCLUSIVE |
 - LIVE | MAN @ BDN BASKETBALL WOMEN | Fri 04 Dec 19:20 NST (CA) | 8K EXCLUSIVE |
 - LIVE | MAN @ UBC HOCKEY WOMEN | Fri 04 Dec 22:25 NST (CA) | 8K EXCLUSIVE | CA:
@@ -32680,6 +31844,7 @@ The published file is a supplement. It contains only channels the provider guide
 - LIVE | UFV @ UNBC BASKETBALL MEN | Fri 04 Dec 23:20 NST (CA) | 8K EXCLUSIVE |
 - LIVE | UFV @ UNBC BASKETBALL WOMEN | Fri 04 Dec 21:20 NST (CA) | 8K EXCLUSIVE |
 - NEXT | ALB @ MRU HOCKEY MEN | Sat 05 Dec 19:15 NST (CA) | 8K EXCLUSIVE | CA:
+- NEXT | CGY @ ALB BASKETBALL WOMEN | Sat 05 Dec 19:25 NST (CA) | 8K EXCLUSIVE |
 - NEXT | CGY @ GMU HOCKEY WOMEN | Sat 05 Dec 19:20 NST (CA) | 8K EXCLUSIVE | CA:
 - NEXT | GMU @ CGY HOCKEY MEN | Sat 05 Dec 19:25 NST (CA) | 8K EXCLUSIVE | CA:
 - NEXT | LET @ GMU BASKETBALL MEN | Sat 05 Dec 19:20 NST (CA) | 8K EXCLUSIVE |
@@ -32688,6 +31853,7 @@ The published file is a supplement. It contains only channels the provider guide
 - NEXT | MAN @ UBC HOCKEY WOMEN | Sat 05 Dec 18:25 NST (CA) | 8K EXCLUSIVE | CA:
 - NEXT | REG @ MRU BASKETBALL WOMEN | Sat 05 Dec 19:15 NST (CA) | 8K EXCLUSIVE |
 - NEXT | SSK @ WPG BASKETBALL WOMEN | Sat 05 Dec 18:30 NST (CA) | 8K EXCLUSIVE |
+- NEXT | TRU @ UBCO BASKETBALL WOMEN | Sat 05 Dec 19:30 NST (CA) | 8K EXCLUSIVE |
 - NEXT | UBC @ MAN HOCKEY MEN | Sat 05 Dec 15:20 NST (CA) | 8K EXCLUSIVE | CA:
 
 ### CA| DAZN PPV (51)
@@ -33716,6 +32882,60 @@ The published file is a supplement. It contains only channels the provider guide
 - NEXT | SERIE B - SAE SCIENTIFICA-SOEVIS LEGNANO KNIGHTS VS MONCADA ENERGY
 - NEXT | SERIE B - VIRTUS ROMA GVM VS SKILLS4U NAPOLI EST | Sat 05 Dec 20:45 CET
 
+### MK| MACEDONIA ᴴᴰ/ᴿᴬᵂ (51)
+
+- ###### MACEDONIA VIP ######
+- MK: 24 VESTI HD
+- MK: ALSAT M HD
+- MK: ANIMAL PLANET [Multi-Sub]
+- MK: ARENA M1 PREMIUM
+- MK: ARENA M2 PREMIUM
+- MK: ARENA M3 PREMIUM
+- MK: BALKAN MUSIC HD
+- MK: CINEPLEX HD
+- MK: CINESTAR TV PREMIERE 1
+- MK: CINESTAR TV PREMIERE 2
+- MK: DISCOVERY CHANNEL [Multi-Sub]
+- MK: FILM BOX PLUS
+- MK: FOLK HD
+- MK: FOX HD
+- MK: FOX LIFE
+- MK: HBO 2 FHD
+- MK: HBO 3 FHD
+- MK: HBO FHD
+- MK: HOBBY LOV
+- MK: HUGO TV HD
+- MK: INTV AVSTRALIJA HD
+- MK: K3
+- MK: KAFANSKA HD
+- MK: KANAL 21 TV
+- MK: KANAL 5 PLUS HD
+- MK: KANAL 8
+- MK: MAKEDONSKA TV
+- MK: MEGA BITOLA HD
+- MK: MPT 1 4K
+- MK: MPT 2 HD
+- MK: MPT 3
+- MK: NASHA TV
+- MK: O2 OHRID HD
+- MK: PLANETA TV HD
+- MK: ROMA TV
+- MK: RTV21 HD
+- MK: SKY FOLK HD
+- MK: SKYFOLK MK
+- MK: SPORTSKA TV
+- MK: SUTEL TV
+- MK: TLC
+- MK: TV 1000
+- MK: TV NOVA
+- MK: TV PLUS
+- MK: TV SONCE
+- MK: TV TERA BITOLA HD
+- MK: TV+ KUMANOVO
+- MK: TV2 GOSTIVAR
+- MK: VIASAT EXPLORE
+- MK: VIASAT HISTORY
+
 ### MX| DISNEY+ PPV (51)
 
 - ####### DISNEY+ PPV #######
@@ -34127,6 +33347,7 @@ The published file is a supplement. It contains only channels the provider guide
 - ENDED | VIAPLAY VINTER HOPP (M) STORBAKKE | Fri 04 Dec 17:50 CET (NO) | 8K
 - ENDED | VIAPLAY VINTER VERDENSCUPEN PÅ SKØYTER | Fri 04 Dec 18:50 CET (NO) | 8K
 - LIVE | DP WORLD TOUR AUSTRALIAN OPEN | Sat 05 Dec 02:00 CET (NO) | 8K EXCLUSIVE
+- LIVE | NHL ANAHEIM - SEATTLE | Sat 05 Dec 04:05 CET (NO) | 8K EXCLUSIVE | NO:
 - LIVE | NHL NY ISLANDERS - SAN JOSE | Sat 05 Dec 01:00 CET (NO) | 8K EXCLUSIVE |
 - LIVE | NHL ST. LOUIS - CHICAGO | Sat 05 Dec 02:05 CET (NO) | 8K EXCLUSIVE | NO:
 - LIVE | NHL VANCOUVER - BUFFALO | Sat 05 Dec 03:05 CET (NO) | 8K EXCLUSIVE | NO:
@@ -34140,7 +33361,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NEXT | FORMEL 1 TIMING | Sat 05 Dec 11:30 CET (NO) | 8K EXCLUSIVE | NO: VIAPLAY
 - NEXT | FORMEL 1 TRACK POSITIONING | Sat 05 Dec 11:30 CET (NO) | 8K EXCLUSIVE |
 - NEXT | GRAN TURISMO WORLD SERIES TOKYO | Sat 05 Dec 09:00 CET (NO) | 8K
-- NEXT | NHL ANAHEIM - SEATTLE | Sat 05 Dec 04:05 CET (NO) | 8K EXCLUSIVE | NO:
 - NEXT | PREMIER LEAGUE CHELSEA - LIVERPOOL | Sat 05 Dec 12:45 CET (NO) | 8K
 - NEXT | VIAPLAY VINTER FREESKI (K/M) BIG AIR | Sat 05 Dec 06:25 CET (NO) | 8K
 - NEXT | VIAPLAY VINTER HOPP (K) STORBAKKE | Sat 05 Dec 12:30 CET (NO) | 8K
@@ -34526,60 +33746,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NEXT | MORA IK - LEKSANDS IF | Sat 05 Dec 20:15 CET (SE) | 8K EXCLUSIVE | SE:
 - NEXT | RÖGLE BK - BRYNÄS IF | Sat 05 Dec 17:45 CET (SE) | 8K EXCLUSIVE | SE:
 
-### US| 24/7 DISNEY+ ᴿᴬᵂ ⁶⁰ᶠᵖˢ (51)
-
-- ### 24/7 DISNEY+ ᴿᴬᵂ ⁶⁰ᶠᵖˢ ###
-- US: A THOUSAND BLOWS ᴿᴬᵂ
-- US: AGATHA ALL ALONG ᴿᴬᵂ
-- US: AHSOKA ᴿᴬᵂ
-- US: AMERICAN BORN CHINESE ᴿᴬᵂ
-- US: ANDOR ᴿᴬᵂ
-- US: BAYMAX ᴿᴬᵂ
-- US: BULLET BULLET ᴿᴬᵂ
-- US: CARS ON THE ROAD ᴿᴬᵂ
-- US: CROSSOVER ᴿᴬᵂ
-- US: CULPRITS ᴿᴬᵂ
-- US: DAREDEVIL BORN AGAIN ᴿᴬᵂ
-- US: EYES OF WAKANDA ᴿᴬᵂ
-- US: GOOSEBUMPS ᴿᴬᵂ
-- US: HAWKEYE ᴿᴬᵂ
-- US: HYPER KNIFE ᴿᴬᵂ
-- US: ICE AGE SCRAT TALES ᴿᴬᵂ
-- US: IRONHEART ᴿᴬᵂ
-- US: IWAJU ᴿᴬᵂ
-- US: LOKI ᴿᴬᵂ
-- US: MARVEL STUDIOS LEGENDS ᴿᴬᵂ
-- US: MARVEL ZOMBIES ᴿᴬᵂ
-- US: MONSTERS AT WORK ᴿᴬᵂ
-- US: MOON KNIGHT ᴿᴬᵂ
-- US: MS MARVEL ᴿᴬᵂ
-- US: NATIONAL TREASURE EDGE OF HISTORY ᴿᴬᵂ
-- US: OBI-WAN KENOBI ᴿᴬᵂ
-- US: PERCY JACKSON AND THE OLYMPIANS ᴿᴬᵂ
-- US: RENEGADE NELL ᴿᴬᵂ
-- US: RIVALS ᴿᴬᵂ
-- US: SECRET INVASION ᴿᴬᵂ
-- US: SHARDLAKE ᴿᴬᵂ
-- US: SHE-HULK ATTORNEY AT LAW ᴿᴬᵂ
-- US: STAR WARS SKELETON CREW ᴿᴬᵂ
-- US: STAR WARS TALES OF THE EMPIRE ᴿᴬᵂ
-- US: STAR WARS THE BAD BATCH ᴿᴬᵂ
-- US: STAR WARS THE CLONE WARS ᴿᴬᵂ
-- US: STAR WARS VISIONS ᴿᴬᵂ
-- US: STAR WARS YOUNG JEDI ADVENTURES ᴿᴬᵂ
-- US: THE ACOLYTE ᴿᴬᵂ
-- US: THE BOOK OF BOBA FETT ᴿᴬᵂ
-- US: THE BRESLAU MURDERS ᴿᴬᵂ
-- US: THE CLEARING ᴿᴬᵂ
-- US: THE FALCON AND THE WINTER SOLDIER ᴿᴬᵂ
-- US: THE FULL MONTY ᴿᴬᵂ
-- US: THE MANDALORIAN ᴿᴬᵂ
-- US: THE SANTA CLAUSES ᴿᴬᵂ
-- US: WANDAVISION ᴿᴬᵂ
-- US: WHAT IF... ᴿᴬᵂ
-- US: X-MEN 97 ᴿᴬᵂ
-- US: YOUR FRIENDLY NEIGHBORHOOD SPIDER-MAN ᴿᴬᵂ
-
 ### US| FIFA+ PPV (51)
 
 - ####### FIFA+ PPV #######
@@ -34904,60 +34070,6 @@ The published file is a supplement. It contains only channels the provider guide
 - TBD vs TBD @ Dec 4 20:00 PM - Ischgl Trophy :Tennis 03
 - Thiem, Dominic vs Fognini, Fabio @ Dec 4 19:00 PM - Ischgl Trophy :Tennis 01
 
-### US| WNBA PPV ⁽ᴮᴷ⁾ (51)
-
-- ####### WNBA PPV ⁽ᴮᴷ⁾ #######
-- US (WNBA 01) | Atlanta Dream at Golden State Valkyries (2026-11-01 00:00:00)
-- US (WNBA 02) | (2098-12-31 13:00:01)
-- US (WNBA 03) | (2098-12-31 13:00:02)
-- US (WNBA 04) | (2098-12-31 13:00:03)
-- US (WNBA 05) | (2098-12-31 13:00:04)
-- US (WNBA 06) | (2098-12-31 13:00:05)
-- US (WNBA 07) | (2098-12-31 13:00:06)
-- US (WNBA 08) | (2098-12-31 13:00:07)
-- US (WNBA 09) | (2098-12-31 13:00:08)
-- US (WNBA 10) | (2098-12-31 13:00:09)
-- US (WNBA 11) | (2098-12-31 13:00:10)
-- US (WNBA 12) | (2098-12-31 13:00:11)
-- US (WNBA 13) | (2098-12-31 13:00:12)
-- US (WNBA 14) | (2098-12-31 13:00:13)
-- US (WNBA 15) | (2098-12-31 13:00:14)
-- US (WNBA 16) | (2098-12-31 13:00:15)
-- US (WNBA 17) | (2098-12-31 13:00:16)
-- US (WNBA 18) | (2098-12-31 13:00:17)
-- US (WNBA 19) | (2098-12-31 13:00:18)
-- US (WNBA 20) | (2098-12-31 13:00:19)
-- US (WNBA 21) | (2098-12-31 13:00:20)
-- US (WNBA 22) | (2098-12-31 13:00:21)
-- US (WNBA 23) | (2098-12-31 13:00:22)
-- US (WNBA 24) | (2098-12-31 13:00:23)
-- US (WNBA 25) | (2098-12-31 13:00:24)
-- US (WNBA 26) | (2098-12-31 13:00:25)
-- US (WNBA 27) | (2098-12-31 13:00:26)
-- US (WNBA 28) | (2098-12-31 13:00:27)
-- US (WNBA 29) | (2098-12-31 13:00:28)
-- US (WNBA 30) | (2098-12-31 13:00:29)
-- US (WNBA 31) | (2098-12-31 13:00:30)
-- US (WNBA 32) | (2098-12-31 13:00:31)
-- US (WNBA 33) | (2098-12-31 13:00:32)
-- US (WNBA 34) | (2098-12-31 13:00:33)
-- US (WNBA 35) | (2098-12-31 13:00:34)
-- US (WNBA 36) | (2098-12-31 13:00:35)
-- US (WNBA 37) | (2098-12-31 13:00:36)
-- US (WNBA 38) | (2098-12-31 13:00:37)
-- US (WNBA 39) | (2098-12-31 13:00:38)
-- US (WNBA 40) | (2098-12-31 13:00:39)
-- US (WNBA 41) | (2098-12-31 13:00:40)
-- US (WNBA 42) | (2098-12-31 13:00:41)
-- US (WNBA 43) | (2098-12-31 13:00:42)
-- US (WNBA 44) | (2098-12-31 13:00:43)
-- US (WNBA 45) | (2098-12-31 13:00:44)
-- US (WNBA 46) | (2098-12-31 13:00:45)
-- US (WNBA 47) | (2098-12-31 13:00:46)
-- US (WNBA 48) | (2098-12-31 13:00:47)
-- US (WNBA 49) | (2098-12-31 13:00:48)
-- US (WNBA 50) | (2098-12-31 13:00:49)
-
 ### AR| OSN ᴮᴱ ᴴᴰ (50)
 
 - ####### OSN ᴴᴰ #######
@@ -35170,59 +34282,6 @@ The published file is a supplement. It contains only channels the provider guide
 - US: SPECTRUM XCAST 3 ᴴᴰ
 - US: SPECTRUM XCAST ᴴᴰ
 
-### VI| VIETNAM (50)
-
-- #### VIETNAM ####
-- VN: ANIMAL PLANET HD
-- VN: ARIRANG
-- VN: BABY FIRST HD
-- VN: BBC EARTH HD
-- VN: BBC NEWS
-- VN: BEN TRE
-- VN: CAN THO
-- VN: CHANNEL V HD
-- VN: DISCOVERY HD
-- VN: DW HD
-- VN: FRANCE 24
-- VN: HA NOI TV 1 HD
-- VN: HAI DUONG
-- VN: HAI PHONG HD
-- VN: HGTV
-- VN: HITS
-- VN: HON VIET TV
-- VN: HTV1 HD
-- VN: HTV2 HD
-- VN: HTV3 HD
-- VN: HTVC CA NHẠC
-- VN: HTVC GIA DINH
-- VN: HTVC+
-- VN: KBS WORLD
-- VN: KIX HD
-- VN: KON TUM
-- VN: NATIONAL GEOGRAPHIC HD
-- VN: NHK
-- VN: PHIM 24H
-- VN: PHU THO HD
-- VN: PLANET EARTH HD
-- VN: S CHANNEL
-- VN: SBTN
-- VN: SCTV6 -Fim360
-- VN: TV VIET
-- VN: TV5 MONDE
-- VN: VGN TV
-- VN: VIEN THAO TV
-- VN: VIET TV NETWORK
-- VN: VIETFACE TV
-- VN: VINH LONG 1 HD
-- VN: VTV 1 HD
-- VN: VTV 3
-- VN: VTV2 HD
-- VN: VTV3 HD
-- VN: VTV5 HD
-- VN: VTV6 HD
-- VN: VTV9 HD
-- VN: YEN BAI
-
 ### JP| JAPAN HD/4K (49)
 
 - ##### JAPAN #####
@@ -35274,58 +34333,6 @@ The published file is a supplement. It contains only channels the provider guide
 - JP: WOWOW LIVE (PRIMEHOME)
 - JP: WOWOW PRIME (PRIMEHOME)
 - JP: YTV (PRIMEHOME)
-
-### LA| COLOMBIA (49)
-
-- CO: AMORDISCO TV
-- CO: BUENÍSIMA RADIO TV
-- CO: CABLE NOTICIAS
-- CO: CANAL C
-- CO: CANAL CAPITAL
-- CO: CANAL TRO HD
-- CO: CANAL UNO HD
-- CO: CANAL2
-- CO: CARACOL INTERNATIONAL
-- CO: CITY TV
-- CO: CLARO CINEMA
-- CO: CLARO SPORTS
-- CO: CLARO SPORTS 2 COLOMBIA
-- CO: CLARO SPORTS HD
-- CO: CLARO-ESPN2
-- CO: CLARO-ESPN3
-- CO: CLARO-FOX SPORTS 3
-- CO: CLARO-FOX SPORTS 3 MX
-- CO: COSMOVISION HD
-- CO: DIRECTV SPORTS 1
-- CO: DIRECTV SPORTS 2
-- CO: DISCOVERY CHANNEL HD
-- CO: EL SEMBRADOR HD
-- CO: FOX SPORTS 1 COLOMBIA HD
-- CO: FOX SPORTS 2 COLOMBIA HD
-- CO: FOX SPORTS 3 COLOMBIA HD
-- CO: ME GUSTA HD
-- CO: NTN 24
-- CO: RCN INTERNACIONAL
-- CO: RCN NOVELAS
-- CO: RELAXING VIBES
-- CO: SENAL COLOMBIA HD
-- CO: SENAL HD
-- CO: SENAL INSTITUCIONAL HD
-- CO: SONY TV
-- CO: SURAM TV
-- CO: TELE MÚSICA
-- CO: TELEAMIGA HD
-- CO: TELEANTOQUIA
-- CO: TELECARIBE
-- CO: TELEISLAS HD
-- CO: TELEPACIFICO
-- CO: TROPICALES
-- CO: WIN SPORTS
-- CO: WIN SPORTS 1
-- CO: WIN SPORTS 2
-- CO: WIN SPORTS 3
-- CO: WIN SPORTS PLUS HD
-- CO: ZOOM HD
 
 ### IL| HEBREW CELLCOM TV VIP (48)
 
@@ -35528,6 +34535,56 @@ The published file is a supplement. It contains only channels the provider guide
 - ES: NETFLIX TELEVISION ᴿᴬᵂ
 - ES: NETFLIX THRILLER ᴿᴬᵂ
 
+### VI| VIETNAM (47)
+
+- #### VIETNAM ####
+- VN: ANIMAL PLANET HD
+- VN: ARIRANG
+- VN: BABY FIRST HD
+- VN: BBC EARTH HD
+- VN: BBC NEWS
+- VN: BEN TRE
+- VN: CAN THO
+- VN: CHANNEL V HD
+- VN: DISCOVERY HD
+- VN: DW HD
+- VN: FRANCE 24
+- VN: HA NOI TV 1 HD
+- VN: HAI DUONG
+- VN: HAI PHONG HD
+- VN: HGTV
+- VN: HITS
+- VN: HON VIET TV
+- VN: HTV1 HD
+- VN: HTV2 HD
+- VN: HTV3 HD
+- VN: HTVC CA NHẠC
+- VN: HTVC GIA DINH
+- VN: HTVC+
+- VN: NATIONAL GEOGRAPHIC HD
+- VN: NHK
+- VN: PHIM 24H
+- VN: PHU THO HD
+- VN: PLANET EARTH HD
+- VN: S CHANNEL
+- VN: SBTN
+- VN: SCTV6 -Fim360
+- VN: TV VIET
+- VN: TV5 MONDE
+- VN: VGN TV
+- VN: VIEN THAO TV
+- VN: VIET TV NETWORK
+- VN: VIETFACE TV
+- VN: VINH LONG 1 HD
+- VN: VTV 1 HD
+- VN: VTV 3
+- VN: VTV2 HD
+- VN: VTV3 HD
+- VN: VTV5 HD
+- VN: VTV6 HD
+- VN: VTV9 HD
+- VN: YEN BAI
+
 ### 4K| 24/7 ᵁᴴᴰ ³⁸⁴⁰ᴾ (46)
 
 - ### ARABIC 24/7 4K UHD 3840P ###
@@ -35724,55 +34781,6 @@ The published file is a supplement. It contains only channels the provider guide
 - TR VIP: TIVIBU SPOR 3 4K
 - TR VIP: TRT SPOR YıLDıZ HD+
 
-### UK| UKRAINE HD/4K (46)
-
-- #### UKRAINE HD/4K ####
-- UA: 1PLUS1
-- UA: 1PLUS1 INTERNATIONAL
-- UA: 2 2
-- UA: 2PLUS2
-- UA: 5KANAL UKRAINA
-- UA: 7 KANAL HD
-- UA: ATR HD
-- UA: ENTERFILM
-- UA: ESPRESOTV
-- UA: EURO HD
-- UA: H 1 PUBLIC
-- UA: ICTV
-- UA: INDIGO
-- UA: INTER
-- UA: K1
-- UA: K2
-- UA: KRT
-- UA: KVARTAL TV
-- UA: M1
-- UA: M2
-- UA: MAXXI TV
-- UA: MEGA
-- UA: MILADY TELEVISION
-- UA: NEWS NETWORK
-- UA: NIKI KIDS
-- UA: NLOTV
-- UA: NOVY KANAL
-- UA: PESHIY
-- UA: RADA
-- UA: SETANTA SPORT 4K
-- UA: SETANTA SPORT PLUS 4K
-- UA: SHANT MUSIC HD
-- UA: SHANT NEWS HD
-- UA: SONCE TV
-- UA: SPORT 1
-- UA: SPORT 2
-- UA: STB
-- UA: TET
-- UA: TYSA 1
-- UA: UA TV
-- UA: UKRAINA
-- UA: UNIAN TV
-- UA: VINTAGE TV
-- UA: X SPORT
-- UA: ZOOM
-
 ### US| PPV EVENT (46)
 
 - Boxing 05 : Canelo vs Mbilli UK 2:00pm
@@ -35870,101 +34878,149 @@ The published file is a supplement. It contains only channels the provider guide
 - IL: PARTNER TV WALLA + ᴴᴰ
 - IL: PARTNER TV ZOOM TOON ᴴᴰ
 
-### MA| MALAYSIA (45)
+### KR| SOUTH KOREA (45)
 
-- #### MALAYSIA ####
-- MY: ANIMAL PLANET HD [ASTRO]
-- MY: AOD 351 [ASTRO]
-- MY: AOD 352 [ASTRO]
-- MY: AOD 353 [ASTRO]
-- MY: ASIAN FOOD CHANNEL
-- MY: ASTRO SUPERSPORTS 1 HD [SP]
-- MY: ASTRO SUPERSPORTS 4 HD [SP]
-- MY: AURA [ASTRO]
-- MY: AWANI [ASTRO]
-- MY: AXN HD [ASTRO]
-- MY: BERNAMA NEWS [H]
-- MY: CELESTIAL CLASSIC MOVIES [ASTRO]
-- MY: CGTN [ASTRO]
-- MY: CINEMAX HD [ASTRO]
-- MY: CNA [ASTRO]
-- MY: CRICKET [SP]
-- MY: CRIME INVESTIGATION HD [ASTRO]
-- MY: CTI ASIA [ASTRO]
-- MY: DISCOVERY ASIA [ASTRO]
-- MY: DISCOVERY HD [ASTRO]
-- MY: DISCOVERY SCI HD [ASTRO]
-- MY: DISNEY JUNIOR [ASTRO]
-- MY: DMAX HD [ASTRO]
-- MY: FOOD NETWORK HD [ASTRO]
-- MY: HISTORY HD [ASTRO]
-- MY: HITS MOVIES [ASTRO]
-- MY: HUB PREMIER 1 HD [SP]
-- MY: iQIYI HD [ASTRO]
-- MY: NICKELODEON [H]
-- MY: OASIS HD [ASTRO]
-- MY: Oh!K HD [ASTRO]
-- MY: ONE HD [ASTRO]
-- MY: RANIA [ASTRO]
-- MY: RUGBY PASS TV [ASTRO]
-- MY: STAR VIJAY HD APAC [ASTRO]
-- MY: SUN TV HD APAC [ASTRO]
-- MY: TLC HD [ASTRO]
-- MY: TVB E-NEWS [ASTRO]
-- MY: TVB JADE [ASTRO]
-- MY: TVN [H]
-- MY: TVN MOVIES [H]
-- MY: WWE NETWORK [ASTRO]
-- MY: XIAO TAI YANG [H]
-- MY: ZEE TAMIL HD APAC [ASTRO]
+- ####### SOUTH KOREA #######
+- KR: ARIRANG (NA)
+- KR: ARTE
+- KR: BBS TV
+- KR: CCHANNEL
+- KR: CTS
+- KR: CTS (NA)
+- KR: EBS (NA)
+- KR: EBS 2 HD
+- KR: EBS E HD
+- KR: EBS FM HD
+- KR: EBS FM2 HD
+- KR: EBS I HD
+- KR: EBS KIDS HD
+- KR: EBS1 HD
+- KR: EBS2 HD
+- KR: EDAILY TV
+- KR: FGTV
+- KR: GCN
+- KR: GOOD TV
+- KR: GS MY SHOP
+- KR: GS SHOP
+- KR: HOME & SHOPPING
+- KR: HYUNDAI HMALL
+- KR: IM SHOPPING
+- KR: LOTTE HOMESHOPPING
+- KR: M20 TV
+- KR: MBC (NA)
+- KR: MBC SPORTS TV
+- KR: MBN (NA)
+- KR: MTN
+- KR: NATGEO (NA)
+- KR: NS HOME SHOPPING
+- KR: OBS GYEONGIN TV
+- KR: OBS W
+- KR: OCN TV
+- KR: R TOMATO TV
+- KR: RUTC TV
+- KR: SBS (NA)
+- KR: SBS PLUS (NA)
+- KR: TAN (NA)
+- KR: TVN (NA)
+- KR: TVN SPORT
+- KR: YES TV
+- KR: YTN (NA)
 
-### SU| SURINAME 4K (45)
+### UK| UKRAINE HD/4K (45)
 
-- ###### SURINAME ######
-- SU: PREMIUM+ 1EN1 IS 3 4K
-- SU: PREMIUM+ AAN DE POORT BIJ 4K
-- SU: PREMIUM+ APTIJT 4K
-- SU: PREMIUM+ BEETE HUWE PAL AAJ AUR KAL 4K
-- SU: PREMIUM+ BEST OF ARJIT SINGH 4K
-- SU: PREMIUM+ BOLLYWOOD SONGS 4K
-- SU: PREMIUM+ BORN TO BE A STAR 4K
-- SU: PREMIUM+ COMEDY SHOW 4K
-- SU: PREMIUM+ CRIME MOVIES 4K
-- SU: PREMIUM+ DEDE TORI 4K
-- SU: PREMIUM+ ENTERTAINMENT 4K
-- SU: PREMIUM+ FANTASY MOVIES 4K
-- SU: PREMIUM+ HUNGAMA SERIES 4K
-- SU: PREMIUM+ IN DE KEUKEN 4K
-- SU: PREMIUM+ INDIANS ABROAD 4K
-- SU: PREMIUM+ JUKEBOX 4K
-- SU: PREMIUM+ MASHUP BOLLYWOOD 4K
-- SU: PREMIUM+ MASHUP HINDI 4K
-- SU: PREMIUM+ MASTANA KHELARI 4K
-- SU: PREMIUM+ MIX MOVIES 4K
-- SU: PREMIUM+ MUSICAL MOVIES 4K
-- SU: PREMIUM+ MX PLAYER SERIES 4K
-- SU: PREMIUM+ NATRAJ TV 4K
-- SU: PREMIUM+ ON THE ROAD 4K
-- SU: PREMIUM+ SARNAMI TV CLASSIC 4K
-- SU: PREMIUM+ SARNAMI TV LIVE 4K
-- SU: PREMIUM+ SARNAMI TV TALKSHOW 4K
-- SU: PREMIUM+ SHIVAM ACHAIBAR 4K
-- SU: PREMIUM+ SONYLIVE SERIES 4K
-- SU: PREMIUM+ SPORTS MOVIES 4K
-- SU: PREMIUM+ SRANANANG RAP 4K
-- SU: PREMIUM+ SURINAAMSE KITCHEN 4K
-- SU: PREMIUM+ SURINAME BAND CLASSIC 4K
-- SU: PREMIUM+ SURINAME OHM 4K
-- SU: PREMIUM+ TALK WITH FAUZI 4K
-- SU: PREMIUM+ TAN OPO YU AY 4K
-- SU: PREMIUM+ TAP A BANKSTEL 4K
-- SU: PREMIUM+ TBN ZEG HET MAAR 4K
-- SU: PREMIUM+ TEK MI EFFE 4K
-- SU: PREMIUM+ TONEEL 4K
-- SU: PREMIUM+ VIU SERIES 4K
-- SU: PREMIUM+ VOOT SERIES 4K
-- SU: PREMIUM+ WEDEP 4K
-- SU: PREMIUM+ YOUTH VOICE 4K
+- #### UKRAINE HD/4K ####
+- UA: 1PLUS1
+- UA: 1PLUS1 INTERNATIONAL
+- UA: 2 2
+- UA: 2PLUS2
+- UA: 5KANAL UKRAINA
+- UA: 7 KANAL HD
+- UA: ATR HD
+- UA: ENTERFILM
+- UA: ESPRESOTV
+- UA: EURO HD
+- UA: H 1 PUBLIC
+- UA: ICTV
+- UA: INDIGO
+- UA: INTER
+- UA: K1
+- UA: K2
+- UA: KVARTAL TV
+- UA: M1
+- UA: M2
+- UA: MAXXI TV
+- UA: MEGA
+- UA: MILADY TELEVISION
+- UA: NEWS NETWORK
+- UA: NIKI KIDS
+- UA: NLOTV
+- UA: NOVY KANAL
+- UA: PESHIY
+- UA: RADA
+- UA: SETANTA SPORT 4K
+- UA: SETANTA SPORT PLUS 4K
+- UA: SHANT MUSIC HD
+- UA: SHANT NEWS HD
+- UA: SONCE TV
+- UA: SPORT 1
+- UA: SPORT 2
+- UA: STB
+- UA: TET
+- UA: TYSA 1
+- UA: UA TV
+- UA: UKRAINA
+- UA: UNIAN TV
+- UA: VINTAGE TV
+- UA: X SPORT
+- UA: ZOOM
+
+### US| 24/7 DISNEY+ ᴿᴬᵂ ⁶⁰ᶠᵖˢ (45)
+
+- ### 24/7 DISNEY+ ᴿᴬᵂ ⁶⁰ᶠᵖˢ ###
+- US: A THOUSAND BLOWS ᴿᴬᵂ
+- US: AGATHA ALL ALONG ᴿᴬᵂ
+- US: AHSOKA ᴿᴬᵂ
+- US: AMERICAN BORN CHINESE ᴿᴬᵂ
+- US: ANDOR ᴿᴬᵂ
+- US: BAYMAX ᴿᴬᵂ
+- US: BULLET BULLET ᴿᴬᵂ
+- US: CARS ON THE ROAD ᴿᴬᵂ
+- US: CROSSOVER ᴿᴬᵂ
+- US: CULPRITS ᴿᴬᵂ
+- US: DAREDEVIL BORN AGAIN ᴿᴬᵂ
+- US: EYES OF WAKANDA ᴿᴬᵂ
+- US: GOOSEBUMPS ᴿᴬᵂ
+- US: HAWKEYE ᴿᴬᵂ
+- US: HYPER KNIFE ᴿᴬᵂ
+- US: ICE AGE SCRAT TALES ᴿᴬᵂ
+- US: IRONHEART ᴿᴬᵂ
+- US: IWAJU ᴿᴬᵂ
+- US: LOKI ᴿᴬᵂ
+- US: MARVEL STUDIOS LEGENDS ᴿᴬᵂ
+- US: MARVEL ZOMBIES ᴿᴬᵂ
+- US: MONSTERS AT WORK ᴿᴬᵂ
+- US: MOON KNIGHT ᴿᴬᵂ
+- US: MS MARVEL ᴿᴬᵂ
+- US: NATIONAL TREASURE EDGE OF HISTORY ᴿᴬᵂ
+- US: OBI-WAN KENOBI ᴿᴬᵂ
+- US: PERCY JACKSON AND THE OLYMPIANS ᴿᴬᵂ
+- US: RENEGADE NELL ᴿᴬᵂ
+- US: RIVALS ᴿᴬᵂ
+- US: SECRET INVASION ᴿᴬᵂ
+- US: SHARDLAKE ᴿᴬᵂ
+- US: SHE-HULK ATTORNEY AT LAW ᴿᴬᵂ
+- US: THE ACOLYTE ᴿᴬᵂ
+- US: THE BOOK OF BOBA FETT ᴿᴬᵂ
+- US: THE BRESLAU MURDERS ᴿᴬᵂ
+- US: THE CLEARING ᴿᴬᵂ
+- US: THE FALCON AND THE WINTER SOLDIER ᴿᴬᵂ
+- US: THE FULL MONTY ᴿᴬᵂ
+- US: THE MANDALORIAN ᴿᴬᵂ
+- US: THE SANTA CLAUSES ᴿᴬᵂ
+- US: WANDAVISION ᴿᴬᵂ
+- US: WHAT IF... ᴿᴬᵂ
+- US: X-MEN 97 ᴿᴬᵂ
+- US: YOUR FRIENDLY NEIGHBORHOOD SPIDER-MAN ᴿᴬᵂ
 
 ### AR| BEIN SPORTS F & AFC ⚽ (44)
 
@@ -36154,53 +35210,6 @@ The published file is a supplement. It contains only channels the provider guide
 - FR: VOIR OCEAN INDIEN
 - FR: ZITATA TV
 
-### HR| CROATIA ᴴᴰ/ᴿᴬᵂ (44)
-
-- HR: Baby Tv
-- HR: BANOVINA TV HD
-- HR: Cmc Music
-- HR: DIADORA TV HD
-- HR: Epic Drama
-- HR: Euro Sport 1 HD
-- HR: Euro Sport 2 HD
-- HR: Fight World
-- HR: Film Klub
-- HR: Ginix
-- HR: HAJDUK TV
-- HR: Hrt 1
-- HR: Hrt 1 HD
-- HR: Hrt 2
-- HR: Hrt 2 HD
-- HR: Hrt 3
-- HR: Hrt 3 HD
-- HR: Hrt 4
-- HR: Hrt 4 HD
-- HR: Hrt 5
-- HR: Kino Tv
-- HR: Kreator HD
-- HR: Laudato Tv
-- HR: M1 Film
-- HR: M1 Gold
-- HR: N1 BH
-- HR: N1 BH HD
-- HR: NET IP SELECT 1 4K
-- HR: NET IP SELECT 2 4K
-- HR: NET IP SELECT 3 4K
-- HR: NET IP SELECT 4 4K
-- HR: Orlando Kids
-- HR: Osjecka Tv
-- HR: Pikaboo
-- HR: Rtl Televizija
-- HR: S TV HD
-- HR: Sport Klub 6 4K
-- HR: Sport Klub 9 4K
-- HR: SportTv 1 HD
-- HR: SportTv 2 HD
-- HR: SportTv 3 HD
-- HR: Vinkovacka Tv
-- HR: VTV Varazdin HD
-- HU: RTL Adria HD
-
 ### IT| REGIONALI HD/4K (44)
 
 - ###### ITALY REGIONALI ######
@@ -36248,6 +35257,100 @@ The published file is a supplement. It contains only channels the provider guide
 - IT: VERA TV MARCHE [NOT 24/7]
 - IT: VIDEOLINA (SARDEGNA)
 
+### LA| COLOMBIA (44)
+
+- CO: AMORDISCO TV
+- CO: BUENÍSIMA RADIO TV
+- CO: CABLE NOTICIAS
+- CO: CANAL C
+- CO: CANAL CAPITAL
+- CO: CANAL TRO HD
+- CO: CANAL UNO HD
+- CO: CANAL2
+- CO: CARACOL INTERNATIONAL
+- CO: CITY TV
+- CO: CLARO CINEMA
+- CO: CLARO SPORTS
+- CO: CLARO SPORTS 2 COLOMBIA
+- CO: CLARO SPORTS HD
+- CO: CLARO-ESPN2
+- CO: CLARO-ESPN3
+- CO: CLARO-FOX SPORTS 3
+- CO: CLARO-FOX SPORTS 3 MX
+- CO: COSMOVISION HD
+- CO: DIRECTV SPORTS 1
+- CO: DIRECTV SPORTS 2
+- CO: DISCOVERY CHANNEL HD
+- CO: EL SEMBRADOR HD
+- CO: FOX SPORTS 1 COLOMBIA HD
+- CO: FOX SPORTS 2 COLOMBIA HD
+- CO: FOX SPORTS 3 COLOMBIA HD
+- CO: ME GUSTA HD
+- CO: NTN 24
+- CO: RCN INTERNACIONAL
+- CO: RCN NOVELAS
+- CO: RELAXING VIBES
+- CO: SENAL COLOMBIA HD
+- CO: SENAL HD
+- CO: SENAL INSTITUCIONAL HD
+- CO: SONY TV
+- CO: SURAM TV
+- CO: TELE MÚSICA
+- CO: TELEAMIGA HD
+- CO: TELEANTOQUIA
+- CO: TELECARIBE
+- CO: TELEISLAS HD
+- CO: TELEPACIFICO
+- CO: TROPICALES
+- CO: ZOOM HD
+
+### MA| MALAYSIA (44)
+
+- #### MALAYSIA ####
+- MY: ANIMAL PLANET HD [ASTRO]
+- MY: AOD 351 [ASTRO]
+- MY: AOD 352 [ASTRO]
+- MY: AOD 353 [ASTRO]
+- MY: ASIAN FOOD CHANNEL
+- MY: ASTRO SUPERSPORTS 1 HD [SP]
+- MY: ASTRO SUPERSPORTS 4 HD [SP]
+- MY: AURA [ASTRO]
+- MY: AWANI [ASTRO]
+- MY: AXN HD [ASTRO]
+- MY: BERNAMA NEWS [H]
+- MY: CELESTIAL CLASSIC MOVIES [ASTRO]
+- MY: CGTN [ASTRO]
+- MY: CINEMAX HD [ASTRO]
+- MY: CNA [ASTRO]
+- MY: CRICKET [SP]
+- MY: CRIME INVESTIGATION HD [ASTRO]
+- MY: CTI ASIA [ASTRO]
+- MY: DISCOVERY ASIA [ASTRO]
+- MY: DISCOVERY HD [ASTRO]
+- MY: DISCOVERY SCI HD [ASTRO]
+- MY: DISNEY JUNIOR [ASTRO]
+- MY: DMAX HD [ASTRO]
+- MY: FOOD NETWORK HD [ASTRO]
+- MY: HISTORY HD [ASTRO]
+- MY: HITS MOVIES [ASTRO]
+- MY: HUB PREMIER 1 HD [SP]
+- MY: iQIYI HD [ASTRO]
+- MY: NICKELODEON [H]
+- MY: OASIS HD [ASTRO]
+- MY: Oh!K HD [ASTRO]
+- MY: ONE HD [ASTRO]
+- MY: RANIA [ASTRO]
+- MY: RUGBY PASS TV [ASTRO]
+- MY: STAR VIJAY HD APAC [ASTRO]
+- MY: SUN TV HD APAC [ASTRO]
+- MY: TLC HD [ASTRO]
+- MY: TVB E-NEWS [ASTRO]
+- MY: TVB JADE [ASTRO]
+- MY: TVN [H]
+- MY: TVN MOVIES [H]
+- MY: XIAO TAI YANG [H]
+- MY: ZEE TAMIL HD APAC [ASTRO]
+
 ### MK| MACEDONIA ⱽᴵᴾ ᴿᴬᵂ (44)
 
 - ###### MACEDONIA ⱽᴵᴾ ᴿᴬᵂ ######
@@ -36294,6 +35397,53 @@ The published file is a supplement. It contains only channels the provider guide
 - MK: VIASAT EXPLORE ⱽᴵᴾ ᴿᴬᵂ
 - MK: VIASAT HISTORY ⱽᴵᴾ ᴿᴬᵂ
 - MK: VIASAT NATURE ⱽᴵᴾ ᴿᴬᵂ
+
+### SU| SURINAME 4K (44)
+
+- ###### SURINAME ######
+- SU: PREMIUM+ 1EN1 IS 3 4K
+- SU: PREMIUM+ AAN DE POORT BIJ 4K
+- SU: PREMIUM+ APTIJT 4K
+- SU: PREMIUM+ BEST OF ARJIT SINGH 4K
+- SU: PREMIUM+ BOLLYWOOD SONGS 4K
+- SU: PREMIUM+ BORN TO BE A STAR 4K
+- SU: PREMIUM+ COMEDY SHOW 4K
+- SU: PREMIUM+ CRIME MOVIES 4K
+- SU: PREMIUM+ DEDE TORI 4K
+- SU: PREMIUM+ ENTERTAINMENT 4K
+- SU: PREMIUM+ FANTASY MOVIES 4K
+- SU: PREMIUM+ HUNGAMA SERIES 4K
+- SU: PREMIUM+ IN DE KEUKEN 4K
+- SU: PREMIUM+ INDIANS ABROAD 4K
+- SU: PREMIUM+ JUKEBOX 4K
+- SU: PREMIUM+ MASHUP BOLLYWOOD 4K
+- SU: PREMIUM+ MASHUP HINDI 4K
+- SU: PREMIUM+ MASTANA KHELARI 4K
+- SU: PREMIUM+ MIX MOVIES 4K
+- SU: PREMIUM+ MUSICAL MOVIES 4K
+- SU: PREMIUM+ MX PLAYER SERIES 4K
+- SU: PREMIUM+ NATRAJ TV 4K
+- SU: PREMIUM+ ON THE ROAD 4K
+- SU: PREMIUM+ SARNAMI TV CLASSIC 4K
+- SU: PREMIUM+ SARNAMI TV LIVE 4K
+- SU: PREMIUM+ SARNAMI TV TALKSHOW 4K
+- SU: PREMIUM+ SHIVAM ACHAIBAR 4K
+- SU: PREMIUM+ SONYLIVE SERIES 4K
+- SU: PREMIUM+ SPORTS MOVIES 4K
+- SU: PREMIUM+ SRANANANG RAP 4K
+- SU: PREMIUM+ SURINAAMSE KITCHEN 4K
+- SU: PREMIUM+ SURINAME BAND CLASSIC 4K
+- SU: PREMIUM+ SURINAME OHM 4K
+- SU: PREMIUM+ TALK WITH FAUZI 4K
+- SU: PREMIUM+ TAN OPO YU AY 4K
+- SU: PREMIUM+ TAP A BANKSTEL 4K
+- SU: PREMIUM+ TBN ZEG HET MAAR 4K
+- SU: PREMIUM+ TEK MI EFFE 4K
+- SU: PREMIUM+ TONEEL 4K
+- SU: PREMIUM+ VIU SERIES 4K
+- SU: PREMIUM+ VOOT SERIES 4K
+- SU: PREMIUM+ WEDEP 4K
+- SU: PREMIUM+ YOUTH VOICE 4K
 
 ### AFR| SOMALI TV LIVE ᴴᴰ (43)
 
@@ -36615,50 +35765,6 @@ The published file is a supplement. It contains only channels the provider guide
 - DE: PRIME 1 4K
 - DE: PRIME 2 4K
 - DE: SILO 4K
-
-### AL| LAJME (41)
-
-- ###### LAJME ######
-- AL: A1 REPORT
-- AL: A2 CNN
-- AL: ALB UK
-- AL: ANTENA SHKODER
-- AL: ARTA NEWS
-- AL: ARTI TV
-- AL: CHANNEL ONE
-- AL: CNA TV 4K
-- AL: DRITA TV 4K
-- AL: ERA TV
-- AL: FAX NEWS
-- AL: ISTOGU CHANNEL
-- AL: KANALI 7
-- AL: KITCHEN24
-- AL: KLAN NEWS 4K
-- AL: KOHA TV
-- AL: LIVING 4K
-- AL: MCN TV 4K
-- AL: ORA NEWS
-- AL: PANORAMA TV 4K
-- AL: REPORT TV HD
-- AL: RTSH 24
-- AL: RTSH KORCA
-- AL: RTSH PLUS
-- AL: RTV FONTANA
-- AL: RTV FONTANA HD
-- AL: SYRI TV
-- AL: SYRI VISION
-- AL: TDC
-- AL: TV 1 SHKODER
-- AL: TV BESA
-- AL: TV DIELLI
-- AL: TV GJIROKASTRA
-- AL: TV KOPLIKU
-- AL: TV LIRIA
-- AL: TV MALISHEVA
-- AL: TV MITROVICA
-- AL: TV SHENJA
-- AL: TV USKANA
-- AL: TV2 GOSTIVAR
 
 ### AR| CHRISTIAN 4K ✟ مسيحية (41)
 
@@ -37232,49 +36338,6 @@ The published file is a supplement. It contains only channels the provider guide
 - March Madness 39 :
 - March Madness 40 :
 
-### AR| MBC SHAHID ᴿᴬᵂ (40)
-
-- ##### MBC SHAHID ᴿᴬᵂ #####
-- AR: ABDUL MAJEED ABDULLAH ᴿᴬᵂ
-- AR: AFLAM ᴿᴬᵂ
-- AR: AL ARABIYA ENGLISH ᴿᴬᵂ
-- AR: AL ARABIYA PROGRAM ᴿᴬᵂ
-- AR: AL ASOUF CHANNEL ᴿᴬᵂ
-- AR: AL QURAAN AL KAREEM ᴿᴬᵂ
-- AR: AL SOURIYA TV ᴿᴬᵂ
-- AR: ALIKHBARIYA ᴿᴬᵂ
-- AR: ALKHUZAMA RADIO ᴿᴬᵂ
-- AR: ALSAUDIA ᴿᴬᵂ
-- AR: ALTHAQAFEYA ᴿᴬᵂ
-- AR: ASHARQ ᴿᴬᵂ
-- AR: AWSN ᴿᴬᵂ
-- AR: BAB AL HARA CHANNEL ᴿᴬᵂ
-- AR: BIG TIME PLUS ᴿᴬᵂ
-- AR: BIG TIME ᴿᴬᵂ
-- AR: EL KEBEER AWI CHANNEL ᴿᴬᵂ
-- AR: EL LE'BA CHANNEL ᴿᴬᵂ
-- AR: FAIRUZ ᴿᴬᵂ
-- AR: JAK AL ELM CHANNEL ᴿᴬᵂ
-- AR: KAMEL EL ADAD CHANNEL ᴿᴬᵂ
-- AR: KSA NOW ᴿᴬᵂ
-- AR: MAJID ALMOHANDIS ᴿᴬᵂ
-- AR: MARAYA CHANNEL ᴿᴬᵂ
-- AR: MASRAH MASR CHANNEL ᴿᴬᵂ
-- AR: MBC PERSIA ᴿᴬᵂ
-- AR: MBC PLUS DRAMA ᴿᴬᵂ
-- AR: MOHAMMED ABDU ᴿᴬᵂ
-- AR: MOVIES ACTION ᴿᴬᵂ
-- AR: MOVIES THRILLER ᴿᴬᵂ
-- AR: NASSER AL QASSABI ᴿᴬᵂ
-- AR: PANORAMA FM ᴿᴬᵂ
-- AR: RABEH SAQER ᴿᴬᵂ
-- AR: RASHED AL-MAJED ᴿᴬᵂ
-- AR: TARAB ᴿᴬᵂ
-- AR: TASH CHANNEL ᴿᴬᵂ
-- AR: THE HOLY QURAN RECITED BY AL SUDAIS ᴿᴬᵂ
-- AR: THIKRAYAT ᴿᴬᵂ
-- AR: WANASA ᴿᴬᵂ
-
 ### AR| ON DEMAND 4K ▶ حسب الطلب (40)
 
 - ###### ON Demand HD TV ######
@@ -37361,134 +36424,48 @@ The published file is a supplement. It contains only channels the provider guide
 - AU: 9NOW CHANNEL 9 (VIC) ᴿᴬᵂ
 - AU: 9NOW CHANNEL 9 (WA) ᴿᴬᵂ
 
-### DE| 24/7 SKE SLECT INF & ³⁸⁴⁰ᴾ (40)
+### HR| CROATIA ᴴᴰ/ᴿᴬᵂ (40)
 
-- ####### SKE SLECT INF & ³⁸⁴⁰ᴾ #######
-- DE: SKE SLECT ACTION 1 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-- DE: SKE SLECT ACTION 2 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-- DE: SKE SLECT ACTION 3 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-- DE: SKE SLECT ACTION 4 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-- DE: SKE SLECT ACTION 5 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-- DE: SKE SLECT ACTION 6 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-- DE: SKE SLECT COMEDY 1 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-- DE: SKE SLECT COMEDY 2 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-- DE: SKE SLECT COMEDY 3 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-- DE: SKE SLECT COMEDY 4 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-- DE: SKE SLECT COMEDY 5 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-- DE: SKE SLECT COMEDY 6 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-- DE: SKE SLECT CRIME 1 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-- DE: SKE SLECT CRIME 2 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-- DE: SKE SLECT DOCUMENTARY 1 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-- DE: SKE SLECT DOCUMENTARY 2 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-- DE: SKE SLECT EXCITEMENT 1 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-- DE: SKE SLECT EXCITEMENT 2 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-- DE: SKE SLECT EXCITEMENT 3 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-- DE: SKE SLECT EXCITEMENT 4 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-- DE: SKE SLECT EXCITEMENT 5 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-- DE: SKE SLECT FAMILY 1 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-- DE: SKE SLECT FICTION 1 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-- DE: SKE SLECT FICTION 2 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-- DE: SKE SLECT FICTION 3 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-- DE: SKE SLECT HISTORY 1 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-- DE: SKE SLECT HOROR 1 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-- DE: SKE SLECT HOROR 2 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-- DE: SKE SLECT HOROR 3 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-- DE: SKE SLECT HOROR 4 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-- DE: SKE SLECT HOROR 5 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-- DE: SKE SLECT HOROR 6 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-- DE: SKE SLECT HOROR 7 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-- DE: SKE SLECT MUSIC 1 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-- DE: SKE SLECT ROMANTIC 1 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-- DE: SKE SLECT ROMANTIC 2 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-- DE: SKE SLECT ROMANTIC 3 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-- DE: SKE SLECT ROMANTIC 4 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-- DE: SKE SLECT WAR 1 ᵁᴴᴰ ³⁸⁴⁰ᴾ
-
-### KU| KURDISH 24/7 ᶠ ᴴᴰ (40)
-
-- ####### KURDISH 24/7 ᶠ ᴴᴰ #######
-- 24/7: KURD CINEMA ACTION 1 ᶠ ᴴᴰ
-- 24/7: KURD CINEMA ACTION 10 ᶠ ᴴᴰ
-- 24/7: KURD CINEMA ACTION 11 ᶠ ᴴᴰ
-- 24/7: KURD CINEMA ACTION 12 ᶠ ᴴᴰ
-- 24/7: KURD CINEMA ACTION 2 ᶠ ᴴᴰ
-- 24/7: KURD CINEMA ACTION 3 ᶠ ᴴᴰ
-- 24/7: KURD CINEMA ACTION 4 ᶠ ᴴᴰ
-- 24/7: KURD CINEMA ACTION 5 ᶠ ᴴᴰ
-- 24/7: KURD CINEMA ACTION 6 ᶠ ᴴᴰ
-- 24/7: KURD CINEMA ACTION 7 ᶠ ᴴᴰ
-- 24/7: KURD CINEMA ACTION 8 ᶠ ᴴᴰ
-- 24/7: KURD CINEMA ACTION 9 ᶠ ᴴᴰ
-- 24/7: KURD CINEMA ANIMATION 1 ᶠ ᴴᴰ
-- 24/7: KURD CINEMA ANIMATION 2 ᶠ ᴴᴰ
-- 24/7: KURD CINEMA ANIMATION 3 ᶠ ᴴᴰ
-- 24/7: KURD CINEMA ANIMATION 4 ᶠ ᴴᴰ
-- 24/7: KURD CINEMA ANIMATION 5 ᶠ ᴴᴰ
-- 24/7: KURD CINEMA ANIMATION 6 ᶠ ᴴᴰ
-- 24/7: KURD CINEMA ANIMATION 7 ᶠ ᴴᴰ
-- 24/7: KURD CINEMA ANIMATION 8 ᶠ ᴴᴰ
-- 24/7: KURD CINEMA BIOGRAPHY 1 ᶠ ᴴᴰ
-- 24/7: KURD CINEMA BIOGRAPHY 2 ᶠ ᴴᴰ
-- 24/7: KURD CINEMA BIOGRAPHY 3 ᶠ ᴴᴰ
-- 24/7: KURD CINEMA BIOGRAPHY 4 ᶠ ᴴᴰ
-- 24/7: KURD CINEMA BIOGRAPHY 5 ᶠ ᴴᴰ
-- 24/7: KURD CINEMA BIOGRAPHY 6 ᶠ ᴴᴰ
-- 24/7: KURD CINEMA BIOGRAPHY 7 ᶠ ᴴᴰ
-- 24/7: KURD CINEMA BIOGRAPHY 8 ᶠ ᴴᴰ
-- 24/7: KURD CINEMA COMEDY 1 ᶠ ᴴᴰ
-- 24/7: KURD CINEMA COMEDY 10 ᶠ ᴴᴰ
-- 24/7: KURD CINEMA COMEDY 2 ᶠ ᴴᴰ
-- 24/7: KURD CINEMA COMEDY 3 ᶠ ᴴᴰ
-- 24/7: KURD CINEMA COMEDY 4 ᶠ ᴴᴰ
-- 24/7: KURD CINEMA COMEDY 5 ᶠ ᴴᴰ
-- 24/7: KURD CINEMA COMEDY 6 ᶠ ᴴᴰ
-- 24/7: KURD CINEMA COMEDY 7 ᶠ ᴴᴰ
-- 24/7: KURD CINEMA COMEDY 8 ᶠ ᴴᴰ
-- 24/7: KURD CINEMA COMEDY 9 ᶠ ᴴᴰ
-- 24/7: KURD CINEMA SPORT 1 ᶠ ᴴᴰ
-
-### KU| KURDISH SAT ᶠ ᴴᴰ (40)
-
-- ####### KURDISH SAT ᶠ ᴴᴰ #######
-- KU: AVA MEDIA 4K
-- KU: BMC 4K
-- KU: KURD HD
-- SAT: AMOZHGARY TV ᶠ ᴴᴰ
-- SAT: ARYEN TV ᶠ ᴴᴰ
-- SAT: AVA ᶠ ᴴᴰ
-- SAT: BANGAWAZ TV ᶠ ᴴᴰ
-- SAT: CHANNEL 8 ᶠ ᴴᴰ
-- SAT: CIRA TV ᶠ ᴴᴰ
-- SAT: GALI KURDISTAN TV ᶠ ᴴᴰ
-- SAT: IRAQIA KURDISH TV ᶠ ᴴᴰ
-- SAT: JIN ᶠ ᴴᴰ
-- SAT: K24 ᶠ ᴴᴰ
-- SAT: KIRKUK TV ᶠ ᴴᴰ
-- SAT: KOMALA TV ᶠ ᴴᴰ
-- SAT: KURD CHANNEL ᶠ ᴴᴰ
-- SAT: KURDISTAN TV ᶠ ᴴᴰ
-- SAT: KURDMAX KURMANJI ᶠ ᴴᴰ
-- SAT: KURDMAX SHOW KURMANJI ᶠ ᴴᴰ
-- SAT: KURDMAX SHOW SORANI ᶠ ᴴᴰ
-- SAT: KURDMAX SORANI ᶠ ᴴᴰ
-- SAT: KURDSAT NEWS ᶠ ᴴᴰ
-- SAT: KURDSAT TV ᶠ ᴴᴰ
-- SAT: MED MUSIC TV ᶠ ᴴᴰ
-- SAT: NEU TV ᶠ ᴴᴰ
-- SAT: NRT 1 ᶠ ᴴᴰ
-- SAT: NRT 2 ᶠ ᴴᴰ
-- SAT: NRT 3 KIDS ᶠ ᴴᴰ
-- SAT: NRT 4 ᶠ ᴴᴰ
-- SAT: PAYAM TV ᶠ ᴴᴰ
-- SAT: ROJAVA ᶠ ᴴᴰ
-- SAT: RONAHI TV ᶠ ᴴᴰ
-- SAT: RUDAW ᶠ ᴴᴰ
-- SAT: SPEDA ᶠ ᴴᴰ
-- SAT: STERK TV ᶠ ᴴᴰ
-- SAT: TRT KURDI ᶠ ᴴᴰ
-- SAT: WAAR TV ᶠ ᴴᴰ
-- SAT: ZAGROS ᶠ ᴴᴰ
-- SAT: ZAROK TV ᶠ ᴴᴰ
+- HR: Baby Tv
+- HR: BANOVINA TV HD
+- HR: Cmc Music
+- HR: DIADORA TV HD
+- HR: Epic Drama
+- HR: Euro Sport 1 HD
+- HR: Euro Sport 2 HD
+- HR: Fight World
+- HR: Ginix
+- HR: HAJDUK TV
+- HR: Hrt 1
+- HR: Hrt 1 HD
+- HR: Hrt 2
+- HR: Hrt 2 HD
+- HR: Hrt 3
+- HR: Hrt 3 HD
+- HR: Hrt 4
+- HR: Hrt 4 HD
+- HR: Hrt 5
+- HR: Kreator HD
+- HR: Laudato Tv
+- HR: M1 Film
+- HR: M1 Gold
+- HR: N1 BH
+- HR: N1 BH HD
+- HR: NET IP SELECT 1 4K
+- HR: NET IP SELECT 2 4K
+- HR: NET IP SELECT 3 4K
+- HR: NET IP SELECT 4 4K
+- HR: Orlando Kids
+- HR: Osjecka Tv
+- HR: Pikaboo
+- HR: Rtl Televizija
+- HR: S TV HD
+- HR: SportTv 1 HD
+- HR: SportTv 2 HD
+- HR: SportTv 3 HD
+- HR: Vinkovacka Tv
+- HR: VTV Varazdin HD
+- HU: RTL Adria HD
 
 ### US| BALLY SPORTS PPV (40)
 
@@ -37533,48 +36510,89 @@ The published file is a supplement. It contains only channels the provider guide
 - US: BALLY SPORTS WISCONSIN HD
 - US: BALLY SPORTS WISCONSIN PLUS HD
 
-### US| LATIN UNIMAS ᴿᴬᵂ ⁶⁰ᶠᵖˢ (40)
+### AL| LAJME (39)
 
-- ##### LATIN UNIMAS ᴿᴬᵂ ⁶⁰ᶠᵖˢ #####
-- AZ: PHOENIX-FLAGSTAFF: UNIMÁS 13 KFPH-DT ᴿᴬᵂ
-- AZ: TUCSON-DOUGLAS: UNIMÁS 3 KFTU-DT ᴿᴬᵂ
-- AZ: YUMA-EL CENTRO: UNIMÁS 54 KAJB ᴿᴬᵂ
-- CA: BAKERSFIELD: UNIMÁS 31 KBTF-CD ᴿᴬᵂ
-- CA: CHICO-REDDING: UNIMÁS 30 KKTF-LD ᴿᴬᵂ
-- CA: FRESNO: UNIMÁS 61 KTFF-DT ᴿᴬᵂ
-- CA: LOS ANGELES: UNIMÁS 46 KFTR-DT ᴿᴬᵂ
-- CA: SALINAS-MONTEREY: UNIMÁS 33 KDJT-CD ᴿᴬᵂ
-- CA: SAN DIEGO: UNIMÁS 36 KDTF-LD ᴿᴬᵂ
-- CA: SAN FRANCISCO-OAKLAND-SAN JOSE: UNIMÁS 66 KFSF-DT ᴿᴬᵂ
-- CA: SANTA BARBARA: UNIMÁS 35 KTSB-CD ᴿᴬᵂ
-- CA: STOCKTON-SACRAMENTO: UNIMÁS 64 KTFK-DT ᴿᴬᵂ
-- CO: PUEBLO-COLORADO SPRINGS: UNIMÁS 27 KGHB-CD ᴿᴬᵂ
-- CT: HARTFORD-NEW HAVEN: UNIMÁS 47 WUTH-CD ᴿᴬᵂ
-- DC: WASHINGTON: UNIMÁS 14.4 WFDC-DT ᴿᴬᵂ
-- FL: FORT MYERS-NAPLES: UNIMÁS 2.2 WUVF-LD ᴿᴬᵂ
-- FL: MIAMI-FORT LAUDERDALE: UNIMÁS 69 WAMI-DT ᴿᴬᵂ
-- FL: ORLANDO: UNIMÁS 29 WRCF-CD ᴿᴬᵂ
-- FL: TAMPA-ST. PETERSBURG: UNIMÁS 50.6 WVEA-TV ᴿᴬᵂ
-- GA: ATLANTA: UNIMÁS 34.2 WUVG-DT ᴿᴬᵂ
-- IL: CHICAGO: UNIMÁS 60 WXFT-DT ᴿᴬᵂ
-- NC: RALEIGH-DURHAM: UNIMÁS 26 WTNC-LD ᴿᴬᵂ
-- NV: LAS VEGAS: UNIMÁS 27 KELV-LD ᴿᴬᵂ
-- NV: RENO: UNIMÁS 46 KRNS-CD ᴿᴬᵂ
-- NY: NEW YORK: UNIMÁS 68 WFUT-DT ᴿᴬᵂ
-- OH: CLEVELAND: UNIMÁS 61.2 WQHS-DT ᴿᴬᵂ
-- OK: OKLAHOMA CITY: UNIMÁS 36.2 KUOK ᴿᴬᵂ
-- OK: TULSA: UNIMÁS 25.2 KUTU-CD ᴿᴬᵂ
-- PA: PHILADELPHIA: UNIMÁS 28 WFPA-CD ᴿᴬᵂ
-- TN: NASHVILLE: UNIMÁS 42.2 WLLC-LD ᴿᴬᵂ
-- TX: AUSTIN: UNIMÁS 31 KTFO-CD ᴿᴬᵂ
-- TX: CORPUS CHRISTI: UNIMÁS 41 KCRP-CD ᴿᴬᵂ
-- TX: DALLAS-FORT WORTH: UNIMÁS 49 KSTR-DT ᴿᴬᵂ
-- TX: EL PASO: UNIMÁS 65 KTFN ᴿᴬᵂ
-- TX: HOUSTON: UNIMÁS 67 KFTH-DT ᴿᴬᵂ
-- TX: LAREDO: UNIMÁS 39 KETF-CD ᴿᴬᵂ
-- TX: MCALLEN-BROWNSVILLE: UNIMÁS 32 KTFV-CD ᴿᴬᵂ
-- TX: SAN ANTONIO: UNIMÁS 17 KNIC-DT ᴿᴬᵂ
-- UT: SALT LAKE CITY: UNIMÁS 32.2 KUTH-DT ᴿᴬᵂ
+- ###### LAJME ######
+- AL: A1 REPORT
+- AL: A2 CNN
+- AL: ALB UK
+- AL: ANTENA SHKODER
+- AL: ARTA NEWS
+- AL: ARTI TV
+- AL: CHANNEL ONE
+- AL: CNA TV 4K
+- AL: DRITA TV 4K
+- AL: ERA TV
+- AL: FAX NEWS
+- AL: ISTOGU CHANNEL
+- AL: KANALI 7
+- AL: KITCHEN24
+- AL: LIVING 4K
+- AL: MCN TV 4K
+- AL: ORA NEWS
+- AL: PANORAMA TV 4K
+- AL: REPORT TV HD
+- AL: RTSH 24
+- AL: RTSH KORCA
+- AL: RTSH PLUS
+- AL: RTV FONTANA
+- AL: RTV FONTANA HD
+- AL: SYRI TV
+- AL: SYRI VISION
+- AL: TDC
+- AL: TV 1 SHKODER
+- AL: TV BESA
+- AL: TV DIELLI
+- AL: TV GJIROKASTRA
+- AL: TV KOPLIKU
+- AL: TV LIRIA
+- AL: TV MALISHEVA
+- AL: TV MITROVICA
+- AL: TV SHENJA
+- AL: TV USKANA
+- AL: TV2 GOSTIVAR
+
+### AR| MBC SHAHID ᴿᴬᵂ (39)
+
+- ##### MBC SHAHID ᴿᴬᵂ #####
+- AR: ABDUL MAJEED ABDULLAH ᴿᴬᵂ
+- AR: AFLAM ᴿᴬᵂ
+- AR: AL ARABIYA ENGLISH ᴿᴬᵂ
+- AR: AL ARABIYA PROGRAM ᴿᴬᵂ
+- AR: AL ASOUF CHANNEL ᴿᴬᵂ
+- AR: AL QURAAN AL KAREEM ᴿᴬᵂ
+- AR: AL SOURIYA TV ᴿᴬᵂ
+- AR: ALIKHBARIYA ᴿᴬᵂ
+- AR: ALKHUZAMA RADIO ᴿᴬᵂ
+- AR: ALSAUDIA ᴿᴬᵂ
+- AR: ALTHAQAFEYA ᴿᴬᵂ
+- AR: ASHARQ ᴿᴬᵂ
+- AR: AWSN ᴿᴬᵂ
+- AR: BAB AL HARA CHANNEL ᴿᴬᵂ
+- AR: BIG TIME PLUS ᴿᴬᵂ
+- AR: BIG TIME ᴿᴬᵂ
+- AR: EL KEBEER AWI CHANNEL ᴿᴬᵂ
+- AR: EL LE'BA CHANNEL ᴿᴬᵂ
+- AR: FAIRUZ ᴿᴬᵂ
+- AR: JAK AL ELM CHANNEL ᴿᴬᵂ
+- AR: KAMEL EL ADAD CHANNEL ᴿᴬᵂ
+- AR: MAJID ALMOHANDIS ᴿᴬᵂ
+- AR: MARAYA CHANNEL ᴿᴬᵂ
+- AR: MASRAH MASR CHANNEL ᴿᴬᵂ
+- AR: MBC PERSIA ᴿᴬᵂ
+- AR: MBC PLUS DRAMA ᴿᴬᵂ
+- AR: MOHAMMED ABDU ᴿᴬᵂ
+- AR: MOVIES ACTION ᴿᴬᵂ
+- AR: MOVIES THRILLER ᴿᴬᵂ
+- AR: NASSER AL QASSABI ᴿᴬᵂ
+- AR: PANORAMA FM ᴿᴬᵂ
+- AR: RABEH SAQER ᴿᴬᵂ
+- AR: RASHED AL-MAJED ᴿᴬᵂ
+- AR: TARAB ᴿᴬᵂ
+- AR: TASH CHANNEL ᴿᴬᵂ
+- AR: THE HOLY QURAN RECITED BY AL SUDAIS ᴿᴬᵂ
+- AR: THIKRAYAT ᴿᴬᵂ
+- AR: WANASA ᴿᴬᵂ
 
 ### AR| WEYYAK 4K ▶ وياك (39)
 
@@ -37659,6 +36677,48 @@ The published file is a supplement. It contains only channels the provider guide
 - BG: TV 1 ⱽᴵᴾ ᴿᴬᵂ
 - BG: TV 7/8 ⱽᴵᴾ ᴿᴬᵂ
 - BG: VTK ⱽᴵᴾ ᴿᴬᵂ
+
+### DE| 24/7 SKE SLECT INF & ³⁸⁴⁰ᴾ (39)
+
+- ####### SKE SLECT INF & ³⁸⁴⁰ᴾ #######
+- DE: SKE SLECT ACTION 1 ᵁᴴᴰ ³⁸⁴⁰ᴾ
+- DE: SKE SLECT ACTION 2 ᵁᴴᴰ ³⁸⁴⁰ᴾ
+- DE: SKE SLECT ACTION 3 ᵁᴴᴰ ³⁸⁴⁰ᴾ
+- DE: SKE SLECT ACTION 4 ᵁᴴᴰ ³⁸⁴⁰ᴾ
+- DE: SKE SLECT ACTION 5 ᵁᴴᴰ ³⁸⁴⁰ᴾ
+- DE: SKE SLECT ACTION 6 ᵁᴴᴰ ³⁸⁴⁰ᴾ
+- DE: SKE SLECT COMEDY 1 ᵁᴴᴰ ³⁸⁴⁰ᴾ
+- DE: SKE SLECT COMEDY 2 ᵁᴴᴰ ³⁸⁴⁰ᴾ
+- DE: SKE SLECT COMEDY 3 ᵁᴴᴰ ³⁸⁴⁰ᴾ
+- DE: SKE SLECT COMEDY 4 ᵁᴴᴰ ³⁸⁴⁰ᴾ
+- DE: SKE SLECT COMEDY 5 ᵁᴴᴰ ³⁸⁴⁰ᴾ
+- DE: SKE SLECT COMEDY 6 ᵁᴴᴰ ³⁸⁴⁰ᴾ
+- DE: SKE SLECT CRIME 1 ᵁᴴᴰ ³⁸⁴⁰ᴾ
+- DE: SKE SLECT CRIME 2 ᵁᴴᴰ ³⁸⁴⁰ᴾ
+- DE: SKE SLECT DOCUMENTARY 1 ᵁᴴᴰ ³⁸⁴⁰ᴾ
+- DE: SKE SLECT DOCUMENTARY 2 ᵁᴴᴰ ³⁸⁴⁰ᴾ
+- DE: SKE SLECT EXCITEMENT 1 ᵁᴴᴰ ³⁸⁴⁰ᴾ
+- DE: SKE SLECT EXCITEMENT 2 ᵁᴴᴰ ³⁸⁴⁰ᴾ
+- DE: SKE SLECT EXCITEMENT 3 ᵁᴴᴰ ³⁸⁴⁰ᴾ
+- DE: SKE SLECT EXCITEMENT 4 ᵁᴴᴰ ³⁸⁴⁰ᴾ
+- DE: SKE SLECT EXCITEMENT 5 ᵁᴴᴰ ³⁸⁴⁰ᴾ
+- DE: SKE SLECT FAMILY 1 ᵁᴴᴰ ³⁸⁴⁰ᴾ
+- DE: SKE SLECT FICTION 1 ᵁᴴᴰ ³⁸⁴⁰ᴾ
+- DE: SKE SLECT FICTION 2 ᵁᴴᴰ ³⁸⁴⁰ᴾ
+- DE: SKE SLECT FICTION 3 ᵁᴴᴰ ³⁸⁴⁰ᴾ
+- DE: SKE SLECT HISTORY 1 ᵁᴴᴰ ³⁸⁴⁰ᴾ
+- DE: SKE SLECT HOROR 1 ᵁᴴᴰ ³⁸⁴⁰ᴾ
+- DE: SKE SLECT HOROR 2 ᵁᴴᴰ ³⁸⁴⁰ᴾ
+- DE: SKE SLECT HOROR 3 ᵁᴴᴰ ³⁸⁴⁰ᴾ
+- DE: SKE SLECT HOROR 4 ᵁᴴᴰ ³⁸⁴⁰ᴾ
+- DE: SKE SLECT HOROR 5 ᵁᴴᴰ ³⁸⁴⁰ᴾ
+- DE: SKE SLECT HOROR 6 ᵁᴴᴰ ³⁸⁴⁰ᴾ
+- DE: SKE SLECT HOROR 7 ᵁᴴᴰ ³⁸⁴⁰ᴾ
+- DE: SKE SLECT MUSIC 1 ᵁᴴᴰ ³⁸⁴⁰ᴾ
+- DE: SKE SLECT ROMANTIC 1 ᵁᴴᴰ ³⁸⁴⁰ᴾ
+- DE: SKE SLECT ROMANTIC 2 ᵁᴴᴰ ³⁸⁴⁰ᴾ
+- DE: SKE SLECT ROMANTIC 3 ᵁᴴᴰ ³⁸⁴⁰ᴾ
+- DE: SKE SLECT ROMANTIC 4 ᵁᴴᴰ ³⁸⁴⁰ᴾ
 
 ### FR| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ (39)
 
@@ -37785,48 +36845,6 @@ The published file is a supplement. It contains only channels the provider guide
 - National League | Event 36
 - National League | Event 37
 - National League | Event 38
-
-### US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ (39)
-
-- US: AFV FAMILY
-- US: AMERICA HEROES HD
-- US: AXS TV NOW
-- US: BIG BROTHER 1 4K
-- US: BIG BROTHER 2 4K
-- US: BIG BROTHER 3 4K
-- US: BIG BROTHER 4 4K
-- US: BIG BROTHER QUAD VIEW 4K
-- US: CHEDDAR BUSINESS HD
-- US: CHICAGO SPORTS NETWORK 4K
-- US: CIRCLE TV HD
-- US: CNC 3 TRINIDAD HD
-- US: DIY HD
-- US: DUS (S)
-- US: FASHION ONE ᵁᴴᴰ 3840P
-- US: FL WMBB ABC 13
-- US: FXM HD
-- US: GREAT AMERICAN COUNTRY 4K
-- US: HALLMARK DRAMA HD
-- US: HD NET MOVIES HD
-- US: IT| 20THCENTURYFOX 4K
-- US: IT| PIRATI DEI CARAIBI CHANNEL 4K
-- US: KTLA LOS ANGELES HD
-- US: LATIN PASIONES
-- US: MGM HD
-- US: MSG HD
-- US: MUSIC CHOICE CLASSIC COUNTRY HD
-- US: MUSIC CHOICE HIP-HOP AND R&B
-- US: MUSIC CHOICE MAX
-- US: MUSIC CHOICE POP HITS
-- US: MUSIC CHOICE TROPICALES HD
-- US: MUSIC CHOICE: HIP-HOP CLASSICS
-- US: MY 9 WWOR NEW YORK
-- US: PBS HD
-- US: SHOWTIME BET HD
-- US: SPECTRUM BAY NEWS 9 HD
-- US: THE VICTORY CHANNEL HD
-- US: TVG NETWORK 2
-- US: VICELAND HD
 
 ### IT| FORMULA 1 / MOTOGP (38)
 
@@ -38152,6 +37170,46 @@ The published file is a supplement. It contains only channels the provider guide
 - GR: VILLAGE ᴴᴰ
 - GR: VILLAGE ᵁᴴᴰ
 
+### KU| KURDISH SAT ᶠ ᴴᴰ (37)
+
+- ####### KURDISH SAT ᶠ ᴴᴰ #######
+- KU: AVA MEDIA 4K
+- KU: BMC 4K
+- SAT: AMOZHGARY TV ᶠ ᴴᴰ
+- SAT: ARYEN TV ᶠ ᴴᴰ
+- SAT: AVA ᶠ ᴴᴰ
+- SAT: BANGAWAZ TV ᶠ ᴴᴰ
+- SAT: CHANNEL 8 ᶠ ᴴᴰ
+- SAT: CIRA TV ᶠ ᴴᴰ
+- SAT: GALI KURDISTAN TV ᶠ ᴴᴰ
+- SAT: IRAQIA KURDISH TV ᶠ ᴴᴰ
+- SAT: JIN ᶠ ᴴᴰ
+- SAT: K24 ᶠ ᴴᴰ
+- SAT: KIRKUK TV ᶠ ᴴᴰ
+- SAT: KOMALA TV ᶠ ᴴᴰ
+- SAT: KURDISTAN TV ᶠ ᴴᴰ
+- SAT: KURDMAX KURMANJI ᶠ ᴴᴰ
+- SAT: KURDMAX SHOW KURMANJI ᶠ ᴴᴰ
+- SAT: KURDMAX SHOW SORANI ᶠ ᴴᴰ
+- SAT: KURDMAX SORANI ᶠ ᴴᴰ
+- SAT: KURDSAT NEWS ᶠ ᴴᴰ
+- SAT: KURDSAT TV ᶠ ᴴᴰ
+- SAT: MED MUSIC TV ᶠ ᴴᴰ
+- SAT: NEU TV ᶠ ᴴᴰ
+- SAT: NRT 1 ᶠ ᴴᴰ
+- SAT: NRT 2 ᶠ ᴴᴰ
+- SAT: NRT 3 KIDS ᶠ ᴴᴰ
+- SAT: NRT 4 ᶠ ᴴᴰ
+- SAT: PAYAM TV ᶠ ᴴᴰ
+- SAT: ROJAVA ᶠ ᴴᴰ
+- SAT: RONAHI TV ᶠ ᴴᴰ
+- SAT: RUDAW ᶠ ᴴᴰ
+- SAT: SPEDA ᶠ ᴴᴰ
+- SAT: STERK TV ᶠ ᴴᴰ
+- SAT: TRT KURDI ᶠ ᴴᴰ
+- SAT: ZAGROS ᶠ ᴴᴰ
+- SAT: ZAROK TV ᶠ ᴴᴰ
+
 ### PL| NA ŚWIĄTECZNIE 24/7 ᴴᴰ/ᴿᴬᵂ (37)
 
 - ### NA ŚWIĄTECZNIE 24/7 ᴴᴰ/ᴿᴬᵂ ###
@@ -38269,45 +37327,6 @@ The published file is a supplement. It contains only channels the provider guide
 - VIP: GOLF TV 4K
 - VIP: GOLF TV HD
 - VIP: GOLF TV SD
-
-### ASIA| TAMIL (36)
-
-- TAMIL: 7S MUSIC
-- TAMIL: AASEERVATHAM
-- TAMIL: ADHTIYA TV
-- TAMIL: CINEMA TAMIL
-- TAMIL: DD PODHIGAI
-- TAMIL: DHEERAN TV
-- TAMIL: DISCOVERY WORLD HD
-- TAMIL: HOLLYWOOD LOCAL
-- TAMIL: HUNGAMA KIDS
-- TAMIL: IMAYAM TV
-- TAMIL: ISAI ARUVI
-- TAMIL: MADHIMUGHAM TV
-- TAMIL: MALAI MURASU SEITHIKAL
-- TAMIL: NAT GEO TAMIL HD
-- TAMIL: NEWS 18 TAMIL NADU
-- TAMIL: NEWS 7
-- TAMIL: NEWS J
-- TAMIL: POGO HD
-- TAMIL: PUTHIYA THALAIMURAI
-- TAMIL: PUTHUYUGAM
-- TAMIL: SAHANA
-- TAMIL: SAI TV
-- TAMIL: SAIRAM TV
-- TAMIL: SHALINI TV
-- TAMIL: SIRIPPOLI
-- TAMIL: TAMIL SECTION TAMIL HD
-- TAMIL: TAMILAN TV
-- TAMIL: TATA SKY TAMIL CINEMA
-- TAMIL: TVI HD
-- TAMIL: VAANAVIL TV
-- TAMIL: VALICHAM PLUS
-- TAMIL: VANDHAR TV
-- TAMIL: VENDHAR TV
-- TAMIL: VIJAY MUSIC
-- TAMIL: WIN NEWS
-- TAMIL: ZEE THIRAI
 
 ### BE| TELESAT ᴿᴬᵂ (36)
 
@@ -38465,45 +37484,6 @@ The published file is a supplement. It contains only channels the provider guide
 - VIP: SPORTING TV ᴿᴬᵂ
 - VIP: TOROS TV ᴴᴰ
 
-### TR| TURKISH +6H NA (36)
-
-- ###### TURKISH +6H NA ######
-- TR: A2 TURKIYA 4K +6H
-- TR: ATV 4K +6H
-- TR: BRT 1 KKTC 4K +6H
-- TR: BRT 2 KKTC 4K +6H
-- TR: BRT 3 4K +6H
-- TR: CNN TURK 4K +6H
-- TR: HABER GLOBAL 4K +6H
-- TR: HABER TURK 4K +6H
-- TR: KANAL 7 4K +6H
-- TR: KANAL D 4K +6H
-- TR: KRAL POP 4K +6H
-- TR: KRT TV 4K +6H
-- TR: NOW 4K +6H
-- TR: POWER 4K +6H
-- TR: POWER TURK 4K +6H
-- TR: Rumeli TV +6H
-- TR: SAT 7 TURK +6H
-- TR: SHOW TV 4K +6H
-- TR: STAR TV 4K +6H
-- TR: TEVE 2 4K +6H
-- TR: TLC 4K +6H
-- TR: TRT 1 4K +6H
-- TR: TRT AVAZ 4K +6H
-- TR: TRT BELGELEL 4K +6H
-- TR: TRT BELGESEL 4K +6H
-- TR: TRT DIYANET TV 4K +6H
-- TR: TRT HABER 4K +6H
-- TR: TRT MUZIK 4K +6H
-- TR: TRT SPOR YILDIZ 4K +6H
-- TR: TRT SPORT 4K +6H
-- TR: TRT TURK 4K +6H
-- TR: TRT WORLD 4K +6H
-- TR: TRT ÇOCUK 4K +6H
-- TR: TV8 4K +6H
-- TR: TV8.5 4K +6H
-
 ### UK| VIDIO EPL PPV (36)
 
 - ##### VIDIO EPL PPV ######
@@ -38543,43 +37523,82 @@ The published file is a supplement. It contains only channels the provider guide
 - UK: VIDIO EVENT 8
 - UK: VIDIO EVENT 9
 
-### AR| ZINA ᴺᴹ (35)
+### US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ (36)
 
-- ####### ZINA ᴺᴹ #######
-- ZINA: ACTION ᴴᴰ
-- ZINA: ARABIC ᴴᴰ
-- ZINA: ASIA ᴴᴰ
-- ZINA: AVENGRS ᴴᴰ
-- ZINA: BOX OFFICE ᴴᴰ
-- ZINA: COMEDY ᴴᴰ
-- ZINA: COWBOY ᴴᴰ
-- ZINA: DOCUMENTARY ᴴᴰ
-- ZINA: DRAMA ᴴᴰ
-- ZINA: FAMILY ᴴᴰ
-- ZINA: FANTASY ᴴᴰ
-- ZINA: GAMING ᴴᴰ
-- ZINA: HERO ᴴᴰ
-- ZINA: HISTORICAL ᴴᴰ
-- ZINA: HORROR ᴴᴰ
-- ZINA: KIDS ᴴᴰ
-- ZINA: KURDISH SONGS ᴴᴰ
-- ZINA: KURDISH ᴴᴰ
-- ZINA: LOVE ᴴᴰ
-- ZINA: MASRAHIYAT ᴴᴰ
-- ZINA: MOVIES ᴴᴰ
-- ZINA: MUSIC RELAX ᴴᴰ
-- ZINA: NATURE LIFE ᴴᴰ
-- ZINA: RUSSIAN ᴴᴰ
-- ZINA: TOP 10 ᴴᴰ
-- ZINA: TURKEY ᴴᴰ
-- ZINA: TURKISH ᴴᴰ
-- ZINA: TV WILD ᴴᴰ
-- ZINA: TVANIMATION ᴴᴰ
-- ZINA: TVKIDSEN ᴴᴰ
-- ZINA: TVPERSIAN ᴴᴰ
-- ZINA: TVSHORTFILM ᴴᴰ
-- ZINA: TVWESTERN ᴴᴰ
-- ZINA: WWE ᴴᴰ
+- US: AFV FAMILY
+- US: AMERICA HEROES HD
+- US: AXS TV NOW
+- US: BIG BROTHER 1 4K
+- US: BIG BROTHER 2 4K
+- US: BIG BROTHER 3 4K
+- US: BIG BROTHER 4 4K
+- US: BIG BROTHER QUAD VIEW 4K
+- US: CHEDDAR BUSINESS HD
+- US: CHICAGO SPORTS NETWORK 4K
+- US: CIRCLE TV HD
+- US: CNC 3 TRINIDAD HD
+- US: DIY HD
+- US: DUS (S)
+- US: FASHION ONE ᵁᴴᴰ 3840P
+- US: FXM HD
+- US: GREAT AMERICAN COUNTRY 4K
+- US: HALLMARK DRAMA HD
+- US: HD NET MOVIES HD
+- US: IT| 20THCENTURYFOX 4K
+- US: IT| PIRATI DEI CARAIBI CHANNEL 4K
+- US: LATIN PASIONES
+- US: MGM HD
+- US: MSG HD
+- US: MUSIC CHOICE CLASSIC COUNTRY HD
+- US: MUSIC CHOICE HIP-HOP AND R&B
+- US: MUSIC CHOICE MAX
+- US: MUSIC CHOICE POP HITS
+- US: MUSIC CHOICE TROPICALES HD
+- US: MUSIC CHOICE: HIP-HOP CLASSICS
+- US: PBS HD
+- US: SHOWTIME BET HD
+- US: SPECTRUM BAY NEWS 9 HD
+- US: THE VICTORY CHANNEL HD
+- US: TVG NETWORK 2
+- US: VICELAND HD
+
+### ASIA| TAMIL (35)
+
+- TAMIL: 7S MUSIC
+- TAMIL: AASEERVATHAM
+- TAMIL: ADHTIYA TV
+- TAMIL: CINEMA TAMIL
+- TAMIL: DD PODHIGAI
+- TAMIL: DHEERAN TV
+- TAMIL: DISCOVERY WORLD HD
+- TAMIL: HOLLYWOOD LOCAL
+- TAMIL: HUNGAMA KIDS
+- TAMIL: IMAYAM TV
+- TAMIL: ISAI ARUVI
+- TAMIL: MADHIMUGHAM TV
+- TAMIL: MALAI MURASU SEITHIKAL
+- TAMIL: NAT GEO TAMIL HD
+- TAMIL: NEWS 18 TAMIL NADU
+- TAMIL: NEWS 7
+- TAMIL: NEWS J
+- TAMIL: POGO HD
+- TAMIL: PUTHIYA THALAIMURAI
+- TAMIL: PUTHUYUGAM
+- TAMIL: SAHANA
+- TAMIL: SAI TV
+- TAMIL: SAIRAM TV
+- TAMIL: SHALINI TV
+- TAMIL: SIRIPPOLI
+- TAMIL: TAMIL SECTION TAMIL HD
+- TAMIL: TAMILAN TV
+- TAMIL: TATA SKY TAMIL CINEMA
+- TAMIL: TVI HD
+- TAMIL: VAANAVIL TV
+- TAMIL: VALICHAM PLUS
+- TAMIL: VANDHAR TV
+- TAMIL: VENDHAR TV
+- TAMIL: VIJAY MUSIC
+- TAMIL: ZEE THIRAI
 
 ### CY| ΚΥΠΡΙΑΚΑ/CYPRUS (35)
 
@@ -38657,6 +37676,44 @@ The published file is a supplement. It contains only channels the provider guide
 - FR: VICELAND HD
 - FR: WEO HD
 
+### TR| TURKISH +6H NA (35)
+
+- ###### TURKISH +6H NA ######
+- TR: A2 TURKIYA 4K +6H
+- TR: ATV 4K +6H
+- TR: BRT 1 KKTC 4K +6H
+- TR: BRT 2 KKTC 4K +6H
+- TR: BRT 3 4K +6H
+- TR: CNN TURK 4K +6H
+- TR: HABER GLOBAL 4K +6H
+- TR: HABER TURK 4K +6H
+- TR: KANAL 7 4K +6H
+- TR: KANAL D 4K +6H
+- TR: KRAL POP 4K +6H
+- TR: NOW 4K +6H
+- TR: POWER 4K +6H
+- TR: POWER TURK 4K +6H
+- TR: Rumeli TV +6H
+- TR: SAT 7 TURK +6H
+- TR: SHOW TV 4K +6H
+- TR: STAR TV 4K +6H
+- TR: TEVE 2 4K +6H
+- TR: TLC 4K +6H
+- TR: TRT 1 4K +6H
+- TR: TRT AVAZ 4K +6H
+- TR: TRT BELGELEL 4K +6H
+- TR: TRT BELGESEL 4K +6H
+- TR: TRT DIYANET TV 4K +6H
+- TR: TRT HABER 4K +6H
+- TR: TRT MUZIK 4K +6H
+- TR: TRT SPOR YILDIZ 4K +6H
+- TR: TRT SPORT 4K +6H
+- TR: TRT TURK 4K +6H
+- TR: TRT WORLD 4K +6H
+- TR: TRT ÇOCUK 4K +6H
+- TR: TV8 4K +6H
+- TR: TV8.5 4K +6H
+
 ### UK| LIVE FOOTBALL PPV (35)
 
 - ##### LIVE FOOTBALL PPV #####
@@ -38695,42 +37752,80 @@ The published file is a supplement. It contains only channels the provider guide
 - Live Football 33:
 - Live Football 34:
 
-### CA| GENERAL FR (34)
+### US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ (35)
 
-- ######## GENERAL FR ########
-- CA FR: CANAL M FM
-- CA FR: EMCI TV (FR)
-- CA FR: ES1 CANADA
-- CA FR: EWTN
-- CA FR: ICI EXPLORA HD
-- CA FR: ICI RDI HD
-- CA FR: ICI TELE 2 HD
-- CA FR: ICI TELE ESTRIE HD
-- CA FR: ICI TELE MAURICIE HD
-- CA FR: ICI TELE OTTAWA-GATINEAU HD
-- CA FR: ICI TELE SAGUENAY HD
-- CA FR: ICI VANCOUVER
-- CA FR: KTO
-- CA FR: LE CANAL DE L ASSEMBLEE
-- CA FR: LEGISLATIVE ASSEMBLY OF ONTARIO
-- CA FR: METEO MEDIA HD
-- CA FR: MUSIQUE PLUS HD
-- CA FR: RDS 1 HD
-- CA FR: ROGERS TV LONDON HD
-- CA FR: STUDIO CANAL HD
-- CA FR: SYFY
-- CA FR: TV 5 QUÉBEC HD
-- CA FR: TV ROGERS OTTAWA
-- CA FR: TV5 MONDE INFO
-- CA FR: TV5 MONDE STYLE
-- CA FR: V HD
-- CA FR: V MONTREAL HD
-- CA FR: V QUEBEC CITY HD
-- CA FR: V SHERBROOKE
-- CA FR: VU! TELE A LA CARTE 1 HD
-- CA FR: VU! TELE A LA CARTE 2 HD
-- CA FR: YOOPA HD
-- CA FR: Z TELE HD
+- ####### NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ #######
+- US: NBC (KING) SEATTLE, WA (D) ᴿᴬᵂ
+- US: NBC (WOOD) GRAND RAPIDS, MI (D) ᴿᴬᵂ
+- US: NBC 24 (KNVNDT) CHICO (H) ᴿᴬᵂ
+- US: NBC 24 (KNVNDT) CHICO/REDDING (D) ᴿᴬᵂ
+- US: NBC 25 (WEEK) PEORIA (D) ᴿᴬᵂ
+- US: NBC 25 (WEEK) PEORIA (H) ᴿᴬᵂ
+- US: NBC 5 (KING) SEATTLE (A) ᴿᴬᵂ
+- US: NBC 5 (KING) SEATTLE (H) ᴿᴬᵂ
+- US: NBC 5 (KING) SEATTLE, WA (D) ᴿᴬᵂ
+- US: NBC 8 (WOOD) GRAND RAPIDS (H) ᴿᴬᵂ
+- US: NBC BOSTON NEWS (PC) ᴿᴬᵂ
+- US: NBC BRAVO (EAST) (D) ᴿᴬᵂ
+- US: NBC BRAVO (WEST) (D) ᴿᴬᵂ
+- US: NBC CHICAGO NEWS (PC) ᴿᴬᵂ
+- US: NBC CNBC ᴿᴬᵂ
+- US: NBC E! (EAST) ᴿᴬᵂ
+- US: NBC E! (WEST) ᴿᴬᵂ
+- US: NBC GOLF CHANNEL (H) ᴿᴬᵂ
+- US: NBC GOLF ᴿᴬᵂ
+- US: NBC LOS ANGELES NEWS (PC) ᴿᴬᵂ
+- US: NBC LX HOME (PC) ᴿᴬᵂ
+- US: NBC NEW ENGLAND CABLE NEWS (NECN) (D) ᴿᴬᵂ
+- US: NBC NEW YORK NEWS (PC) ᴿᴬᵂ
+- US: NBC OXYGEN (WEST) ᴿᴬᵂ
+- US: NBC PHILADELPHIA NEWS (PC) ᴿᴬᵂ
+- US: NBC SOUTH FLORIDA NEWS (PC) ᴿᴬᵂ
+- US: NBC SPORTS CALIFORNIA PLUS 2 (A) ᴿᴬᵂ
+- US: NBC SPORTS CHICAGO (A) ᴿᴬᵂ
+- US: NBC SPORTS CHICAGO PLUS (A) ᴿᴬᵂ
+- US: NBC SYFY (EAST) ᴿᴬᵂ
+- US: NBC SYFY (WEST) ᴿᴬᵂ
+- US: NBC UNIVERSO (EAST) (D) ᴿᴬᵂ
+- US: NBC USA NETWORK (EAST) ᴿᴬᵂ
+- US: SEATTLE, WA KING NBC 5 (A) ᴿᴬᵂ
+
+### AR| ZINA ᴺᴹ (34)
+
+- ####### ZINA ᴺᴹ #######
+- ZINA: ACTION ᴴᴰ
+- ZINA: ARABIC ᴴᴰ
+- ZINA: ASIA ᴴᴰ
+- ZINA: AVENGRS ᴴᴰ
+- ZINA: BOX OFFICE ᴴᴰ
+- ZINA: COMEDY ᴴᴰ
+- ZINA: COWBOY ᴴᴰ
+- ZINA: DOCUMENTARY ᴴᴰ
+- ZINA: DRAMA ᴴᴰ
+- ZINA: FAMILY ᴴᴰ
+- ZINA: FANTASY ᴴᴰ
+- ZINA: GAMING ᴴᴰ
+- ZINA: HERO ᴴᴰ
+- ZINA: HISTORICAL ᴴᴰ
+- ZINA: HORROR ᴴᴰ
+- ZINA: KIDS ᴴᴰ
+- ZINA: KURDISH SONGS ᴴᴰ
+- ZINA: KURDISH ᴴᴰ
+- ZINA: LOVE ᴴᴰ
+- ZINA: MASRAHIYAT ᴴᴰ
+- ZINA: MOVIES ᴴᴰ
+- ZINA: MUSIC RELAX ᴴᴰ
+- ZINA: NATURE LIFE ᴴᴰ
+- ZINA: RUSSIAN ᴴᴰ
+- ZINA: TOP 10 ᴴᴰ
+- ZINA: TURKEY ᴴᴰ
+- ZINA: TURKISH ᴴᴰ
+- ZINA: TV WILD ᴴᴰ
+- ZINA: TVANIMATION ᴴᴰ
+- ZINA: TVKIDSEN ᴴᴰ
+- ZINA: TVPERSIAN ᴴᴰ
+- ZINA: TVSHORTFILM ᴴᴰ
+- ZINA: TVWESTERN ᴴᴰ
 
 ### ES| RFEF PPV (34)
 
@@ -38951,41 +38046,41 @@ The published file is a supplement. It contains only channels the provider guide
 - NM: SHAHID SPORT 8 ᴴᴰ
 - NM: SHAHID SPORT 8 ᴿᴬᵂ
 
-### AR| SOLO SPORT ᴮᴱ⚽ (33)
+### CA| GENERAL FR (33)
 
-- #### SOLO SPORT ᴮᴱ ####
-- BE: SOLO SPORT 1 SD
-- BE: SOLO SPORT 1 ʰᵉᵛᶜ
-- BE: SOLO SPORT 1 ᴴᴰ
-- BE: SOLO SPORT 1 ᴿᴬᵂ
-- BE: SOLO SPORT 2 SD
-- BE: SOLO SPORT 2 ʰᵉᵛᶜ
-- BE: SOLO SPORT 2 ᴴᴰ
-- BE: SOLO SPORT 2 ᴿᴬᵂ
-- BE: SOLO SPORT 3 SD
-- BE: SOLO SPORT 3 ʰᵉᵛᶜ
-- BE: SOLO SPORT 3 ᴴᴰ
-- BE: SOLO SPORT 3 ᴿᴬᵂ
-- BE: SOLO SPORT 4 SD
-- BE: SOLO SPORT 4 ʰᵉᵛᶜ
-- BE: SOLO SPORT 4 ᴴᴰ
-- BE: SOLO SPORT 4 ᴿᴬᵂ
-- BE: SOLO SPORT 5 SD
-- BE: SOLO SPORT 5 ʰᵉᵛᶜ
-- BE: SOLO SPORT 5 ᴴᴰ
-- BE: SOLO SPORT 5 ᴿᴬᵂ
-- BE: SOLO SPORT F1 SD
-- BE: SOLO SPORT F1 ʰᵉᵛᶜ
-- BE: SOLO SPORT F1 ᴴᴰ
-- BE: SOLO SPORT F1 ᴿᴬᵂ
-- BE: SOLO SPORT UFC SD
-- BE: SOLO SPORT UFC ʰᵉᵛᶜ
-- BE: SOLO SPORT UFC ᴴᴰ
-- BE: SOLO SPORT UFC ᴿᴬᵂ
-- BE: SOLO SPORT WWE SD
-- BE: SOLO SPORT WWE ʰᵉᵛᶜ
-- BE: SOLO SPORT WWE ᴴᴰ
-- BE: SOLO SPORT WWE ᴿᴬᵂ
+- ######## GENERAL FR ########
+- CA FR: CANAL M FM
+- CA FR: EMCI TV (FR)
+- CA FR: ES1 CANADA
+- CA FR: EWTN
+- CA FR: ICI EXPLORA HD
+- CA FR: ICI RDI HD
+- CA FR: ICI TELE 2 HD
+- CA FR: ICI TELE ESTRIE HD
+- CA FR: ICI TELE MAURICIE HD
+- CA FR: ICI TELE OTTAWA-GATINEAU HD
+- CA FR: ICI TELE SAGUENAY HD
+- CA FR: ICI VANCOUVER
+- CA FR: LE CANAL DE L ASSEMBLEE
+- CA FR: LEGISLATIVE ASSEMBLY OF ONTARIO
+- CA FR: METEO MEDIA HD
+- CA FR: MUSIQUE PLUS HD
+- CA FR: RDS 1 HD
+- CA FR: ROGERS TV LONDON HD
+- CA FR: STUDIO CANAL HD
+- CA FR: SYFY
+- CA FR: TV 5 QUÉBEC HD
+- CA FR: TV ROGERS OTTAWA
+- CA FR: TV5 MONDE INFO
+- CA FR: TV5 MONDE STYLE
+- CA FR: V HD
+- CA FR: V MONTREAL HD
+- CA FR: V QUEBEC CITY HD
+- CA FR: V SHERBROOKE
+- CA FR: VU! TELE A LA CARTE 1 HD
+- CA FR: VU! TELE A LA CARTE 2 HD
+- CA FR: YOOPA HD
+- CA FR: Z TELE HD
 
 ### UK| MONO MAX PPV (33)
 
@@ -39022,41 +38117,6 @@ The published file is a supplement. It contains only channels the provider guide
 - UK: MONO MAX EVENT 7
 - UK: MONO MAX EVENT 8
 - UK: MONO MAX EVENT 9
-
-### AL| GJENERALE (32)
-
-- ###### GJENERALE ######
-- AL: ATV 4K
-- AL: ATV HD
-- AL: BIG BROTHER VIP KOSOVA 1
-- AL: BIG BROTHER VIP KOSOVA 1 ⁽ᴮᴷ⁾
-- AL: BIG BROTHER VIP KOSOVA 2
-- AL: BIG BROTHER VIP KOSOVA 2 ⁽ᴮᴷ⁾
-- AL: DTV TV
-- AL: EURO NEWS
-- AL: FIRST CHANNEL
-- AL: KANAL 10 4K
-- AL: KANALI 10 HD
-- AL: KLAN 4K
-- AL: KLAN HD
-- AL: KLAN MACEDONIA
-- AL: KLAN PLUS 4K
-- AL: KTV 4K
-- AL: NTV 4K
-- AL: PRO 1 TV 4K
-- AL: RTK 1
-- AL: RTK 1 4K
-- AL: RTK 2 HD
-- AL: RTK 3 HD
-- AL: RTK 4 HD
-- AL: RTSH 2
-- AL: RTSH GJIROKASTRA
-- AL: RTV LLIRID
-- AL: TRING ORIGINAL
-- AL: TV NEWS 4K
-- AL: Tëvë 1 4K
-- AL: VIZION PLUS 4K
-- AL: VIZION PLUS HD
 
 ### AR| NOOR PLAY ²⁴/⁷ ᴿᴬᵂ ▶ نور بلي (32)
 
@@ -39338,41 +38398,6 @@ The published file is a supplement. It contains only channels the provider guide
 - UK: SKY STORE PREMIERE 8 ᴿᴬᵂ
 - UK: SKY STORE PREMIERE 9 ᴿᴬᵂ
 
-### US| ABC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ (32)
-
-- US: ABC 13 Asheville
-- US: ABC 13 HD [HAMPTON ROADS]
-- US: ABC 13 HD [LAS VEGAS]
-- US: ABC 2 HD [ATLANTA]
-- US: ABC 2 HD [BALTIMORE]
-- US: ABC 2 HD [BATON ROUGE]
-- US: ABC 20 HD [GAINESVILLE]
-- US: ABC 22 WJCL Savannah
-- US: ABC 25 HD [DISCTRICT OF COLUMBIA]
-- US: ABC 27 HD [HARRISBURG]
-- US: ABC 27 HD [MADISON]
-- US: ABC 27 WTXL TALLAHASSEE HD
-- US: ABC 3 HD [PENSACOLA]
-- US: ABC 3 HD [SHREVEPORT]
-- US: ABC 3 WSIL
-- US: ABC 33/40 HD [BIRMINGHAM]
-- US: ABC 36 HD [LEXINGTON]
-- US: ABC 4 HD [CHARLESTON]
-- US: ABC 4 HD [HONOLULU]
-- US: ABC 45 HD [WINSTON-SALEM]
-- US: ABC 5 HD [OKLAHOMA CITY]
-- US: ABC 5 HD [ST. PAUL]
-- US: ABC 6 HD [AUGUSTA]
-- US: ABC 7 NEW YORK
-- US: ABC 9 HD [CHARLOTTE]
-- US: ABC 9 HD [MANCHESTER]
-- US: ABC 9 HD [SYRACUSE]
-- US: ABC 9 HD [TUCSON]
-- US: ABC NEWS 2 HD
-- US: ABC NEWS INTERNATIONAL
-- US: ABC TAMPA (FL)
-- US: ABC WATE - KNOXVILLE
-
 ### US| NHL TEAM PPV (32)
 
 - ##### NHL TEAMS #####
@@ -39611,40 +38636,6 @@ The published file is a supplement. It contains only channels the provider guide
 - IT: TELEFRIULI HD
 - IT: TOP PLANET
 - IT: WINE TV
-
-### NL| DISNEY+ 24/7 ᴿᴬᵂ (31)
-
-- ##### 24/7 DISNEY+ #####
-- NL: AHSOKA ᴿᴬᵂ
-- NL: AMERICAN HORROR STORY ᴿᴬᵂ
-- NL: BIG SHOT ᴿᴬᵂ
-- NL: CRIMINAL MINDS ᴿᴬᵂ
-- NL: DESPERATE HOUSEWIVES ᴿᴬᵂ
-- NL: DOCTOR WHO ᴿᴬᵂ
-- NL: DOOGIE KAMEALOHA ᴿᴬᵂ
-- NL: FAMILY GUY ᴿᴬᵂ
-- NL: GREYS ANATOMY ᴿᴬᵂ
-- NL: HOW I MET YOUR MOTHER ᴿᴬᵂ
-- NL: JUST LIKE ME ᴿᴬᵂ
-- NL: LOKI ᴿᴬᵂ
-- NL: MALCOLM IN THE MIDDLE ᴿᴬᵂ
-- NL: MODERN FAMILY ᴿᴬᵂ
-- NL: O.J. MADE IN AMERICA ᴿᴬᵂ
-- NL: ONLY MURDERS IN THE BUILDING ᴿᴬᵂ
-- NL: REVENGE ᴿᴬᵂ
-- NL: ROOKIE COPS ᴿᴬᵂ
-- NL: SHOGUN ᴿᴬᵂ
-- NL: SONS OF ANARCHY ᴿᴬᵂ
-- NL: STAR WARS ANDOR ᴿᴬᵂ
-- NL: STAR WARS REBELS ᴿᴬᵂ
-- NL: STAR WARS: THE BAD BATCH ᴿᴬᵂ
-- NL: THE BOOK OF BOBA FETT ᴿᴬᵂ
-- NL: THE CHI ᴿᴬᵂ
-- NL: THE FALCON AND THE WINTER SOLDIER ᴿᴬᵂ
-- NL: THE KARDASHIANS ᴿᴬᵂ
-- NL: THE OLD MAN ᴿᴬᵂ
-- NL: THE SIMPSONS ᴿᴬᵂ
-- NL: WU-TANG: AN AMERICAN SAGA ᴿᴬᵂ
 
 ### RO| ROMANIA HD/4K (31)
 
@@ -39903,9 +38894,9 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: VIAPLAY PPV 29
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: VIAPLAY PPV 30
 - ENDED | NHL NHL ON THE FLY | Fri 04 Dec 06:00 EST (US) | 8K EXCLUSIVE | US:
+- LIVE | NHL ANAHEIM - SEATTLE | Fri 04 Dec 22:05 EST (US) | 8K EXCLUSIVE | US:
 - LIVE | NHL ST. LOUIS - CHICAGO | Fri 04 Dec 20:05 EST (US) | 8K EXCLUSIVE | US:
 - LIVE | NHL VANCOUVER - BUFFALO | Fri 04 Dec 21:05 EST (US) | 8K EXCLUSIVE | US:
-- NEXT | NHL ANAHEIM - SEATTLE | Fri 04 Dec 22:05 EST (US) | 8K EXCLUSIVE | US:
 - NEXT | NHL BOSTON - DETROIT (ENG) | Sat 05 Dec 13:05 EST (US) | 8K EXCLUSIVE |
 - NEXT | NHL BOSTON - DETROIT (SE) | Sat 05 Dec 13:05 EST (US) | 8K EXCLUSIVE |
 - NEXT | NHL CALGARY - WASHINGTON | Sat 05 Dec 15:35 EST (US) | 8K EXCLUSIVE |
@@ -40146,6 +39137,38 @@ The published file is a supplement. It contains only channels the provider guide
 - NM: beIN STAR LIFE ᴴᴰ
 - NM: beIN STAR MOVIES ᴴᴰ
 - NM: beIN STAR WORLD ᴴᴰ
+
+### AR| SOLO SPORT ᴮᴱ⚽ (29)
+
+- #### SOLO SPORT ᴮᴱ ####
+- BE: SOLO SPORT 1 SD
+- BE: SOLO SPORT 1 ʰᵉᵛᶜ
+- BE: SOLO SPORT 1 ᴴᴰ
+- BE: SOLO SPORT 1 ᴿᴬᵂ
+- BE: SOLO SPORT 2 SD
+- BE: SOLO SPORT 2 ʰᵉᵛᶜ
+- BE: SOLO SPORT 2 ᴴᴰ
+- BE: SOLO SPORT 2 ᴿᴬᵂ
+- BE: SOLO SPORT 3 SD
+- BE: SOLO SPORT 3 ʰᵉᵛᶜ
+- BE: SOLO SPORT 3 ᴴᴰ
+- BE: SOLO SPORT 3 ᴿᴬᵂ
+- BE: SOLO SPORT 4 SD
+- BE: SOLO SPORT 4 ʰᵉᵛᶜ
+- BE: SOLO SPORT 4 ᴴᴰ
+- BE: SOLO SPORT 4 ᴿᴬᵂ
+- BE: SOLO SPORT 5 SD
+- BE: SOLO SPORT 5 ʰᵉᵛᶜ
+- BE: SOLO SPORT 5 ᴴᴰ
+- BE: SOLO SPORT 5 ᴿᴬᵂ
+- BE: SOLO SPORT F1 SD
+- BE: SOLO SPORT F1 ʰᵉᵛᶜ
+- BE: SOLO SPORT F1 ᴴᴰ
+- BE: SOLO SPORT F1 ᴿᴬᵂ
+- BE: SOLO SPORT UFC SD
+- BE: SOLO SPORT UFC ʰᵉᵛᶜ
+- BE: SOLO SPORT UFC ᴴᴰ
+- BE: SOLO SPORT UFC ᴿᴬᵂ
 
 ### ASIA| 24/7 BANGAL/BANGAL (29)
 
@@ -40435,70 +39458,6 @@ The published file is a supplement. It contains only channels the provider guide
 - HU: TRAVEL CHANNEL
 - HU: TV Paprika
 
-### LA| PUERTO RICO (29)
-
-- ##### PUERTO RICO #####
-- LA: CANAL 13
-- LA: CDM INTERNACIONAL
-- LA: CTNI (WELU-DT1)
-- LA: ENLACE
-- LA: FARO DE SANTIDAD TV
-- LA: LA-X
-- LA: MASTER VIDEO
-- LA: MXE1STV (WXWZ-LD1)
-- LA: NG RADIO TV
-- LA: PUNTO 2 (WKAQ-DT2)
-- LA: PUNTO TV
-- LA: RADIO ISLA TV
-- LA: SALVACION TV
-- LA: TELE ONCE TV
-- LA: TELEISLAS
-- LA: TELENORTE
-- LA: THE RETRO CHANNEL
-- LA: TIVA TV (WRUA-DT1)
-- LA: UNIVISION
-- LA: WAPA
-- LA: WAPA 2
-- LA: WAPA AMERICA HD
-- LA: WAPA LATIN AMERICA
-- LA: WARNER HD
-- LA: WIPR
-- LA: WIPR (CANAL 6)
-- LA: WIPR-TV
-- LA: WKAQ-TV (TELEMUNDO PUERTO RICO)
-
-### NL| MAX 24/7 ᴿᴬᵂ (29)
-
-- ##### 24/7 MAX #####
-- NL: 24 ᴿᴬᵂ
-- NL: AND JUST LIKE THAT ᴿᴬᵂ
-- NL: ARROW ᴿᴬᵂ
-- NL: BALLERS ᴿᴬᵂ
-- NL: BAND OF BROTHERS ᴿᴬᵂ
-- NL: BEAUTY AND THE BEAST ᴿᴬᵂ
-- NL: BEL AIR ᴿᴬᵂ
-- NL: BEVERLY HILLS ᴿᴬᵂ
-- NL: CHERNOBYL ᴿᴬᵂ
-- NL: CHICAGO FIRE ᴿᴬᵂ
-- NL: CHICAGO MED ᴿᴬᵂ
-- NL: CHICAGO PD ᴿᴬᵂ
-- NL: DE MOORD OP MARIANNE VAATSTRA ᴿᴬᵂ
-- NL: EUPHORIA ᴿᴬᵂ
-- NL: FRIENDS ᴿᴬᵂ
-- NL: GAME OF THRONES ᴿᴬᵂ
-- NL: GOSSIP GIRL ᴿᴬᵂ
-- NL: GOTHAM KNIGHTS ᴿᴬᵂ
-- NL: HOUSE OF THE DRAGON ᴿᴬᵂ
-- NL: PRETTY LITTLE LIARS ᴿᴬᵂ
-- NL: SEX AND THE CITY ᴿᴬᵂ
-- NL: SUPERMAN AND LOIS ᴿᴬᵂ
-- NL: SWAT ᴿᴬᵂ
-- NL: THE PACIFIC ᴿᴬᵂ
-- NL: THE PENGUIN ᴿᴬᵂ
-- NL: WE OWN THIS CITY ᴿᴬᵂ
-- NL: WHO KILLED BIGGIE AND TUPAC ᴿᴬᵂ
-- NL: YOUNG SHELDON ᴿᴬᵂ
-
 ### AR| AL FAJER ᴿᴬᵂ ▶ الفجر ⚽️ (28)
 
 - ##### AL FAJER ᴿᴬᵂ ▶ الفجر ⚽️ #####
@@ -40561,36 +39520,36 @@ The published file is a supplement. It contains only channels the provider guide
 - AR: TAGHIER HD +6H
 - AR: UTV IRAQ +6H
 
-### ASIA| YUPP TV PREMIUM ᴿᴬᵂ (28)
+### NL| MAX 24/7 ᴿᴬᵂ (28)
 
-- ##### YUPP TV PREMIUM ᴿᴬᵂ #####
-- YP: 9X JALWA ᴿᴬᵂ
-- YP: 9X TASHAN ᴿᴬᵂ
-- YP: 9XM ᴿᴬᵂ
-- YP: CHANNEL Y ᴿᴬᵂ
-- YP: CHITHIRAM TV ᴿᴬᵂ
-- YP: COLORS CINEPLEX UK ᴿᴬᵂ
-- YP: COLORS RISHTEY ᴿᴬᵂ
-- YP: COLORS TAMIL ᴿᴬᵂ
-- YP: COLORS UK ᴿᴬᵂ
-- YP: DESI TV ᴿᴬᵂ
-- YP: IBC BAKTHI ᴿᴬᵂ
-- YP: IBC TAMIL ᴿᴬᵂ
-- YP: ISAI ARUVI ᴿᴬᵂ
-- YP: KALAIGNAR TV ᴿᴬᵂ
-- YP: MADHIMUGAM TV ᴿᴬᵂ
-- YP: MAKKAL TV ᴿᴬᵂ
-- YP: NEWS18 ᴿᴬᵂ
-- YP: POLIMERTV ᴿᴬᵂ
-- YP: PRIME ASIA TV ᴿᴬᵂ
-- YP: PUTHUYUGAMTV ᴿᴬᵂ
-- YP: SIRIPPOLI TV ᴿᴬᵂ
-- YP: STAR BHARAT UK ᴿᴬᵂ
-- YP: STAR PLUS UK ᴿᴬᵂ
-- YP: STAR VIJAY UK ᴿᴬᵂ
-- YP: VENDHARTV ᴿᴬᵂ
-- YP: WOW KIDZ-HINDI ᴿᴬᵂ
-- YP: WOW KIDZ-TAMIL ᴿᴬᵂ
+- ##### 24/7 MAX #####
+- NL: 24 ᴿᴬᵂ
+- NL: AND JUST LIKE THAT ᴿᴬᵂ
+- NL: ARROW ᴿᴬᵂ
+- NL: BALLERS ᴿᴬᵂ
+- NL: BAND OF BROTHERS ᴿᴬᵂ
+- NL: BEAUTY AND THE BEAST ᴿᴬᵂ
+- NL: BEL AIR ᴿᴬᵂ
+- NL: BEVERLY HILLS ᴿᴬᵂ
+- NL: CHERNOBYL ᴿᴬᵂ
+- NL: CHICAGO FIRE ᴿᴬᵂ
+- NL: CHICAGO MED ᴿᴬᵂ
+- NL: CHICAGO PD ᴿᴬᵂ
+- NL: DE MOORD OP MARIANNE VAATSTRA ᴿᴬᵂ
+- NL: EUPHORIA ᴿᴬᵂ
+- NL: FRIENDS ᴿᴬᵂ
+- NL: GAME OF THRONES ᴿᴬᵂ
+- NL: GOSSIP GIRL ᴿᴬᵂ
+- NL: GOTHAM KNIGHTS ᴿᴬᵂ
+- NL: HOUSE OF THE DRAGON ᴿᴬᵂ
+- NL: PRETTY LITTLE LIARS ᴿᴬᵂ
+- NL: SEX AND THE CITY ᴿᴬᵂ
+- NL: SUPERMAN AND LOIS ᴿᴬᵂ
+- NL: SWAT ᴿᴬᵂ
+- NL: THE PACIFIC ᴿᴬᵂ
+- NL: THE PENGUIN ᴿᴬᵂ
+- NL: WE OWN THIS CITY ᴿᴬᵂ
+- NL: YOUNG SHELDON ᴿᴬᵂ
 
 ### 4K| RELAX ᵁᴴᴰ ³⁸⁴⁰ᴾ ☼ (27)
 
@@ -40621,6 +39580,36 @@ The published file is a supplement. It contains only channels the provider guide
 - RX: RELAX THE OCEAN ᵁᴴᴰ 3840P
 - RX: RELAX TROPICAL BEACH ᵁᴴᴰ 3840P
 - RX: RELAX TURKEY ᵁᴴᴰ 3840P
+
+### AL| GJENERALE (27)
+
+- ###### GJENERALE ######
+- AL: ATV 4K
+- AL: ATV HD
+- AL: BIG BROTHER VIP KOSOVA 1
+- AL: BIG BROTHER VIP KOSOVA 1 ⁽ᴮᴷ⁾
+- AL: BIG BROTHER VIP KOSOVA 2
+- AL: BIG BROTHER VIP KOSOVA 2 ⁽ᴮᴷ⁾
+- AL: DTV TV
+- AL: EURO NEWS
+- AL: FIRST CHANNEL
+- AL: KANAL 10 4K
+- AL: KANALI 10 HD
+- AL: NTV 4K
+- AL: PRO 1 TV 4K
+- AL: RTK 1
+- AL: RTK 1 4K
+- AL: RTK 2 HD
+- AL: RTK 3 HD
+- AL: RTK 4 HD
+- AL: RTSH 2
+- AL: RTSH GJIROKASTRA
+- AL: RTV LLIRID
+- AL: TRING ORIGINAL
+- AL: TV NEWS 4K
+- AL: Tëvë 1 4K
+- AL: VIZION PLUS 4K
+- AL: VIZION PLUS HD
 
 ### AR| BEIN SPORTS ˢˢ ⚽ (27)
 
@@ -40712,6 +39701,36 @@ The published file is a supplement. It contains only channels the provider guide
 - ES: NETFLIX SERIES 9 ᴿᴬᵂ
 - ES: NETFLIX SERIES INFO ᴿᴬᵂ
 
+### NL| DISNEY+ 24/7 ᴿᴬᵂ (27)
+
+- ##### 24/7 DISNEY+ #####
+- NL: AHSOKA ᴿᴬᵂ
+- NL: AMERICAN HORROR STORY ᴿᴬᵂ
+- NL: BIG SHOT ᴿᴬᵂ
+- NL: CRIMINAL MINDS ᴿᴬᵂ
+- NL: DESPERATE HOUSEWIVES ᴿᴬᵂ
+- NL: DOOGIE KAMEALOHA ᴿᴬᵂ
+- NL: FAMILY GUY ᴿᴬᵂ
+- NL: GREYS ANATOMY ᴿᴬᵂ
+- NL: HOW I MET YOUR MOTHER ᴿᴬᵂ
+- NL: JUST LIKE ME ᴿᴬᵂ
+- NL: LOKI ᴿᴬᵂ
+- NL: MALCOLM IN THE MIDDLE ᴿᴬᵂ
+- NL: MODERN FAMILY ᴿᴬᵂ
+- NL: O.J. MADE IN AMERICA ᴿᴬᵂ
+- NL: ONLY MURDERS IN THE BUILDING ᴿᴬᵂ
+- NL: REVENGE ᴿᴬᵂ
+- NL: ROOKIE COPS ᴿᴬᵂ
+- NL: SHOGUN ᴿᴬᵂ
+- NL: SONS OF ANARCHY ᴿᴬᵂ
+- NL: THE BOOK OF BOBA FETT ᴿᴬᵂ
+- NL: THE CHI ᴿᴬᵂ
+- NL: THE FALCON AND THE WINTER SOLDIER ᴿᴬᵂ
+- NL: THE KARDASHIANS ᴿᴬᵂ
+- NL: THE OLD MAN ᴿᴬᵂ
+- NL: THE SIMPSONS ᴿᴬᵂ
+- NL: WU-TANG: AN AMERICAN SAGA ᴿᴬᵂ
+
 ### UK| FORMULA 1 PPV (27)
 
 - ##### FORMULA 1 #####
@@ -40772,6 +39791,36 @@ The published file is a supplement. It contains only channels the provider guide
 - UK: SKY REPLAY ◉
 - UK: YESTERDAY ◉
 
+### US| ABC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ (27)
+
+- US: ABC 13 Asheville
+- US: ABC 13 HD [HAMPTON ROADS]
+- US: ABC 13 HD [LAS VEGAS]
+- US: ABC 2 HD [ATLANTA]
+- US: ABC 2 HD [BALTIMORE]
+- US: ABC 2 HD [BATON ROUGE]
+- US: ABC 20 HD [GAINESVILLE]
+- US: ABC 25 HD [DISCTRICT OF COLUMBIA]
+- US: ABC 27 HD [HARRISBURG]
+- US: ABC 27 HD [MADISON]
+- US: ABC 3 HD [PENSACOLA]
+- US: ABC 3 HD [SHREVEPORT]
+- US: ABC 33/40 HD [BIRMINGHAM]
+- US: ABC 36 HD [LEXINGTON]
+- US: ABC 4 HD [CHARLESTON]
+- US: ABC 4 HD [HONOLULU]
+- US: ABC 45 HD [WINSTON-SALEM]
+- US: ABC 5 HD [OKLAHOMA CITY]
+- US: ABC 5 HD [ST. PAUL]
+- US: ABC 6 HD [AUGUSTA]
+- US: ABC 9 HD [CHARLOTTE]
+- US: ABC 9 HD [MANCHESTER]
+- US: ABC 9 HD [SYRACUSE]
+- US: ABC 9 HD [TUCSON]
+- US: ABC NEWS 2 HD
+- US: ABC NEWS INTERNATIONAL
+- US: ABC TAMPA (FL)
+
 ### AL| DOKUMENTAR (26)
 
 - ###### DOKUMENTAR ######
@@ -40801,92 +39850,34 @@ The published file is a supplement. It contains only channels the provider guide
 - AL: TRING WORLD
 - ِAL: RTV ILIRIDA DOKUMENTAR
 
-### AR| ALWAN SPORT ᴿᴬᵂ ⚽ (26)
+### ASIA| YUPP TV PREMIUM ᴿᴬᵂ (26)
 
-- ##### ALWAN SPORT #####
-- F: ALWAN F1 ᴴᴰ
-- F: ALWAN SPORT 1 SD
-- F: ALWAN SPORT 1 ᴴᴰ
-- F: ALWAN SPORT 1 ᴿᴬᵂ
-- F: ALWAN SPORT 10 ᴿᴬᵂ
-- F: ALWAN SPORT 2 SD
-- F: ALWAN SPORT 2 ᴴᴰ
-- F: ALWAN SPORT 2 ᴿᴬᵂ
-- F: ALWAN SPORT 3 SD
-- F: ALWAN SPORT 3 ᴴᴰ
-- F: ALWAN SPORT 3 ᴿᴬᵂ
-- F: ALWAN SPORT 4 SD
-- F: ALWAN SPORT 4 ᴴᴰ
-- F: ALWAN SPORT 4 ᴿᴬᵂ
-- F: ALWAN SPORT 5 SD
-- F: ALWAN SPORT 5 ᴴᴰ
-- F: ALWAN SPORT 5 ᴿᴬᵂ
-- F: ALWAN SPORT 6 SD
-- F: ALWAN SPORT 6 ᴴᴰ
-- F: ALWAN SPORT 6 ᴿᴬᵂ
-- F: ALWAN SPORT 7 ᴿᴬᵂ
-- F: ALWAN SPORT 8 ᴿᴬᵂ
-- F: ALWAN SPORT 9 ᴿᴬᵂ
-- F: ALWAN UFC ᴴᴰ
-- F: ALWAN WWE ᴴᴰ
-
-### AR| PRIME VIDEO ▶ برايم فيديو (26)
-
-- ##### AMAZON PRIME ᴿᴬᵂ #####
-- AR: AMAZON ACTION ᴿᴬᵂ
-- AR: AMAZON ARABI + ᴿᴬᵂ
-- AR: AMAZON ARABI +2 ᴿᴬᵂ
-- AR: AMAZON COMEDY ᴿᴬᵂ
-- AR: AMAZON COMIC ᴿᴬᵂ
-- AR: AMAZON CRIME ᴿᴬᵂ
-- AR: AMAZON DIRECTO ᴿᴬᵂ
-- AR: AMAZON DOCUMENTARY ᴿᴬᵂ
-- AR: AMAZON DRAMA ᴿᴬᵂ
-- AR: AMAZON FAMILY ᴿᴬᵂ
-- AR: AMAZON KIDS ᴿᴬᵂ
-- AR: AMAZON MIXTA ᴿᴬᵂ
-- AR: AMAZON MYSTERY ᴿᴬᵂ
-- AR: AMAZON SERIES ᴿᴬᵂ
-- AR: AMAZON WAR ᴿᴬᵂ
-- AR: PRIME VIDEO PRO 1 ᴿᴬᵂ
-- AR: PRIME VIDEO PRO 2 ᴿᴬᵂ
-- AR: PRIME VIDEO PRO 3 ᴿᴬᵂ
-- AR: PRIME VIDEO PRO 4 ᴿᴬᵂ
-- AR: PRIME VIDEO PRO 5 ᴿᴬᵂ
-- AR: PRIME VIDEO PRO 6 ᴿᴬᵂ
-- AR: PRIME VIDEO PRO 7 ᴿᴬᵂ
-- AR: PRIME VIDEO PRO 8 ᴿᴬᵂ
-- AR: PRIME VIDEO PRO KIDS 1 ᴿᴬᵂ
-- AR: PRIME VIDEO PRO KIDS 2 ᴿᴬᵂ
-
-### EXYU| SKY KIDS 24/7 ᴿᴬᵂ (26)
-
-- #### SKY KIDS 24/7 ᴿᴬᵂ ####
-- EXYU: AND THE MONSTER MACHINES ᴿᴬᵂ
-- EXYU: BAKUGAN ᴿᴬᵂ
-- EXYU: BE COOL SCOOBY-DOO ᴿᴬᵂ
-- EXYU: GARFIELD AND FRIENDS ᴿᴬᵂ
-- EXYU: KUNG FU PANDA LEGENDS OF AWESOMENESS ᴿᴬᵂ
-- EXYU: LEGO FRIENDS GIRLS ON A MISSION ᴿᴬᵂ
-- EXYU: LEGO NINJAGO MASTERS OF SPINJITZU ᴿᴬᵂ
-- EXYU: LUCKY LUKE ᴿᴬᵂ
-- EXYU: METAJETS ᴿᴬᵂ
-- EXYU: MUMIJEVI ᴿᴬᵂ
-- EXYU: MY LITTLE PONY ᴿᴬᵂ
-- EXYU: PENGUINS OF MADAGASCAR ᴿᴬᵂ
-- EXYU: PHINEAS AND FERB ᴿᴬᵂ
-- EXYU: SCOOBY-DOO AND GUESS WHO ᴿᴬᵂ
-- EXYU: SHAUN THE SHEEP ᴿᴬᵂ
-- EXYU: SOFIA THE FIRST ᴿᴬᵂ
-- EXYU: SPEEDY GONZALES ᴿᴬᵂ
-- EXYU: SPONJE BOB ᴿᴬᵂ
-- EXYU: TANGLED THE SERIE ᴿᴬᵂ
-- EXYU: THE BATMAN ᴿᴬᵂ
-- EXYU: THE FLINTSTONES ᴿᴬᵂ
-- EXYU: THE PINK PANTHER ᴿᴬᵂ
-- EXYU: THOMAS & FRIENDS ᴿᴬᵂ
-- EXYU: WISSPER ᴿᴬᵂ
-- EXYU:LEGO NINJAGO SECRETS OF THE FORBID DEN SPINJITZU ᴿᴬᵂ
+- ##### YUPP TV PREMIUM ᴿᴬᵂ #####
+- YP: 9X JALWA ᴿᴬᵂ
+- YP: 9X TASHAN ᴿᴬᵂ
+- YP: 9XM ᴿᴬᵂ
+- YP: CHANNEL Y ᴿᴬᵂ
+- YP: CHITHIRAM TV ᴿᴬᵂ
+- YP: COLORS CINEPLEX UK ᴿᴬᵂ
+- YP: COLORS RISHTEY ᴿᴬᵂ
+- YP: COLORS TAMIL ᴿᴬᵂ
+- YP: COLORS UK ᴿᴬᵂ
+- YP: DESI TV ᴿᴬᵂ
+- YP: IBC BAKTHI ᴿᴬᵂ
+- YP: IBC TAMIL ᴿᴬᵂ
+- YP: ISAI ARUVI ᴿᴬᵂ
+- YP: KALAIGNAR TV ᴿᴬᵂ
+- YP: MADHIMUGAM TV ᴿᴬᵂ
+- YP: MAKKAL TV ᴿᴬᵂ
+- YP: NEWS18 ᴿᴬᵂ
+- YP: POLIMERTV ᴿᴬᵂ
+- YP: PRIME ASIA TV ᴿᴬᵂ
+- YP: PUTHUYUGAMTV ᴿᴬᵂ
+- YP: SIRIPPOLI TV ᴿᴬᵂ
+- YP: STAR BHARAT UK ᴿᴬᵂ
+- YP: STAR PLUS UK ᴿᴬᵂ
+- YP: STAR VIJAY UK ᴿᴬᵂ
+- YP: VENDHARTV ᴿᴬᵂ
 
 ### UK| PSF PPV (26)
 
@@ -41003,10 +39994,37 @@ The published file is a supplement. It contains only channels the provider guide
 - CABO: TV SAL ONE ᴿᴬᵂ
 - CABO: TV TIVER ᴿᴬᵂ
 
+### AR| ALWAN SPORT ᴿᴬᵂ ⚽ (25)
+
+- ##### ALWAN SPORT #####
+- F: ALWAN F1 ᴴᴰ
+- F: ALWAN SPORT 1 SD
+- F: ALWAN SPORT 1 ᴴᴰ
+- F: ALWAN SPORT 1 ᴿᴬᵂ
+- F: ALWAN SPORT 10 ᴿᴬᵂ
+- F: ALWAN SPORT 2 SD
+- F: ALWAN SPORT 2 ᴴᴰ
+- F: ALWAN SPORT 2 ᴿᴬᵂ
+- F: ALWAN SPORT 3 SD
+- F: ALWAN SPORT 3 ᴴᴰ
+- F: ALWAN SPORT 3 ᴿᴬᵂ
+- F: ALWAN SPORT 4 SD
+- F: ALWAN SPORT 4 ᴴᴰ
+- F: ALWAN SPORT 4 ᴿᴬᵂ
+- F: ALWAN SPORT 5 SD
+- F: ALWAN SPORT 5 ᴴᴰ
+- F: ALWAN SPORT 5 ᴿᴬᵂ
+- F: ALWAN SPORT 6 SD
+- F: ALWAN SPORT 6 ᴴᴰ
+- F: ALWAN SPORT 6 ᴿᴬᵂ
+- F: ALWAN SPORT 7 ᴿᴬᵂ
+- F: ALWAN SPORT 8 ᴿᴬᵂ
+- F: ALWAN SPORT 9 ᴿᴬᵂ
+- F: ALWAN UFC ᴴᴰ
+
 ### AR| FANATIZ PPV (25)
 
 - ####### FANATIZ PPV #######
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | ARG: FANATIZ PPV 10
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ARG: FANATIZ PPV 11
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ARG: FANATIZ PPV 12
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ARG: FANATIZ PPV 13
@@ -41022,14 +40040,15 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ARG: FANATIZ PPV 23
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ARG: FANATIZ PPV 24
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ARG: FANATIZ PPV 25
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | ARG: FANATIZ PPV 5
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | ARG: FANATIZ PPV 6
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | ARG: FANATIZ PPV 7
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | ARG: FANATIZ PPV 9
-- ENDED | LOS LEONES VS BASKET UDEC | Fri 04 Dec 23:00 UTC (ARG) | 8K EXCLUSIVE |
-- LIVE | UNIVERSITARIO VS SPORT HUANCAYO | Sat 05 Dec 01:30 UTC (ARG) | 8K
-- NEXT | LOS LEONES VS BASKET UDEC | Sat 05 Dec 23:00 UTC (ARG) | 8K EXCLUSIVE |
-- NEXT | MAGNUS VS JOINVILLE | Sat 05 Dec 22:00 UTC (ARG) | 8K EXCLUSIVE | ARG:
+- NEXT | AALBORG - GENTOFTE (DIVISIONEN) | Sat 05 Dec 18:10 CET (DK) | 8K
+- NEXT | BJERRINGBRO - SOLSIDENS BK (2. DIVISION HERRER VEST) | Sat 05 Dec 16:55
+- NEXT | CPH BASKETBALL ACADEMY - BEARS ACADEMY (LANDSPOKALTURNERINGEN
+- NEXT | FALCON KØBENHAVN - AGF/EGAA (HU17 LIGA HU17 LIGA) | Sat 05 Dec 18:55 CET
+- NEXT | HVIDOVRE VK - TEAM KØGE (VOLLEYLIGAEN KVINDER) | Sat 05 Dec 17:55 CET
+- NEXT | KHA - IF TROJA-LJUNGBY (KVINDER SKÅNE) | Sat 05 Dec 17:35 CET (DK) | 8K
+- NEXT | KSF U23 - LOW FLYERS (MHL ØST) | Sat 05 Dec 17:25 CET (DK) | 8K
+- NEXT | ODENSE - HERNING (KVINDE 2 VEST) | Sat 05 Dec 17:10 CET (DK) | 8K
+- NEXT | SVENDBORG - MUSTANGS ACADEMY HORSENS 2 (HU17. 1. DIVISION) | Sat 05 Dec
 
 ### AR| NETFLIX MOVIES 4K ▶ أفلام نتفليكس (25)
 
@@ -41058,6 +40077,34 @@ The published file is a supplement. It contains only channels the provider guide
 - AR: NETFLIX PRO 8 ᴿᴬᵂ
 - AR: NETFLIX PRO 9 ᴿᴬᵂ
 - AR: NETFLIX PRO STAND UP COMEDY ᴿᴬᵂ
+
+### AR| PRIME VIDEO ▶ برايم فيديو (25)
+
+- ##### AMAZON PRIME ᴿᴬᵂ #####
+- AR: AMAZON ACTION ᴿᴬᵂ
+- AR: AMAZON ARABI + ᴿᴬᵂ
+- AR: AMAZON ARABI +2 ᴿᴬᵂ
+- AR: AMAZON COMEDY ᴿᴬᵂ
+- AR: AMAZON COMIC ᴿᴬᵂ
+- AR: AMAZON CRIME ᴿᴬᵂ
+- AR: AMAZON DIRECTO ᴿᴬᵂ
+- AR: AMAZON DOCUMENTARY ᴿᴬᵂ
+- AR: AMAZON DRAMA ᴿᴬᵂ
+- AR: AMAZON FAMILY ᴿᴬᵂ
+- AR: AMAZON KIDS ᴿᴬᵂ
+- AR: AMAZON MIXTA ᴿᴬᵂ
+- AR: AMAZON MYSTERY ᴿᴬᵂ
+- AR: AMAZON SERIES ᴿᴬᵂ
+- AR: PRIME VIDEO PRO 1 ᴿᴬᵂ
+- AR: PRIME VIDEO PRO 2 ᴿᴬᵂ
+- AR: PRIME VIDEO PRO 3 ᴿᴬᵂ
+- AR: PRIME VIDEO PRO 4 ᴿᴬᵂ
+- AR: PRIME VIDEO PRO 5 ᴿᴬᵂ
+- AR: PRIME VIDEO PRO 6 ᴿᴬᵂ
+- AR: PRIME VIDEO PRO 7 ᴿᴬᵂ
+- AR: PRIME VIDEO PRO 8 ᴿᴬᵂ
+- AR: PRIME VIDEO PRO KIDS 1 ᴿᴬᵂ
+- AR: PRIME VIDEO PRO KIDS 2 ᴿᴬᵂ
 
 ### ASIA| SINHALA (25)
 
@@ -41114,6 +40161,34 @@ The published file is a supplement. It contains only channels the provider guide
 - DK: VIAPLAY V FILM PREMIER ᴴᴰ
 - DK: VIAPLAY V SERIES ᴴᴰ
 - DK: VIAPLAY V SPORT GOLF ᴴᴰ
+
+### EXYU| SKY KIDS 24/7 ᴿᴬᵂ (25)
+
+- #### SKY KIDS 24/7 ᴿᴬᵂ ####
+- EXYU: AND THE MONSTER MACHINES ᴿᴬᵂ
+- EXYU: BAKUGAN ᴿᴬᵂ
+- EXYU: BE COOL SCOOBY-DOO ᴿᴬᵂ
+- EXYU: GARFIELD AND FRIENDS ᴿᴬᵂ
+- EXYU: KUNG FU PANDA LEGENDS OF AWESOMENESS ᴿᴬᵂ
+- EXYU: LEGO FRIENDS GIRLS ON A MISSION ᴿᴬᵂ
+- EXYU: LEGO NINJAGO MASTERS OF SPINJITZU ᴿᴬᵂ
+- EXYU: LUCKY LUKE ᴿᴬᵂ
+- EXYU: METAJETS ᴿᴬᵂ
+- EXYU: MUMIJEVI ᴿᴬᵂ
+- EXYU: MY LITTLE PONY ᴿᴬᵂ
+- EXYU: PENGUINS OF MADAGASCAR ᴿᴬᵂ
+- EXYU: PHINEAS AND FERB ᴿᴬᵂ
+- EXYU: SHAUN THE SHEEP ᴿᴬᵂ
+- EXYU: SOFIA THE FIRST ᴿᴬᵂ
+- EXYU: SPEEDY GONZALES ᴿᴬᵂ
+- EXYU: SPONJE BOB ᴿᴬᵂ
+- EXYU: TANGLED THE SERIE ᴿᴬᵂ
+- EXYU: THE BATMAN ᴿᴬᵂ
+- EXYU: THE FLINTSTONES ᴿᴬᵂ
+- EXYU: THE PINK PANTHER ᴿᴬᵂ
+- EXYU: THOMAS & FRIENDS ᴿᴬᵂ
+- EXYU: WISSPER ᴿᴬᵂ
+- EXYU:LEGO NINJAGO SECRETS OF THE FORBID DEN SPINJITZU ᴿᴬᵂ
 
 ### IR| IRAN MOVIES 24/7 (25)
 
@@ -41255,34 +40330,6 @@ The published file is a supplement. It contains only channels the provider guide
 - L2: WALSALL
 - L2: YORK CITY
 
-### UK| MC VIDEO ᴴᴰ (25)
-
-- ####### MC VIDEO ᴴᴰ #######
-- UK: 80'S - DIRECT ᴴᴰ
-- UK: 90'S - DIRECT ᴴᴰ
-- UK: ALTERNATIVE - DIRECT ᴴᴰ
-- UK: COUNTRY HITS - DIRECT ᴴᴰ
-- UK: DANCE/ EDM - DIRECT ᴴᴰ
-- UK: HIP-HOP AND R&B - DIRECT ᴴᴰ
-- UK: HIT LIST - DIRECT ᴴᴰ
-- UK: KIDZ BOP - DIRECT ᴴᴰ
-- UK: KIDZ ONLY! - DIRECT ᴴᴰ
-- UK: MUSIC CHOICE MAX - DIRECT ᴴᴰ
-- UK: MUSICA URBANA - DIRECT ᴴᴰ
-- UK: POP & COUNTRY - DIRECT ᴴᴰ
-- UK: POP HITS - DIRECT ᴴᴰ
-- UK: POP LATINO - DIRECT ᴴᴰ
-- UK: R&B SOUL - DIRECT ᴴᴰ
-- UK: RAP - DIRECT ᴴᴰ
-- UK: RAP 2K - DIRECT ᴴᴰ
-- UK: SOFT ROCK - DIRECT ᴴᴰ
-- UK: TEEN BEATS - DIRECT ᴴᴰ
-- UK: THROWBACK JAMZ - DIRECT ᴴᴰ
-- UK: TODAY'S COUNTRY: CMA AWARDS - DIRECT ᴴᴰ
-- UK: TODDLER TUNES - DIRECT ᴴᴰ
-- UK: TROPICALES - DIRECT ᴴᴰ
-- UK: Y2K - DIRECT ᴴᴰ
-
 ### US| NBA TEAM PPV (25)
 
 - ### NBA REPLAY ###
@@ -41310,34 +40357,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NBA: REPLAY 9 HD
 - NBA: REPLAY HIGHLIGHTS HD
 - NBA: REPLAY INFO HD
-
-### US| NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ (25)
-
-- US: BOSTON 25 NEWS HD
-- US: C-SPAN 1 HD
-- US: CSN BAY AREA HD
-- US: CSN BOSTON HD
-- US: CSN CALIFORNIA HD
-- US: CSN CHICAGO HD
-- US: CSN CHICAGO PLUS HD
-- US: CSN PHILADELPHIA HD
-- US: CSN PHILADELPHIA PLUS HD
-- US: CSN WASHINGTON HD
-- US: CW ATLANTA HD
-- US: CW CHICAGO HD
-- US: CW SEATTLE HD
-- US: DISTRICT KNOWLEDGE NETWORK 4K
-- US: DISTRICT OF COLUMBIA NETWORK 4K
-- US: KEY TV HD
-- US: KIRO 7 NEWS
-- US: LIVENOW FROM FOX
-- US: NBC LOS ANGELES
-- US: NBC PHILADELPHIA HD
-- US: NBC SN HD
-- US: NEW JERSEY 12 NEWS
-- US: ONE AMERICAN NEWS NETWORK HD
-- US: SPECTRUM NEWS NY1 HD
-- US: SPECTRUM SPORTSNET [LA DODGERS]
 
 ### MA| MALTA ᴴᴰ (24)
 
@@ -41496,32 +40515,6 @@ The published file is a supplement. It contains only channels the provider guide
 - GUJARATI: VANDE GUJARATI 8
 - GUJARATI: VANDE GUJARATI 9
 
-### DE| 24/7 DISNEY+ ᴿᴬᵂ (23)
-
-- DE: 24 ᴿᴬᵂ
-- DE: 9.1.1.LONE.STAR ᴿᴬᵂ
-- DE: AGATHA ALL ALONG ᴿᴬᵂ
-- DE: AGENTS OF S.H.I.E.L.D ᴿᴬᵂ
-- DE: AHSOKA ᴿᴬᵂ
-- DE: ALIAS ᴿᴬᵂ
-- DE: AMERICAN BORN CHINESE ᴿᴬᵂ
-- DE: AMERICAN DAD ᴿᴬᵂ
-- DE: AMERICAN HORROR ᴿᴬᵂ
-- DE: ANDOR ᴿᴬᵂ
-- DE: BUFFY THE VAMPIRE SLAYER ᴿᴬᵂ
-- DE: CASTLE ᴿᴬᵂ
-- DE: GREYS ANATOMY ᴿᴬᵂ
-- DE: HOMELAND ᴿᴬᵂ
-- DE: LOKI ᴿᴬᵂ
-- DE: LOST ᴿᴬᵂ
-- DE: MOON.KNIGHT ᴿᴬᵂ
-- DE: ONLY MURDERS IN THE BUILDING ᴿᴬᵂ
-- DE: PERCY JACKSON AND THE OLYMPIANS ᴿᴬᵂ
-- DE: STAR WARS THE CLONE WARS ᴿᴬᵂ
-- DE: THE MANDALORIAN ᴿᴬᵂ
-- DE: THE SIMPSONS ᴿᴬᵂ
-- DE: THE X-FILES ᴿᴬᵂ
-
 ### ES| TIVIFY ᴴᴰ (23)
 
 - ####### TIVIFY ᴴᴰ #######
@@ -41626,6 +40619,58 @@ The published file is a supplement. It contains only channels the provider guide
 - UK: LA LIGA - VALENCIA
 - UK: LA LIGA - VILLAREAL
 
+### UK| MC VIDEO ᴴᴰ (23)
+
+- ####### MC VIDEO ᴴᴰ #######
+- UK: 80'S - DIRECT ᴴᴰ
+- UK: 90'S - DIRECT ᴴᴰ
+- UK: ALTERNATIVE - DIRECT ᴴᴰ
+- UK: COUNTRY HITS - DIRECT ᴴᴰ
+- UK: DANCE/ EDM - DIRECT ᴴᴰ
+- UK: HIP-HOP AND R&B - DIRECT ᴴᴰ
+- UK: HIT LIST - DIRECT ᴴᴰ
+- UK: MUSIC CHOICE MAX - DIRECT ᴴᴰ
+- UK: MUSICA URBANA - DIRECT ᴴᴰ
+- UK: POP & COUNTRY - DIRECT ᴴᴰ
+- UK: POP HITS - DIRECT ᴴᴰ
+- UK: POP LATINO - DIRECT ᴴᴰ
+- UK: R&B SOUL - DIRECT ᴴᴰ
+- UK: RAP - DIRECT ᴴᴰ
+- UK: RAP 2K - DIRECT ᴴᴰ
+- UK: SOFT ROCK - DIRECT ᴴᴰ
+- UK: TEEN BEATS - DIRECT ᴴᴰ
+- UK: THROWBACK JAMZ - DIRECT ᴴᴰ
+- UK: TODAY'S COUNTRY: CMA AWARDS - DIRECT ᴴᴰ
+- UK: TODDLER TUNES - DIRECT ᴴᴰ
+- UK: TROPICALES - DIRECT ᴴᴰ
+- UK: Y2K - DIRECT ᴴᴰ
+
+### US| NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ (23)
+
+- US: BOSTON 25 NEWS HD
+- US: C-SPAN 1 HD
+- US: CSN BAY AREA HD
+- US: CSN BOSTON HD
+- US: CSN CALIFORNIA HD
+- US: CSN CHICAGO HD
+- US: CSN CHICAGO PLUS HD
+- US: CSN PHILADELPHIA HD
+- US: CSN PHILADELPHIA PLUS HD
+- US: CSN WASHINGTON HD
+- US: CW ATLANTA HD
+- US: CW CHICAGO HD
+- US: CW SEATTLE HD
+- US: DISTRICT KNOWLEDGE NETWORK 4K
+- US: DISTRICT OF COLUMBIA NETWORK 4K
+- US: LIVENOW FROM FOX
+- US: NBC LOS ANGELES
+- US: NBC PHILADELPHIA HD
+- US: NBC SN HD
+- US: NEW JERSEY 12 NEWS
+- US: ONE AMERICAN NEWS NETWORK HD
+- US: SPECTRUM NEWS NY1 HD
+- US: SPECTRUM SPORTSNET [LA DODGERS]
+
 ### AFR| ETHOPIA VIP (22)
 
 - ####### ETHOPIA VIP #######
@@ -41675,31 +40720,6 @@ The published file is a supplement. It contains only channels the provider guide
 - AR: MBC ZOOM 4K
 - AR: MPC POWER + 4k
 - AR: STC 4K
-
-### AR| MBC 4K (22)
-
-- AR: MBC ANAKEED 4K
-- AR: MBC DOCUMENTARY 4K
-- AR: MBC DRAMA USA 4K
-- AR: MBC Drama+ 4K ◉
-- AR: MBC Drama+ HD
-- AR: MBC ELIFE 4K
-- AR: MBC GEOGRAPHIC 4K
-- AR: MBC PERSIA 4K ◉
-- AR: MBC PERSIA HD
-- AR: MBC POWER+ 4K
-- AR: MBC SYRIA DRAMA 4K
-- AR: MBC TOON 4K
-- AR: MBC TOONS 1 4K
-- AR: MBC TOONS 2 4K
-- AR: MBC VIRATY HD
-- AR: Nature 4K
-- AR: STC / موسم الرياض
-- AR: STC-TV 1 Cinema HD
-- AR: TOD TV 4K
-- AR: Wanasah 4K
-- AR: Wanasah HD
-- AR: WWE SHAHID VIP PPV
 
 ### AR| THMANYAH ᴺᴹ ⚽ (22)
 
@@ -41776,55 +40796,30 @@ The published file is a supplement. It contains only channels the provider guide
 - CG: TV POBEDA ⱽᴵᴾ ᴿᴬᵂ
 - CG: TV7 ⱽᴵᴾ ᴿᴬᵂ
 
-### HU| DIRECT ONE VIP (22)
+### DE| 24/7 DISNEY+ ᴿᴬᵂ (22)
 
-- #### DIRECT ONE VIP ####
-- ONE: 360TUNEBOX ᴿᴬᵂ
-- ONE: ATV EXTRA ᴿᴬᵂ
-- ONE: BLOOMBERG ᴿᴬᵂ
-- ONE: CANAL+ ACTION ᴿᴬᵂ
-- ONE: CNN ᴿᴬᵂ
-- ONE: DOCUBOX ᴿᴬᵂ
-- ONE: ENGLISH CLUB TV ᴿᴬᵂ
-- ONE: FIGHTBOX ᴿᴬᵂ
-- ONE: FILMBOX STARS ᴿᴬᵂ
-- ONE: FRANCE 24 ᴿᴬᵂ
-- ONE: GAMETOON ᴿᴬᵂ
-- ONE: KOLYOKKLUB ᴿᴬᵂ
-- ONE: M4 ᴿᴬᵂ
-- ONE: M5 ᴿᴬᵂ
-- ONE: NAUTICAL CHANNEL ᴿᴬᵂ
-- ONE: NEWSMAX ᴿᴬᵂ
-- ONE: RTL HAROM ᴿᴬᵂ
-- ONE: RTL KETTO ᴿᴬᵂ
-- ONE: RTL ᴿᴬᵂ
-- ONE: SPILER1 TV ᴿᴬᵂ
-- ONE: TV2KLUB ᴿᴬᵂ
-
-### KU| KURDISH NEWS HD/4K (22)
-
-- #### KURDISH NEWS HD/4K ####
-- KU: 4 KURD HD
-- KU: GALI KURDISTAN TV
-- KU: GALI KURDISTAN TV 4K
-- KU: IMN KURDISH
-- KU: IRAQIA KURD
-- KU: K24 HD
-- KU: KIRKUK TV
-- KU: KURD CHANNELS HD
-- KU: KURD SAT NEWS 4K
-- KU: KURDISTAN TV 4K
-- KU: KURDISTAN TV HD
-- KU: KURDSAT TV HD
-- KU: Medya Haber
-- KU: NRT 1 TV 4K
-- KU: PAYAM 4K
-- KU: PAYAM TV
-- KU: ROJAVA TV HD
-- KU: RONAHI TV
-- KU: SPEDA TV
-- KU: STERK KURD 4K
-- KU: TURKMENELI TV 4K
+- DE: 24 ᴿᴬᵂ
+- DE: 9.1.1.LONE.STAR ᴿᴬᵂ
+- DE: AGATHA ALL ALONG ᴿᴬᵂ
+- DE: AGENTS OF S.H.I.E.L.D ᴿᴬᵂ
+- DE: AHSOKA ᴿᴬᵂ
+- DE: ALIAS ᴿᴬᵂ
+- DE: AMERICAN BORN CHINESE ᴿᴬᵂ
+- DE: AMERICAN DAD ᴿᴬᵂ
+- DE: AMERICAN HORROR ᴿᴬᵂ
+- DE: ANDOR ᴿᴬᵂ
+- DE: BUFFY THE VAMPIRE SLAYER ᴿᴬᵂ
+- DE: CASTLE ᴿᴬᵂ
+- DE: GREYS ANATOMY ᴿᴬᵂ
+- DE: HOMELAND ᴿᴬᵂ
+- DE: LOKI ᴿᴬᵂ
+- DE: LOST ᴿᴬᵂ
+- DE: MOON.KNIGHT ᴿᴬᵂ
+- DE: ONLY MURDERS IN THE BUILDING ᴿᴬᵂ
+- DE: PERCY JACKSON AND THE OLYMPIANS ᴿᴬᵂ
+- DE: THE MANDALORIAN ᴿᴬᵂ
+- DE: THE SIMPSONS ᴿᴬᵂ
+- DE: THE X-FILES ᴿᴬᵂ
 
 ### WT| WORLD CRICKET (22)
 
@@ -41922,6 +40917,30 @@ The published file is a supplement. It contains only channels the provider guide
 - AR: وديع الصافي
 - AR: وردة الجزائرية
 - ♬♬♬ ANGHAMI TV ♬♬♬
+
+### AR| MBC 4K (21)
+
+- AR: MBC ANAKEED 4K
+- AR: MBC DOCUMENTARY 4K
+- AR: MBC DRAMA USA 4K
+- AR: MBC Drama+ 4K ◉
+- AR: MBC Drama+ HD
+- AR: MBC ELIFE 4K
+- AR: MBC GEOGRAPHIC 4K
+- AR: MBC PERSIA 4K ◉
+- AR: MBC PERSIA HD
+- AR: MBC POWER+ 4K
+- AR: MBC SYRIA DRAMA 4K
+- AR: MBC TOON 4K
+- AR: MBC TOONS 1 4K
+- AR: MBC TOONS 2 4K
+- AR: MBC VIRATY HD
+- AR: Nature 4K
+- AR: STC / موسم الرياض
+- AR: STC-TV 1 Cinema HD
+- AR: TOD TV 4K
+- AR: Wanasah 4K
+- AR: Wanasah HD
 
 ### AR| PALESTINE 4K ▶ فلسطين (21)
 
@@ -42091,30 +41110,6 @@ The published file is a supplement. It contains only channels the provider guide
 - CA EN: GLOBAL NEWS VANCOUVER HD
 - CA EN: GLOBAL NEWS WINNIPEG HD
 
-### CH| CHINA (21)
-
-- ###### CHINA ######
-- CN: ANHUI TELEVISION
-- CN: BEIJING TV
-- CN: CCTV 4
-- CN: CCTV ENTERTAINMENT
-- CN: CCTV OPERA
-- CN: CGTN ENGLISH
-- CN: CGTN-ESPANOL
-- CN: CHINA MOVIE CHANNEL
-- CN: CHONGQING TELEVISION
-- CN: DRAGON TV
-- CN: FUJIAN STRAITS TV
-- CN: GREAT WALL ELITE
-- CN: GUANGDONG SOUTHERN TV
-- CN: HUNAN SATELLITE TV
-- CN: JIANGSU INTERNATIONAL CHANNEL
-- CN: PACVIA TV
-- CN: PHOENIX INFONEWS
-- CN: PHOENIX NORTH AMERICA CHINESE CHANNEL
-- CN: SHENZHEN TELEVISION
-- CN: ZHEJIANG TV
-
 ### CH| SFL PPV (21)
 
 - ####### SFL PPV #######
@@ -42234,6 +41229,30 @@ The published file is a supplement. It contains only channels the provider guide
 - HK: NOW SPORTS 6 4K
 - HK: NOW SPORTS 7 4K
 - HK: NOW SPORTS PRIME 4K
+
+### HU| DIRECT ONE VIP (21)
+
+- #### DIRECT ONE VIP ####
+- ONE: 360TUNEBOX ᴿᴬᵂ
+- ONE: ATV EXTRA ᴿᴬᵂ
+- ONE: BLOOMBERG ᴿᴬᵂ
+- ONE: CANAL+ ACTION ᴿᴬᵂ
+- ONE: CNN ᴿᴬᵂ
+- ONE: DOCUBOX ᴿᴬᵂ
+- ONE: ENGLISH CLUB TV ᴿᴬᵂ
+- ONE: FIGHTBOX ᴿᴬᵂ
+- ONE: FILMBOX STARS ᴿᴬᵂ
+- ONE: FRANCE 24 ᴿᴬᵂ
+- ONE: GAMETOON ᴿᴬᵂ
+- ONE: KOLYOKKLUB ᴿᴬᵂ
+- ONE: M4 ᴿᴬᵂ
+- ONE: M5 ᴿᴬᵂ
+- ONE: NAUTICAL CHANNEL ᴿᴬᵂ
+- ONE: NEWSMAX ᴿᴬᵂ
+- ONE: RTL HAROM ᴿᴬᵂ
+- ONE: RTL KETTO ᴿᴬᵂ
+- ONE: RTL ᴿᴬᵂ
+- ONE: SPILER1 TV ᴿᴬᵂ
 
 ### KR| COUPANG PLAY PPV (21)
 
@@ -42547,30 +41566,6 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: APPLE TV F1 PPV 9
 - NEXT | ABU DHABI: RACE | Sun 06 Dec 06:50 EST (US) | 8K EXCLUSIVE | US: APPLE
 
-### US| CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ (21)
-
-- US: CW 13 HD [LAREDO]
-- US: CW 17 HD [JACKSONVILLE]
-- US: CW 18 HD [CHARLOTTE]
-- US: CW 18 HD [DAYTONA BEACH]
-- US: CW 18 HD [MILWAUKEE]
-- US: CW 18 HD [ORLANDO]
-- US: CW 19 HD [TULSA]
-- US: CW 20 HD GREENSBORO/HIGH POINT/WINSTON-SALEM AREA
-- US: CW 22 HD [MONTGOMERY]
-- US: CW 26 HD [CHICAGO]
-- US: CW 29 HD [KANSAS CITY]
-- US: CW 33 HD [LAS VEGAS]
-- US: CW 35 HD [SAN ANTONIO]
-- US: CW 44 HD [SAN FRANCISCO]
-- US: CW 44 HD [TAMPA]
-- US: CW 5 HD [PALM SPRINGS]
-- US: CW 50 HD [DETROIT]
-- US: CW 69 HD [ATLANTA]
-- US: CW 7 ( WSPA) SPARTANBURG
-- US: CW 8 HD [MISSOULA]
-- US: CW PIX 11 HD
-
 ### US| FLO RACING PPV (21)
 
 - ##### FLO RACING PPV #####
@@ -42854,6 +41849,29 @@ The published file is a supplement. It contains only channels the provider guide
 - CH: BLUE SPORT ZOOM F ꜰʜᴅ
 - CH: BLUE SPORT ZOOM ᴅᴇ ғʜᴅ
 
+### CH| CHINA (20)
+
+- ###### CHINA ######
+- CN: ANHUI TELEVISION
+- CN: BEIJING TV
+- CN: CCTV 4
+- CN: CCTV ENTERTAINMENT
+- CN: CCTV OPERA
+- CN: CGTN ENGLISH
+- CN: CGTN-ESPANOL
+- CN: CHINA MOVIE CHANNEL
+- CN: CHONGQING TELEVISION
+- CN: DRAGON TV
+- CN: FUJIAN STRAITS TV
+- CN: GUANGDONG SOUTHERN TV
+- CN: HUNAN SATELLITE TV
+- CN: JIANGSU INTERNATIONAL CHANNEL
+- CN: PACVIA TV
+- CN: PHOENIX INFONEWS
+- CN: PHOENIX NORTH AMERICA CHINESE CHANNEL
+- CN: SHENZHEN TELEVISION
+- CN: ZHEJIANG TV
+
 ### CH| SWITZERLAND HD/4K (20)
 
 - CH: Animal Planet HD
@@ -43084,6 +42102,29 @@ The published file is a supplement. It contains only channels the provider guide
 - UK: BBC STREAM 8
 - UK: BBC STREAM 9
 
+### US| CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ (20)
+
+- US: CW 13 HD [LAREDO]
+- US: CW 17 HD [JACKSONVILLE]
+- US: CW 18 HD [CHARLOTTE]
+- US: CW 18 HD [DAYTONA BEACH]
+- US: CW 18 HD [MILWAUKEE]
+- US: CW 18 HD [ORLANDO]
+- US: CW 19 HD [TULSA]
+- US: CW 20 HD GREENSBORO/HIGH POINT/WINSTON-SALEM AREA
+- US: CW 22 HD [MONTGOMERY]
+- US: CW 26 HD [CHICAGO]
+- US: CW 29 HD [KANSAS CITY]
+- US: CW 33 HD [LAS VEGAS]
+- US: CW 35 HD [SAN ANTONIO]
+- US: CW 44 HD [SAN FRANCISCO]
+- US: CW 44 HD [TAMPA]
+- US: CW 5 HD [PALM SPRINGS]
+- US: CW 50 HD [DETROIT]
+- US: CW 69 HD [ATLANTA]
+- US: CW 8 HD [MISSOULA]
+- US: CW PIX 11 HD
+
 ### AR| ALGERIA 4K ▶ الجزائر (19)
 
 - ###### ALGERIA TV ######
@@ -43150,28 +42191,6 @@ The published file is a supplement. It contains only channels the provider guide
 - AR: Radio ON Sport FM
 - AR: Tebe 8
 
-### AR| NETFLIX SERIES 4K ▶ مسلسلات نتفليكس (19)
-
-- #### NETFLIX SERIES 4K ####
-- AR: Resident Evil 4K
-- AR: The 7 Lives of Lea 4K
-- AR: The Big Shot Game Show 4K
-- AR: The Boss Baby Back in the Crib 4K
-- AR: The Future Diary 4K
-- AR: The Future Of 4K
-- AR: The G Word with Adam Conover 4K
-- AR: The Hungry and the Hairy 4K
-- AR: The Life and Movies of Ersan Kuneri 4K
-- AR: The Lincoln Lawyer 4K
-- AR: The Longest Night 4K
-- AR: The Pentaverate 4K
-- AR: The Perfect Mother 4K
-- AR: The Ultimatum Marry or Move On 4K
-- AR: Two Summers 4K
-- AR: Vampire in the Garden 4K
-- AR: Web of Make Believe Death Lies and the Internet 4K
-- AR: Wild Babies 4K
-
 ### AR| SHAHID. CINEMA 4K ▶ شاهد سينما (19)
 
 - #### SHAHID CINEMA ####
@@ -43215,50 +42234,6 @@ The published file is a supplement. It contains only channels the provider guide
 - AR: TOD TRECE 4K
 - AR: TOD TRES 4K
 - AR: TOD UNA 4K
-
-### ES| ATRES PLAYER ᴿᴬᵂ (19)
-
-- #### ATRES PLAYER ᴿᴬᵂ ####
-- PLAYER: DIRECTO 35 AÑOS DE ANTENA 3 ᴿᴬᵂ
-- PLAYER: DIRECTO ANTENA 3 ᴿᴬᵂ
-- PLAYER: DIRECTO AQUÍ NO HAY QUIÉN VIVA ᴿᴬᵂ
-- PLAYER: DIRECTO ATRESERIES ᴿᴬᵂ
-- PLAYER: DIRECTO ATRESPLAYER PREMIUM ᴿᴬᵂ
-- PLAYER: DIRECTO COMEDIA ᴿᴬᵂ
-- PLAYER: DIRECTO EL CLUB DE LA COMEDIA ᴿᴬᵂ
-- PLAYER: DIRECTO EL HORMIGUERO ᴿᴬᵂ
-- PLAYER: DIRECTO EQUIPO DE INVESTIGACIÓN ᴿᴬᵂ
-- PLAYER: DIRECTO FLOOXER ᴿᴬᵂ
-- PLAYER: DIRECTO FOQ ᴿᴬᵂ
-- PLAYER: DIRECTO KIDZ ᴿᴬᵂ
-- PLAYER: DIRECTO LASEXTA ᴿᴬᵂ
-- PLAYER: DIRECTO MEGA ᴿᴬᵂ
-- PLAYER: DIRECTO MENTES INQUIETAS ᴿᴬᵂ
-- PLAYER: DIRECTO MULTICINE ᴿᴬᵂ
-- PLAYER: DIRECTO NEOX ᴿᴬᵂ
-- PLAYER: DIRECTO NOVA ᴿᴬᵂ
-
-### PL| RADIO ᴴᴰ/ᴿᴬᵂ (19)
-
-- ###### RADIO ᴴᴰ/ᴿᴬᵂ ######
-- PL: 500 R'N'B HITS
-- PL: 90S HITS
-- PL: ALT CLASSIC
-- PL: CHILLI ZET
-- PL: CLASSIC METAL
-- PL: CREMA CAFÉ
-- PL: DISCO POLO
-- PL: ITALO DISCO
-- PL: RADIO POGODA
-- PL: RADIO ZET
-- PL: RADIOPARTY KANAŁ GŁÓWNY
-- PL: RMF 80S
-- PL: RMF BLUES
-- PL: RMF DEPECHE MODE
-- PL: RMF MAXXX
-- PL: TOK FM
-- PL: TRANCE
-- PL: ZŁOTE PRZEBOJE
 
 ### PT| MEO DESPORTO ᴿᴬᵂ (19)
 
@@ -43498,6 +42473,27 @@ The published file is a supplement. It contains only channels the provider guide
 - AR: OSM Cinema LQ
 - AR: SADA ALMALAEB LQ
 
+### AR| NETFLIX SERIES 4K ▶ مسلسلات نتفليكس (18)
+
+- #### NETFLIX SERIES 4K ####
+- AR: Resident Evil 4K
+- AR: The 7 Lives of Lea 4K
+- AR: The Big Shot Game Show 4K
+- AR: The Boss Baby Back in the Crib 4K
+- AR: The Future Diary 4K
+- AR: The Future Of 4K
+- AR: The G Word with Adam Conover 4K
+- AR: The Hungry and the Hairy 4K
+- AR: The Life and Movies of Ersan Kuneri 4K
+- AR: The Lincoln Lawyer 4K
+- AR: The Longest Night 4K
+- AR: The Pentaverate 4K
+- AR: The Perfect Mother 4K
+- AR: The Ultimatum Marry or Move On 4K
+- AR: Two Summers 4K
+- AR: Vampire in the Garden 4K
+- AR: Wild Babies 4K
+
 ### AR| ONC ᴺᴹ (18)
 
 - ####### ONC ᴺᴹ #######
@@ -43602,6 +42598,27 @@ The published file is a supplement. It contains only channels the provider guide
 - DE: RTL PPV 7 ᴿᴬᵂ
 - DE: RTL PPV 8 ᴿᴬᵂ
 - DE: RTL PPV 9 ᴿᴬᵂ
+
+### ES| ATRES PLAYER ᴿᴬᵂ (18)
+
+- #### ATRES PLAYER ᴿᴬᵂ ####
+- PLAYER: DIRECTO 35 AÑOS DE ANTENA 3 ᴿᴬᵂ
+- PLAYER: DIRECTO ANTENA 3 ᴿᴬᵂ
+- PLAYER: DIRECTO AQUÍ NO HAY QUIÉN VIVA ᴿᴬᵂ
+- PLAYER: DIRECTO ATRESERIES ᴿᴬᵂ
+- PLAYER: DIRECTO ATRESPLAYER PREMIUM ᴿᴬᵂ
+- PLAYER: DIRECTO COMEDIA ᴿᴬᵂ
+- PLAYER: DIRECTO EL CLUB DE LA COMEDIA ᴿᴬᵂ
+- PLAYER: DIRECTO EL HORMIGUERO ᴿᴬᵂ
+- PLAYER: DIRECTO EQUIPO DE INVESTIGACIÓN ᴿᴬᵂ
+- PLAYER: DIRECTO FLOOXER ᴿᴬᵂ
+- PLAYER: DIRECTO FOQ ᴿᴬᵂ
+- PLAYER: DIRECTO LASEXTA ᴿᴬᵂ
+- PLAYER: DIRECTO MEGA ᴿᴬᵂ
+- PLAYER: DIRECTO MENTES INQUIETAS ᴿᴬᵂ
+- PLAYER: DIRECTO MULTICINE ᴿᴬᵂ
+- PLAYER: DIRECTO NEOX ᴿᴬᵂ
+- PLAYER: DIRECTO NOVA ᴿᴬᵂ
 
 ### ES| TELEFÓNICA ᴿᴬᵂ (18)
 
@@ -43708,6 +42725,48 @@ The published file is a supplement. It contains only channels the provider guide
 - RC: TC TV
 - RC: TELEAMAZONAS FHD
 
+### LA| PUERTO RICO (18)
+
+- ##### PUERTO RICO #####
+- LA: CANAL 13
+- LA: CDM INTERNACIONAL
+- LA: ENLACE
+- LA: FARO DE SANTIDAD TV
+- LA: LA-X
+- LA: MASTER VIDEO
+- LA: MXE1STV (WXWZ-LD1)
+- LA: NG RADIO TV
+- LA: PUNTO TV
+- LA: RADIO ISLA TV
+- LA: SALVACION TV
+- LA: TELE ONCE TV
+- LA: TELEISLAS
+- LA: TELENORTE
+- LA: THE RETRO CHANNEL
+- LA: UNIVISION
+- LA: WARNER HD
+
+### PL| RADIO ᴴᴰ/ᴿᴬᵂ (18)
+
+- ###### RADIO ᴴᴰ/ᴿᴬᵂ ######
+- PL: 500 R'N'B HITS
+- PL: 90S HITS
+- PL: ALT CLASSIC
+- PL: CHILLI ZET
+- PL: CLASSIC METAL
+- PL: CREMA CAFÉ
+- PL: DISCO POLO
+- PL: ITALO DISCO
+- PL: RADIO POGODA
+- PL: RADIO ZET
+- PL: RMF 80S
+- PL: RMF BLUES
+- PL: RMF DEPECHE MODE
+- PL: RMF MAXXX
+- PL: TOK FM
+- PL: TRANCE
+- PL: ZŁOTE PRZEBOJE
+
 ### UK| SKY MIX SERIES ᴿᴬᵂ (18)
 
 - ###### SKY MIX SERIES ᴿᴬᵂ ######
@@ -43728,27 +42787,6 @@ The published file is a supplement. It contains only channels the provider guide
 - UK: SKY MIX SERIES 7 ᴿᴬᵂ
 - UK: SKY MIX SERIES 8 ᴿᴬᵂ
 - UK: SKY MIX SERIES INFO ᴿᴬᵂ
-
-### US| CBS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ (18)
-
-- US: CBS 13 (WLOX-DT2) GULFPORT HD
-- US: CBS 13 (WSVF-CD2) HARRISONBURG HD
-- US: CBS 17 (KSWL-LD) LAKE CHARLES HD
-- US: CBS 18 (WECP-LD) PANAMA CITY HD
-- US: CBS 18 (WLFI-DT) LAFAYETTE HD
-- US: CBS 2 WCBS (NEW YORK) HD
-- US: CBS 23 (WIFR-LD) ROCKFORD HD
-- US: CBS 3 (WWAY-DT2) WILMINGTON HD
-- US: CBS 35 (WOHL-CD2) LIMA HD
-- US: CBS 39 (KJNB-LD2) JONESBORO HD
-- US: CBS 40 (WNKY-DT2) BOWLING GREEN HD
-- US: CBS 5 (KALB-DT2) ALEXANDRIA HD
-- US: CBS 57 (WYMT-DT) HAZARD HD
-- US: CBS 7 (KBNZ-LD) BEND HD
-- US: CBS 7 (KHQA-DT) QUINCY HD
-- US: CBS 7 (WBBJ-DT3) JACKSON HD
-- US: CBS SPORTS USA
-- US: CBS WLNY HD
 
 ### US| NFL PPV (18)
 
@@ -43953,6 +42991,26 @@ The published file is a supplement. It contains only channels the provider guide
 - TELUGU: TV9 TELUGU NEWS
 - TELUGU: UDAYA MOVIES
 
+### KU| KURDISH NEWS HD/4K (17)
+
+- #### KURDISH NEWS HD/4K ####
+- KU: GALI KURDISTAN TV
+- KU: GALI KURDISTAN TV 4K
+- KU: IMN KURDISH
+- KU: K24 HD
+- KU: KIRKUK TV
+- KU: KURDISTAN TV 4K
+- KU: KURDISTAN TV HD
+- KU: KURDSAT TV HD
+- KU: Medya Haber
+- KU: NRT 1 TV 4K
+- KU: PAYAM 4K
+- KU: PAYAM TV
+- KU: ROJAVA TV HD
+- KU: RONAHI TV
+- KU: SPEDA TV
+- KU: TURKMENELI TV 4K
+
 ### UK| CYMRU FOOTBALL PPV (17)
 
 - #### CYMRU FOOTBALL PPV ####
@@ -44051,25 +43109,6 @@ The published file is a supplement. It contains only channels the provider guide
 - AR: beIN OD 6 MOVIES 4K
 - AR: beIN OD 7 MOVIES 4K
 - AR: beIN OD 8 MOVIES 4K
-
-### AR| BEIN SPORTS ᴺᴹ & ASIA ⚽ (16)
-
-- NM: AL KASS EIGHT ᴴᴰ
-- NM: AL KASS EIGHT ᴿᴬᵂ
-- NM: AL KASS FIVE ᴴᴰ
-- NM: AL KASS FIVE ᴿᴬᵂ
-- NM: AL KASS FOUR ᴴᴰ
-- NM: AL KASS FOUR ᴿᴬᵂ
-- NM: AL KASS ONE ᴴᴰ
-- NM: AL KASS ONE ᴿᴬᵂ
-- NM: AL KASS SEVEN ᴴᴰ
-- NM: AL KASS SEVEN ᴿᴬᵂ
-- NM: AL KASS SIX ᴴᴰ
-- NM: AL KASS SIX ᴿᴬᵂ
-- NM: AL KASS THREE ᴴᴰ
-- NM: AL KASS THREE ᴿᴬᵂ
-- NM: AL KASS TWO ᴴᴰ
-- NM: AL KASS TWO ᴿᴬᵂ
 
 ### AR| MOROCCO ᴿᴬᵂ ▶ المغرب (16)
 
@@ -44359,21 +43398,21 @@ The published file is a supplement. It contains only channels the provider guide
 ### SE| MFFPLAY PPV (16)
 
 - ####### MFFPLAY PPV #######
-- NEXT | BETINIA LIGA HILLERØD FODBOLD - HB KØGE | Sat 05 Dec 12:55 CET (NO) | 8K
-- NEXT | BUNDESLIGA AUGSBURG - KÖLN | Sat 05 Dec 15:20 CET (NO) | 8K EXCLUSIVE |
-- NEXT | BUNDESLIGA FREIBURG - HOFFENHEIM | Sat 05 Dec 15:20 CET (NO) | 8K
-- NEXT | BUNDESLIGA GOAL ARENA - THE BUNDESLIGA KONFERENZ | Sat 05 Dec 15:20 CET
-- NEXT | BUNDESLIGA LEIPZIG - MAINZ | Sat 05 Dec 15:20 CET (NO) | 8K EXCLUSIVE |
-- NEXT | BUNDESLIGA LEVERKUSEN - MÖNCHENGLADBACH | Sat 05 Dec 15:20 CET (NO) | 8K
-- NEXT | BUNDESLIGA UNION BERLIN - HSV | Sat 05 Dec 15:20 CET (NO) | 8K EXCLUSIVE
-- NEXT | CHAMPIONSHIP BOLTON - BLACKBURN | Sat 05 Dec 13:20 CET (NO) | 8K
-- NEXT | CHAMPIONSHIP BRISTOL CITY - SWANSEA | Sat 05 Dec 13:20 CET (NO) | 8K
-- NEXT | CHAMPIONSHIP MIDDLESBROUGH - DERBY | Sat 05 Dec 13:20 CET (NO) | 8K
-- NEXT | CHAMPIONSHIP WATFORD - MILLWALL | Sat 05 Dec 13:20 CET (NO) | 8K
-- NEXT | FORMEL 2 YAS ISLAND | Sat 05 Dec 13:00 CET (NO) | 8K EXCLUSIVE | NO:
-- NEXT | LALIGA RACING - DEPORTIVO | Sat 05 Dec 13:55 CET (NO) | 8K EXCLUSIVE |
-- NEXT | PREMIER LEAGUE MAN UNITED - COVENTRY | Sat 05 Dec 15:30 CET (NO) | 8K
-- NEXT | VIAPLAY VINTER VERDENSCUPEN PÅ SKØYTER | Sat 05 Dec 14:05 CET (NO) | 8K
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: MFFPLAY PPV 1
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: MFFPLAY PPV 10
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: MFFPLAY PPV 11
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: MFFPLAY PPV 12
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: MFFPLAY PPV 13
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: MFFPLAY PPV 14
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: MFFPLAY PPV 15
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: MFFPLAY PPV 2
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: MFFPLAY PPV 3
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: MFFPLAY PPV 4
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: MFFPLAY PPV 5
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: MFFPLAY PPV 6
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: MFFPLAY PPV 7
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: MFFPLAY PPV 8
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: MFFPLAY PPV 9
 
 ### US| PEACOCK ᴿᴬᵂ ⁶⁰ᶠᵖˢ (16)
 
@@ -44557,24 +43596,6 @@ The published file is a supplement. It contains only channels the provider guide
 - 8K: THMANYAH MINASA 3 MULTI AUDIO ᴴᴰ
 - 8K: THMANYAH MINASA 3 ᴴᴰ
 
-### AR| ️VIVO 4K ▶ ️فيفو (15)
-
-- ##### VIVO 4K #####
-- AR: VIVO CENTRAL 4K
-- AR: VIVO CINEMA 4K
-- AR: VIVO CLUB 4K
-- AR: VIVO CRYSTAL 4K
-- AR: VIVO LIVE 4K
-- AR: VIVO MOVIES 4K
-- AR: VIVO ONLINE 4K
-- AR: VIVO OSCAR 4K
-- AR: VIVO PEOPLE ARE AWESOME 4K
-- AR: VIVO PLUS + 4K
-- AR: VIVO SHOWTIME 4K
-- AR: VIVO WAR TIME 4K
-- AR: VIVO WAR TIME GALAXY 4K
-- AR: VIVO WIPEOUT XTRA 4K
-
 ### DE| GENERAL HD/4K (15)
 
 - ##### GENERAL HD/4K #####
@@ -44646,24 +43667,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NL: THE QUEENS GAMBIT ᴿᴬᵂ
 - NL: UNDERCOVER ᴿᴬᵂ
 - NL: VIS A VIS ᴿᴬᵂ
-
-### PL| WALKI PPV (15)
-
-- ##### WALKI PPV #####
-- PL: CLOUT MMA
-- PL: FAME MMA
-- PL: FEN MMA
-- PL: GROMDA
-- PL: HIGH LEAGUE
-- PL: HIGH LEAGUE 6
-- PL: HIGH LEAGUE 6 BACKUP 1
-- PL: HIGH LEAGUE 6 BACKUP 2
-- PL: OKTAGON MMA
-- PL: PRIME MMA
-- PL: THE WAR
-- PL: WALKI 1 (LIVE EVENT ONLY)
-- PL: WALKI 2 (LIVE EVENT ONLY)
-- PL: WOTORE
 
 ### TN| TAIWAN HD/4K (15)
 
@@ -44890,6 +43893,23 @@ The published file is a supplement. It contains only channels the provider guide
 - Mola Event 12 :
 - Mola Event 2 :
 
+### IT| DAZN VIP HD/4K (14)
+
+- ###### DAZN VIP HD/4K ######
+- IT: DAZN DIRETTA GOL EUROPA LEAGUE
+- IT: DAZN DIRETTA GOL EUROPA LEAGUE 4K
+- IT: DAZN DIRETTA GOL EUROPA LEAGUE HD
+- IT: DAZN DIRETTA GOL SERIE A
+- IT: DAZN DIRETTA GOL SERIE A 4K
+- IT: DAZN DIRETTA GOL SERIE A HD
+- IT: DAZN DIRETTA GOL SERIE B
+- IT: DAZN DIRETTA GOL SERIE B 4K
+- IT: DAZN DIRETTA GOL SERIE B HD
+- IT: DAZN NFL
+- IT: DAZN REDBULL 4K
+- IT: DIRETTA PRO ELEVEN SPORTS
+- IT: VETRINA DAZN
+
 ### KZ| KAZACHSTAN (14)
 
 - #### KAZACHSTAN ####
@@ -44958,6 +43978,23 @@ The published file is a supplement. It contains only channels the provider guide
 - NZ: SKY SPORTS NZ POPUP 1 ᴴᴰ
 - NZ: SKY SPORTS NZ SELECT ᴴᴰ
 
+### PL| WALKI PPV (14)
+
+- ##### WALKI PPV #####
+- PL: CLOUT MMA
+- PL: FAME MMA
+- PL: FEN MMA
+- PL: GROMDA
+- PL: HIGH LEAGUE
+- PL: HIGH LEAGUE 6
+- PL: HIGH LEAGUE 6 BACKUP 1
+- PL: HIGH LEAGUE 6 BACKUP 2
+- PL: OKTAGON MMA
+- PL: PRIME MMA
+- PL: WALKI 1 (LIVE EVENT ONLY)
+- PL: WALKI 2 (LIVE EVENT ONLY)
+- PL: WOTORE
+
 ### SE| VIAPLAY ᴿᴬᵂ (14)
 
 - ###### VIAPLAY ᴿᴬᵂ ######
@@ -45025,23 +44062,6 @@ The published file is a supplement. It contains only channels the provider guide
 - US: DISNEY+ SERIES 8 ᴿᴬᵂ
 - US: DISNEY+ SERIES 9 ᴿᴬᵂ
 - US: DISNEY+ SERIES INFO ᴿᴬᵂ
-
-### US| TELEMUNDO NETWORK ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ (14)
-
-- US: TELEMUNDO (KHRR-DT) MARANA ᴴᴰ
-- US: TELEMUNDO (KSTS-DT) CONCORD ᴴᴰ
-- US: TELEMUNDO (KUAN-LD) CHULA VISTA ᴴᴰ
-- US: TELEMUNDO (KXTX-DT) THE COLONY ᴴᴰ
-- US: TELEMUNDO (WQMC-DT3) BAY CITY ᴴᴰ
-- US: TELEMUNDO (WZDC( LEESBURG ᴴᴰ
-- US: TELEMUNDO 11 (KFFX-DT2) KENNEWICK ᴴᴰ
-- US: TELEMUNDO 13 (KRDO-DT2) PUEBLO ᴴᴰ
-- US: TELEMUNDO 20 (KTMW-DT) SALT LAKE CITY ᴴᴰ
-- US: TELEMUNDO 24 (KXTQ-CD) LUBBOCK/TEXAS ᴴᴰ
-- US: TELEMUNDO 29 (WTNX) NASHVILLE ᴴᴰ
-- US: TELEMUNDO 31 (WTMO-CD) DAYTONA BEACH ᴴᴰ
-- US: TELEMUNDO 4 (KAJA) CORPUS CHRISTI ᴴᴰ
-- US: TELEMUNDO 42 (KGLA-DT) NEW ORLEANS ᴴᴰ
 
 ### AL| FETARE (13)
 
@@ -45155,6 +44175,22 @@ The published file is a supplement. It contains only channels the provider guide
 - AR: MAJESTIC THRILLER 4K
 - AR: MAJESTIC THRILLER EN 4K
 
+### AR| ️VIVO 4K ▶ ️فيفو (13)
+
+- ##### VIVO 4K #####
+- AR: VIVO CENTRAL 4K
+- AR: VIVO CINEMA 4K
+- AR: VIVO CLUB 4K
+- AR: VIVO CRYSTAL 4K
+- AR: VIVO LIVE 4K
+- AR: VIVO MOVIES 4K
+- AR: VIVO ONLINE 4K
+- AR: VIVO OSCAR 4K
+- AR: VIVO PEOPLE ARE AWESOME 4K
+- AR: VIVO PLUS + 4K
+- AR: VIVO SHOWTIME 4K
+- AR: VIVO WIPEOUT XTRA 4K
+
 ### DE| 24/7 SKY MAX PPV 4K (13)
 
 - ##### SKY MAX PPV 4K #####
@@ -45170,22 +44206,6 @@ The published file is a supplement. It contains only channels the provider guide
 - DE: SKY MAX 7 4K
 - DE: SKY MAX 8 4K
 - DE: SKY MAX 9 4K
-
-### DE| SKY MOVIES HD/4K (13)
-
-- ##### SKY MOVIES HD/4K #####
-- DE: IMDB TOP 100 4K
-- DE: SKY CINEMA PREMIEREN +24 HD (SAT)
-- DE: SKY CINEMA PREMIEREN HD
-- DE: SKY CINEMA PREMIEREN HD (720P)
-- DE: SKY CINEMA PREMIEREN HD (SAT)
-- DE: SKY CINEMA SPECIAL HD (720P)
-- DE: SKY CINEMA SPECIAL HD (SAT)
-- DE: SKY CINEMA THRILLER HD
-- DE: SKY CINEMA THRILLER HD (720P)
-- DE: SKY CINEMA THRILLER HD (SAT)
-- DE: SKY REPLAY HD (720P)
-- DE: SKY REPLAY HD (SAT)
 
 ### DE| SPOTIFY INF & ᴿᴬᵂ (13)
 
@@ -45816,34 +44836,6 @@ The published file is a supplement. It contains only channels the provider guide
 - DE: DYN PPV 8 4K
 - DE: DYN PPV 9 4K
 
-### DE| SKY GO CINEMA VIP (11)
-
-- ### SKYGO CINEMA VIP ###
-- SKYGO: SKY CINEMA HIGHLIGHTS 4K
-- SKYGO: SKY CINEMA HIGHLIGHTS HD
-- SKYGO: SKY CINEMA PREMIEREN 4K
-- SKYGO: SKY CINEMA PREMIEREN HD
-- SKYGO: SKY CINEMA SPECIAL 4K
-- SKYGO: SKY CINEMA SPECIAL HD
-- SKYGO: SKY REPLAY 4K
-- SKYGO: SKY REPLAY HD
-- SKYGO: SKY SHOWCASE 4K
-- SKYGO: SKY SHOWCASE HD
-
-### DE| WOW SPORT ᴴᴰ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ (11)
-
-- ### WOW SPORT ᴴᴰ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ ###
-- WOW: SKY SPORT BUNDESLIGA 1 ᴴᴰ ◉
-- WOW: SKY SPORT BUNDESLIGA 10 ᴴᴰ ◉
-- WOW: SKY SPORT BUNDESLIGA 2 ᴴᴰ ◉
-- WOW: SKY SPORT BUNDESLIGA 3 ᴴᴰ ◉
-- WOW: SKY SPORT BUNDESLIGA 4 ᴴᴰ ◉
-- WOW: SKY SPORT BUNDESLIGA 5 ᴴᴰ ◉
-- WOW: SKY SPORT BUNDESLIGA 6 ᴴᴰ ◉
-- WOW: SKY SPORT BUNDESLIGA 7 ᴴᴰ ◉
-- WOW: SKY SPORT BUNDESLIGA 8 ᴴᴰ ◉
-- WOW: SKY SPORT BUNDESLIGA 9 ᴴᴰ ◉
-
 ### ES| LIGA F PPV (11)
 
 - ####### LIGA F PPV #######
@@ -45970,20 +44962,6 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: SVENSKBIL SPORT TV PPV 8
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: SVENSKBIL SPORT TV PPV 9
 
-### SI| SLOVENIA ᴴᴰ/ᴿᴬᵂ (11)
-
-- SI: KANAL A
-- SI: Pop Brio
-- SI: Pop Kino
-- SI: Pop Oto
-- SI: POP TV
-- SI: SLO 1
-- SI: SLO 2
-- SI: SPORT TV 1
-- SI: SPORT TV 2
-- SI: SPORT TV 3
-- SL: VESELJAK 4K
-
 ### TR| ÇOCUKLAR 4K (11)
 
 - ###### ÇOCUKLAR 4K ######
@@ -46082,20 +45060,6 @@ The published file is a supplement. It contains only channels the provider guide
 - DIRTVISION 09:
 - Dirtvision Now | 24/7
 
-### US| WNBA PPV (11)
-
-- ####### WNBA PPV #######
-- WNBA 03 :
-- WNBA 04 :
-- WNBA 05 :
-- WNBA 06
-- WNBA 10
-- WNBA 7
-- WNBA 8
-- WNBA 9
-- wnba: 02 name:
-- wnba: 1 name: Golden State Valkyries x Atlanta Dream start:2026-10-31 23:50:00
-
 ### AR| ALRABIAA ᴺᴹ (10)
 
 - NM: ALRABIAA GEO ᴿᴬᵂ
@@ -46173,6 +45137,19 @@ The published file is a supplement. It contains only channels the provider guide
 - DE: RTL Shine ᴿᴬᵂ
 - DE: Shopping Queen ᴿᴬᵂ
 - DE: TOGGO RTL SUPER ᴿᴬᵂ
+
+### DE| SKY MOVIES HD/4K (10)
+
+- ##### SKY MOVIES HD/4K #####
+- DE: IMDB TOP 100 4K
+- DE: SKY CINEMA PREMIEREN +24 HD (SAT)
+- DE: SKY CINEMA SPECIAL HD (720P)
+- DE: SKY CINEMA SPECIAL HD (SAT)
+- DE: SKY CINEMA THRILLER HD
+- DE: SKY CINEMA THRILLER HD (720P)
+- DE: SKY CINEMA THRILLER HD (SAT)
+- DE: SKY REPLAY HD (720P)
+- DE: SKY REPLAY HD (SAT)
 
 ### DE| SPORT HD/4K (10)
 
@@ -46278,19 +45255,6 @@ The published file is a supplement. It contains only channels the provider guide
 - ULSTER GAA 09 |
 - ULSTER GAA 10 |
 
-### IL| HEBREW ⱽᴵᴾ ᴴᴰ/ᴿᴬᵂ (10)
-
-- #### HEBREW ⱽᴵᴾ ᴴᴰ/ᴿᴬᵂ ####
-- IL: HOT CINEMA 1 ᴴᴰ ◉
-- IL: HOT CINEMA 2 ᴴᴰ ◉
-- IL: HOT CINEMA 3 ᴴᴰ ◉
-- IL: KAN 11 BOX ᴴᴰ (WORLD CUP 2026)
-- IL: MAKAN ᴴᴰ (WORLD CUP 2026)
-- IL: YES DRAMA YOMIT ᴴᴰ ◉
-- IL: YES N.GEOGRAPHIC ᴴᴰ ◉
-- IL: YES NAT GEO WILD ᴴᴰ ◉
-- IL: YES SPORT 5 PLUS ᴿᴬᵂ ◉
-
 ### NL| GLORY PPV (10)
 
 - ####### GLORY PPV #######
@@ -46316,6 +45280,19 @@ The published file is a supplement. It contains only channels the provider guide
 - NL: ZIGGO SPORT TENNIS LQ
 - NL: ZIGGO SPORT VOETBAL LQ
 - NL: ZIGGO VIAPLAY XTRA F1 LQ
+
+### SI| SLOVENIA ᴴᴰ/ᴿᴬᵂ (10)
+
+- SI: KANAL A
+- SI: Pop Brio
+- SI: Pop Oto
+- SI: POP TV
+- SI: SLO 1
+- SI: SLO 2
+- SI: SPORT TV 1
+- SI: SPORT TV 2
+- SI: SPORT TV 3
+- SL: VESELJAK 4K
 
 ### TR| TABII SPORT ᴿᴬᵂ (10)
 
@@ -46476,6 +45453,18 @@ The published file is a supplement. It contains only channels the provider guide
 - CY: RIK ᴴᴰ
 - CY: VERGINA CY SD
 
+### DE| SKY GO CINEMA VIP (9)
+
+- ### SKYGO CINEMA VIP ###
+- SKYGO: SKY CINEMA HIGHLIGHTS 4K
+- SKYGO: SKY CINEMA HIGHLIGHTS HD
+- SKYGO: SKY CINEMA SPECIAL 4K
+- SKYGO: SKY CINEMA SPECIAL HD
+- SKYGO: SKY REPLAY 4K
+- SKYGO: SKY REPLAY HD
+- SKYGO: SKY SHOWCASE 4K
+- SKYGO: SKY SHOWCASE HD
+
 ### FR| DOCUMENTAIRE HD/4K (9)
 
 - #### DOCUMENTAIRE HD/4K ####
@@ -46536,6 +45525,18 @@ The published file is a supplement. It contains only channels the provider guide
 - NIFL 7 |
 - NIFL 8 |
 
+### IL| HEBREW ⱽᴵᴾ ᴴᴰ/ᴿᴬᵂ (9)
+
+- #### HEBREW ⱽᴵᴾ ᴴᴰ/ᴿᴬᵂ ####
+- IL: HOT CINEMA 1 ᴴᴰ ◉
+- IL: HOT CINEMA 2 ᴴᴰ ◉
+- IL: HOT CINEMA 3 ᴴᴰ ◉
+- IL: MAKAN ᴴᴰ (WORLD CUP 2026)
+- IL: YES DRAMA YOMIT ᴴᴰ ◉
+- IL: YES N.GEOGRAPHIC ᴴᴰ ◉
+- IL: YES NAT GEO WILD ᴴᴰ ◉
+- IL: YES SPORT 5 PLUS ᴿᴬᵂ ◉
+
 ### KU| KURDISH KIDS HD/4K (9)
 
 - #### KURDISH KIDS HD/4K ####
@@ -46547,18 +45548,6 @@ The published file is a supplement. It contains only channels the provider guide
 - KU: ONE KIDS
 - KU: ZAROK SORANI
 - KU: Zarok TV
-
-### LA| EL SALVADOR (9)
-
-- LSV: CANAL 12
-- LSV: CANAL 19
-- LSV: CANAL 2
-- LSV: CANAL 4
-- LSV: CANAL 6
-- LSV: CASA MANANA
-- LSV: MEGAVISION CANAL 19
-- LSV: MEGAVISION CANAL 21
-- LSV: WOW TV
 
 ### PL| FILMOWE ᴴᴰ/ᴿᴬᵂ (9)
 
@@ -46805,6 +45794,17 @@ The published file is a supplement. It contains only channels the provider guide
 - GR: OTECINEMA 2 UHD
 - GR: OTECINEMA 3 UHD
 - GR: VILLAGE
+
+### LA| EL SALVADOR (8)
+
+- LSV: CANAL 12
+- LSV: CANAL 19
+- LSV: CANAL 2
+- LSV: CANAL 4
+- LSV: CANAL 6
+- LSV: CASA MANANA
+- LSV: MEGAVISION CANAL 19
+- LSV: MEGAVISION CANAL 21
 
 ### NL| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ (8)
 
@@ -47193,15 +46193,6 @@ The published file is a supplement. It contains only channels the provider guide
 - CA EN: TREE HOUSE
 - CA EN: YTV EAST HD
 
-### DE| SKY HEVC (6)
-
-- DE: SKY CINEMA BEST OF HEVC
-- DE: SKY CINEMA PREMIEREN +24 HEVC
-- DE: SKY CINEMA PREMIEREN HEVC
-- DE: SKY CINEMA SPECIAL HEVC
-- DE: SKY CINEMA THRILLER HEVC
-- DE: SKY REPLAY HEVC
-
 ### GR| NOVA/SPORTS ⱽᴵᴾ (6)
 
 - #### NOVA/SPORTS ⱽᴵᴾ ####
@@ -47301,6 +46292,15 @@ The published file is a supplement. It contains only channels the provider guide
 - UK: TT RACES EVENT 4
 - UK: TT RACES EVENT 5
 
+### US| LATIN UNIVISION ᴿᴬᵂ ⁶⁰ᶠᵖˢ (6)
+
+- ##### LATIN UNIVISION ᴿᴬᵂ ⁶⁰ᶠᵖˢ #####
+- CA: CHICO-REDDING: UNIVISION 27 KUCO-LD ᴿᴬᵂ
+- FL: PANAMA CITY: UNIVISION 20 WSDW-LD ᴿᴬᵂ
+- FL: TALLAHASSEE: UNIVISION 36 WXTL-LD ᴿᴬᵂ
+- ID: BOISE: UNIVISION 34 KEVA-LD ᴿᴬᵂ
+- OH: COLUMBUS: UNIVISION 25 WXOH-LD ᴿᴬᵂ
+
 ### AR| ART +6H USA ⎋ (5)
 
 - ### ART +6H NA ###
@@ -47316,14 +46316,6 @@ The published file is a supplement. It contains only channels the provider guide
 - FZ: L1 MAX ᴿᴬᵂ
 - FZ: L1 ᴿᴬᵂ
 - FZ: SPORTIA ᴿᴬᵂ
-
-### AR| KUWAIT 4K ▶ الكويت (5)
-
-- ###### KUWAIT TV ######
-- AR: Al Bawadi 4K
-- AR: Athraa TV 4K
-- AR: KTV 2 4K
-- AR: Kuwait TV Plus 4K
 
 ### AR| WATER SPORT ᴿᴬᵂ ⚽️ (5)
 
@@ -47373,13 +46365,13 @@ The published file is a supplement. It contains only channels the provider guide
 - CH: BLUE SPORT 4 ᴿᴬᵂ ᴮᴱ
 - CH: BLUE SPORT 5 ᴿᴬᵂ
 
-### DE| WOW ENTERTAINMENT ᴴᴰ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ (5)
+### DE| SKY HEVC (5)
 
-- ### WOW ENTERTAINMENT ᴴᴰ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ ###
-- WOW: CARTOONITO ᴴᴰ ◉
-- WOW: SKY CINEMA PREMIERE ᴴᴰ ◉
-- WOW: SKY ONE ᴴᴰ ◉
-- WOW: SKY REPLAY ᴴᴰ ◉
+- DE: SKY CINEMA BEST OF HEVC
+- DE: SKY CINEMA PREMIEREN +24 HEVC
+- DE: SKY CINEMA SPECIAL HEVC
+- DE: SKY CINEMA THRILLER HEVC
+- DE: SKY REPLAY HEVC
 
 ### GR| ΓΙΑ ΠΑΙΔΙΑ/KIDS ⱽᴵᴾ (5)
 
@@ -47413,14 +46405,6 @@ The published file is a supplement. It contains only channels the provider guide
 - PA: TV MAX
 - PA: TVN HD
 
-### PL| KANAŁY (NA) ᴿᴬᵂ (5)
-
-- ##### KANAŁY (NA) ᴿᴬᵂ #####
-- PL: CANAL+ NOW ᴴᴰ (NA)
-- PL: CHANNEL 13 ᴴᴰ (NA)
-- PL: ITVN EXTRA ᴴᴰ (NA)
-- PL: TVP3 WROCLAW ᴴᴰ (NA)
-
 ### SE| SOLID SPORT PPV (5)
 
 - #### SOLID SPORT PPV ####
@@ -47452,6 +46436,14 @@ The published file is a supplement. It contains only channels the provider guide
 - NF: NETFLIX 02 (FHD@60FPS) USA EVENTS ONLY
 - NF: NETFLIX 03 (FHD@60FPS) INTERNATIONAL EVENTS ONLY
 - NF: NETFLIX 04 (FHD@60FPS) (LATIN) EVENTS ONLY
+
+### US| TV ᶜᶦᵗʸ ᴿᴬᵂ ⁶⁰ᶠᵖˢ (5)
+
+- TV: ABC7 BAY AREA SAN FRANCISCO ᶜᶦᵗʸ ᴿᴬᵂ
+- TV: ABC7 CHICAGO CHICAGO ᶜᶦᵗʸ ᴿᴬᵂ
+- TV: GREENWOOD-GREENVILLE, MS WNBDLP NBC 33 A3 HD TAMPA ᶜᶦᵗʸ ᴿᴬᵂ
+- TV: SEATTLE, WA KING NBC 5 A3 HD SEATTLE ᶜᶦᵗʸ ᴿᴬᵂ
+- TV: WHEELING, WV PBS 65 (VIRTUAL) CLEVELAND ᶜᶦᵗʸ ᴿᴬᵂ
 
 ### AR| ALGERIA LQ ▼ الجزائر (4)
 
@@ -47487,6 +46479,13 @@ The published file is a supplement. It contains only channels the provider guide
 - AR: IRAQ EDU KIDS LQ
 - AR: SPACE TOON 1 LQ
 - AR: WANASAT BABY LQ
+
+### AR| KUWAIT 4K ▶ الكويت (4)
+
+- ###### KUWAIT TV ######
+- AR: Al Bawadi 4K
+- AR: Athraa TV 4K
+- AR: Kuwait TV Plus 4K
 
 ### AR| MUSIC LQ ▼ أغاني (4)
 
@@ -47593,19 +46592,12 @@ The published file is a supplement. It contains only channels the provider guide
 - PL: CBS REALITY ᴿᴬᵂ
 - PL: LOVE NATURE 4K+
 
-### PL| KANAŁY TVN PLAYER ᴴᴰ (4)
+### PL| KANAŁY (NA) ᴿᴬᵂ (4)
 
-- ### KANAŁY TVN PLAYER ᴴᴰ ###
-- PL: TVN CZAS NA ŚLUB ᴴᴰ ◉
-- PL: TVN MOTO ᴴᴰ ◉
-- PL: TVN ŻYCIE JAK W BAJCE ᴴᴰ ◉
-
-### PL| KANAŁY TVN PLAYER ᵁᴴᴰ (4)
-
-- ### KANAŁY TVN PLAYER ᵁᴴᴰ ###
-- PL: TVN CZAS NA ŚLUB ᵁᴴᴰ
-- PL: TVN MOTO ᵁᴴᴰ
-- PL: TVN ŻYCIE JAK W BAJCE ᵁᴴᴰ
+- PL: CANAL+ NOW ᴴᴰ (NA)
+- PL: CHANNEL 13 ᴴᴰ (NA)
+- PL: ITVN EXTRA ᴴᴰ (NA)
+- PL: TVP3 WROCLAW ᴴᴰ (NA)
 
 ### SE| SWEDEN ⱽᴵᴾ (4)
 
@@ -47648,12 +46640,6 @@ The published file is a supplement. It contains only channels the provider guide
 - UZ: Bahoriston 4K
 - UZ: Safina TV 4K
 - UZ: TVT 1 4K
-
-### AR| AL-KASS BE⚽ (3)
-
-- ##### AL-KASS BE⚽ #####
-- BE: KASS SHOOF 1 ᴴᴰ
-- BE: KASS SHOOF 2 ᴴᴰ
 
 ### AR| DISCOVERY+ ᴬʳᵃᵇᶦᶜ ᴿᴬᵂ ديسكفري (3)
 
@@ -47763,6 +46749,18 @@ The published file is a supplement. It contains only channels the provider guide
 - NL: ZIGGO LIVE EVENT 1 ᴿᴬᵂ
 - NL: ZIGGO SPORT TOTTAL ᴿᴬᵂ
 
+### PL| KANAŁY TVN PLAYER ᴴᴰ (3)
+
+- PL: TVN CZAS NA ŚLUB ᴴᴰ ◉
+- PL: TVN MOTO ᴴᴰ ◉
+- PL: TVN ŻYCIE JAK W BAJCE ᴴᴰ ◉
+
+### PL| KANAŁY TVN PLAYER ᵁᴴᴰ (3)
+
+- PL: TVN CZAS NA ŚLUB ᵁᴴᴰ
+- PL: TVN MOTO ᵁᴴᴰ
+- PL: TVN ŻYCIE JAK W BAJCE ᵁᴴᴰ
+
 ### UK| KIDS ʰᵉᵛᶜ (3)
 
 - ### UK KIDS HEVC/4K ###
@@ -47774,16 +46772,6 @@ The published file is a supplement. It contains only channels the provider guide
 - #### SUPERCROSS PPV ####
 - Supercross 1: Race day live - 2024 round 5: detroit, mi // UK Sat 3 Feb 3:30pm
 - Supercross 2: 2024 round 5: detroit, mi - ford field (feb 3rd) // UK Sat 3 Feb
-
-### AR| AL-KASS ◉⚽ (2)
-
-- ◉: KASS SHOOF 1 ᴴᴰ
-- ◉: KASS SHOOF 2 ᴴᴰ
-
-### AR| KURD LQ ▼ كردستان (2)
-
-- ### KURD LOW INTERNET ###
-- AR: CHANNEL 8 KUR LQ
 
 ### AR| OMAN 4K ▶ عمان (2)
 
@@ -47870,11 +46858,6 @@ The published file is a supplement. It contains only channels the provider guide
 - ### UK NEWS HEVC/4K ###
 - ### UK NEWS HEVC/HD ###
 
-### UK| NEWS ᴴᴰ/ᴿᴬᵂ (2)
-
-- UK: I24 NEWS TV 4K ◉
-- UK: LA KATC ABC 3
-
 ### UK| SPORT SD (2)
 
 - ##### SPORT SD #####
@@ -47895,15 +46878,10 @@ The published file is a supplement. It contains only channels the provider guide
 - ####### TNT SPORT ᴿᴬᵂ ⁵⁰ FPS #######
 - VIP: TNT SPORTS ULTIMATE ⁴ᵏ & ³⁸⁴⁰ᴾ
 
-### US| MIAMI ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ (2)
+### US| TELEMUNDO NETWORK ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ (2)
 
-- #### MIAMI ᴿᴬᵂ ⁶⁰ᶠᵖˢ ####
-- US: CW 39 (WSFL-TV) Miami (A) HD
-
-### US| WNBA TEAM PPV (2)
-
-- ####### WNBA TEAM PPV #######
-- US: WNBA CONNECTICUT SUN
+- US: TELEMUNDO 29 (WTNX) NASHVILLE ᴴᴰ
+- US: TELEMUNDO 4 (KAJA) CORPUS CHRISTI ᴴᴰ
 
 ### AR| BEIN SPORTS ⁸ᴷ & SD ⚽ (1)
 
@@ -47928,6 +46906,10 @@ The published file is a supplement. It contains only channels the provider guide
 ### AR| JORDAN LQ ▼ الأردن (1)
 
 - ### JORDAN LOW INTERNET ###
+
+### AR| KURD LQ ▼ كردستان (1)
+
+- AR: CHANNEL 8 KUR LQ
 
 ### AR| QATAR LQ ▼ قطر (1)
 
@@ -47964,6 +46946,10 @@ The published file is a supplement. It contains only channels the provider guide
 ### FR| CANAL+ LIVE ᴿᴬᵂ (1)
 
 - ####### CANAL+ LIVE ᴿᴬᵂ #######
+
+### KU| KURDISH 24/7 ᶠ ᴴᴰ (1)
+
+- ####### KURDISH 24/7 ᶠ ᴴᴰ #######
 
 ### NL| DOCUMENTAIRE HD/4K (1)
 
@@ -48005,10 +46991,22 @@ The published file is a supplement. It contains only channels the provider guide
 
 - UK: DISCOVERY HISTORY +1
 
+### UK| NEWS ᴴᴰ/ᴿᴬᵂ (1)
+
+- UK: I24 NEWS TV 4K ◉
+
 ### UK| NOW TV SPORT ᴴᴰ/ᴿᴬᵂ (1)
 
 - ## NOW TV SPORT ᴴᴰ/ᴿᴬᵂ ##
 
-### US| KIDS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ (1)
+### US| CBS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ (1)
 
-- US: KUHT TV 8
+- US: CBS SPORTS USA
+
+### US| LATIN UNIMAS ᴿᴬᵂ ⁶⁰ᶠᵖˢ (1)
+
+- ##### LATIN UNIMAS ᴿᴬᵂ ⁶⁰ᶠᵖˢ #####
+
+### US| MIAMI ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ (1)
+
+- #### MIAMI ᴿᴬᵂ ⁶⁰ᶠᵖˢ ####
