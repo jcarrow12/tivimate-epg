@@ -88,6 +88,69 @@ class KeyTests(unittest.TestCase):
         b.match_channel("MTV.HD.uk", ["MTV HD"], index, best, hints)
         self.assertEqual(best["MTV"][2], "MTV.HD.uk")
 
+    def test_nyc_station_keys(self):
+        self.assertEqual(b.station_keys("WCBS"), ["wcbs"])
+        self.assertEqual(b.station_keys("WCBS.us"), ["wcbs"])
+        self.assertEqual(b.station_keys("US: CBS (WCBS)"), ["wcbs"])
+        self.assertEqual(b.station_keys("US: WNBC ᴿᴬᵂ"), ["wnbc"])
+        self.assertEqual(b.station_keys("FOX 5"), ["wnyw"])
+        self.assertEqual(b.station_keys("US: FOX 5 (WNYW) NEW YORK HD"), ["wnyw"])
+        self.assertEqual(b.station_keys("ABC 7"), ["wabc"])
+        self.assertEqual(b.station_keys("WABC"), ["wabc"])
+        self.assertEqual(b.station_keys("ABC 7 (WLS)"), ["wls"])
+        self.assertEqual(b.station_keys("TV: MS NOW ᴿᴬᵂ"), ["msnbc"])
+        self.assertEqual(b.station_keys("US: MSNBC HD"), ["msnbc"])
+        self.assertEqual(b.station_keys("SNY"), ["sny"])
+        self.assertEqual(b.station_keys("SNY.SportsNet.New.York.HD.us2"), ["sny"])
+        self.assertEqual(b.station_keys("WNYW-DT.us_locals1"), ["wnyw"])
+        self.assertIn("wnyw", [k for _pri, k in b.playlist_keys({"tvg_id": "", "tvg_name": "FOX 5", "name": "FOX 5"})])
+
+    def test_copy_listings_onto_exact_name(self):
+        now = dt.datetime(2026, 12, 5, 12, 0, tzinfo=dt.timezone.utc)
+        soon_a, soon_b = now - dt.timedelta(minutes=10), now + dt.timedelta(hours=1)
+        m3u = """#EXTM3U
+#EXTINF:-1 tvg-id="US: WNBC ᴿᴬᵂ" tvg-name="US: WNBC ᴿᴬᵂ" group-title="US News",US: WNBC
+http://playlist.invalid/live/demo-user/s3cret-password/1.ts
+#EXTINF:-1 tvg-id="" tvg-name="WNBC" group-title="Sling",WNBC
+http://playlist.invalid/live/demo-user/s3cret-password/2.ts
+#EXTINF:-1 tvg-id="" tvg-name="FOX 5" group-title="Sling",FOX 5
+http://playlist.invalid/live/demo-user/s3cret-password/3.ts
+#EXTINF:-1 tvg-id="" tvg-name="ABC 7 (WLS)" group-title="US",ABC 7 Chicago
+http://playlist.invalid/live/demo-user/s3cret-password/4.ts
+"""
+        provider = f"""<?xml version="1.0" encoding="UTF-8"?>
+<tv>
+<channel id="US: WNBC ᴿᴬᵂ"><display-name>US: WNBC</display-name></channel>
+{programme("US: WNBC ᴿᴬᵂ", soon_a, soon_b, "Local News")}
+</tv>
+"""
+        free = f"""<?xml version="1.0" encoding="UTF-8"?>
+<tv>
+<channel id="WNYW-DT.us_locals1"><display-name>WNYW</display-name></channel>
+{programme("WNYW-DT.us_locals1", soon_a, soon_b, "Good Day")}
+</tv>
+"""
+        with tempfile.TemporaryDirectory() as td:
+            td = pathlib.Path(td)
+            (td / "playlist.m3u").write_text(m3u, encoding="utf-8")
+            (td / "provider.xml").write_text(provider, encoding="utf-8")
+            (td / "free.xml").write_text(free, encoding="utf-8")
+            out = td / "epg.xml.gz"
+            stats = b.build(
+                str(td / "playlist.m3u"), str(out), str(td / "coverage.md"),
+                provider_path=str(td / "provider.xml"),
+                free_paths=[str(td / "free.xml")],
+                now=now, days=4, work=str(td / "work"),
+            )
+            blob = gzip.open(out, "rt", encoding="utf-8").read()
+            self.assertIn('channel id="WNBC"', blob)
+            self.assertIn(">Local News<", blob)
+            self.assertNotIn('channel id="US: WNBC', blob)
+            self.assertIn('channel id="FOX 5"', blob)
+            self.assertIn(">Good Day<", blob)
+            self.assertNotIn("WLS", blob)
+            self.assertGreaterEqual(stats["published_channels"], 2)
+
     def test_source_rank_prefers_east_and_london(self):
         self.assertLess(b.source_rank("HBO.East.us2"), b.source_rank("HBO.West.us2"))
         self.assertLess(b.source_rank("TNT.HD.us2"), b.source_rank("TNT.HD.(Pacific).us2"))
@@ -202,9 +265,12 @@ http://playlist.invalid/live/demo-user/s3cret-password/7.ts
                 self.assertNotIn(secret, cov.read_text(encoding="utf-8"))
             self.assertNotIn("<icon", blob)
             self.assertNotIn("<url", blob)
-            self.assertIn('channel id="ESPN.HD.us2"', blob)
-            self.assertIn(">Game<", blob)
+            self.assertNotIn("<desc", blob)
+            # Provider-covered ESPN stays on the provider guide, not in this file.
+            self.assertNotIn('channel id="ESPN.HD.us2"', blob)
+            self.assertNotIn(">Game<", blob)
             self.assertNotIn("s3cret-password", blob)
+            self.assertEqual(stats["published_channels"], 4)
             self.assertIn('channel id="999"', blob)
             self.assertIn(">Chopped<", blob)
             self.assertIn('channel id="HBO"', blob)

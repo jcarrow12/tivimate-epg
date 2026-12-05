@@ -65,9 +65,23 @@ ALIASES = {
     "itv": "itv1",
     "homeandgarden": "hgtv", "homeandgardentelevision": "hgtv",
 }
+# On-screen names that mean a specific New York station. Applied only when the
+# name does not already contain a different call sign (so "ABC 7 (WLS)" stays WLS).
+STATION_ALIASES = {
+    "fox5": "wnyw",
+    "abc7": "wabc",
+    "msnow": "msnbc",
+    "sportsnetnewyork": "sny",
+    "snysportsnetnewyork": "sny",
+}
+NOT_CALLS = {
+    "kids", "west", "will", "with", "word", "keep", "know", "kick", "king",
+    "walk", "want", "week", "well", "wide", "wild", "wind", "wine", "wing",
+    "wise", "wolf", "wood", "work", "kiss", "knee", "knew", "kill", "kind",
+}
 ID_SUFFIX = re.compile(r"\.(?:[a-z]{2}_locals\d+|[a-z]{2}\d?|plex)$", re.I)
 PREFIX = re.compile(
-    r"^(?:usa|uk|us|gb|ca|au|nz|ie|de|fr|es|it|pt|nl|br|mx|in|ar|ae|za|tr|pl|se|no|dk|be)\s*[-|:]\s*",
+    r"^(?:usa|uk|us|gb|ca|au|nz|ie|de|fr|es|it|pt|nl|br|mx|in|ar|ae|za|tr|pl|se|no|dk|be|tv)\s*[-|:]\s*",
     re.I,
 )
 VOD_GROUP = re.compile(r"\b(vod|movies?|series|film|films|serie|tv ?shows?|cinema|replay|catch.?up)\b", re.I)
@@ -678,15 +692,57 @@ def name_keys(text, *, id_mode=False):
     return out
 
 
+def station_keys(text):
+    """Call sign or normalized station name used to share listings across copies.
+
+    Parentheses keep the call sign ("US: CBS (WCBS)" -> wcbs). A bare name such
+    as "FOX 5" or "ABC 7" maps to the New York station. A different call sign
+    in the name ("ABC 7 (WLS)") wins, so Chicago is not given New York listings.
+    """
+    raw = text or ""
+    signs, seen = [], set()
+
+    def add(sig):
+        sig = (sig or "").lower()
+        if re.fullmatch(r"[kw][a-z]{2,3}", sig) and sig not in NOT_CALLS and sig not in seen:
+            seen.add(sig)
+            signs.append(sig)
+
+    for m in re.finditer(r"\(([KWkw][A-Za-z]{2,3})\)", raw):
+        add(m.group(1))
+    for m in re.finditer(
+        r"(?:^|[^A-Za-z])([KWkw][A-Za-z]{2,3})(?:-(?:DT|LD|CD|TV))?(?:\.[A-Za-z0-9])",
+        raw,
+    ):
+        add(m.group(1))
+    compact = re.sub(r"[^A-Za-z0-9]+", "", raw).lower()
+    if re.fullmatch(r"[kw][a-z]{2,3}", compact):
+        add(compact)
+    if signs:
+        return signs
+    tokens = tokenize(raw, id_mode=True)
+    if re.search(r"backup|ᵇᵏ", raw, re.I):
+        while tokens and tokens[-1].isdigit():
+            tokens.pop()
+    if not tokens:
+        return []
+    key = STATION_ALIASES.get("".join(tokens), "".join(tokens))
+    if len(key) < 2 or key.isdigit():
+        return []
+    return [key]
+
+
 def playlist_keys(ch):
     keys = []
     tid = (ch.get("tvg_id") or "").strip()
     if tid:
         keys.append((0, tid.casefold()))
         keys.extend(name_keys(tid, id_mode=True))
-    for text in (ch.get("tvg_name") or "", ch.get("name") or ""):
+    for text in (ch.get("tvg_name") or "", ch.get("name") or "", tid):
         if text:
             keys.extend(name_keys(text, id_mode=False))
+            for key in station_keys(text):
+                keys.append((1, key))
     best = {}
     for pri, key in keys:
         if key not in best or pri < best[key]:
@@ -699,6 +755,10 @@ def source_keys(src_id, display_names):
     keys.extend(name_keys(src_id or "", id_mode=True))
     for name in display_names or []:
         keys.extend(name_keys(name, id_mode=False))
+        for key in station_keys(name):
+            keys.append((1, key))
+    for key in station_keys(src_id or ""):
+        keys.append((1, key))
     best = {}
     for pri, key in keys:
         if key and (key not in best or pri < best[key]):
@@ -731,6 +791,70 @@ def emit_id_for(ch):
 
 def display_for(ch):
     return (ch.get("tvg_name") or ch.get("name") or ch.get("tvg_id") or "").strip()
+
+
+def _listing(eid, provider_24, provider_assigned, free_assigned):
+    if eid in provider_24:
+        return provider_assigned.get(eid, (None, False, 0))[0]
+    free = free_assigned.get(eid)
+    if free and free[0]:
+        return free[0]
+    prov = provider_assigned.get(eid)
+    if prov and prov[0]:
+        return prov[0]
+    return None
+
+
+def copy_shared_listings(live, provider_24, provider_assigned, free_assigned):
+    """Give an uncovered copy the programmes of the same station.
+
+    The published id is the playlist id TiviMate looks up (tvg-id, otherwise
+    the channel name). A covered "WCBS.us" or "US: WNBC" therefore fills a
+    Sling row named WCBS or WNBC.
+    """
+    available = {}
+    for ch in live:
+        eid = emit_id_for(ch)
+        if not eid or eid in available:
+            continue
+        plist = _listing(eid, provider_24, provider_assigned, free_assigned)
+        if plist:
+            available[eid] = plist
+    donors = {}
+
+    def rank(eid, key):
+        flat = re.sub(r"[^a-z0-9]+", "", eid.lower())
+        return (0 if flat.startswith(key) else 1, len(eid), -len(available[eid]))
+
+    for ch in live:
+        eid = emit_id_for(ch)
+        if eid not in available:
+            continue
+        texts = (ch.get("tvg_id"), ch.get("tvg_name"), ch.get("name"))
+        keys = []
+        for text in texts:
+            keys.extend(station_keys(text or ""))
+        for key in keys:
+            prev = donors.get(key)
+            if prev is None or rank(eid, key) < rank(prev, key):
+                donors[key] = eid
+    copied = {}
+    for ch in live:
+        eid = emit_id_for(ch)
+        if not eid or eid in available or eid in copied:
+            continue
+        donor = None
+        for text in (ch.get("tvg_name"), ch.get("name"), ch.get("tvg_id")):
+            for key in station_keys(text or ""):
+                cand = donors.get(key)
+                if cand and cand != eid:
+                    donor = cand
+                    break
+            if donor:
+                break
+        if donor:
+            copied[eid] = available[donor]
+    return copied
 
 
 _HINT = re.compile(
@@ -1015,7 +1139,7 @@ def assign_programmes(best, progs, now):
                 continue
             seen.add(key)
             dedup.append(p)
-        out[eid] = (dedup, has24(dedup, now, horizon))
+        out[eid] = (dedup, has24(dedup, now, horizon), _score)
     return out
 
 
@@ -1024,40 +1148,34 @@ def esc(s):
 
 
 def write_guide(path, emit_display, chosen, desc_limit, day_span, now):
+    """Write a small supplement: channels that have programmes, title and times only.
+
+    desc_limit is accepted so older callers keep working. Descriptions, icons,
+    categories, and episode numbers are omitted so a TV can load the file.
+    """
+    del desc_limit
     window_end = now + dt.timedelta(days=day_span)
-    ids = [i for i in emit_display if i in chosen]
-    # Stable order so unchanged inputs produce a stable file.
-    ids.sort(key=lambda i: (emit_display.get(i, i).casefold(), i))
+    rows = []
+    for i, plist in chosen.items():
+        kept = [p for p in plist if p[0] < window_end]
+        if kept:
+            rows.append((i, kept))
+    rows.sort(key=lambda item: ((emit_display.get(item[0]) or item[0]).casefold(), item[0]))
     n_prog = 0
-    with gzip.open(path, "wb", compresslevel=7) as f:
+    with gzip.open(path, "wb", compresslevel=9) as f:
         f.write(b'<?xml version="1.0" encoding="UTF-8"?>\n')
         f.write(b'<tv generator-info-name="tivimate-epg">\n')
-        for i in ids:
+        for i, _progs in rows:
             name = emit_display.get(i) or i
             f.write(f'<channel id="{esc(i)}"><display-name>{esc(name)}</display-name></channel>\n'.encode("utf-8"))
-        for i in ids:
-            for p in chosen[i]:
-                start_dt, stop_dt, start_raw, stop_raw, title, subtitle, desc, cats, episode, episode_system, rating, rating_system = p
-                if start_dt >= window_end:
-                    continue
+        for i, progs in rows:
+            for p in progs:
+                _start_dt, _stop_dt, start_raw, stop_raw, title = p[0], p[1], p[2], p[3], p[4]
                 n_prog += 1
-                f.write(f'<programme start="{esc(start_raw)}" stop="{esc(stop_raw)}" channel="{esc(i)}">'.encode("utf-8"))
-                f.write(f"<title>{esc(title)}</title>".encode("utf-8"))
-                if subtitle and desc_limit > 0:
-                    f.write(f"<sub-title>{esc(subtitle)}</sub-title>".encode("utf-8"))
-                if desc and desc_limit > 0:
-                    shown = desc if len(desc) <= desc_limit else desc[:desc_limit].rstrip()
-                    f.write(f"<desc>{esc(shown)}</desc>".encode("utf-8"))
-                if desc_limit > 0:
-                    for c in cats:
-                        f.write(f"<category>{esc(c)}</category>".encode("utf-8"))
-                if episode:
-                    system = f' system="{esc(episode_system)}"' if episode_system else ""
-                    f.write(f"<episode-num{system}>{esc(episode)}</episode-num>".encode("utf-8"))
-                if rating:
-                    system = f' system="{esc(rating_system)}"' if rating_system else ""
-                    f.write(f"<rating{system}><value>{esc(rating)}</value></rating>".encode("utf-8"))
-                f.write(b"</programme>\n")
+                f.write(
+                    f'<programme start="{esc(start_raw)}" stop="{esc(stop_raw)}" channel="{esc(i)}">'
+                    f"<title>{esc(title)}</title></programme>\n".encode("utf-8")
+                )
         f.write(b"</tv>\n")
     return n_prog
 
@@ -1074,10 +1192,13 @@ def render_coverage(stats):
         "| --- | ---: |",
         f"| Live channels | {stats['live_total']} |",
         f"| Covered by provider EPG | {stats['covered_by_provider']} |",
-        f"| Newly covered from public EPG | {stats['newly_covered']} |",
+        f"| Added in this file | {stats['newly_covered']} |",
         f"| Still uncovered | {stats['uncovered']} |",
-        f"| Programmes in guide | {stats['programmes']} |",
+        f"| Channels in published file | {stats['published_channels']} |",
+        f"| Programmes in published file | {stats['programmes']} |",
         f"| Compressed size | {stats['size_label']} |",
+        "",
+        "The published file is a supplement. It contains only channels the provider guide does not already cover, and only channels that have programmes. Add it in TiviMate next to the provider XMLTV URL.",
         "",
         "## Still uncovered",
         "",
@@ -1170,7 +1291,12 @@ def build(m3u_path, out_path, coverage_path, provider_path=None, free_paths=None
                 log(f"provider EPG unreadable: {e.kind}")
 
         horizon = now + dt.timedelta(hours=24)
-        provider_24 = {eid for eid, (plist, ok) in provider_assigned.items() if ok}
+        # score 0 is an exact id match, so the provider XMLTV already uses this id.
+        # A name match borrows programmes onto a different playlist id and still
+        # has to be published here, or TiviMate cannot see them.
+        provider_24 = {
+            eid for eid, (plist, ok, score) in provider_assigned.items() if ok and score == 0
+        }
         # Channels still missing the next 24h are eligible for the public guide.
         need = []
         seen_eids = set()
@@ -1226,16 +1352,25 @@ def build(m3u_path, out_path, coverage_path, provider_path=None, free_paths=None
             need = still
             free_index, _disp, free_hints = build_index(need) if need else ({}, {}, {})
 
+        copied = copy_shared_listings(live, provider_24, provider_assigned, free_assigned)
+        if copied:
+            log(f"copied listings onto {len(copied)} channel ids")
+        for ch in live:
+            eid = emit_id_for(ch)
+            if eid in copied:
+                emit_display.setdefault(eid, display_for(ch))
+
+        # Published file is a supplement. Channels the provider already covers
+        # stay on the provider guide, so they are not written here.
         chosen = {}
-        for eid, (plist, ok) in provider_assigned.items():
-            if ok:
+        for eid, (plist, _ok, score) in provider_assigned.items():
+            if plist and score != 0:
                 chosen[eid] = plist
-        for eid, (plist, _ok) in free_assigned.items():
-            if eid not in chosen and plist:
+        for eid, (plist, _ok, _score) in free_assigned.items():
+            if plist and eid not in provider_24:
                 chosen[eid] = plist
-        # Provider data beyond 24h is a last resort when the public guide has nothing.
-        for eid, (plist, ok) in provider_assigned.items():
-            if eid not in chosen and plist:
+        for eid, plist in copied.items():
+            if plist and eid not in provider_24 and eid not in chosen:
                 chosen[eid] = plist
 
         if not chosen and provider_failed and free_failed:
@@ -1280,12 +1415,8 @@ def build(m3u_path, out_path, coverage_path, provider_path=None, free_paths=None
             if eid and eid in provider_24:
                 covered_provider += 1
                 continue
-            if eid and eid in free_assigned:
+            if eid and eid in chosen:
                 newly += 1
-                continue
-            if eid and eid in chosen and eid not in provider_24:
-                # Last-resort provider programmes past the 24h window.
-                covered_provider += 1
                 continue
             g = _safe_label(ch.get("group"), "(no group)")
             n = _safe_label(display_for(ch), "(unnamed)")
@@ -1301,6 +1432,7 @@ def build(m3u_path, out_path, coverage_path, provider_path=None, free_paths=None
             "covered_by_provider": covered_provider,
             "newly_covered": newly,
             "uncovered": len(live) - covered_provider - newly,
+            "published_channels": len(chosen),
             "programmes": n_prog,
             "size_bytes": size,
             "size_label": _size_label(size),
