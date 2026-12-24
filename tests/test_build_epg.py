@@ -366,6 +366,72 @@ http://playlist.invalid/live/demo-user/s3cret-password/7.ts
             path.write_text(json.dumps({"user_info": {"auth": 0, "status": "Disabled"}}), encoding="utf-8")
             self.assertFalse(b.api_is_authorized(str(path)))
 
+    def _dabl_override_build(self, provider_channel_id, provider_display):
+        now = dt.datetime(2026, 12, 3, 12, 0, tzinfo=dt.timezone.utc)
+        soon_a, soon_b = now - dt.timedelta(minutes=20), now + dt.timedelta(hours=1)
+        m3u = """#EXTM3U
+#EXTINF:-1 tvg-id="WKMGDT2.us" tvg-name="US: DABL" group-title="US Entertainment",US: DABL
+http://playlist.invalid/live/demo-user/s3cret-password/1465505.ts
+"""
+        provider = f"""<?xml version="1.0" encoding="UTF-8"?>
+<tv>
+<channel id="{provider_channel_id}"><display-name>{provider_display}</display-name></channel>
+{programme(provider_channel_id, soon_a, soon_b, "Dateline")}
+{programme(provider_channel_id, soon_b, soon_b + dt.timedelta(hours=1), "Paid Programming")}
+</tv>
+"""
+        # Dabl.us2 is the shorter, higher-ranked name match, but it is the Pacific feed.
+        free = f"""<?xml version="1.0" encoding="UTF-8"?>
+<tv>
+<channel id="Dabl.us2"><display-name>Dabl</display-name></channel>
+<channel id="Dabl.Network.LLC.us2"><display-name>Dabl Network LLC</display-name></channel>
+<channel id="Dabl.Network.LLC.Pacific.us2"><display-name>Dabl Network LLC Pacific</display-name></channel>
+{programme("Dabl.us2", soon_a, soon_b, "Pacific Dabl Show")}
+{programme("Dabl.Network.LLC.us2", soon_a, soon_b, "Eastern Dabl Show")}
+{programme("Dabl.Network.LLC.Pacific.us2", soon_a, soon_b, "Pacific LLC Show")}
+</tv>
+"""
+        with tempfile.TemporaryDirectory() as td:
+            td = pathlib.Path(td)
+            (td / "playlist.m3u").write_text(m3u, encoding="utf-8")
+            (td / "provider.xml").write_text(provider, encoding="utf-8")
+            (td / "free.xml").write_text(free, encoding="utf-8")
+            out = td / "epg.xml.gz"
+            stats = b.build(
+                str(td / "playlist.m3u"), str(out), str(td / "coverage.md"),
+                provider_path=str(td / "provider.xml"),
+                free_paths=[str(td / "free.xml")],
+                now=now, days=3, work=str(td / "work"),
+            )
+            blob = gzip.open(out, "rt", encoding="utf-8").read()
+        return stats, blob
+
+    def test_override_free_replaces_wrong_provider_and_name_match(self):
+        self.assertEqual(b.OVERRIDE_FREE.get("WKMGDT2.us"), "Dabl.Network.LLC.us2")
+        self.assertLess(b.source_rank("Dabl.us2"), b.source_rank("Dabl.Network.LLC.us2"))
+
+        # Exact playlist id with a full next-24h of wrong provider programmes.
+        stats, blob = self._dabl_override_build("WKMGDT2.us", "US: DABL")
+        self.assertEqual(stats["covered_by_provider"], 0)
+        self.assertEqual(stats["newly_covered"], 1)
+        self.assertIn('<channel id="WKMGDT2.us"><display-name>US: DABL</display-name></channel>', blob)
+        self.assertIn(">Eastern Dabl Show<", blob)
+        self.assertNotIn("Dateline", blob)
+        self.assertNotIn("Paid Programming", blob)
+        self.assertNotIn("Pacific Dabl Show", blob)
+        self.assertNotIn("Pacific LLC Show", blob)
+        self.assertNotIn("Dabl Network LLC", blob)
+
+        # Name-matched provider coverage must also lose to the pinned free id.
+        stats, blob = self._dabl_override_build("Wrong.Dabl.Feed.us", "US: DABL")
+        self.assertEqual(stats["covered_by_provider"], 0)
+        self.assertEqual(stats["newly_covered"], 1)
+        self.assertIn('<channel id="WKMGDT2.us"><display-name>US: DABL</display-name></channel>', blob)
+        self.assertIn(">Eastern Dabl Show<", blob)
+        self.assertNotIn("Dateline", blob)
+        self.assertNotIn("Pacific Dabl Show", blob)
+        self.assertNotIn("Dabl Network LLC", blob)
+
     def test_secret_scan_rejects_a_leaky_file(self):
         with tempfile.TemporaryDirectory() as td:
             path = pathlib.Path(td) / "leak.xml.gz"

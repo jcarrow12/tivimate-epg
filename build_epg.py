@@ -30,6 +30,10 @@ PLAYER_UAS = (
 FREE_SOURCES = [
     "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
 ]
+# Playlist ids whose provider listings are wrong: publish this epgshare01 channel's
+# programmes under the playlist id instead. TiviMate uses them only if this
+# source outranks the provider guide, or the channel is assigned manually.
+OVERRIDE_FREE = {"WKMGDT2.us": "Dabl.Network.LLC.us2"}
 HERE = os.path.dirname(os.path.abspath(__file__))
 MAX_GZIP = 40 * 1024 * 1024
 HARD_GZIP = 90 * 1024 * 1024
@@ -1084,9 +1088,14 @@ def programme_tuple(el, now, end):
     return (start_dt, stop_dt, start_raw, stop_raw, title, subtitle, desc, tuple(cats), episode, episode_system, rating, rating_system)
 
 
-def collect_xmltv(path, index, now, end, hints=None):
-    """Return (src_id -> prog list, match best). Programmes kept only for matched ids."""
+def collect_xmltv(path, index, now, end, hints=None, also_needed=None):
+    """Return (src_id -> prog list, match best). Programmes kept only for matched ids.
+
+    also_needed keeps programmes for pinned source ids even when the name
+    matcher would not select them.
+    """
     hints = hints or {}
+    extra_needed = {src for src in (also_needed or ()) if src}
     summaries = []
     best = {}
     needed = set()
@@ -1113,6 +1122,7 @@ def collect_xmltv(path, index, now, end, hints=None):
             for cid, names in summaries:
                 match_channel(cid, names, index, best, hints)
             needed.update(src for _score, _rank, src in best.values())
+            needed.update(extra_needed)
             frozen["done"] = True
             summaries.clear()
         cid = (el[1].get("channel") or "").strip()
@@ -1307,6 +1317,7 @@ def build(m3u_path, out_path, coverage_path, provider_path=None, free_paths=None
         provider_24 = {
             eid for eid, (plist, ok, score) in provider_assigned.items() if ok and score == 0
         }
+        provider_24 -= set(OVERRIDE_FREE)
         # Channels still missing the next 24h are eligible for the public guide.
         need = []
         seen_eids = set()
@@ -1337,11 +1348,21 @@ def build(m3u_path, out_path, coverage_path, provider_path=None, free_paths=None
                     free_failed = True
         if need and not paths and free_paths is None:
             free_failed = True
+        live_ids = {emit_id_for(ch) for ch in live if emit_id_for(ch)}
+        pinned_filled = set()
+        pinned_srcs = set(OVERRIDE_FREE.values())
         for path in paths:
-            if not need:
+            pending_pins = {
+                eid for eid in OVERRIDE_FREE
+                if eid in live_ids and eid not in pinned_filled
+            }
+            if not need and not pending_pins:
                 break
             try:
-                progs, best = collect_xmltv(path, free_index, now, end, free_hints)
+                progs, best = collect_xmltv(
+                    path, free_index, now, end, free_hints,
+                    also_needed=pinned_srcs if pending_pins else None,
+                )
             except FetchError as e:
                 free_failed = True
                 log(f"free EPG unreadable: {e.kind}")
@@ -1352,6 +1373,15 @@ def build(m3u_path, out_path, coverage_path, provider_path=None, free_paths=None
                 if eid not in free_assigned:
                     free_assigned[eid] = payload
                     filled += 1
+            for eid, src in OVERRIDE_FREE.items():
+                if eid not in live_ids or eid in pinned_filled:
+                    continue
+                pinned = assign_programmes({eid: (0, 0, src)}, progs, now).get(eid)
+                if pinned and pinned[0]:
+                    if eid not in free_assigned:
+                        filled += 1
+                    free_assigned[eid] = pinned
+                    pinned_filled.add(eid)
             log(f"public EPG newly matched {filled} channel ids ({len(free_assigned)} total)")
             # Drop emit ids that now have any programmes so later files fill the rest only.
             still = []
@@ -1375,6 +1405,9 @@ def build(m3u_path, out_path, coverage_path, provider_path=None, free_paths=None
         chosen = {}
         for eid, (plist, _ok, score) in provider_assigned.items():
             if plist and score != 0:
+                pinned = free_assigned.get(eid)
+                if eid in OVERRIDE_FREE and pinned and pinned[0]:
+                    continue
                 chosen[eid] = plist
         for eid, (plist, _ok, _score) in free_assigned.items():
             if plist and eid not in provider_24:
