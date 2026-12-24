@@ -2,17 +2,17 @@
 
 Guide: https://raw.githubusercontent.com/jcarrow12/tivimate-epg/main/epg.xml.gz
 
-Generated: 2026-12-23 16:38 UTC
+Generated: 2026-12-24 16:30 UTC
 
 | | |
 | --- | ---: |
 | Live channels | 57688 |
-| Covered by provider EPG | 6739 |
-| Added in this file | 6258 |
-| Still uncovered | 44691 |
-| Channels in published file | 5610 |
-| Programmes in published file | 380927 |
-| Compressed size | 3.3 MB |
+| Covered by provider EPG | 6723 |
+| Added in this file | 6253 |
+| Still uncovered | 44712 |
+| Channels in published file | 5605 |
+| Programmes in published file | 376813 |
+| Compressed size | 3.5 MB |
 
 The published file is a supplement. It contains only channels the provider guide does not already cover, and only channels that have programmes. Add it in TiviMate next to the provider XMLTV URL.
 
@@ -1249,6 +1249,7 @@ The published file is a supplement. It contains only channels the provider guide
 ### US| ESPN+ PPV ⱽᴵᴾ (1001)
 
 - ####### ESPN+ PPV ⱽᴵᴾ #######
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 10
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 100
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 1000
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 101
@@ -1260,6 +1261,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 107
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 108
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 109
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 11
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 110
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 111
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 112
@@ -1358,6 +1360,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 197
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 198
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 199
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 2
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 20
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 200
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 201
@@ -1468,6 +1471,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 297
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 298
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 299
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 3
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 30
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 300
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 301
@@ -1578,6 +1582,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 397
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 398
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 399
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 4
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 40
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 400
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 401
@@ -1688,6 +1693,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 497
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 498
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 499
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 5
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 50
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 500
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 501
@@ -1798,6 +1804,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 597
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 598
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 599
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 6
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 60
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 600
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 601
@@ -1908,6 +1915,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 697
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 698
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 699
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 7
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 70
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 700
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 701
@@ -2018,6 +2026,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 797
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 798
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 799
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 8
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 80
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 800
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 801
@@ -2128,6 +2137,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 897
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 898
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 899
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 9
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 90
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 900
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 901
@@ -2238,17 +2248,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 997
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 998
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 999
-- LIVE | 2026/27 WORLD DARTS CHAMPIONSHIP (SECOND ROUND) | Wed 23 Dec 07:30 EST
-- LIVE | THE GOLICS | Wed 23 Dec 10:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 2
-- NEXT | CALHOUN STREET: EPISODE 8 | Wed 23 Dec 15:00 EST (US) | 8K EXCLUSIVE |
-- NEXT | COLORADO STATE VS. LOYOLA CHICAGO | Wed 23 Dec 13:00 EST (US) | 8K
-- NEXT | FLAMES CENTRAL | Wed 23 Dec 14:00 EST (US) | 8K EXCLUSIVE | US: ESPN+
-- NEXT | NORFOLK STATE VS. HIGH POINT | Wed 23 Dec 12:00 EST (US) | 8K EXCLUSIVE
-- NEXT | OHIO VS. ROBERT MORRIS | Wed 23 Dec 14:00 EST (US) | 8K EXCLUSIVE | US:
-- NEXT | PROVIDENCE VS. GEORGETOWN | Wed 23 Dec 12:00 EST (US) | 8K EXCLUSIVE |
-- NEXT | THE PAT MCAFEE SHOW | Wed 23 Dec 12:00 EST (US) | 8K EXCLUSIVE | US:
-- NEXT | WED, 12/23 - ESPN FC | Wed 23 Dec 14:30 EST (US) | 8K EXCLUSIVE | US:
-- NEXT | XAVIER VS. SETON HALL | Wed 23 Dec 12:00 EST (US) | 8K EXCLUSIVE | US:
+- LIVE | THU, 12/24 - ESPN FC | Thu 24 Dec 11:00 EST (US) | 8K EXCLUSIVE | US:
 
 ### US| FLO ⱽᴵᴾ PPV (1000)
 
@@ -4413,8 +4413,8 @@ The published file is a supplement. It contains only channels the provider guide
 - TR: Radyo 13
 - TR: Radyo 14
 - TR: Radyo 16
-- TR: RADYO 2000
 - TR: Radyo 2000
+- TR: RADYO 2000
 - TR: Radyo 2000 Elazığ
 - TR: Radyo 3 HiLAL
 - TR: Radyo 34
@@ -4706,8 +4706,8 @@ The published file is a supplement. It contains only channels the provider guide
 - TR: Sari Tramvay
 - TR: Semerkand Radyo
 - TR: Senfoni FM
-- TR: Serhat Fm
 - TR: Serhat FM
+- TR: Serhat Fm
 - TR: Ses FM
 - TR: Seydisehir FM
 - TR: Seyr FM
@@ -4758,8 +4758,8 @@ The published file is a supplement. It contains only channels the provider guide
 - TR: Türkü FM
 - TR: Türkü Radyo
 - TR: Uludag FM
-- TR: Umut FM
 - TR: Umut Fm
+- TR: Umut FM
 - TR: UzmanFM
 - TR: Uşak Radyo Keyf
 - TR: Vav Radyo
@@ -5427,7 +5427,7 @@ The published file is a supplement. It contains only channels the provider guide
 - RK: Z NATION ᴿᴬᵂ
 - RK: ÚN TV ᴿᴬᵂ
 
-### US| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ (602)
+### US| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ (601)
 
 - PRIME: 20/20 ᴿᴬᵂ
 - PRIME: 24/7 LAUGHS ᴿᴬᵂ
@@ -5692,7 +5692,6 @@ The published file is a supplement. It contains only channels the provider guide
 - PRIME: HUNTER X HUNTER ᴿᴬᵂ
 - PRIME: HUNTER ᴿᴬᵂ
 - PRIME: I (ALMOST) GOT AWAY WITH IT ᴿᴬᵂ
-- PRIME: I WAS HAUNTED ᴿᴬᵂ
 - PRIME: ICE ROAD TRUCKERS ᴿᴬᵂ
 - PRIME: IFC FILMS PICKS ᴿᴬᵂ
 - PRIME: IFC ᴿᴬᵂ
@@ -6032,498 +6031,509 @@ The published file is a supplement. It contains only channels the provider guide
 - PRIME: YAHOO FINANCE LIVE ᴿᴬᵂ
 - PRIME: ZENLIFE BY STINGRAY ᴿᴬᵂ
 
-### US| ESPN+ PPV (589)
+### US| ESPN+ PPV (600)
 
 - ####### ESPN+ PPV #######
-- US (ESPN+ 001) | 2026/27 World Darts Championship (Second Round) Dec 23 7:30AM
-- US (ESPN+ 002) | Football: Good Morning Football (Good Morning Football)
-- US (ESPN+ 003) | The Golics Dec 23 10:00AM ET (2026-12-23 10:00:00)
-- US (ESPN+ 004) | The Pat McAfee Show Dec 23 12:00PM ET (2026-12-23 12:00:00)
-- US (ESPN+ 005) | Providence vs. Georgetown Dec 23 12:00PM ET (2026-12-23
-- US (ESPN+ 006) | Xavier vs. Seton Hall Dec 23 12:00PM ET (2026-12-23 12:00:10)
-- US (ESPN+ 007) | Norfolk State vs. High Point Dec 23 12:00PM ET (2026-12-23
-- US (ESPN+ 008) | Football: Total Access (Total Access) (2026-12-23 12:00:20)
-- US (ESPN+ 009) | NCAA Women`s Basketball: XAV vs. HALL • PROV vs. GTWN • NORF
-- US (ESPN+ 010) | NCAA Women`s Basketball: PROV vs. GTWN • NORF vs. HPU (PROV
-- US (ESPN+ 011) | NCAA Women`s Basketball: XAV vs. HALL • NORF vs. HPU (XAV vs.
-- US (ESPN+ 012) | NCAA Women`s Basketball: XAV vs. HALL • PROV vs. GTWN (XAV vs.
-- US (ESPN+ 013) | Colorado State vs. Loyola Chicago Dec 23 1:00PM ET (2026-12-23
-- US (ESPN+ 014) | Basketball: Incarnate Word vs. SMU (Incarnate Word vs. SMU)
-- US (ESPN+ 015) | NCAA Women`s Basketball: UIW vs. SMU • CSU vs. LUC (UIW vs.
-- US (ESPN+ 016) | Flames Central Dec 23 2:00PM ET (2026-12-23 14:00:00)
-- US (ESPN+ 017) | Ohio vs. Robert Morris Dec 23 2:00PM ET (2026-12-23 14:00:05)
-- US (ESPN+ 018) | 2026/27 World Darts Championship (Second Round) Dec 23 2:00PM
-- US (ESPN+ 019) | Football: Louisiana vs. Jax State (Louisiana vs. Jax State)
-- US (ESPN+ 020) | Football: Louisiana vs. Jax State (Louisiana vs. Jax State
-- US (ESPN+ 021) | Football: Broncos vs. Raiders (Broncos vs. Raiders)
-- US (ESPN+ 022) | NCAA Football: OHIO vs. RMU • UL vs. JXST (OHIO vs. RMU )
-- US (ESPN+ 023) | NCAA Football: UL vs. JXST • UIW vs. SMU (UL vs. JXST )
-- US (ESPN+ 024) | NCAA Football: OHIO vs. RMU • UL vs. JXST • UIW vs. SMU (OHIO
-- US (ESPN+ 025) | NCAA Men`s Basketball: OHIO vs. RMU • UIW vs. SMU (OHIO vs.
-- US (ESPN+ 026) | Wed_ 12/23 _ ESPN FC Dec 23 2:30PM ET (2026-12-23 14:30:00)
-- US (ESPN+ 027) | Calhoun Street: Episode 8 Dec 23 3:00PM ET (2026-12-23
-- US (ESPN+ 028) | Basketball: NBA Today (NBA Today) (2026-12-23 15:00:05)
-- US (ESPN+ 029) | Football: NFL Live (NFL Live) (2026-12-23 16:00:00)
-- US (ESPN+ 030) | Wed_ 12/23 _ ESPN FC Dec 23 5:00PM ET (2026-12-23 17:00:00)
-- US (ESPN+ 031) | Football: NFL Fantasy Live (NFL Fantasy Live) (2026-12-23
-- US (ESPN+ 032) | Football: The Biggest Game (The Biggest Game) (2026-12-23
-- US (ESPN+ 033) | Basketball: The Hoop Collective (The Hoop Collective)
-- US (ESPN+ 034) | Football: UTSA vs. Air Force (UTSA vs. Air Force) (2026-12-23
-- US (ESPN+ 035) | Football: UTSA vs. Air Force (UTSA vs. Air Force (ESP))
-- US (ESPN+ 036) | NCAA Football: New Orleans Bowl Trophy Presentation (New
-- US (ESPN+ 037) | Basketball: City of Palms Classic (City of Palms Classic)
-- US (ESPN+ 038) | West Virginia Tech vs. Marshall Dec 23 7:00PM ET (2026-12-23
-- US (ESPN+ 039) | SE Louisiana vs. Dayton Dec 23 7:00PM ET (2026-12-23 19:00:05)
-- US (ESPN+ 040) | Football: The Insiders (The Insiders) (2026-12-23 19:00:10)
-- US (ESPN+ 043) | NCAA Football: UTSA vs. AFA • New York GC vs. Motor City (UTSA
-- US (ESPN+ 046) | Golf: New York GC vs. Motor City (New York GC vs. Motor City)
-- US (ESPN+ 047) | NCAA Football: Stanford vs. Oregon State (Stanford vs. Oregon
-- US (ESPN+ 050) | NCAA Football: New York GC vs. Motor City • STAN vs. ORST (New
-- US (ESPN+ 052) | NCAA Football: UTSA vs. AFA • New York GC vs. Motor City •
-- US (ESPN+ 053) | NCAA Football: UTSA vs. AFA • STAN vs. ORST (UTSA vs. AFA )
-- US (ESPN+ 055) | Basketball: High School Basketball (High School Basketball)
-- US (ESPN+ 056) | Idaho vs. Arizona State Dec 23 8:00PM ET (2026-12-23 20:00:00)
-- US (ESPN+ 057) | Football: Lions vs. Vikings (Lions vs. Vikings) (2026-12-23
-- US (ESPN+ 058) | NCAA Football: STAN vs. ORST • IDHO vs. ASU (STAN vs. ORST )
-- US (ESPN+ 060) | NCAA Men`s Basketball: IDHO vs. ASU • SELA vs. DAY (IDHO vs.
-- US (ESPN+ 062) | Football: Liberty vs. New Mexico (Liberty vs. New Mexico)
-- US (ESPN+ 063) | Football: Liberty vs. New Mexico (Liberty vs. New Mexico
-- US (ESPN+ 064) | NCAA Football: Armed Forces Bowl Trophy Presentation (Armed
-- US (ESPN+ 065) | NCAA Football: STAN vs. ORST • NY vs. MC • IDHO vs. ASU (STAN
-- US (ESPN+ 066) | NCAA Football: LIB vs. UNM • NY vs. MC • IDHO vs. ASU (LIB vs.
-- US (ESPN+ 067) | NCAA Football: STAN vs. ORST • LIB vs. UNM • NY vs. MC (STAN
-- US (ESPN+ 068) | NCAA Football: LIB vs. UNM • NY vs. MC (LIB vs. UNM )
-- US (ESPN+ 069) | NCAA Football: STAN vs. ORST • LIB vs. UNM (STAN vs. ORST )
-- US (ESPN+ 070) | NCAA Football: STAN vs. ORST • LIB vs. UNM • NY vs. MC • IDHO
-- US (ESPN+ 071) | NCAA Football: STAN vs. ORST • LIB vs. UNM • IDHO vs. ASU
-- US (ESPN+ 072) | NCAA Football: LIB vs. UNM • IDHO vs. ASU (LIB vs. UNM )
-- US (ESPN+ 073) | NCAA Football: STAN vs. ORST • NY vs. MC (STAN vs. ORST )
-- US (ESPN+ 074) | NCAA Men`s Basketball: NY vs. MC • IDHO vs. ASU (NY vs. MC )
-- US (ESPN+ 075) | Golf: New York GC vs. Motor City (New York GC vs. Motor City)
-- US (ESPN+ 076) | NCAA Football: Frisco Bowl Trophy Presentation (Frisco Bowl
-- US (ESPN+ 077) | Football: Patriots vs. Chiefs (Patriots vs. Chiefs)
-- US (ESPN+ 078) | Football: Good Morning Football (Good Morning Football)
-- US (ESPN+ 079) | Soccer: 12/24 _ ESPN FC (12/24 _ ESPN FC) (2026-12-24 11:00:00)
-- US (ESPN+ 080) | Football: Total Access (Total Access) (2026-12-24 12:00:00)
-- US (ESPN+ 081) | Basketball: NBA Today: Christmas Special (NBA Today: Christmas
-- US (ESPN+ 082) | Football: Wyoming vs. Tulane (Wyoming vs. Tulane) (2026-12-24
-- US (ESPN+ 083) | Football: Wyoming vs. Tulane (Wyoming vs. Tulane (ESP))
-- US (ESPN+ 084) | Football: NFL Fantasy Live (NFL Fantasy Live) (2026-12-24
-- US (ESPN+ 085) | Football: NFL Gameday Kickoff (NFL Gameday Kickoff)
-- US (ESPN+ 086) | NCAA Football: Isleta New Mexico Bowl Trophy (Isleta New
-- US (ESPN+ 087) | Football: San Diego St vs. UNLV (San Diego St vs. UNLV)
-- US (ESPN+ 088) | NCAA Football: Sheraton Hawai`i Bowl Trophy (Sheraton Hawai`i
-- US (ESPN+ 089) | NFL Network: Rams vs. Seahawks (Rams vs. Seahawks) (2026-12-24
-- US (ESPN+ 090) | Football: NFL Gameday Final (NFL Gameday Final) (2026-12-24
-- US (ESPN+ 091) | Football: NFL Football: 2026 Week 15 Houston Texans vs. Kansas
-- US (ESPN+ 092) | NFL Network: NFL Gameday Final (NFL Gameday Final) (2026-12-25
-- US (ESPN+ 093) | NFL Network: NFL Gameday Final (NFL Gameday Final) (2026-12-25
-- US (ESPN+ 094) | Football: NFL Football: 2026 Week 15 Houston Texans vs. Kansas
-- US (ESPN+ 095) | Football: Good Morning Football (Good Morning Football)
-- US (ESPN+ 096) | NFL Network: Good Morning Football (Good Morning Football)
-- US (ESPN+ 097) | Basketball: NBA Tip_Off (NBA Tip_Off) (2026-12-25 11:00:00)
-- US (ESPN+ 098) | ESPN Unlimited: NBA Layup Lines (NBA Layup Lines) (2026-12-25
-- US (ESPN+ 099) | Football: NFL Gameday Kickoff (NFL Gameday Kickoff)
-- US (ESPN+ 100) | Basketball: Spurs vs. Knicks (Spurs vs. Knicks) (2026-12-25
-- US (ESPN+ 101) | Basketball: Spurs vs. Knicks (Spurs vs. Knicks (ESP))
-- US (ESPN+ 102) | Basketball: Dunk the Halls: SA vs. NY (Dunk the Halls: SA vs.
-- US (ESPN+ 103) | ESPN Unlimited: Above the Rim: SAS vs. NYK (Above the Rim: SAS
-- US (ESPN+ 104) | NFL Network: 2025 DIVISIONAL BUF vs. DEN (2025 DIVISIONAL BUF
-- US (ESPN+ 105) | ESPN Unlimited: NBA Layup Lines (NBA Layup Lines) (2026-12-25
-- US (ESPN+ 106) | Basketball: Heat vs. Celtics (Heat vs. Celtics) (2026-12-25
-- US (ESPN+ 107) | Basketball: Heat vs. Celtics (Heat vs. Celtics (ESP))
-- US (ESPN+ 108) | ESPN Unlimited: Above the Rim: MIA vs. BOS (Above the Rim: MIA
-- US (ESPN+ 109) | NFL Network: FULL GAME: 2025 Wk 16 LAR vs. SEA (FULL GAME:
-- US (ESPN+ 110) | ESPN Unlimited: NBA Layup Lines (NBA Layup Lines) (2026-12-25
-- US (ESPN+ 111) | Basketball: 76ers vs. Lakers (76ers vs. Lakers) (2026-12-25
-- US (ESPN+ 112) | Basketball: 76ers vs. Lakers (76ers vs. Lakers (ESP))
-- US (ESPN+ 113) | ESPN Unlimited: Above the Rim: PHI vs. LAL (Above the Rim: PHI
-- US (ESPN+ 114) | NFL Network: NFL`s Greatest Games: SB LVIII SF vs. KC (NFL`s
-- US (ESPN+ 115) | Basketball: Inside the NBA (Inside the NBA) (2026-12-25
-- US (ESPN+ 116) | Basketball: Thunder vs. Timberwolves (Thunder vs.
-- US (ESPN+ 117) | Basketball: Thunder vs. Timberwolves (Thunder vs. Timberwolves
-- US (ESPN+ 118) | NFL Network: Patriots vs. Chiefs (Patriots vs. Chiefs)
-- US (ESPN+ 119) | ESPN Unlimited: Thunder vs. Timberwolves (ESP) (Thunder vs.
-- US (ESPN+ 120) | Basketball: Nuggets vs. Warriors (Nuggets vs. Warriors)
-- US (ESPN+ 121) | Basketball: Nuggets vs. Warriors (Nuggets vs. Warriors (ESP))
-- US (ESPN+ 122) | Football: A Football Life Origins: Justin Jefferson (A
-- US (ESPN+ 123) | Football: NFL Gameday Final (NFL Gameday Final) (2026-12-25
-- US (ESPN+ 124) | Football: NFL Football: 2026 Week 16 Green Bay Packers vs.
-- US (ESPN+ 125) | Football: NFL Football: 2026 Week 16 Buffalo Bills vs. Denver
-- US (ESPN+ 126) | Soccer: Wanderers vs. Newcastle (Wanderers vs. Newcastle)
-- US (ESPN+ 127) | Football: Rams vs. Seahawks (Rams vs. Seahawks) (2026-12-26
-- US (ESPN+ 128) | NFL Network: NFL Football: 2026 Week 16 Green Bay Packers vs.
-- US (ESPN+ 129) | Football: NFL Matchup Week 16 (NFL Matchup Week 16)
-- US (ESPN+ 130) | NFL Network: NFL Matchup Week 16 (NFL Matchup Week 16)
-- US (ESPN+ 131) | NFL Network: NFL Football: 2026 Week 16 Buffalo Bills vs.
-- US (ESPN+ 132) | Football: Virginia vs. Northwestern (Virginia vs.
-- US (ESPN+ 133) | Football: James Madison vs. Pitt (James Madison vs. Pitt)
-- US (ESPN+ 134) | Football: NFL Gameday Kickoff (NFL Gameday Kickoff)
-- US (ESPN+ 135) | Football: Illinois vs. North Carolina (Illinois vs. North
-- US (ESPN+ 136) | Football: NFL Gameday Kickoff (NFL Gameday Kickoff)
-- US (ESPN+ 137) | Football: NFL Live desde México (NFL Live desde México)
-- US (ESPN+ 138) | NCAA Football: Illinois vs. North Carolina (Illinois vs. North
-- US (ESPN+ 139) | NCAA Football: Bad Boy Mowers Pinstripe Bowl Trophy (Bad Boy
-- US (ESPN+ 140) | Football: NFL Gameday Kickoff (NFL Gameday Kickoff)
-- US (ESPN+ 141) | Football: Bengals vs. Colts (Bengals vs. Colts) (2026-12-26
-- US (ESPN+ 142) | Football: Bengals vs. Colts (Bengals vs. Colts (ESP))
-- US (ESPN+ 143) | Soccer: 12/26 _ ESPN FC (12/26 _ ESPN FC) (2026-12-26 17:00:00)
-- US (ESPN+ 144) | Football: Marshall vs. C Michigan (Marshall vs. C Michigan)
-- US (ESPN+ 145) | NCAA Football: Wasabi Fenway Bowl Trophy Presentation (Wasabi
-- US (ESPN+ 146) | NCAA Football: 68 Ventures Bowl (68 Ventures Bowl) (2026-12-26
-- US (ESPN+ 147) | Hockey: Lightning vs. Panthers (Panthers Broadcast)
-- US (ESPN+ 148) | Hockey: Lightning vs. Panthers (Lightning Broadcast)
-- US (ESPN+ 149) | Hockey: Switzerland vs. Canada (Switzerland vs. Canada)
-- US (ESPN+ 150) | Hockey: Red Wings vs. Predators (Predators Broadcast)
-- US (ESPN+ 151) | Hockey: Red Wings vs. Predators (Red Wings Broadcast)
-- US (ESPN+ 152) | Hockey: Jets vs. Wild (National Broadcast) (2026-12-26
-- US (ESPN+ 153) | Hockey: Jets vs. Wild (Wild Broadcast) (2026-12-26 18:30:15)
-- US (ESPN+ 154) | Hockey: Penguins vs. Hurricanes (Hurricanes Broadcast)
-- US (ESPN+ 155) | Hockey: Penguins vs. Hurricanes (Penguins Broadcast)
-- US (ESPN+ 156) | Football: College Football Studio (ABC) (College Football
-- US (ESPN+ 157) | NCAA Football: Duke`s Mayo Bowl Trophy Presentation (Duke`s
-- US (ESPN+ 158) | Hockey: Devils vs. Sabres (Sabres Broadcast) (2026-12-26
-- US (ESPN+ 159) | Hockey: Devils vs. Sabres (Devils Broadcast) (2026-12-26
-- US (ESPN+ 160) | Hockey: Islanders vs. Bruins (Bruins Broadcast) (2026-12-26
-- US (ESPN+ 161) | Hockey: Islanders vs. Bruins (Islanders Broadcast) (2026-12-26
-- US (ESPN+ 162) | Hockey: Maple Leafs vs. Canadiens (National Broadcast)
-- US (ESPN+ 163) | Football: NFL Gameday Kickoff (NFL Gameday Kickoff)
-- US (ESPN+ 164) | Football: Minnesota vs. UCF (Minnesota vs. UCF) (2026-12-26
-- US (ESPN+ 165) | NCAA Football: Minnesota vs. UCF (Minnesota vs. UCF (ESP))
-- US (ESPN+ 166) | Hockey: Blue Jackets vs. Capitals (Capitals Broadcast)
-- US (ESPN+ 167) | Hockey: Blue Jackets vs. Capitals (Blue Jackets Broadcast)
-- US (ESPN+ 168) | Football: Commanders vs. Vikings (Commanders vs. Vikings)
-- US (ESPN+ 169) | Football: Commanders vs. Vikings (Commanders vs. Vikings
-- US (ESPN+ 170) | NCAA Football: 68 Ventures Bowl Trophy Presentation (68
-- US (ESPN+ 171) | Hockey: Golden Knights vs. Sharks (Sharks Broadcast)
-- US (ESPN+ 172) | Hockey: Golden Knights vs. Sharks (Golden Knights Broadcast)
-- US (ESPN+ 173) | Hockey: Mammoth vs. Kings (Kings Broadcast) (2026-12-26
-- US (ESPN+ 174) | Hockey: Mammoth vs. Kings (Mammoth Broadcast) (2026-12-26
-- US (ESPN+ 175) | Hockey: Canucks vs. Flames (National Broadcast) (2026-12-26
-- US (ESPN+ 176) | Football: NFL Gameday Final (NFL Gameday Final) (2026-12-26
-- US (ESPN+ 177) | NCAA Football: Cactus Bowl Trophy Presentation (Cactus Bowl
-- US (ESPN+ 178) | Soccer: Melbourne City vs. Sydney FC (Melbourne City vs.
-- US (ESPN+ 179) | Soccer: Adelaide Utd vs. CC Mariners (Adelaide Utd vs. CC
-- US (ESPN+ 180) | Soccer: Melbourne City vs. Auckland (Melbourne City vs.
-- US (ESPN+ 181) | Soccer: Adelaide Utd vs. CC Mariners (Adelaide Utd vs. CC
-- US (ESPN+ 182) | Soccer: LALIGA FC Futures (LALIGA FC Futures) (2026-12-27
-- US (ESPN+ 183) | ESPN+: 2026/27 World Darts Championship (2026/27 World Darts
-- US (ESPN+ 184) | Soccer: LALIGA FC Futures (LALIGA FC Futures) (2026-12-27
-- US (ESPN+ 185) | ESPN on ABC: 2026 AKC National Championship Dog Show (2026 AKC
-- US (ESPN+ 186) | Golf: Boston vs. Motor City Golf Club (Boston vs. Motor City
-- US (ESPN+ 187) | Basketball: Cleary vs. Duquesne (Cleary vs. Duquesne)
-- US (ESPN+ 188) | ESPN+: 2026/27 World Darts Championship (2026/27 World Darts
-- US (ESPN+ 189) | Hockey: Flyers vs. Blackhawks (Blackhawks Broadcast)
-- US (ESPN+ 190) | Hockey: Flyers vs. Blackhawks (Flyers Broadcast) (2026-12-27
-- US (ESPN+ 191) | Basketball: Miss Baptist vs. Saint Louis (Miss Baptist vs.
-- US (ESPN+ 192) | Basketball: Miss Valley St vs. #21 Ole Miss (Miss Valley St
-- US (ESPN+ 193) | Basketball: Alcorn St vs. #6 LSU (Alcorn St vs. #6 LSU)
-- US (ESPN+ 194) | Golf: Jupiter vs. Los Angeles (Jupiter vs. Los Angeles)
-- US (ESPN+ 195) | Basketball: McDaniel vs. George Mason (McDaniel vs. George
-- US (ESPN+ 196) | Hockey: Rangers vs. Blues (Blues Broadcast) (2026-12-27
-- US (ESPN+ 197) | Hockey: Rangers vs. Blues (Rangers Broadcast) (2026-12-27
-- US (ESPN+ 198) | Soccer: 12/27 _ ESPN FC (12/27 _ ESPN FC) (2026-12-27 17:00:00)
-- US (ESPN+ 199) | Hockey: Oilers vs. Blue Jackets (National Broadcast)
-- US (ESPN+ 200) | Hockey: Oilers vs. Blue Jackets (Blue Jackets Broadcast)
-- US (ESPN+ 201) | Hockey: Stars vs. Canadiens (Canadiens Broadcast) (2026-12-27
-- US (ESPN+ 202) | Hockey: Stars vs. Canadiens (Stars Broadcast) (2026-12-27
-- US (ESPN+ 203) | Hockey: Senators vs. Islanders (Islanders Broadcast)
-- US (ESPN+ 204) | Hockey: Senators vs. Islanders (Senators Broadcast)
-- US (ESPN+ 205) | Hockey: Bruins vs. Devils (Devils Broadcast) (2026-12-27
-- US (ESPN+ 206) | Hockey: Bruins vs. Devils (Bruins Broadcast) (2026-12-27
-- US (ESPN+ 207) | Pickleball: 2026 APP Tour Championships (2026 APP Tour
-- US (ESPN+ 208) | ESPN on ABC: America`s Champion Dogs (America`s Champion Dogs
-- US (ESPN+ 209) | Hockey: Avalanche vs. Ducks (Ducks Broadcast) (2026-12-27
-- US (ESPN+ 210) | Hockey: Avalanche vs. Ducks (Avalanche Broadcast) (2026-12-27
-- US (ESPN+ 211) | ESPN+: NFL Primetime Presented by Mucinex (NFL Primetime
-- US (ESPN+ 212) | NCAA Football: Inside the CFP (S8_ Ep 2) (Inside the CFP (S8_
-- US (ESPN+ 213) | Surfing: WSL INSIDE PRO SURFING 2026: Philippines (WSL INSIDE
-- US (ESPN+ 214) | Soccer: Wanderers vs. Canberra (Wanderers vs. Canberra)
-- US (ESPN+ 215) | ESPN+: NFL Primetime Presented by Mucinex (NFL Primetime
-- US (ESPN+ 216) | Soccer: Sydney FC vs. Macarthur FC (Sydney FC vs. Macarthur
-- US (ESPN+ 217) | Soccer: LALIGA FC Futures (LALIGA FC Futures) (2026-12-28
-- US (ESPN+ 218) | ESPN+: 2026/27 World Darts Championship (2026/27 World Darts
-- US (ESPN+ 219) | ESPN+: The Golics (The Golics) (2026-12-28 10:00:00)
-- US (ESPN+ 220) | Basketball: Auburn(Mont) vs. West Georgia (Auburn(Mont) vs.
-- US (ESPN+ 221) | ESPN+: The Pat McAfee Show (The Pat McAfee Show) (2026-12-28
-- US (ESPN+ 222) | ESPN+: 12/28 _ The Rich Eisen Show (12/28 _ The Rich Eisen
-- US (ESPN+ 223) | Soccer: LALIGA FC Futures (LALIGA FC Futures) (2026-12-28
-- US (ESPN+ 224) | Basketball: Fresno St vs. Bowling Green (Fresno St vs. Bowling
-- US (ESPN+ 225) | Basketball: St. Thomas (FL) vs. FAU (St. Thomas (FL) vs. FAU)
-- US (ESPN+ 226) | Basketball: UTSA Weekly Press Conference (UTSA Weekly Press
-- US (ESPN+ 227) | Hockey: Golden Knights vs. Wild (Wild Broadcast) (2026-12-28
-- US (ESPN+ 228) | Hockey: Golden Knights vs. Wild (Golden Knights Broadcast)
-- US (ESPN+ 229) | NCAA Football: Army vs. Virginia Tech (Army vs. Virginia Tech)
-- US (ESPN+ 230) | NCAA Football: Army vs. Virginia Tech (Army vs. Virginia Tech
-- US (ESPN+ 231) | Basketball: Florida Tech vs. FGCU (Florida Tech vs. FGCU)
-- US (ESPN+ 232) | Basketball: Nelson vs. Abilene Chrstn (Nelson vs. Abilene
-- US (ESPN+ 233) | Basketball: Grace vs. IU Indy (Grace vs. IU Indy) (2026-12-28
-- US (ESPN+ 234) | Basketball: VA Lynchburg vs. SC Upstate (VA Lynchburg vs. SC
-- US (ESPN+ 235) | Basketball: Charleston vs. #18 Virginia Tech (Charleston vs.
-- US (ESPN+ 236) | Basketball: Morgan St vs. Old Dominion (Morgan St vs. Old
-- US (ESPN+ 237) | Basketball: Roberts Wesleyan vs. St Bonaventure (Roberts
-- US (ESPN+ 238) | Basketball: Fort Lauderdale vs. Jacksonville (Fort Lauderdale
-- US (ESPN+ 239) | ESPN+: 2026/27 World Darts Championship (2026/27 World Darts
-- US (ESPN+ 240) | Basketball: Morris College vs. Winthrop (Morris College vs.
-- US (ESPN+ 241) | Basketball: GA Southern vs. Georgia (GA Southern vs. Georgia)
-- US (ESPN+ 242) | Basketball: Kent State vs. #5 Kentucky (Kent State vs. #5
-- US (ESPN+ 243) | NCAA Football: ACC Network Football Podcast (ACC Network
-- US (ESPN+ 244) | Basketball: Stonehill vs. New Hampshire (Stonehill vs. New
-- US (ESPN+ 245) | NCAA Women`s Basketball: Jackson St vs. Mississippi St
-- US (ESPN+ 246) | NCAA Football: Duke vs. #16 Arizona (Duke vs. #16 Arizona)
-- US (ESPN+ 247) | NCAA Men`s Basketball: Lynchburg vs. Longwood (Lynchburg vs.
-- US (ESPN+ 248) | NCAA Men`s Basketball: Evergreen vs. Portland (Evergreen vs.
-- US (ESPN+ 249) | NCAA Men`s Basketball: Charleston So vs. Old Dominion
-- US (ESPN+ 250) | NCAA Women`s Basketball: Cal Poly vs. Stanford (Cal Poly vs.
-- US (ESPN+ 251) | NCAA Women`s Basketball: New College of Florida vs. FGCU (New
-- US (ESPN+ 252) | Soccer: 12/28 _ ESPN FC (12/28 _ ESPN FC) (2026-12-28 17:00:30)
-- US (ESPN+ 253) | NCAA Football: Freedom Mortgage Military Bowl Trophy (Freedom
-- US (ESPN+ 254) | NCAA Women`s Basketball: Vermont vs. Dartmouth (Vermont vs.
-- US (ESPN+ 255) | NCAA Women`s Basketball: Gardner_Webb vs. #1 South Carolina
-- US (ESPN+ 256) | NCAA Women`s Basketball: Norfolk St vs. Virginia (Norfolk St
-- US (ESPN+ 257) | NCAA Women`s Basketball: Fort Lauderdale vs. Jacksonville
-- US (ESPN+ 258) | NCAA Women`s Basketball: Syracuse vs. #15 Duke (Syracuse vs.
-- US (ESPN+ 259) | Hockey: Latvia vs. Canada (Latvia vs. Canada) (2026-12-28
-- US (ESPN+ 260) | Hockey: Red Wings vs. Sabres (Sabres Broadcast) (2026-12-28
-- US (ESPN+ 261) | Hockey: Red Wings vs. Sabres (Red Wings Broadcast) (2026-12-28
-- US (ESPN+ 262) | Hockey: Predators vs. Panthers (Panthers Broadcast)
-- US (ESPN+ 263) | Hockey: Predators vs. Panthers (Predators Broadcast)
-- US (ESPN+ 264) | Hockey: Lightning vs. Hurricanes (Hurricanes Broadcast)
-- US (ESPN+ 265) | Hockey: Lightning vs. Hurricanes (Lightning Broadcast)
-- US (ESPN+ 266) | Hockey: Sharks vs. Jets (National Broadcast) (2026-12-28
-- US (ESPN+ 267) | Hockey: Sharks vs. Jets (Sharks Broadcast) (2026-12-28
-- US (ESPN+ 268) | Hockey: Oilers vs. Capitals (National Broadcast) (2026-12-28
-- US (ESPN+ 269) | Hockey: Oilers vs. Capitals (Capitals Broadcast) (2026-12-28
-- US (ESPN+ 270) | SEC Network +: The Paul Finebaum Show (The Paul Finebaum Show)
-- US (ESPN+ 271) | NCAA Men`s Basketball: Gardner_Webb vs. #25 Kentucky
-- US (ESPN+ 272) | NCAA Men`s Basketball: Jackson St vs. #19 Ole Miss (Jackson St
-- US (ESPN+ 273) | NCAA Men`s Basketball: Pfeiffer vs. High Point (Pfeiffer vs.
-- US (ESPN+ 274) | NCAA Men`s Basketball: Notre Dame of MD vs. James Madison
-- US (ESPN+ 275) | NCAA Men`s Basketball: Columbia International vs. Presbyterian
-- US (ESPN+ 276) | NCAA Women`s Basketball: #7 Notre Dame vs. Pitt (#7 Notre Dame
-- US (ESPN+ 277) | NCAA Women`s Basketball: Kennesaw St vs. Clemson (Kennesaw St
-- US (ESPN+ 278) | NCAA Women`s Basketball: L. Christian vs. SE Louisiana (L.
-- US (ESPN+ 279) | NCAA Women`s Basketball: Bethune vs. Miami (Bethune vs. Miami)
-- US (ESPN+ 280) | NCAA Women`s Basketball: Defiance College vs. Cleveland St
-- US (ESPN+ 281) | NCAA Women`s Basketball: UT Arlington vs. West Florida (UT
-- US (ESPN+ 282) | NCAA Women`s Basketball: South Alabama vs. Auburn (South
-- US (ESPN+ 283) | NCAA Men`s Basketball: Bethel (TN) vs. Western KY (Bethel (TN)
-- US (ESPN+ 284) | NCAA Men`s Basketball: Campbell vs. Mississippi St (Campbell
-- US (ESPN+ 285) | NCAA Men`s Basketball: Stetson vs. C Arkansas (Stetson vs. C
-- US (ESPN+ 286) | NCAA Men`s Basketball: Miss Valley St vs. #16 Texas Tech (Miss
-- US (ESPN+ 287) | NCAA Women`s Basketball: Little Rock vs. #13 Vanderbilt
-- US (ESPN+ 288) | NCAA Women`s Basketball: UL Monroe vs. Arkansas (UL Monroe vs.
-- US (ESPN+ 289) | NCAA Men`s Basketball: Brescia vs. So Indiana (Brescia vs. So
-- US (ESPN+ 290) | NCAA Men`s Basketball: TN Southern vs. Austin Peay (TN
-- US (ESPN+ 291) | NCAA Men`s Basketball: Benedictine (AZ) vs. N Arizona
-- US (ESPN+ 292) | NCAA Men`s Basketball: UL Monroe vs. Oklahoma (UL Monroe vs.
-- US (ESPN+ 293) | NCAA Men`s Basketball: West Florida vs. Tarleton St (West
-- US (ESPN+ 294) | NCAA Men`s Basketball: Washington St vs. #4 LSU (Washington St
-- US (ESPN+ 295) | NCAA Men`s Basketball: Univ of Mobile vs. South Alabama (Univ
-- US (ESPN+ 296) | NCAA Women`s Basketball: UNC Wilmington vs. North Carolina
-- US (ESPN+ 297) | NCAA Women`s Basketball: Harvard vs. #3 Texas (Harvard vs. #3
-- US (ESPN+ 298) | NCAA Men`s Basketball: Northwest Indian vs. Idaho St
-- US (ESPN+ 299) | Hockey: Kings vs. Canucks (National Broadcast) (2026-12-28
-- US (ESPN+ 300) | Hockey: Kings vs. Canucks (Kings Broadcast) (2026-12-28
-- US (ESPN+ 301) | NCAA Women`s Basketball: Dominican (CA) vs. Santa Clara
-- US (ESPN+ 302) | NCAA Football: College Football Playoff Bowl (College Football
-- US (ESPN+ 303) | Soccer: Victory vs. Wellington (Victory vs. Wellington)
-- US (ESPN+ 304) | ESPN+: NFL Primetime Presented by Mucinex (NFL Primetime
-- US (ESPN+ 305) | Soccer: Victory vs. Wellington (Victory vs. Wellington)
-- US (ESPN+ 306) | Soccer: LALIGA FC Futures (LALIGA FC Futures) (2026-12-29
-- US (ESPN+ 307) | ESPN+: 2026/27 World Darts Championship (2026/27 World Darts
-- US (ESPN+ 308) | ESPN+: The Golics (The Golics) (2026-12-29 10:00:00)
-- US (ESPN+ 309) | ESPN+: Hawk Talk with Bill Self (Hawk Talk with Bill Self)
-- US (ESPN+ 310) | NCAA Men`s Basketball: #7 Virginia vs. Clemson (#7 Virginia
-- US (ESPN+ 311) | NCAA Women`s Basketball: OH Wesleyan vs. Ohio (OH Wesleyan vs.
+- US (ESPN+ 001) | Football: Good Morning Football (Good Morning Football)
+- US (ESPN+ 002) | Thu_ 12/24 _ ESPN FC Dec 24 11:00AM ET (2026-12-24 11:00:00)
+- US (ESPN+ 003) | Football: Total Access (Total Access) (2026-12-24 12:00:00)
+- US (ESPN+ 004) | Basketball: NBA Today: Christmas Special (NBA Today: Christmas
+- US (ESPN+ 005) | Football: Wyoming vs. Tulane (Wyoming vs. Tulane) (2026-12-24
+- US (ESPN+ 006) | Football: Wyoming vs. Tulane (Wyoming vs. Tulane (ESP))
+- US (ESPN+ 007) | Football: NFL Fantasy Live (NFL Fantasy Live) (2026-12-24
+- US (ESPN+ 008) | Football: NFL Gameday Kickoff (NFL Gameday Kickoff)
+- US (ESPN+ 009) | NCAA Football: Isleta New Mexico Bowl Trophy (Isleta New
+- US (ESPN+ 010) | Football: San Diego St vs. UNLV (San Diego St vs. UNLV)
+- US (ESPN+ 011) | NCAA Football: Sheraton Hawai`i Bowl Trophy (Sheraton Hawai`i
+- US (ESPN+ 012) | Football: NFL Gameday Final (NFL Gameday Final) (2026-12-24
+- US (ESPN+ 013) | Football: NFL Football: 2026 Week 15 Houston Texans vs. Kansas
+- US (ESPN+ 014) | Football: NFL Football: 2026 Week 15 Houston Texans vs. Kansas
+- US (ESPN+ 015) | Football: Good Morning Football (Good Morning Football)
+- US (ESPN+ 016) | Basketball: NBA Tip_Off (NBA Tip_Off) (2026-12-25 11:00:00)
+- US (ESPN+ 017) | ESPN Unlimited: NBA Layup Lines (NBA Layup Lines) (2026-12-25
+- US (ESPN+ 018) | Football: NFL Gameday Kickoff (NFL Gameday Kickoff)
+- US (ESPN+ 019) | Basketball: Spurs vs. Knicks (Spurs vs. Knicks) (2026-12-25
+- US (ESPN+ 020) | Basketball: Spurs vs. Knicks (Spurs vs. Knicks (ESP))
+- US (ESPN+ 021) | Basketball: Dunk the Halls: SA vs. NY (Dunk the Halls: SA vs.
+- US (ESPN+ 022) | ESPN Unlimited: Above the Rim: SAS vs. NYK (Above the Rim: SAS
+- US (ESPN+ 023) | ESPN Unlimited: NBA Layup Lines (NBA Layup Lines) (2026-12-25
+- US (ESPN+ 024) | Basketball: Heat vs. Celtics (Heat vs. Celtics) (2026-12-25
+- US (ESPN+ 025) | Basketball: Heat vs. Celtics (Heat vs. Celtics (ESP))
+- US (ESPN+ 026) | ESPN Unlimited: Above the Rim: MIA vs. BOS (Above the Rim: MIA
+- US (ESPN+ 027) | ESPN Unlimited: NBA Layup Lines (NBA Layup Lines) (2026-12-25
+- US (ESPN+ 028) | Basketball: 76ers vs. Lakers (76ers vs. Lakers) (2026-12-25
+- US (ESPN+ 029) | Basketball: 76ers vs. Lakers (76ers vs. Lakers (ESP))
+- US (ESPN+ 030) | ESPN Unlimited: Above the Rim: PHI vs. LAL (Above the Rim: PHI
+- US (ESPN+ 031) | Basketball: Inside the NBA (Inside the NBA) (2026-12-25
+- US (ESPN+ 032) | Basketball: Thunder vs. Timberwolves (Thunder vs.
+- US (ESPN+ 033) | Basketball: Thunder vs. Timberwolves (Thunder vs. Timberwolves
+- US (ESPN+ 034) | ESPN Unlimited: Thunder vs. Timberwolves (ESP) (Thunder vs.
+- US (ESPN+ 035) | Basketball: Nuggets vs. Warriors (Nuggets vs. Warriors)
+- US (ESPN+ 036) | Basketball: Nuggets vs. Warriors (Nuggets vs. Warriors (ESP))
+- US (ESPN+ 037) | Football: A Football Life Origins: Justin Jefferson (A
+- US (ESPN+ 038) | Football: NFL Gameday Final (NFL Gameday Final) (2026-12-25
+- US (ESPN+ 039) | Football: NFL Football: 2026 Week 16 Green Bay Packers vs.
+- US (ESPN+ 040) | Football: NFL Football: 2026 Week 16 Buffalo Bills vs. Denver
+- US (ESPN+ 041) | Soccer: Wanderers vs. Newcastle (Wanderers vs. Newcastle)
+- US (ESPN+ 042) | Football: Rams vs. Seahawks (Rams vs. Seahawks) (2026-12-26
+- US (ESPN+ 043) | NFL Network: NFL Football: 2026 Week 16 Green Bay Packers vs.
+- US (ESPN+ 044) | Football: NFL Matchup Week 16 (NFL Matchup Week 16)
+- US (ESPN+ 045) | Hockey: SCL Tigers vs. Adler Mannheim (SCL Tigers vs. Adler
+- US (ESPN+ 046) | NFL Network: NFL Matchup Week 16 (NFL Matchup Week 16)
+- US (ESPN+ 047) | NFL Network: NFL Football: 2026 Week 16 Buffalo Bills vs.
+- US (ESPN+ 048) | Football: Virginia vs. Northwestern (Virginia vs.
+- US (ESPN+ 049) | Football: James Madison vs. Pitt (James Madison vs. Pitt)
+- US (ESPN+ 050) | Football: NFL Gameday Kickoff (NFL Gameday Kickoff)
+- US (ESPN+ 051) | NCAA Football: UVA vs. NU • JMU vs. PITT (UVA vs. NU )
+- US (ESPN+ 052) | Hockey: Frolunda HC vs. U.S. Collegiate Selects (Frolunda HC
+- US (ESPN+ 053) | Football: Illinois vs. North Carolina (Illinois vs. North
+- US (ESPN+ 054) | Football: NFL Gameday Kickoff (NFL Gameday Kickoff)
+- US (ESPN+ 055) | Football: NFL Live desde México (NFL Live desde México)
+- US (ESPN+ 056) | NCAA Football: Illinois vs. North Carolina (Illinois vs. North
+- US (ESPN+ 057) | NCAA Football: Bad Boy Mowers Pinstripe Bowl Trophy (Bad Boy
+- US (ESPN+ 058) | NCAA Football: JMU vs. PITT • ILL vs. UNC (JMU vs. PITT )
+- US (ESPN+ 059) | Football: NFL Gameday Kickoff (NFL Gameday Kickoff)
+- US (ESPN+ 060) | Football: Bengals vs. Colts (Bengals vs. Colts) (2026-12-26
+- US (ESPN+ 061) | Football: Bengals vs. Colts (Bengals vs. Colts (ESP))
+- US (ESPN+ 062) | Soccer: 12/26 _ ESPN FC (12/26 _ ESPN FC) (2026-12-26 17:00:00)
+- US (ESPN+ 063) | Football: Marshall vs. C Michigan (Marshall vs. C Michigan)
+- US (ESPN+ 064) | NCAA Football: Wasabi Fenway Bowl Trophy Presentation (Wasabi
+- US (ESPN+ 065) | NCAA Football: 68 Ventures Bowl (68 Ventures Bowl) (2026-12-26
+- US (ESPN+ 066) | NCAA Football: ILL vs. UNC • MRSH vs. CMU (ILL vs. UNC )
+- US (ESPN+ 067) | Hockey: Lightning vs. Panthers (Panthers Broadcast)
+- US (ESPN+ 068) | Hockey: Lightning vs. Panthers (Lightning Broadcast)
+- US (ESPN+ 069) | Hockey: Switzerland vs. Canada (Switzerland vs. Canada)
+- US (ESPN+ 070) | Hockey: Red Wings vs. Predators (Predators Broadcast)
+- US (ESPN+ 071) | Hockey: Red Wings vs. Predators (Red Wings Broadcast)
+- US (ESPN+ 072) | Hockey: Jets vs. Wild (National Broadcast) (2026-12-26
+- US (ESPN+ 073) | Hockey: Jets vs. Wild (Wild Broadcast) (2026-12-26 18:30:15)
+- US (ESPN+ 074) | Hockey: Penguins vs. Hurricanes (Hurricanes Broadcast)
+- US (ESPN+ 075) | Hockey: Penguins vs. Hurricanes (Penguins Broadcast)
+- US (ESPN+ 076) | NHL: TB vs. FLA • DET vs. NSH • WPG vs. MIN • PIT vs. CAR (TB
+- US (ESPN+ 077) | NHL: TB vs. FLA • DET vs. NSH (TB vs. FLA ) (2026-12-26
+- US (ESPN+ 078) | NHL: WPG vs. MIN • PIT vs. CAR (WPG vs. MIN ) (2026-12-26
+- US (ESPN+ 079) | NHL: DET vs. NSH • WPG vs. MIN • PIT vs. CAR (DET vs. NSH )
+- US (ESPN+ 080) | NHL: TB vs. FLA • DET vs. NSH • WPG vs. MIN (TB vs. FLA )
+- US (ESPN+ 081) | NHL: TB vs. FLA • PIT vs. CAR (TB vs. FLA ) (2026-12-26
+- US (ESPN+ 082) | NHL: TB vs. FLA • WPG vs. MIN • PIT vs. CAR (TB vs. FLA )
+- US (ESPN+ 083) | NHL: DET vs. NSH • WPG vs. MIN (DET vs. NSH ) (2026-12-26
+- US (ESPN+ 084) | NHL: DET vs. NSH • PIT vs. CAR (DET vs. NSH ) (2026-12-26
+- US (ESPN+ 085) | NHL: TB vs. FLA • DET vs. NSH • PIT vs. CAR (TB vs. FLA )
+- US (ESPN+ 086) | NHL: TB vs. FLA • WPG vs. MIN (TB vs. FLA ) (2026-12-26
+- US (ESPN+ 087) | Football: College Football Studio (ABC) (College Football
+- US (ESPN+ 088) | NCAA Football: Duke`s Mayo Bowl Trophy Presentation (Duke`s
+- US (ESPN+ 089) | Hockey: Devils vs. Sabres (Sabres Broadcast) (2026-12-26
+- US (ESPN+ 090) | Hockey: Devils vs. Sabres (Devils Broadcast) (2026-12-26
+- US (ESPN+ 091) | Hockey: Islanders vs. Bruins (Bruins Broadcast) (2026-12-26
+- US (ESPN+ 092) | Hockey: Islanders vs. Bruins (Islanders Broadcast) (2026-12-26
+- US (ESPN+ 093) | Hockey: Maple Leafs vs. Canadiens (National Broadcast)
+- US (ESPN+ 094) | NHL: NJ vs. BUF • NYI vs. BOS (NJ vs. BUF ) (2026-12-26
+- US (ESPN+ 095) | NHL: NJ vs. BUF • NYI vs. BOS • TOR vs. MTL (NJ vs. BUF )
+- US (ESPN+ 096) | NHL: NYI vs. BOS • TOR vs. MTL (NYI vs. BOS ) (2026-12-26
+- US (ESPN+ 097) | NHL: NJ vs. BUF • TOR vs. MTL (NJ vs. BUF ) (2026-12-26
+- US (ESPN+ 098) | Football: NFL Gameday Kickoff (NFL Gameday Kickoff)
+- US (ESPN+ 099) | Football: Minnesota vs. UCF (Minnesota vs. UCF) (2026-12-26
+- US (ESPN+ 100) | NCAA Football: Minnesota vs. UCF (Minnesota vs. UCF (ESP))
+- US (ESPN+ 101) | NCAA Football: MRSH vs. CMU • MINN vs. UCF (MRSH vs. CMU )
+- US (ESPN+ 102) | Hockey: Blue Jackets vs. Capitals (Capitals Broadcast)
+- US (ESPN+ 103) | Hockey: Blue Jackets vs. Capitals (Blue Jackets Broadcast)
+- US (ESPN+ 104) | NHL: NJ vs. BUF • CBJ vs. WSH (NJ vs. BUF ) (2026-12-26
+- US (ESPN+ 105) | NHL: NYI vs. BOS • TOR vs. MTL • CBJ vs. WSH (NYI vs. BOS )
+- US (ESPN+ 106) | NHL: TOR vs. MTL • CBJ vs. WSH (TOR vs. MTL ) (2026-12-26
+- US (ESPN+ 107) | NHL: NJ vs. BUF • NYI vs. BOS • TOR vs. MTL • CBJ vs. WSH (NJ
+- US (ESPN+ 108) | NHL: NJ vs. BUF • NYI vs. BOS • CBJ vs. WSH (NJ vs. BUF )
+- US (ESPN+ 109) | NHL: NJ vs. BUF • TOR vs. MTL • CBJ vs. WSH (NJ vs. BUF )
+- US (ESPN+ 110) | NHL: NYI vs. BOS • CBJ vs. WSH (NYI vs. BOS ) (2026-12-26
+- US (ESPN+ 111) | Football: Commanders vs. Vikings (Commanders vs. Vikings)
+- US (ESPN+ 112) | Football: Commanders vs. Vikings (Commanders vs. Vikings
+- US (ESPN+ 113) | NCAA Football: 68 Ventures Bowl Trophy Presentation (68
+- US (ESPN+ 114) | Hockey: Golden Knights vs. Sharks (Sharks Broadcast)
+- US (ESPN+ 115) | Hockey: Golden Knights vs. Sharks (Golden Knights Broadcast)
+- US (ESPN+ 116) | Hockey: Mammoth vs. Kings (Kings Broadcast) (2026-12-26
+- US (ESPN+ 117) | Hockey: Mammoth vs. Kings (Mammoth Broadcast) (2026-12-26
+- US (ESPN+ 118) | NHL: VGK vs. SJ • UTA vs. LA (VGK vs. SJ ) (2026-12-26
+- US (ESPN+ 119) | Hockey: Canucks vs. Flames (National Broadcast) (2026-12-26
+- US (ESPN+ 120) | NHL: VGK vs. SJ • UTA vs. LA • VAN vs. CGY (VGK vs. SJ )
+- US (ESPN+ 121) | NHL: UTA vs. LA • VAN vs. CGY (UTA vs. LA ) (2026-12-26
+- US (ESPN+ 122) | NHL: VGK vs. SJ • VAN vs. CGY (VGK vs. SJ ) (2026-12-26
+- US (ESPN+ 123) | Football: NFL Gameday Final (NFL Gameday Final) (2026-12-26
+- US (ESPN+ 124) | NCAA Football: Cactus Bowl Trophy Presentation (Cactus Bowl
+- US (ESPN+ 125) | Soccer: Melbourne City vs. Sydney FC (Melbourne City vs.
+- US (ESPN+ 126) | NFL Network: Commanders vs. Vikings (Commanders vs. Vikings)
+- US (ESPN+ 127) | Soccer: Adelaide Utd vs. CC Mariners (Adelaide Utd vs. CC
+- US (ESPN+ 128) | Soccer: Melbourne City vs. Auckland (Melbourne City vs.
+- US (ESPN+ 129) | NFL Network: Bengals vs. Colts (Bengals vs. Colts) (2026-12-27
+- US (ESPN+ 130) | Soccer: Adelaide Utd vs. CC Mariners (Adelaide Utd vs. CC
+- US (ESPN+ 131) | Soccer: LALIGA FC Futures (LALIGA FC Futures) (2026-12-27
+- US (ESPN+ 132) | NFL Network: Commanders vs. Vikings (Commanders vs. Vikings)
+- US (ESPN+ 133) | ESPN+: 2026/27 World Darts Championship (2026/27 World Darts
+- US (ESPN+ 134) | Football: NFL Gameday Morning (NFL Gameday Morning)
+- US (ESPN+ 135) | Hockey: 2026 Spengler Cup (2026 Spengler Cup) (2026-12-27
+- US (ESPN+ 136) | Football: Sunday NFL Countdown (Sunday NFL Countdown)
+- US (ESPN+ 137) | Football: Fantasy Focus Countdown (Fantasy Focus Countdown)
+- US (ESPN+ 138) | Soccer: LALIGA FC Futures (LALIGA FC Futures) (2026-12-27
+- US (ESPN+ 139) | ESPN on ABC: 2026 AKC National Championship Dog Show (2026 AKC
+- US (ESPN+ 140) | Football: NFL Gameday Live (NFL Gameday Live) (2026-12-27
+- US (ESPN+ 141) | Golf: Boston vs. Motor City Golf Club (Boston vs. Motor City
+- US (ESPN+ 142) | Basketball: Cleary vs. Duquesne (Cleary vs. Duquesne)
+- US (ESPN+ 143) | ESPN+: 2026/27 World Darts Championship (2026/27 World Darts
+- US (ESPN+ 144) | Hockey: 2026 Spengler Cup (2026 Spengler Cup) (2026-12-27
+- US (ESPN+ 145) | Hockey: Flyers vs. Blackhawks (Blackhawks Broadcast)
+- US (ESPN+ 146) | Hockey: Flyers vs. Blackhawks (Flyers Broadcast) (2026-12-27
+- US (ESPN+ 147) | Basketball: Miss Baptist vs. Saint Louis (Miss Baptist vs.
+- US (ESPN+ 148) | Basketball: Miss Valley St vs. #21 Ole Miss (Miss Valley St
+- US (ESPN+ 149) | Basketball: Alcorn St vs. #6 LSU (Alcorn St vs. #6 LSU)
+- US (ESPN+ 150) | Golf: Jupiter vs. Los Angeles (Jupiter vs. Los Angeles)
+- US (ESPN+ 151) | Basketball: McDaniel vs. George Mason (McDaniel vs. George
+- US (ESPN+ 152) | Football: NFL Gameday Live (NFL Gameday Live) (2026-12-27
+- US (ESPN+ 153) | Hockey: Rangers vs. Blues (Blues Broadcast) (2026-12-27
+- US (ESPN+ 154) | Hockey: Rangers vs. Blues (Rangers Broadcast) (2026-12-27
+- US (ESPN+ 155) | Soccer: 12/27 _ ESPN FC (12/27 _ ESPN FC) (2026-12-27 17:00:00)
+- US (ESPN+ 156) | Hockey: Oilers vs. Blue Jackets (National Broadcast)
+- US (ESPN+ 157) | Hockey: Oilers vs. Blue Jackets (Blue Jackets Broadcast)
+- US (ESPN+ 158) | Hockey: Stars vs. Canadiens (Canadiens Broadcast) (2026-12-27
+- US (ESPN+ 159) | Hockey: Stars vs. Canadiens (Stars Broadcast) (2026-12-27
+- US (ESPN+ 160) | Hockey: Senators vs. Islanders (Islanders Broadcast)
+- US (ESPN+ 161) | Hockey: Senators vs. Islanders (Senators Broadcast)
+- US (ESPN+ 162) | Hockey: Bruins vs. Devils (Devils Broadcast) (2026-12-27
+- US (ESPN+ 163) | Hockey: Bruins vs. Devils (Bruins Broadcast) (2026-12-27
+- US (ESPN+ 164) | Pickleball: 2026 APP Tour Championships (2026 APP Tour
+- US (ESPN+ 165) | ESPN on ABC: America`s Champion Dogs (America`s Champion Dogs
+- US (ESPN+ 166) | Football: NFL Gameday Highlights (NFL Gameday Highlights)
+- US (ESPN+ 167) | Football: NFL Primetime Presented by Mucinex (NFL Primetime
+- US (ESPN+ 168) | Hockey: Avalanche vs. Ducks (Ducks Broadcast) (2026-12-27
+- US (ESPN+ 169) | Hockey: Avalanche vs. Ducks (Avalanche Broadcast) (2026-12-27
+- US (ESPN+ 170) | Football: Inside the CFP (S8_ Ep 2) (Inside the CFP (S8_ Ep
+- US (ESPN+ 171) | NFL Network: NFL Gameday Highlights (NFL Gameday Highlights)
+- US (ESPN+ 172) | NFL Network: NFL Gameday Highlights (NFL Gameday Highlights)
+- US (ESPN+ 173) | NFL Network: NFL Gameday Highlights (NFL Gameday Highlights)
+- US (ESPN+ 174) | Surfing: WSL INSIDE PRO SURFING 2026: Philippines (WSL INSIDE
+- US (ESPN+ 175) | Football: NFL Gameday Final (NFL Gameday Final) (2026-12-27
+- US (ESPN+ 176) | Soccer: Wanderers vs. Canberra (Wanderers vs. Canberra)
+- US (ESPN+ 177) | Football: NFL Primetime Presented by Mucinex (NFL Primetime
+- US (ESPN+ 178) | Football: NFL Football: 2026 Week 16 Jacksonville Jaguars vs.
+- US (ESPN+ 179) | Soccer: Sydney FC vs. Macarthur FC (Sydney FC vs. Macarthur
+- US (ESPN+ 180) | Soccer: LALIGA FC Futures (LALIGA FC Futures) (2026-12-28
+- US (ESPN+ 181) | ESPN+: 2026/27 World Darts Championship (2026/27 World Darts
+- US (ESPN+ 182) | Football: Good Morning Football (Good Morning Football)
+- US (ESPN+ 183) | Hockey: 2026 Spengler Cup (2026 Spengler Cup) (2026-12-28
+- US (ESPN+ 184) | ESPN+: The Golics (The Golics) (2026-12-28 10:00:00)
+- US (ESPN+ 185) | Football: The Aftermath (The Aftermath) (2026-12-28 12:00:00)
+- US (ESPN+ 186) | Basketball: Auburn(Mont) vs. West Georgia (Auburn(Mont) vs.
+- US (ESPN+ 187) | ESPN+: The Pat McAfee Show (The Pat McAfee Show) (2026-12-28
+- US (ESPN+ 188) | ESPN+: 12/28 _ The Rich Eisen Show (12/28 _ The Rich Eisen
+- US (ESPN+ 189) | Soccer: LALIGA FC Futures (LALIGA FC Futures) (2026-12-28
+- US (ESPN+ 190) | Basketball: Fresno St vs. Bowling Green (Fresno St vs. Bowling
+- US (ESPN+ 191) | Basketball: St. Thomas (FL) vs. FAU (St. Thomas (FL) vs. FAU)
+- US (ESPN+ 192) | Basketball: UTSA Weekly Press Conference (UTSA Weekly Press
+- US (ESPN+ 193) | Hockey: Golden Knights vs. Wild (Wild Broadcast) (2026-12-28
+- US (ESPN+ 194) | Hockey: Golden Knights vs. Wild (Golden Knights Broadcast)
+- US (ESPN+ 195) | Football: Army vs. Virginia Tech (Army vs. Virginia Tech)
+- US (ESPN+ 196) | Football: Army vs. Virginia Tech (Army vs. Virginia Tech
+- US (ESPN+ 197) | Basketball: Florida Tech vs. FGCU (Florida Tech vs. FGCU)
+- US (ESPN+ 198) | Basketball: Nelson vs. Abilene Chrstn (Nelson vs. Abilene
+- US (ESPN+ 199) | Basketball: Grace vs. IU Indy (Grace vs. IU Indy) (2026-12-28
+- US (ESPN+ 200) | Basketball: VA Lynchburg vs. SC Upstate (VA Lynchburg vs. SC
+- US (ESPN+ 201) | Basketball: Charleston vs. #18 Virginia Tech (Charleston vs.
+- US (ESPN+ 202) | Basketball: Morgan St vs. Old Dominion (Morgan St vs. Old
+- US (ESPN+ 203) | Basketball: Roberts Wesleyan vs. St Bonaventure (Roberts
+- US (ESPN+ 204) | Basketball: Fort Lauderdale vs. Jacksonville (Fort Lauderdale
+- US (ESPN+ 205) | ESPN+: 2026/27 World Darts Championship (2026/27 World Darts
+- US (ESPN+ 206) | Hockey: 2026 Spengler Cup (2026 Spengler Cup) (2026-12-28
+- US (ESPN+ 207) | Football: NFL Live (NFL Live) (2026-12-28 15:00:00)
+- US (ESPN+ 208) | Basketball: Morris College vs. Winthrop (Morris College vs.
+- US (ESPN+ 209) | Basketball: GA Southern vs. Georgia (GA Southern vs. Georgia)
+- US (ESPN+ 210) | Basketball: Kent State vs. #5 Kentucky (Kent State vs. #5
+- US (ESPN+ 211) | NCAA Football: ACC Network Football Podcast (ACC Network
+- US (ESPN+ 212) | Basketball: Stonehill vs. New Hampshire (Stonehill vs. New
+- US (ESPN+ 213) | Basketball: Jackson St vs. Mississippi St (Jackson St vs.
+- US (ESPN+ 214) | NCAA Football: Duke vs. #16 Arizona (Duke vs. #16 Arizona)
+- US (ESPN+ 215) | Basketball: Cal Poly vs. Stanford (Cal Poly vs. Stanford)
+- US (ESPN+ 216) | Basketball: Lynchburg vs. Longwood (Lynchburg vs. Longwood)
+- US (ESPN+ 217) | Basketball: Evergreen vs. Portland (Evergreen vs. Portland)
+- US (ESPN+ 218) | Basketball: Charleston So vs. Old Dominion (Charleston So vs.
+- US (ESPN+ 219) | Basketball: New College of Florida vs. FGCU (New College of
+- US (ESPN+ 220) | Soccer: 12/28 _ ESPN FC (12/28 _ ESPN FC) (2026-12-28 17:00:30)
+- US (ESPN+ 221) | NCAA Football: Freedom Mortgage Military Bowl Trophy (Freedom
+- US (ESPN+ 222) | Basketball: Vermont vs. Dartmouth (Vermont vs. Dartmouth)
+- US (ESPN+ 223) | Basketball: Gardner_Webb vs. #1 South Carolina (Gardner_Webb
+- US (ESPN+ 224) | Basketball: Norfolk St vs. Virginia (Norfolk St vs. Virginia)
+- US (ESPN+ 225) | Basketball: Fort Lauderdale vs. Jacksonville (Fort Lauderdale
+- US (ESPN+ 226) | NCAA Women`s Basketball: Syracuse vs. #15 Duke (Syracuse vs.
+- US (ESPN+ 227) | Hockey: Latvia vs. Canada (Latvia vs. Canada) (2026-12-28
+- US (ESPN+ 228) | Hockey: Red Wings vs. Sabres (Sabres Broadcast) (2026-12-28
+- US (ESPN+ 229) | Hockey: Red Wings vs. Sabres (Red Wings Broadcast) (2026-12-28
+- US (ESPN+ 230) | Hockey: Predators vs. Panthers (Panthers Broadcast)
+- US (ESPN+ 231) | Hockey: Predators vs. Panthers (Predators Broadcast)
+- US (ESPN+ 232) | Hockey: Lightning vs. Hurricanes (Hurricanes Broadcast)
+- US (ESPN+ 233) | Hockey: Lightning vs. Hurricanes (Lightning Broadcast)
+- US (ESPN+ 234) | NHL: Sharks vs. Jets (National Broadcast) (2026-12-28 18:30:30)
+- US (ESPN+ 235) | NHL: Sharks vs. Jets (Sharks Broadcast) (2026-12-28 18:30:35)
+- US (ESPN+ 236) | NHL: Oilers vs. Capitals (National Broadcast) (2026-12-28
+- US (ESPN+ 237) | NHL: Oilers vs. Capitals (Capitals Broadcast) (2026-12-28
+- US (ESPN+ 238) | SEC Network +: The Paul Finebaum Show (The Paul Finebaum Show)
+- US (ESPN+ 239) | Basketball: #7 Notre Dame vs. Pitt (#7 Notre Dame vs. Pitt)
+- US (ESPN+ 240) | Basketball: Gardner_Webb vs. #25 Kentucky (Gardner_Webb vs.
+- US (ESPN+ 241) | Basketball: Kennesaw St vs. Clemson (Kennesaw St vs. Clemson)
+- US (ESPN+ 242) | Basketball: The Season: Ole Miss Men`s Basketball (The Season:
+- US (ESPN+ 243) | NCAA Men`s Basketball: Jackson St vs. #19 Ole Miss (Jackson St
+- US (ESPN+ 244) | NCAA Men`s Basketball: Pfeiffer vs. High Point (Pfeiffer vs.
+- US (ESPN+ 245) | NCAA Men`s Basketball: Notre Dame of MD vs. James Madison
+- US (ESPN+ 246) | NCAA Men`s Basketball: Columbia International vs. Presbyterian
+- US (ESPN+ 247) | NCAA Women`s Basketball: L. Christian vs. SE Louisiana (L.
+- US (ESPN+ 248) | NCAA Women`s Basketball: Bethune vs. Miami (Bethune vs. Miami)
+- US (ESPN+ 249) | NCAA Women`s Basketball: Defiance College vs. Cleveland St
+- US (ESPN+ 250) | NCAA Women`s Basketball: UT Arlington vs. West Florida (UT
+- US (ESPN+ 251) | NCAA Women`s Basketball: South Alabama vs. Auburn (South
+- US (ESPN+ 252) | NCAA Men`s Basketball: Bethel (TN) vs. Western KY (Bethel (TN)
+- US (ESPN+ 253) | NCAA Men`s Basketball: Campbell vs. Mississippi St (Campbell
+- US (ESPN+ 254) | NCAA Men`s Basketball: Stetson vs. C Arkansas (Stetson vs. C
+- US (ESPN+ 255) | NCAA Men`s Basketball: Miss Valley St vs. #16 Texas Tech (Miss
+- US (ESPN+ 256) | NCAA Women`s Basketball: Little Rock vs. #13 Vanderbilt
+- US (ESPN+ 257) | NCAA Women`s Basketball: UL Monroe vs. Arkansas (UL Monroe vs.
+- US (ESPN+ 258) | Baseball: The Season: Ole Miss Baseball (The Season: Ole Miss
+- US (ESPN+ 259) | NCAA Men`s Basketball: Brescia vs. So Indiana (Brescia vs. So
+- US (ESPN+ 260) | NCAA Men`s Basketball: TN Southern vs. Austin Peay (TN
+- US (ESPN+ 261) | NCAA Men`s Basketball: Benedictine (AZ) vs. N Arizona
+- US (ESPN+ 262) | NCAA Men`s Basketball: UL Monroe vs. Oklahoma (UL Monroe vs.
+- US (ESPN+ 263) | NCAA Men`s Basketball: West Florida vs. Tarleton St (West
+- US (ESPN+ 264) | NCAA Men`s Basketball: Washington St vs. #4 LSU (Washington St
+- US (ESPN+ 265) | NCAA Men`s Basketball: Univ of Mobile vs. South Alabama (Univ
+- US (ESPN+ 266) | NCAA Women`s Basketball: UNC Wilmington vs. North Carolina
+- US (ESPN+ 267) | NCAA Women`s Basketball: Harvard vs. #3 Texas (Harvard vs. #3
+- US (ESPN+ 268) | NCAA Men`s Basketball: Northwest Indian vs. Idaho St
+- US (ESPN+ 269) | NHL: Kings vs. Canucks (National Broadcast) (2026-12-28
+- US (ESPN+ 270) | NHL: Kings vs. Canucks (Kings Broadcast) (2026-12-28 21:00:10)
+- US (ESPN+ 271) | NCAA Women`s Basketball: Dominican (CA) vs. Santa Clara
+- US (ESPN+ 272) | NCAA Football: College Football Playoff Bowl (College Football
+- US (ESPN+ 273) | Soccer: Victory vs. Wellington (Victory vs. Wellington)
+- US (ESPN+ 274) | ESPN+: NFL Primetime Presented by Mucinex (NFL Primetime
+- US (ESPN+ 275) | Soccer: Victory vs. Wellington (Victory vs. Wellington)
+- US (ESPN+ 276) | Soccer: LALIGA FC Futures (LALIGA FC Futures) (2026-12-29
+- US (ESPN+ 277) | ESPN+: 2026/27 World Darts Championship (2026/27 World Darts
+- US (ESPN+ 278) | ESPN+: 2026 Spengler Cup (2026 Spengler Cup) (2026-12-29
+- US (ESPN+ 279) | ESPN+: The Golics (The Golics) (2026-12-29 10:00:00)
+- US (ESPN+ 280) | ESPN+: Hawk Talk with Bill Self (Hawk Talk with Bill Self)
+- US (ESPN+ 281) | NCAA Men`s Basketball: #7 Virginia vs. Clemson (#7 Virginia
+- US (ESPN+ 282) | NCAA Women`s Basketball: OH Wesleyan vs. Ohio (OH Wesleyan vs.
+- US (ESPN+ 283) | ESPN+: The Pat McAfee Show (The Pat McAfee Show) (2026-12-29
+- US (ESPN+ 284) | ESPN+: 12/29 _ The Rich Eisen Show (12/29 _ The Rich Eisen
+- US (ESPN+ 285) | NCAA Women`s Basketball: Ind Wesleyan vs. C Michigan (Ind
+- US (ESPN+ 286) | ESPN+: Czechia vs. Switzerland (Czechia vs. Switzerland)
+- US (ESPN+ 287) | Soccer: LALIGA FC Futures (LALIGA FC Futures) (2026-12-29
+- US (ESPN+ 288) | NCAA Football: Always College Football (Always College
+- US (ESPN+ 289) | NCAA Football: East Carolina vs. South Carolina (East Carolina
+- US (ESPN+ 290) | NCAA Men`s Basketball: Texas A&M_CC vs. #3 Houston (Texas
+- US (ESPN+ 291) | NCAA Men`s Basketball: Stonehill vs. Dartmouth (Stonehill vs.
+- US (ESPN+ 292) | NCAA Men`s Basketball: Hou Christian vs. Oklahoma St (Hou
+- US (ESPN+ 293) | NCAA Men`s Basketball: Spartanburg Methodist vs. UNC Asheville
+- US (ESPN+ 294) | NCAA Men`s Basketball: Emerson College vs. UMass Lowell
+- US (ESPN+ 295) | NCAA Men`s Basketball: Harvard vs. Bryant (Harvard vs. Bryant)
+- US (ESPN+ 296) | NCAA Men`s Basketball: St. Elizabeth vs. NJIT (St. Elizabeth
+- US (ESPN+ 297) | NCAA Men`s Basketball: Georgian Court vs. Delaware (Georgian
+- US (ESPN+ 298) | NCAA Women`s Basketball: Mount St Marys vs. Marist (Mount St
+- US (ESPN+ 299) | NCAA Women`s Basketball: Tarleton St vs. North Florida
+- US (ESPN+ 300) | Soccer: LALIGA FC Futures (LALIGA FC Futures) (2026-12-29
+- US (ESPN+ 301) | ESPN+: Cruise vs. Boom (Cruise vs. Boom) (2026-12-29 14:01:05)
+- US (ESPN+ 302) | ESPN+: 2026/27 World Darts Championship (2026/27 World Darts
+- US (ESPN+ 303) | ESPN+: 2026 Spengler Cup (2026 Spengler Cup) (2026-12-29
+- US (ESPN+ 304) | NCAA Men`s Basketball: B Stratton vs. Ohio (B Stratton vs.
+- US (ESPN+ 305) | NCAA Women`s Basketball: Indiana St vs. Valparaiso (Indiana St
+- US (ESPN+ 306) | ESPN+: Go_Go vs. Skyhawks (Go_Go vs. Skyhawks) (2026-12-29
+- US (ESPN+ 307) | NCAA Men`s Basketball: Mich_Dearborn vs. C Michigan
+- US (ESPN+ 308) | NCAA Football: ACC Huddle: CFP Preview (ACC Huddle: CFP
+- US (ESPN+ 309) | NCAA Men`s Basketball: Bethune vs. Cincinnati (Bethune vs.
+- US (ESPN+ 310) | NCAA Men`s Basketball: SE Missouri vs. Lipscomb (SE Missouri
+- US (ESPN+ 311) | Soccer: 12/29 _ ESPN FC (12/29 _ ESPN FC) (2026-12-29 17:00:15)
 - US (ESPN+ 311) | Soccer: LaLiga al Día (LaLiga al Día) (2026-12-17 20:00:30)
-- US (ESPN+ 312) | ESPN+: The Pat McAfee Show (The Pat McAfee Show) (2026-12-29
-- US (ESPN+ 313) | ESPN+: 12/29 _ The Rich Eisen Show (12/29 _ The Rich Eisen
-- US (ESPN+ 314) | NCAA Women`s Basketball: Ind Wesleyan vs. C Michigan (Ind
-- US (ESPN+ 315) | ESPN+: Czechia vs. Switzerland (Czechia vs. Switzerland)
-- US (ESPN+ 316) | Soccer: LALIGA FC Futures (LALIGA FC Futures) (2026-12-29
-- US (ESPN+ 317) | NCAA Football: Always College Football (Always College
-- US (ESPN+ 318) | NCAA Football: East Carolina vs. South Carolina (East Carolina
-- US (ESPN+ 319) | NCAA Men`s Basketball: Texas A&M_CC vs. #3 Houston (Texas
-- US (ESPN+ 320) | NCAA Men`s Basketball: Stonehill vs. Dartmouth (Stonehill vs.
-- US (ESPN+ 321) | NCAA Men`s Basketball: Hou Christian vs. Oklahoma St (Hou
-- US (ESPN+ 322) | NCAA Men`s Basketball: Spartanburg Methodist vs. UNC Asheville
-- US (ESPN+ 323) | NCAA Men`s Basketball: Emerson College vs. UMass Lowell
-- US (ESPN+ 324) | NCAA Men`s Basketball: Harvard vs. Bryant (Harvard vs. Bryant)
-- US (ESPN+ 325) | NCAA Men`s Basketball: St. Elizabeth vs. NJIT (St. Elizabeth
-- US (ESPN+ 326) | NCAA Men`s Basketball: Georgian Court vs. Delaware (Georgian
-- US (ESPN+ 327) | NCAA Women`s Basketball: Mount St Marys vs. Marist (Mount St
-- US (ESPN+ 328) | NCAA Women`s Basketball: Tarleton St vs. North Florida
-- US (ESPN+ 329) | Soccer: LALIGA FC Futures (LALIGA FC Futures) (2026-12-29
-- US (ESPN+ 330) | ESPN+: Cruise vs. Boom (Cruise vs. Boom) (2026-12-29 14:01:05)
-- US (ESPN+ 331) | ESPN+: 2026/27 World Darts Championship (2026/27 World Darts
-- US (ESPN+ 332) | NCAA Men`s Basketball: B Stratton vs. Ohio (B Stratton vs.
-- US (ESPN+ 333) | NCAA Women`s Basketball: Indiana St vs. Valparaiso (Indiana St
-- US (ESPN+ 334) | ESPN+: Go_Go vs. Skyhawks (Go_Go vs. Skyhawks) (2026-12-29
-- US (ESPN+ 335) | NCAA Men`s Basketball: Mich_Dearborn vs. C Michigan
-- US (ESPN+ 336) | NCAA Football: ACC Huddle: CFP Preview (ACC Huddle: CFP
-- US (ESPN+ 337) | NCAA Men`s Basketball: Bethune vs. Cincinnati (Bethune vs.
-- US (ESPN+ 338) | NCAA Men`s Basketball: SE Missouri vs. Lipscomb (SE Missouri
-- US (ESPN+ 339) | Soccer: 12/29 _ ESPN FC (12/29 _ ESPN FC) (2026-12-29 17:00:15)
-- US (ESPN+ 340) | NCAA Football: Oklahoma St vs. Clemson (Oklahoma St vs.
-- US (ESPN+ 341) | NCAA Football: Oklahoma St vs. Clemson (Oklahoma St vs.
-- US (ESPN+ 342) | NCAA Football: JLab Birmingham Bowl Trophy Presentation (JLab
-- US (ESPN+ 343) | NCAA Men`s Basketball: Coppin St vs. UMBC (Coppin St vs. UMBC)
-- US (ESPN+ 344) | NCAA Men`s Basketball: Syracuse vs. Florida St (Syracuse vs.
-- US (ESPN+ 345) | NCAA Men`s Basketball: Long Island vs. #8 Florida (Long Island
-- US (ESPN+ 346) | NCAA Women`s Basketball: Samford vs. Chattanooga (Samford vs.
-- US (ESPN+ 347) | NCAA Women`s Basketball: Cornell vs. Buffalo (Cornell vs.
-- US (ESPN+ 348) | NCAA Women`s Basketball: Mercer vs. W Carolina (Mercer vs. W
-- US (ESPN+ 349) | NCAA Women`s Basketball: Merrimack vs. Iona (Merrimack vs.
-- US (ESPN+ 350) | NCAA Women`s Basketball: Manhattan vs. Saint Peter`s
-- US (ESPN+ 351) | NCAA Women`s Basketball: Fairfield vs. Siena (Fairfield vs.
-- US (ESPN+ 352) | SEC Network +: The Paul Finebaum Show (The Paul Finebaum Show)
-- US (ESPN+ 353) | SEC Network +: SC State vs. South Carolina (SC State vs. South
-- US (ESPN+ 354) | ESPN+: Suns vs. Capitanes (Suns vs. Capitanes) (2026-12-29
-- US (ESPN+ 355) | ESPN+: Aquinas vs. Bowling Green (Aquinas vs. Bowling Green)
-- US (ESPN+ 356) | ESPN+: Marywood vs. Binghamton (Marywood vs. Binghamton)
-- US (ESPN+ 357) | ESPN+: Maine vs. Brown (Maine vs. Brown) (2026-12-29 18:01:10)
-- US (ESPN+ 358) | ESPN+: Herd vs. Blue Coats (Herd vs. Blue Coats) (2026-12-29
-- US (ESPN+ 359) | ESPN+: Canada vs. Norway (Canada vs. Norway) (2026-12-29
-- US (ESPN+ 360) | ESPN+: Skyforce vs. Remix (Skyforce vs. Remix) (2026-12-29
-- US (ESPN+ 361) | NCAA Women`s Basketball: Davenport vs. E Michigan (Davenport
-- US (ESPN+ 362) | NCAA Women`s Basketball: Rider vs. Quinnipiac (Rider vs.
-- US (ESPN+ 363) | NHL: Blue Jackets vs. Canadiens (Canadiens Broadcast)
-- US (ESPN+ 364) | NHL: Red Wings vs. Rangers (Rangers Broadcast) (2026-12-29
-- US (ESPN+ 365) | ESPN+: College of Biblical Studies vs. Nicholls (College of
-- US (ESPN+ 366) | ESPN+: Columbia vs. UAlbany (Columbia vs. UAlbany) (2026-12-29
-- US (ESPN+ 367) | SEC Network +: Norfolk St vs. #24 Tennessee (Norfolk St vs.
-- US (ESPN+ 368) | SEC Network +: North Florida vs. Georgia (North Florida vs.
-- US (ESPN+ 369) | Big 12 Conference: Miss Valley St vs. Baylor (Miss Valley St
-- US (ESPN+ 370) | ESPN+: Sag Val St vs. Toledo (Sag Val St vs. Toledo)
-- US (ESPN+ 371) | ESPN+: Dillard vs. Louisiana (Dillard vs. Louisiana)
-- US (ESPN+ 372) | ESPN+: Northern Iowa vs. Belmont (Northern Iowa vs. Belmont)
-- US (ESPN+ 373) | ESPN+: Siena vs. Fairfield (Siena vs. Fairfield) (2026-12-29
-- US (ESPN+ 374) | ESPN+: Quinnipiac vs. Rider (Quinnipiac vs. Rider) (2026-12-29
-- US (ESPN+ 375) | ESPN+: Oregon State vs. Columbia (Oregon State vs. Columbia)
-- US (ESPN+ 376) | ESPN+: Marist vs. Mount St Marys (Marist vs. Mount St Marys)
-- US (ESPN+ 377) | ESPN+: Furman vs. UNC Greensboro (Furman vs. UNC Greensboro)
-- US (ESPN+ 378) | ESPN+: Murray St vs. S Illinois (Murray St vs. S Illinois)
-- US (ESPN+ 379) | ESPN+: Drake vs. Indiana St (Drake vs. Indiana St) (2026-12-29
-- US (ESPN+ 380) | ESPN+: East_West University vs. Ball State (East_West
-- US (ESPN+ 381) | ESPN+: Akron vs. UMass (Akron vs. UMass) (2026-12-29 19:01:10)
-- US (ESPN+ 382) | ESPN+: Gold vs. Charge (Gold vs. Charge) (2026-12-29 19:01:15)
-- US (ESPN+ 383) | ESPN+: Iona vs. Merrimack (Iona vs. Merrimack) (2026-12-29
-- US (ESPN+ 384) | ESPN+: Tenn Tech vs. ETSU (Tenn Tech vs. ETSU) (2026-12-29
-- US (ESPN+ 385) | ESPN+: Nets vs. Knicks (Nets vs. Knicks) (2026-12-29 19:01:30)
-- US (ESPN+ 386) | ESPN+: C Arkansas vs. Stetson (C Arkansas vs. Stetson)
-- US (ESPN+ 387) | ESPN+: Union (KY) vs. Miami OH (Union (KY) vs. Miami OH)
-- US (ESPN+ 388) | ESPN+: W New England vs. Vermont (W New England vs. Vermont)
-- US (ESPN+ 389) | ESPN+: Belmont vs. Illinois St (Belmont vs. Illinois St)
-- US (ESPN+ 390) | ESPN+: Arkansas Tech vs. Western KY (Arkansas Tech vs. Western
-- US (ESPN+ 391) | ESPN+: N`Western St vs. SF Austin (N`Western St vs. SF Austin)
-- US (ESPN+ 393) | SEC Network +: Prairie View vs. #23 Texas A&M (Prairie View
-- US (ESPN+ 394) | SEC Network +: UT Rio Grande vs. Arkansas (UT Rio Grande vs.
-- US (ESPN+ 395) | SEC Network +: E Texas A&M vs. #2 Texas (E Texas A&M vs. #2
-- US (ESPN+ 396) | Big 12 Conference: Denver vs. Colorado (Denver vs. Colorado)
-- US (ESPN+ 397) | Big 12 Conference: Oral Roberts vs. TCU (Oral Roberts vs. TCU)
-- US (ESPN+ 398) | ESPN+: Dominican (CA) vs. Santa Clara (Dominican (CA) vs.
-- US (ESPN+ 399) | ESPN+: UIC vs. Murray St (UIC vs. Murray St) (2026-12-29
-- US (ESPN+ 400) | ESPN+: Omaha vs. Kansas St (Omaha vs. Kansas St) (2026-12-29
-- US (ESPN+ 401) | ESPN+: Evansville vs. UIC (Evansville vs. UIC) (2026-12-29
-- US (ESPN+ 402) | ESPN+: Illinois St vs. Evansville (Illinois St vs. Evansville)
-- US (ESPN+ 403) | SEC Network +: Morgan St vs. Auburn (Morgan St vs. Auburn)
-- US (ESPN+ 404) | NCAA Football: #18 Houston vs. #17 Oregon (#18 Houston vs. #17
-- US (ESPN+ 405) | NCAA Football: #18 Houston vs. #17 Oregon (#18 Houston vs. #17
-- US (ESPN+ 406) | NCAA Football: Pop_Tarts Bowl Trophy Presentation (Pop_Tarts
-- US (ESPN+ 407) | ESPN+: Valparaiso vs. Bradley (Valparaiso vs. Bradley)
-- US (ESPN+ 408) | ESPN+: S Illinois vs. Arizona St (S Illinois vs. Arizona St)
-- US (ESPN+ 409) | ESPN+: Fresno St vs. UC Irvine (Fresno St vs. UC Irvine)
-- US (ESPN+ 410) | SEC Network +: Samford vs. Alabama (Samford vs. Alabama)
-- US (ESPN+ 411) | ESPN+: Pepperdine vs. LMU (Pepperdine vs. LMU) (2026-12-29
-- US (ESPN+ 412) | ESPN+: Yale vs. San Francisco (Yale vs. San Francisco)
-- US (ESPN+ 413) | ESPN+: Vipers vs. Warriors (Vipers vs. Warriors) (2026-12-29
-- US (ESPN+ 414) | ESPN+: Spurs vs. Clippers (Spurs vs. Clippers) (2026-12-29
-- US (ESPN+ 415) | ESPN+: Princeton vs. Saint Mary`s (Princeton vs. Saint Mary`s)
-- US (ESPN+ 416) | NCAA Football: Valero Alamo Bowl Trophy Presentation (Valero
-- US (ESPN+ 417) | Soccer: Brisbane vs. Glory (Brisbane vs. Glory) (2026-12-30
-- US (ESPN+ 418) | Soccer: Brisbane vs. Glory (Brisbane vs. Glory) (2026-12-30
-- US (ESPN+ 419) | Soccer: 12/30 _ ESPN FC (12/30 _ ESPN FC) (2026-12-30 17:00:00)
-- US (ESPN+ 420) | Baseball: ESPN Beisbol (ESPN Beisbol) (2026-12-30 20:00:00)
-- US (ESPN+ 421) | CW Sports: Louisville vs. Virginia Tech (Louisville vs.
-- US (ESPN+ 422) | CW Sports: UTEP vs. New Mexico (UTEP vs. New Mexico)
-- US (ESPN+ 423) | Soccer: CC Mariners vs. Melbourne City (CC Mariners vs.
-- US (ESPN+ 424) | Soccer: CC Mariners vs. Melbourne City (CC Mariners vs.
-- US (ESPN+ 425) | Soccer: 12/31 _ ESPN FC (12/31 _ ESPN FC) (2026-12-31 12:00:00)
-- US (ESPN+ 426) | Soccer: LaLiga al Día (LaLiga al Día) (2026-12-31 20:00:00)
-- US (ESPN+ 427) | CW Sports: Cornell vs. Gonzaga (Cornell vs. Gonzaga)
-- US (ESPN+ 428) | Soccer: Auckland vs. Adelaide Utd (Auckland vs. Adelaide Utd)
-- US (ESPN+ 429) | Soccer: Newcastle vs. Wellington (Newcastle vs. Wellington)
-- US (ESPN+ 430) | Soccer: Wanderers vs. Macarthur FC (Wanderers vs. Macarthur
-- US (ESPN+ 431) | Gymnastics: LSU Gymnastics: Open Mike Night (LSU Gymnastics:
-- US (ESPN+ 432) | Soccer: Equipo Futbol (ESP) (Equipo Futbol (ESP)) (2027-01-01
-- US (ESPN+ 433) | Soccer: Fri_ 1/1 _ ESPN FC (Fri_ 1/1 _ ESPN FC) (2027-01-01
-- US (ESPN+ 434) | Soccer: Wellington vs. Newcastle (Wellington vs. Newcastle)
-- US (ESPN+ 435) | Soccer: Sydney FC vs. Brisbane (Sydney FC vs. Brisbane)
-- US (ESPN+ 436) | Soccer: Canberra vs. Victory (Canberra vs. Victory)
-- US (ESPN+ 437) | Soccer: Wanderers vs. Adelaide Utd (Wanderers vs. Adelaide
-- US (ESPN+ 438) | Soccer: Sydney FC vs. Brisbane (Sydney FC vs. Brisbane)
-- US (ESPN+ 439) | Fishing: ESPN2 Outdoors Placeholder (ESPN2 Outdoors
-- US (ESPN+ 440) | Fishing: FLY Rod Chronicles (FLY Rod Chronicles) (2027-01-02
-- US (ESPN+ 441) | Soccer: Rayo vs. Atlético Madrid (Rayo vs. Atlético Madrid)
-- US (ESPN+ 442) | Soccer: Rayo vs. Atlético Madrid (Rayo vs. Atlético de Madrid
-- US (ESPN+ 443) | Soccer: Rayo vs. Atlético Madrid (Rayo vs. Atlético de Madrid
-- US (ESPN+ 444) | Fishing: Haymaker Hooked (Haymaker Hooked) (2027-01-02
-- US (ESPN+ 445) | Soccer: Levante vs. Valencia (Levante vs. Valencia)
-- US (ESPN+ 446) | Soccer: Levante vs. Valencia (Levante vs. Valencia (ESP))
-- US (ESPN+ 447) | Soccer: Levante vs. Valencia (Levante vs. Valencia (ESP))
-- US (ESPN+ 448) | Soccer: Girona vs. Sabadell (Girona vs. Sabadell) (2027-01-02
-- US (ESPN+ 449) | Soccer: Girona vs. Sabadell (Girona vs. Sabadell (ESP))
-- US (ESPN+ 450) | CW Sports: Georgia Tech vs. Syracuse (Georgia Tech vs.
-- US (ESPN+ 451) | Soccer: R. Sociedad vs. Osasuna (R. Sociedad vs. Osasuna)
-- US (ESPN+ 452) | Soccer: R. Sociedad vs. Osasuna (R. Sociedad vs. Osasuna
-- US (ESPN+ 453) | CW Sports: California vs. #6 Duke (California vs. #6 Duke)
-- US (ESPN+ 454) | CW Sports: Ohio vs. N Dakota St (Ohio vs. N Dakota St)
-- US (ESPN+ 455) | CW Sports: Nevada vs. Wyoming (Nevada vs. Wyoming) (2027-01-02
-- US (ESPN+ 456) | Golf: The Bay vs. New York (The Bay vs. New York) (2027-01-03
-- US (ESPN+ 457) | Wrestling: Long Island vs. Columbia (Long Island vs. Columbia)
-- US (ESPN+ 458) | Wrestling: Lock Haven vs. Ohio (Lock Haven vs. Ohio)
-- US (ESPN+ 459) | CW Sports: North Carolina vs. Clemson (North Carolina vs.
-- US (ESPN+ 460) | CW Sports: Washington St vs. Fresno St (Washington St vs.
-- US (ESPN+ 461) | Volleyball: LOVB Miami vs. LOVB Houston (LOVB Miami vs. LOVB
-- US (ESPN+ 463) | Golf: Atlanta vs. The Bay (Atlanta vs. The Bay) (2027-01-05
-- US (ESPN+ 464) | CW Sports: Texas State vs. Colorado St (Texas State vs.
-- US (ESPN+ 465) | CW Sports: New Mexico vs. Grand Canyon (New Mexico vs. Grand
-- US (ESPN+ 466) | CW Sports: Gonzaga vs. Washington St (Gonzaga vs. Washington
-- US (ESPN+ 467) | Curling: Maple United vs. Northern United (Maple United vs.
-- US (ESPN+ 468) | Curling: Alpine Curling vs. Frontier Curling (Alpine Curling
-- US (ESPN+ 469) | Curling: Shield Curling vs. Typhoon Curling (Shield Curling
-- US (ESPN+ 470) | Curling: Alpine Curling vs. Typhoon Curling (Alpine Curling
-- US (ESPN+ 471) | Wrestling: App State vs. VMI (App State vs. VMI) (2027-01-08
-- US (ESPN+ 472) | Curling: Frontier Curling vs. Northern United (Frontier
-- US (ESPN+ 473) | Wrestling: North Carolina vs. Pitt (North Carolina vs. Pitt)
-- US (ESPN+ 474) | Wrestling: Gardner_Webb vs. The Citadel (Gardner_Webb vs. The
-- US (ESPN+ 475) | Wrestling: Ohio vs. SIUE (Ohio vs. SIUE) (2027-01-08 19:00:10)
-- US (ESPN+ 476) | Wrestling: Duke vs. NC State (Duke vs. NC State) (2027-01-08
-- US (ESPN+ 477) | Curling: Maple United vs. Shield Curling Club (Maple United
-- US (ESPN+ 478) | Wrestling: Missouri vs. Oklahoma (Missouri vs. Oklahoma)
-- US (ESPN+ 479) | Fishing: Jimmy Houston Outdoors (Jimmy Houston Outdoors)
-- US (ESPN+ 480) | Curling: Rock League (Rock League) (2027-01-09 12:00:00)
-- US (ESPN+ 481) | CW Sports: Wake Forest vs. Clemson (Wake Forest vs. Clemson)
-- US (ESPN+ 482) | Wrestling: Bloomsburg vs. SIUE (Bloomsburg vs. SIUE)
-- US (ESPN+ 483) | CW Sports: Louisville vs. SMU (Louisville vs. SMU) (2027-01-09
-- US (ESPN+ 484) | CW Sports: UNLV vs. Wyoming (UNLV vs. Wyoming) (2027-01-09
-- US (ESPN+ 485) | CW Sports: Wyoming vs. Grand Canyon (Wyoming vs. Grand Canyon)
-- US (ESPN+ 486) | Wrestling: Lehigh vs. Cornell (Lehigh vs. Cornell) (2027-01-09
-- US (ESPN+ 487) | CW Sports: UC Davis vs. New Mexico (UC Davis vs. New Mexico)
-- US (ESPN+ 488) | Curling: Rock League (Rock League) (2027-01-09 19:00:00)
-- US (ESPN+ 489) | Wrestling: North Carolina vs. West Virginia (North Carolina
-- US (ESPN+ 490) | CW Sports: Oregon State vs. Boise St (Oregon State vs. Boise
-- US (ESPN+ 491) | Curling: Rock League (Rock League) (2027-01-09 22:00:00)
-- US (ESPN+ 492) | CW Sports: Oregon State vs. Utah State (Oregon State vs. Utah
-- US (ESPN+ 493) | Curling: Rock League (Rock League) (2027-01-10 10:00:00)
-- US (ESPN+ 494) | Wrestling: Pitt vs. Princeton (Pitt vs. Princeton) (2027-01-10
-- US (ESPN+ 495) | Curling: Rock League (Rock League) (2027-01-10 13:00:00)
-- US (ESPN+ 496) | Wrestling: App State vs. The Citadel (App State vs. The
-- US (ESPN+ 497) | CW Sports: #18 Virginia Tech vs. Virginia (#18 Virginia Tech
-- US (ESPN+ 498) | Wrestling: Missouri vs. Oklahoma St (Missouri vs. Oklahoma St)
-- US (ESPN+ 499) | Wrestling: Rider vs. Oklahoma (Rider vs. Oklahoma) (2027-01-10
-- US (ESPN+ 500) | Wrestling: Arizona St vs. Iowa State (Arizona St vs. Iowa
+- US (ESPN+ 312) | NCAA Football: Oklahoma St vs. Clemson (Oklahoma St vs.
+- US (ESPN+ 313) | NCAA Football: Oklahoma St vs. Clemson (Oklahoma St vs.
+- US (ESPN+ 314) | NCAA Football: JLab Birmingham Bowl Trophy Presentation (JLab
+- US (ESPN+ 315) | NCAA Men`s Basketball: Coppin St vs. UMBC (Coppin St vs. UMBC)
+- US (ESPN+ 316) | NCAA Men`s Basketball: Syracuse vs. Florida St (Syracuse vs.
+- US (ESPN+ 317) | NCAA Men`s Basketball: Long Island vs. #8 Florida (Long Island
+- US (ESPN+ 318) | NCAA Men`s Basketball: Aquinas vs. Bowling Green (Aquinas vs.
+- US (ESPN+ 319) | NCAA Men`s Basketball: Marywood vs. Binghamton (Marywood vs.
+- US (ESPN+ 320) | NCAA Men`s Basketball: Maine vs. Brown (Maine vs. Brown)
+- US (ESPN+ 321) | NCAA Men`s Basketball: SC State vs. South Carolina (SC State
+- US (ESPN+ 322) | NCAA Women`s Basketball: Samford vs. Chattanooga (Samford vs.
+- US (ESPN+ 323) | NCAA Women`s Basketball: Cornell vs. Buffalo (Cornell vs.
+- US (ESPN+ 324) | NCAA Women`s Basketball: Mercer vs. W Carolina (Mercer vs. W
+- US (ESPN+ 325) | NCAA Women`s Basketball: Merrimack vs. Iona (Merrimack vs.
+- US (ESPN+ 326) | NCAA Women`s Basketball: Manhattan vs. Saint Peter`s
+- US (ESPN+ 327) | NCAA Women`s Basketball: Fairfield vs. Siena (Fairfield vs.
+- US (ESPN+ 328) | SEC Network +: The Paul Finebaum Show (The Paul Finebaum Show)
+- US (ESPN+ 329) | ESPN+: Suns vs. Capitanes (Suns vs. Capitanes) (2026-12-29
+- US (ESPN+ 330) | ESPN+: Herd vs. Blue Coats (Herd vs. Blue Coats) (2026-12-29
+- US (ESPN+ 331) | ESPN+: Canada vs. Norway (Canada vs. Norway) (2026-12-29
+- US (ESPN+ 332) | ESPN+: Skyforce vs. Remix (Skyforce vs. Remix) (2026-12-29
+- US (ESPN+ 333) | NCAA Women`s Basketball: Davenport vs. E Michigan (Davenport
+- US (ESPN+ 334) | NCAA Women`s Basketball: Rider vs. Quinnipiac (Rider vs.
+- US (ESPN+ 335) | NHL: Blue Jackets vs. Canadiens (Canadiens Broadcast)
+- US (ESPN+ 336) | NHL: Red Wings vs. Rangers (Rangers Broadcast) (2026-12-29
+- US (ESPN+ 337) | ESPN+: College of Biblical Studies vs. Nicholls (College of
+- US (ESPN+ 338) | ESPN+: Columbia vs. UAlbany (Columbia vs. UAlbany) (2026-12-29
+- US (ESPN+ 339) | NCAA Women`s Basketball: Sag Val St vs. Toledo (Sag Val St vs.
+- US (ESPN+ 340) | NCAA Women`s Basketball: Dillard vs. Louisiana (Dillard vs.
+- US (ESPN+ 341) | NCAA Women`s Basketball: Oregon State vs. Columbia (Oregon
+- US (ESPN+ 342) | NCAA Women`s Basketball: Furman vs. UNC Greensboro (Furman vs.
+- US (ESPN+ 343) | NCAA Women`s Basketball: Murray St vs. S Illinois (Murray St
+- US (ESPN+ 344) | SEC Network +: Norfolk St vs. #24 Tennessee (Norfolk St vs.
+- US (ESPN+ 345) | SEC Network +: North Florida vs. Georgia (North Florida vs.
+- US (ESPN+ 346) | Big 12 Conference: Miss Valley St vs. Baylor (Miss Valley St
+- US (ESPN+ 347) | ESPN+: Northern Iowa vs. Belmont (Northern Iowa vs. Belmont)
+- US (ESPN+ 348) | ESPN+: Siena vs. Fairfield (Siena vs. Fairfield) (2026-12-29
+- US (ESPN+ 349) | ESPN+: Quinnipiac vs. Rider (Quinnipiac vs. Rider) (2026-12-29
+- US (ESPN+ 350) | ESPN+: Marist vs. Mount St Marys (Marist vs. Mount St Marys)
+- US (ESPN+ 351) | ESPN+: Drake vs. Indiana St (Drake vs. Indiana St) (2026-12-29
+- US (ESPN+ 352) | ESPN+: East_West University vs. Ball State (East_West
+- US (ESPN+ 353) | ESPN+: Akron vs. UMass (Akron vs. UMass) (2026-12-29 19:01:10)
+- US (ESPN+ 354) | ESPN+: Gold vs. Charge (Gold vs. Charge) (2026-12-29 19:01:15)
+- US (ESPN+ 355) | ESPN+: Iona vs. Merrimack (Iona vs. Merrimack) (2026-12-29
+- US (ESPN+ 356) | ESPN+: Tenn Tech vs. ETSU (Tenn Tech vs. ETSU) (2026-12-29
+- US (ESPN+ 357) | ESPN+: Nets vs. Knicks (Nets vs. Knicks) (2026-12-29 19:01:30)
+- US (ESPN+ 358) | ESPN+: C Arkansas vs. Stetson (C Arkansas vs. Stetson)
+- US (ESPN+ 359) | ESPN+: Union (KY) vs. Miami OH (Union (KY) vs. Miami OH)
+- US (ESPN+ 360) | ESPN+: W New England vs. Vermont (W New England vs. Vermont)
+- US (ESPN+ 361) | ESPN+: Belmont vs. Illinois St (Belmont vs. Illinois St)
+- US (ESPN+ 362) | ESPN+: Arkansas Tech vs. Western KY (Arkansas Tech vs. Western
+- US (ESPN+ 363) | ESPN+: N`Western St vs. SF Austin (N`Western St vs. SF Austin)
+- US (ESPN+ 365) | SEC Network +: Prairie View vs. #23 Texas A&M (Prairie View
+- US (ESPN+ 366) | SEC Network +: UT Rio Grande vs. Arkansas (UT Rio Grande vs.
+- US (ESPN+ 367) | SEC Network +: E Texas A&M vs. #2 Texas (E Texas A&M vs. #2
+- US (ESPN+ 368) | Big 12 Conference: Denver vs. Colorado (Denver vs. Colorado)
+- US (ESPN+ 369) | Big 12 Conference: Oral Roberts vs. TCU (Oral Roberts vs. TCU)
+- US (ESPN+ 370) | Big 12 Conference: Omaha vs. Kansas St (Omaha vs. Kansas St)
+- US (ESPN+ 371) | ESPN+: Dominican (CA) vs. Santa Clara (Dominican (CA) vs.
+- US (ESPN+ 372) | ESPN+: UIC vs. Murray St (UIC vs. Murray St) (2026-12-29
+- US (ESPN+ 373) | ESPN+: Evansville vs. UIC (Evansville vs. UIC) (2026-12-29
+- US (ESPN+ 374) | ESPN+: Illinois St vs. Evansville (Illinois St vs. Evansville)
+- US (ESPN+ 375) | SEC Network +: Morgan St vs. Auburn (Morgan St vs. Auburn)
+- US (ESPN+ 376) | NCAA Football: #18 Houston vs. #17 Oregon (#18 Houston vs. #17
+- US (ESPN+ 377) | NCAA Football: #18 Houston vs. #17 Oregon (#18 Houston vs. #17
+- US (ESPN+ 378) | NCAA Football: Pop_Tarts Bowl Trophy Presentation (Pop_Tarts
+- US (ESPN+ 379) | Big 12 Conference: S Illinois vs. Arizona St (S Illinois vs.
+- US (ESPN+ 380) | ESPN+: Valparaiso vs. Bradley (Valparaiso vs. Bradley)
+- US (ESPN+ 381) | ESPN+: Fresno St vs. UC Irvine (Fresno St vs. UC Irvine)
+- US (ESPN+ 382) | SEC Network +: Samford vs. Alabama (Samford vs. Alabama)
+- US (ESPN+ 383) | ESPN+: Pepperdine vs. LMU (Pepperdine vs. LMU) (2026-12-29
+- US (ESPN+ 384) | ESPN+: Yale vs. San Francisco (Yale vs. San Francisco)
+- US (ESPN+ 385) | ESPN+: Vipers vs. Warriors (Vipers vs. Warriors) (2026-12-29
+- US (ESPN+ 386) | ESPN+: Spurs vs. Clippers (Spurs vs. Clippers) (2026-12-29
+- US (ESPN+ 387) | ESPN+: Princeton vs. Saint Mary`s (Princeton vs. Saint Mary`s)
+- US (ESPN+ 388) | NCAA Football: Valero Alamo Bowl Trophy Presentation (Valero
+- US (ESPN+ 389) | Soccer: Brisbane vs. Glory (Brisbane vs. Glory) (2026-12-30
+- US (ESPN+ 390) | Soccer: Brisbane vs. Glory (Brisbane vs. Glory) (2026-12-30
+- US (ESPN+ 391) | ESPN+: 2026/27 World Darts Championship (2026/27 World Darts
+- US (ESPN+ 392) | ESPN+: Fairways of Life with Matt Adams (Fairways of Life with
+- US (ESPN+ 393) | ESPN+: 2026 Spengler Cup (2026 Spengler Cup) (2026-12-30
+- US (ESPN+ 394) | ESPN+: The Golics (The Golics) (2026-12-30 10:00:00)
+- US (ESPN+ 395) | NCAA Football: Louisville vs. #23 Auburn (Louisville vs. #23
+- US (ESPN+ 396) | ESPN+: The Pat McAfee Show (The Pat McAfee Show) (2026-12-30
+- US (ESPN+ 397) | ESPN+: 12/30 _ The Rich Eisen Show (12/30 _ The Rich Eisen
+- US (ESPN+ 398) | ESPN+: Dayton vs. George Mason (Dayton vs. George Mason)
+- US (ESPN+ 399) | ESPN+: Creighton vs. Seton Hall (Creighton vs. Seton Hall)
+- US (ESPN+ 400) | ESPN+: Navy vs. Lafayette (Navy vs. Lafayette) (2026-12-30
+- US (ESPN+ 401) | ESPN+: Charlotte vs. Temple (Charlotte vs. Temple) (2026-12-30
+- US (ESPN+ 402) | ESPN+: Chattanooga vs. W Carolina (Chattanooga vs. W Carolina)
+- US (ESPN+ 403) | ESPN+: Boston U vs. Loyola MD (Boston U vs. Loyola MD)
+- US (ESPN+ 404) | ESPN+: 2026/27 World Darts Championship (2026/27 World Darts
+- US (ESPN+ 405) | ESPN+: Presbyterian vs. Longwood (Presbyterian vs. Longwood)
+- US (ESPN+ 406) | ESPN+: American vs. Lehigh (American vs. Lehigh) (2026-12-30
+- US (ESPN+ 407) | ESPN+: Culver_Stockton vs. W Illinois (Culver_Stockton vs. W
+- US (ESPN+ 408) | ESPN+: Temple vs. Rice (Temple vs. Rice) (2026-12-30 14:00:25)
+- US (ESPN+ 409) | ESPN+: Bucknell vs. Colgate (Bucknell vs. Colgate) (2026-12-30
+- US (ESPN+ 410) | ESPN+: SFPA vs. Delaware (SFPA vs. Delaware) (2026-12-30
+- US (ESPN+ 411) | ESPN+: Army vs. Holy Cross (Army vs. Holy Cross) (2026-12-30
+- US (ESPN+ 412) | ESPN+: 2026 Spengler Cup (2026 Spengler Cup) (2026-12-30
+- US (ESPN+ 413) | NCAA Football: Penn State vs. #24 Kentucky (Penn State vs. #24
+- US (ESPN+ 414) | NCAA Football: Penn State vs. #24 Kentucky (Penn State vs. #24
+- US (ESPN+ 415) | NCAA Football: TaxSlayer Gator Bowl Trophy Presentation
+- US (ESPN+ 416) | NBA: The Hoop Collective (The Hoop Collective) (2026-12-30
+- US (ESPN+ 417) | ESPN+: Houston vs. Utah (Houston vs. Utah) (2026-12-30
+- US (ESPN+ 418) | ESPN+: N Illinois vs. Youngstown St (N Illinois vs. Youngstown
+- US (ESPN+ 419) | ESPN+: Lafayette vs. Navy (Lafayette vs. Navy) (2026-12-30
+- US (ESPN+ 420) | ESPN+: Culver_Stockton vs. W Illinois (Culver_Stockton vs. W
+- US (ESPN+ 421) | ESPN+: American vs. Lehigh (American vs. Lehigh) (2026-12-30
+- US (ESPN+ 422) | Soccer: 12/30 _ ESPN FC (12/30 _ ESPN FC) (2026-12-30 17:00:00)
+- US (ESPN+ 423) | ESPN+: New Haven vs. Yale (New Haven vs. Yale) (2026-12-30
+- US (ESPN+ 424) | NCAA Football: ACC Huddle (ACC Huddle) (2026-12-30 18:00:00)
+- US (ESPN+ 425) | ESPN+: High Point vs. Winthrop (High Point vs. Winthrop)
+- US (ESPN+ 426) | ESPN+: Tenn Tech vs. Wofford (Tenn Tech vs. Wofford)
+- US (ESPN+ 427) | ESPN+: Rice vs. East Carolina (Rice vs. East Carolina)
+- US (ESPN+ 428) | ESPN+: Fordham vs. Rhode Island (Fordham vs. Rhode Island)
+- US (ESPN+ 429) | ESPN+: Lindenwood vs. SIUE (Lindenwood vs. SIUE) (2026-12-30
+- US (ESPN+ 430) | ESPN+: Loyola MD vs. Boston U (Loyola MD vs. Boston U)
+- US (ESPN+ 431) | ESPN+: St Bonaventure vs. VCU (St Bonaventure vs. VCU)
+- US (ESPN+ 432) | ESPN+: Holy Cross vs. Army (Holy Cross vs. Army) (2026-12-30
+- US (ESPN+ 433) | ESPN+: Furman vs. VMI (Furman vs. VMI) (2026-12-30 18:00:45)
+- US (ESPN+ 434) | ESPN+: ETSU vs. Mercer (ETSU vs. Mercer) (2026-12-30 18:00:50)
+- US (ESPN+ 435) | ESPN+: Duquesne vs. Richmond (Duquesne vs. Richmond)
+- US (ESPN+ 436) | ESPN+: St John`s vs. Butler (St John`s vs. Butler) (2026-12-30
+- US (ESPN+ 437) | NCAA Football: Liberty Mutual Music City Bowl Trophy (Liberty
+- US (ESPN+ 438) | ESPN+: Morehead St vs. UT Martin (Morehead St vs. UT Martin)
+- US (ESPN+ 439) | ESPN+: UNC Asheville vs. SC Upstate (UNC Asheville vs. SC
+- US (ESPN+ 440) | ESPN+: Fresno St vs. Ball State (Fresno St vs. Ball State)
+- US (ESPN+ 441) | ESPN+: UCF vs. Cincinnati (UCF vs. Cincinnati) (2026-12-30
+- US (ESPN+ 442) | ESPN+: G Washington vs. La Salle (G Washington vs. La Salle)
+- US (ESPN+ 443) | ESPN+: Gardner_Webb vs. Radford (Gardner_Webb vs. Radford)
+- US (ESPN+ 444) | ESPN+: Milwaukee vs. Detroit Mercy (Milwaukee vs. Detroit
+- US (ESPN+ 445) | ESPN+: IU Indy vs. N Kentucky (IU Indy vs. N Kentucky)
+- US (ESPN+ 446) | ESPN+: Arizona vs. Oklahoma St (Arizona vs. Oklahoma St)
+- US (ESPN+ 447) | ESPN+: Richmond vs. George Mason (Richmond vs. George Mason)
+- US (ESPN+ 448) | ESPN+: Wright St vs. Cleveland St (Wright St vs. Cleveland St)
+- US (ESPN+ 449) | ESPN+: Saint Louis vs. Fordham (Saint Louis vs. Fordham)
+- US (ESPN+ 450) | ESPN+: Georgetown vs. Villanova (Georgetown vs. Villanova)
+- US (ESPN+ 451) | ESPN+: Loyola Chicago vs. Davidson (Loyola Chicago vs.
+- US (ESPN+ 452) | ESPN+: UTSA vs. FAU (UTSA vs. FAU) (2026-12-30 19:00:45)
+- US (ESPN+ 453) | ESPN+: Go_Go vs. Skyhawks (Go_Go vs. Skyhawks) (2026-12-30
+- US (ESPN+ 454) | ESPN+: La Salle vs. Dayton (La Salle vs. Dayton) (2026-12-30
+- US (ESPN+ 455) | ESPN+: Rhode Island vs. Saint Joseph`s (Rhode Island vs. Saint
+- US (ESPN+ 456) | ESPN+: Drake vs. Bradley (Drake vs. Bradley) (2026-12-30
+- US (ESPN+ 457) | ESPN+: Bulls vs. Swarm (Bulls vs. Swarm) (2026-12-30 19:01:10)
+- US (ESPN+ 458) | ESPN+: Texas Tech vs. Baylor (Texas Tech vs. Baylor)
+- US (ESPN+ 459) | ESPN+: Davidson vs. Duquesne (Davidson vs. Duquesne)
+- US (ESPN+ 460) | ESPN+: The Citadel vs. UNC Greensboro (The Citadel vs. UNC
+- US (ESPN+ 461) | ESPN+: Kansas vs. #23 West Virginia (Kansas vs. #23 West
+- US (ESPN+ 462) | ESPN+: Colgate vs. Bucknell (Colgate vs. Bucknell) (2026-12-30
+- US (ESPN+ 463) | ESPN+: Marshall vs. Troy (Marshall vs. Troy) (2026-12-30
+- US (ESPN+ 464) | ESPN+: Robert Morris vs. Purdue FW (Robert Morris vs. Purdue
+- US (ESPN+ 465) | ESPN+: Green Bay vs. Oakland (Green Bay vs. Oakland)
+- US (ESPN+ 466) | ESPN+: #12 TCU vs. Iowa State (#12 TCU vs. Iowa State)
+- US (ESPN+ 467) | ESPN+: Covenant vs. Samford (Covenant vs. Samford) (2026-12-30
+- US (ESPN+ 468) | ESPN+: Kings vs. Wolves (Kings vs. Wolves) (2026-12-30
+- US (ESPN+ 469) | ESPN+: Wichita St vs. Tulane (Wichita St vs. Tulane)
+- US (ESPN+ 470) | ESPN+: South Florida vs. North Texas (South Florida vs. North
+- US (ESPN+ 471) | ESPN+: Tulane vs. UAB (Tulane vs. UAB) (2026-12-30 19:30:25)
+- US (ESPN+ 472) | Baseball: ESPN Beisbol (ESPN Beisbol) (2026-12-30 20:00:00)
+- US (ESPN+ 473) | CW Sports: Louisville vs. Virginia Tech (Louisville vs.
+- US (ESPN+ 474) | ESPN+: James Madison vs. Arkansas St (James Madison vs.
+- US (ESPN+ 475) | ESPN+: Saint Joseph`s vs. Saint Louis (Saint Joseph`s vs.
+- US (ESPN+ 476) | ESPN+: G Washington vs. Loyola Chicago (G Washington vs.
+- US (ESPN+ 477) | ESPN+: Stetson vs. Little Rock (Stetson vs. Little Rock)
+- US (ESPN+ 478) | ESPN+: Stars vs. Blue (Stars vs. Blue) (2026-12-30 20:00:30)
+- US (ESPN+ 479) | ESPN+: #24 Arizona St vs. Colorado (#24 Arizona St vs.
+- US (ESPN+ 480) | CW Sports: UTEP vs. New Mexico (UTEP vs. New Mexico)
+- US (ESPN+ 481) | ESPN+: Kansas St vs. BYU (Kansas St vs. BYU) (2026-12-30
+- US (ESPN+ 482) | ESPN+: Lindenwood vs. SIUE (Lindenwood vs. SIUE) (2026-12-30
+- US (ESPN+ 483) | ESPN+: Morehead St vs. UT Martin (Morehead St vs. UT Martin)
+- US (ESPN+ 484) | ESPN+: Hustle vs. Lakers (Hustle vs. Lakers) (2026-12-30
+- US (ESPN+ 485) | NCAA Football: ACC Huddle Final Score (ACC Huddle Final Score)
+- US (ESPN+ 486) | Soccer: CC Mariners vs. Melbourne City (CC Mariners vs.
+- US (ESPN+ 487) | Soccer: CC Mariners vs. Melbourne City (CC Mariners vs.
+- US (ESPN+ 488) | Soccer: 12/31 _ ESPN FC (12/31 _ ESPN FC) (2026-12-31 12:00:00)
+- US (ESPN+ 489) | Soccer: LaLiga al Día (LaLiga al Día) (2026-12-31 20:00:00)
+- US (ESPN+ 490) | CW Sports: Cornell vs. Gonzaga (Cornell vs. Gonzaga)
+- US (ESPN+ 491) | Soccer: Auckland vs. Adelaide Utd (Auckland vs. Adelaide Utd)
+- US (ESPN+ 492) | Soccer: Newcastle vs. Wellington (Newcastle vs. Wellington)
+- US (ESPN+ 493) | Soccer: Wanderers vs. Macarthur FC (Wanderers vs. Macarthur
+- US (ESPN+ 494) | Gymnastics: LSU Gymnastics: Open Mike Night (LSU Gymnastics:
+- US (ESPN+ 495) | Soccer: Equipo Futbol (ESP) (Equipo Futbol (ESP)) (2027-01-01
+- US (ESPN+ 496) | Soccer: Fri_ 1/1 _ ESPN FC (Fri_ 1/1 _ ESPN FC) (2027-01-01
+- US (ESPN+ 497) | Soccer: Wellington vs. Newcastle (Wellington vs. Newcastle)
+- US (ESPN+ 498) | Soccer: Sydney FC vs. Brisbane (Sydney FC vs. Brisbane)
+- US (ESPN+ 499) | Soccer: Canberra vs. Victory (Canberra vs. Victory)
+- US (ESPN+ 500) | Soccer: Wanderers vs. Adelaide Utd (Wanderers vs. Adelaide
 - US (ESPN+ 502) | (2098-12-31 08:00:10)
 - US (ESPN+ 503) | (2098-12-31 08:00:11)
 - US (ESPN+ 504) | (2098-12-31 08:00:12)
@@ -8715,7 +8725,7 @@ The published file is a supplement. It contains only channels the provider guide
 - Flo (FLSP) 99: 2025 Southern Connecticut vs Adelphi - Mens - 22/10 19:00
 - Flo (FLSP) 9: 2025 U23 World Championships Mat C
 
-### AL| ALBANIA ᴳᴼᴸᴰ ᴿᴬᵂ (295)
+### AL| ALBANIA ᴳᴼᴸᴰ ᴿᴬᵂ (296)
 
 - ### ALBANIA ᴳᴼᴸᴰ ᴿᴬᵂ ###
 - GOLD: 360 TUNE BOX
@@ -8910,6 +8920,7 @@ The published file is a supplement. It contains only channels the provider guide
 - GOLD: RTI
 - GOLD: RTK 3 ᴿᴬᵂ
 - GOLD: RTSH 2
+- GOLD: RTSH 3
 - GOLD: RTSH FEMIJE
 - GOLD: RTSH FILM
 - GOLD: RTSH GJIROKASTRA
@@ -11389,11 +11400,26 @@ The published file is a supplement. It contains only channels the provider guide
 ### BR| SOCCER PPV (201)
 
 - ####### SOCCER PPV #######
-- Next | Copa Maria Bonita: Sport vs Piripiri (Pi) - Final | all | 23-12-2026 |
-- Next | Guarulhos x Sesi Bauru | all | 23-12-2026 | 22:30 (GMT) | 8K EXCLUSIVE |
-- Next | Madonna di Campiglio - Men's Slalom, Run 1 | all | 23-12-2026 | 17:35
-- Next | Supercopa Saudita: Al Nassr vs Al Ahli - Final | all | 23-12-2026 |
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 10
+- End | Bulls vs. Heat | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | BR:
+- End | Cavaliers vs. Wizards | all | 24-12-2026 | 01:00 (GMT) | 8K EXCLUSIVE |
+- End | Copa Maria Bonita: Sport vs Piripiri (Pi) - Final | all | 23-12-2026 |
+- End | Guarulhos x Sesi Bauru | all | 24-12-2026 | 22:39 (GMT) | 8K EXCLUSIVE |
+- End | Hornets vs. Magic | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | BR:
+- End | Jazz vs. Knicks | all | 24-12-2026 | 01:30 (GMT) | 8K EXCLUSIVE | BR:
+- End | Madonna di Campiglio - Men's Slalom, Run 1 | all | 23-12-2026 | 17:35
+- End | Mavericks vs. Kings | all | 24-12-2026 | 04:00 (GMT) | 8K EXCLUSIVE | BR:
+- End | NBB: Brasília vs Franca | all | 24-12-2026 | 00:30 (GMT) | 8K EXCLUSIVE |
+- End | Nuggets vs. Lakers | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | BR:
+- End | Pacers vs. Suns | all | 24-12-2026 | 03:00 (GMT) | 8K EXCLUSIVE | BR:
+- End | Pistons vs. Hawks | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | BR:
+- End | Raptors vs. Grizzlies | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
+- End | Rockets vs. 76ers | all | 24-12-2026 | 01:00 (GMT) | 8K EXCLUSIVE | BR:
+- End | Spurs vs. Nets | all | 24-12-2026 | 01:30 (GMT) | 8K EXCLUSIVE | BR:
+- End | Supercopa Saudita: Al Nassr vs Al Ahli - Final | all | 23-12-2026 | 16:46
+- End | Thunder vs. Pelicans | all | 24-12-2026 | 02:00 (GMT) | 8K EXCLUSIVE |
+- End | Timberwolves vs. Bucks | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
+- End | Trail Blazers vs. Celtics | all | 24-12-2026 | 01:30 (GMT) | 8K EXCLUSIVE
+- End | Warriors vs. Clippers | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 100
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 101
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 102
@@ -11404,7 +11430,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 107
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 108
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 109
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 11
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 110
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 111
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 112
@@ -11415,7 +11440,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 117
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 118
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 119
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 12
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 120
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 121
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 122
@@ -11426,7 +11450,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 127
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 128
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 129
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 13
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 130
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 131
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 132
@@ -11437,7 +11460,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 137
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 138
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 139
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 14
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 140
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 141
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 142
@@ -11448,7 +11470,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 147
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 148
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 149
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 15
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 150
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 151
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 152
@@ -11459,7 +11480,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 157
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 158
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 159
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 16
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 160
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 161
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 162
@@ -11470,7 +11490,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 167
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 168
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 169
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 17
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 170
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 171
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 172
@@ -11481,7 +11500,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 177
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 178
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 179
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 18
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 180
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 181
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 182
@@ -11492,7 +11510,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 187
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 188
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 189
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 19
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 190
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 191
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 192
@@ -11503,7 +11520,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 197
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 198
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 199
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 20
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 200
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 21
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 22
@@ -11534,7 +11550,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 47
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 48
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 49
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 5
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 50
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 51
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 52
@@ -11545,7 +11560,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 57
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 58
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 59
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 6
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 60
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 61
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 62
@@ -11556,7 +11570,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 67
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 68
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 69
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 7
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 70
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 71
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 72
@@ -11567,7 +11580,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 77
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 78
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 79
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 8
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 80
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 81
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 82
@@ -11578,7 +11590,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 87
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 88
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 89
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 9
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 90
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 91
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BR: SOCCER PPV 92
@@ -11593,11 +11604,12 @@ The published file is a supplement. It contains only channels the provider guide
 ### CA| SOCCER PPV (201)
 
 - ####### SOCCER PPV #######
-- End | Big Bash League 2026-27 - 10th Match - Adelaide Strikers vs Sydney
-- End | Jake Paul vs. Doumbe: Weigh-In | all | 23-12-2026 | 14:57 (GMT) | 8K
-- End | Marquette vs. Butler | all | 23-12-2026 | 23:57 (GMT) | 8K EXCLUSIVE |
-- End | UTSA vs. Air Force | all | 23-12-2026 | 23:30 (GMT) | 8K EXCLUSIVE | CA:
-- Next | Louisiana vs. Jacksonville State | all | 23-12-2026 | 20:00 (GMT) | 8K
+- End | Big Bash League 2026-27 - 11th Match -Melbourne Renegades vs Hobart
+- Live | India vs. Sri Lanka | all | 8K EXCLUSIVE | CA: SOCCER PPV 4
+- Live | Jake Paul vs. Cédric Doumbé: Prelims | all | 8K EXCLUSIVE | CA: SOCCER
+- Live | Jake Paul vs. Doumbe: Prelims | all | 8K EXCLUSIVE | CA: SOCCER PPV 2
+- Next | Jake Paul vs. Cédric Doumbé | all | 24-12-2026 | 20:00 (GMT) | 8K
+- Next | Wyoming vs. Tulane | all | 24-12-2026 | 20:30 (GMT) | 8K EXCLUSIVE | CA:
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 10
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 100
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 101
@@ -11749,7 +11761,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 57
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 58
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 59
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 6
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 60
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 61
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 62
@@ -11794,22 +11805,215 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 98
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 99
 
+### DE| SOCCER PPV (201)
+
+- ####### SOCCER PPV #######
+- End | Bulls vs. Heat | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | DE:
+- End | Cavaliers vs. Wizards | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
+- End | Hornets vs. Magic | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | DE:
+- End | Jazz vs. Knicks | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | DE:
+- End | Mavericks vs. Kings | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | DE:
+- End | Nuggets vs. Lakers | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | DE:
+- End | Pacers vs. Suns | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | DE:
+- End | Pistons vs. Hawks | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | DE:
+- End | Raptors vs. Grizzlies | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
+- End | Rockets vs. 76ers | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | DE:
+- End | Spurs vs. Nets | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | DE:
+- End | Thunder vs. Pelicans | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
+- End | Timberwolves vs. Bucks | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
+- End | Trail Blazers vs. Celtics | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE
+- End | Warriors vs. Clippers | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
+- Live | Jake Paul vs. Cédric Doumbé: Prelims | all | 8K EXCLUSIVE | DE: SOCCER
+- Live | Jake Paul vs. Doumbe: Prelims | all | 8K EXCLUSIVE | DE: SOCCER PPV 16
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 100
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 101
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 102
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 103
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 104
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 105
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 106
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 107
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 108
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 109
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 110
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 111
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 112
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 113
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 114
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 115
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 116
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 117
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 118
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 119
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 120
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 121
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 122
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 123
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 124
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 125
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 126
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 127
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 128
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 129
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 130
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 131
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 132
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 133
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 134
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 135
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 136
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 137
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 138
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 139
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 140
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 141
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 142
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 143
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 144
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 145
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 146
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 147
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 148
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 149
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 150
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 151
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 152
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 153
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 154
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 155
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 156
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 157
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 158
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 159
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 160
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 161
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 162
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 163
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 164
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 165
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 166
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 167
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 168
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 169
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 170
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 171
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 172
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 173
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 174
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 175
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 176
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 177
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 178
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 179
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 18
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 180
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 181
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 182
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 183
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 184
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 185
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 186
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 187
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 188
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 189
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 19
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 190
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 191
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 192
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 193
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 194
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 195
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 196
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 197
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 198
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 199
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 20
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 200
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 21
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 22
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 23
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 24
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 25
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 26
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 27
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 28
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 29
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 30
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 31
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 32
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 33
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 34
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 35
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 36
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 37
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 38
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 39
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 40
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 41
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 42
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 43
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 44
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 45
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 46
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 47
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 48
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 49
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 50
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 51
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 52
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 53
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 54
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 55
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 56
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 57
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 58
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 59
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 60
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 61
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 62
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 63
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 64
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 65
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 66
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 67
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 68
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 69
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 70
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 71
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 72
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 73
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 74
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 75
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 76
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 77
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 78
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 79
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 80
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 81
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 82
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 83
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 84
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 85
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 86
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 87
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 88
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 89
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 90
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 91
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 92
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 93
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 94
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 95
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 96
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 97
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 98
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 99
+
 ### ES| SOCCER PPV (201)
 
 - ####### SOCCER PPV #######
-- End | Ciclocross: X2O Trofee Loenhout: Femenino | all | 23-12-2026 | 13:41
-- End | Ciclocross: X2O Trofee Loenhout: Masculino | all | 23-12-2026 | 14:54
-- End | Jake Paul vs. Doumbe: Weigh-In | all | 23-12-2026 | 14:57 (GMT) | 8K
-- End | Loenhout | Men and women | all | 23-12-2026 | 13:30 (GMT) | 8K EXCLUSIVE
-- Live | Copa del Mundo | Madonna di Campiglio Eslalon | Masculino | 1ª manga |
-- Live | Esquí Alpino: Copa del Mundo Sölden: Eslalon, Masculino, 1ª manga | all
-- Next | Casademont Zaragoza - Obradoiro | all | 23-12-2026 | 18:22 (GMT) | 8K
-- Next | Copa del Mundo | Madonna di Campiglio Eslalon | Masculino | 2ª manga |
-- Next | Esquí Alpino: Copa del Mundo Kranjska Gora: Eslalon, Masculino, 2ª Manga
-- Next | IRUDEK Bidasoa Irún - Recoletas Salud At. Valladolid | all | 23-12-2026
-- Next | Irudek Bidasoa Irún - Recoletas Salud Atlético Valladolid Liga Nexus
-- Next | Joventut Badalona - Valencia Basket | all | 23-12-2026 | 20:22 (GMT) |
-- Next | Liga Asobal: Irudek Bidasoa Irún-Recoletas Salud Atlético Valladolid |
+- Live | Jake Paul vs. Doumbe: Prelims | all | 8K EXCLUSIVE | ES: SOCCER PPV 1
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 10
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 100
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 101
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 102
@@ -11820,6 +12024,7 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 107
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 108
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 109
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 11
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 110
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 111
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 112
@@ -11830,6 +12035,7 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 117
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 118
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 119
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 12
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 120
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 121
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 122
@@ -11840,6 +12046,7 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 127
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 128
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 129
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 13
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 130
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 131
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 132
@@ -11916,6 +12123,7 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 197
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 198
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 199
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 2
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 20
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 200
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 21
@@ -11927,6 +12135,7 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 27
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 28
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 29
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 3
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 30
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 31
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 32
@@ -11937,6 +12146,7 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 37
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 38
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 39
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 4
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 40
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 41
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 42
@@ -11947,6 +12157,7 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 47
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 48
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 49
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 5
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 50
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 51
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 52
@@ -11957,6 +12168,7 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 57
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 58
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 59
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 6
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 60
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 61
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 62
@@ -11967,6 +12179,7 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 67
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 68
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 69
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 7
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 70
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 71
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 72
@@ -11977,6 +12190,7 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 77
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 78
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 79
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 8
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 80
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 81
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 82
@@ -11987,6 +12201,7 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 87
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 88
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 89
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 9
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 90
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 91
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | ES: SOCCER PPV 92
@@ -12001,21 +12216,24 @@ The published file is a supplement. It contains only channels the provider guide
 ### FR| SOCCER PPV (201)
 
 - ####### SOCCER PPV #######
-- End | Cyclo-cross : X²O Badkamers Trofee: Loenhout : Dames | all | 23-12-2026 |
-- End | Cyclo-cross : X²O Badkamers Trofee: Loenhout : Messieurs | all |
-- End | Jake Paul vs. Doumbe: Weigh-In | all | 23-12-2026 | 00:00 (GMT) | 8K
-- End | Loenhout | Course élite (F) X²O Badkamers Trofee | all | 23-12-2026 |
-- End | Loenhout | Course élite (H) X²O Badkamers Trofee | all | 23-12-2026 |
-- End | Mavericks vs. Warriors | all | 23-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
-- End | Pistons vs. Thunder | all | 23-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | FR:
-- End | Raptors vs. Wizards | all | 23-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | FR:
-- Live | Al Ahli vs. Al Nassr | all | 8K EXCLUSIVE | FR: SOCCER PPV 8
-- Live | Alpine Skiing: World Cup - Levi | all | 8K EXCLUSIVE | FR: SOCCER PPV 10
-- Live | Madonna di Campiglio | Slalom (H) – 1re manche Coupe du monde FIS | all
-- Next | Dijon vs. Roanne | all | 23-12-2026 | 20:19 (GMT) | 8K EXCLUSIVE | FR:
-- Next | Limoges vs. Gravelines-Dunkerque | all | 23-12-2026 | 19:49 (GMT) | 8K
-- Next | Madonna di Campiglio | Slalom (H) – 2e manche Coupe du monde FIS | all |
-- Next | Ski alpin : Coupe du monde: Madonna di Campiglio : Slalom Messieurs, 2e
+- End | Bulls vs. Heat | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | FR:
+- End | Cavaliers vs. Wizards | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
+- End | Hornets vs. Magic | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | FR:
+- End | Jazz vs. Knicks | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | FR:
+- End | Mavericks vs. Kings | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | FR:
+- End | Nuggets vs. Lakers | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | FR:
+- End | Pacers vs. Suns | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | FR:
+- End | Pistons vs. Hawks | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | FR:
+- End | Raptors vs. Grizzlies | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
+- End | Rockets vs. 76ers | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | FR:
+- End | Spurs vs. Nets | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | FR:
+- End | Thunder vs. Pelicans | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
+- End | Timberwolves vs. Bucks | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
+- End | Trail Blazers vs. Celtics | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE
+- End | Warriors vs. Clippers | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
+- Live | Jake Paul vs. Cédric Doumbé: Prelims | all | 8K EXCLUSIVE | FR: SOCCER
+- Live | Jake Paul vs. Doumbe: Prelims | all | 8K EXCLUSIVE | FR: SOCCER PPV 16
+- Next | Jake Paul vs. Cédric Doumbé | all | 24-12-2026 | 20:00 (GMT) | 8K
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 100
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 101
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 102
@@ -12076,7 +12294,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 157
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 158
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 159
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 16
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 160
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 161
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 162
@@ -12087,7 +12304,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 167
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 168
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 169
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 17
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 170
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 171
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 172
@@ -12098,7 +12314,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 177
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 178
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 179
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 18
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 180
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 181
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: SOCCER PPV 182
@@ -12205,13 +12420,21 @@ The published file is a supplement. It contains only channels the provider guide
 ### SE| SOCCER PPV (201)
 
 - ####### SOCCER PPV #######
-- End | Cykelcross: Trofee Oudenaarde - Damer: Damer | all | 23-12-2026 | 00:00
-- End | Mavericks vs. Warriors | all | 23-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
-- End | Pistons vs. Thunder | all | 23-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | SE:
-- End | Raptors vs. Wizards | all | 23-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | SE:
-- End | Trofee veldrijden | Azencross-Loenhout Damer | all | 23-12-2026 | 00:00
-- End | Trofee veldrijden | Azencross-Loenhout Herrar | all | 23-12-2026 | 00:00
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 10
+- End | Bulls vs. Heat | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | SE:
+- End | Cavaliers vs. Wizards | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
+- End | Hornets vs. Magic | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | SE:
+- End | Jazz vs. Knicks | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | SE:
+- End | Mavericks vs. Kings | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | SE:
+- End | Nuggets vs. Lakers | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | SE:
+- End | Pacers vs. Suns | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | SE:
+- End | Pistons vs. Hawks | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | SE:
+- End | Raptors vs. Grizzlies | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
+- End | Rockets vs. 76ers | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | SE:
+- End | Spurs vs. Nets | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | SE:
+- End | Thunder vs. Pelicans | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
+- End | Timberwolves vs. Bucks | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
+- End | Trail Blazers vs. Celtics | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE
+- End | Warriors vs. Clippers | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 100
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 101
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 102
@@ -12222,7 +12445,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 107
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 108
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 109
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 11
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 110
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 111
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 112
@@ -12233,7 +12455,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 117
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 118
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 119
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 12
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 120
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 121
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 122
@@ -12244,7 +12465,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 127
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 128
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 129
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 13
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 130
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 131
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 132
@@ -12255,7 +12475,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 137
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 138
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 139
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 14
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 140
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 141
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 142
@@ -12266,7 +12485,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 147
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 148
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 149
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 15
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 150
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 151
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 152
@@ -12372,7 +12590,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 67
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 68
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 69
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 7
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 70
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 71
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 72
@@ -12383,7 +12600,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 77
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 78
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 79
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 8
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 80
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 81
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 82
@@ -12394,7 +12610,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 87
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 88
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 89
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 9
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 90
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 91
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: SOCCER PPV 92
@@ -12409,24 +12624,19 @@ The published file is a supplement. It contains only channels the provider guide
 ### US| SOCCER PPV (201)
 
 - ####### SOCCER PPV #######
-- End | Armani Olimpia Milano vs. Paris | all | 23-12-2026 | 20:30 (GMT) | 8K
-- End | Big Bash League 2026-27 - 10th Match - Adelaide Strikers vs Sydney
-- End | Dec 23 - PTT Loughborough | all | 23-12-2026 | 10:00 (GMT) | 8K EXCLUSIVE
-- End | Georgetown vs. #21 UConn | all | 23-12-2026 | 21:00 (GMT) | 8K EXCLUSIVE
-- End | Jake Paul vs. Doumbe: Weigh-In | all | 23-12-2026 | 14:57 (GMT) | 8K
-- End | Jessica Benson Show | all | 23-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | US:
-- End | M Slalom: Trentino Run 2 | all | 23-12-2026 | 21:00 (GMT) | 8K EXCLUSIVE
-- End | Madonna di Campiglio - Men's Slalom, Run 2 | all | 23-12-2026 | 20:50
-- End | X2O Badkamers Trofee | Loenhout | all | 23-12-2026 | 13:42 (GMT) | 8K
-- End | X2O Badkamers Trofee | Loenhout | all | 23-12-2026 | 14:57 (GMT) | 8K
-- Live | Dubai Basketball vs. Panathinaikos Aktor | all | 8K EXCLUSIVE | US:
-- Live | Final: Al Ahli vs. Al Nassr | all | 8K EXCLUSIVE | US: SOCCER PPV 15
-- Live | Gary Parrish Show | all | 8K EXCLUSIVE | US: SOCCER PPV 6
-- Next | Chris Vernon Show | all | 23-12-2026 | 18:57 (GMT) | 8K EXCLUSIVE | US:
-- Next | Iserlohn Roosters vs. Eisbären Berlin | all | 23-12-2026 | 19:30 (GMT) |
-- Next | M Slalom: Trentino Run 1 | all | 23-12-2026 | 17:45 (GMT) | 8K EXCLUSIVE
-- Next | Madonna di Campiglio - Men's Slalom, Run 1 | all | 23-12-2026 | 17:35
-- Next | UConn vs. Villanova | all | 23-12-2026 | 19:00 (GMT) | 8K EXCLUSIVE |
+- End | Big Bash League 2026-27 - 11th Match -Melbourne Renegades vs Hobart
+- End | India vs Sri Lanka - 2nd T20I, Preview | all | 24-12-2026 | 14:20 (GMT) |
+- End | Jessica Benson Show | all | 24-12-2026 | 14:57 (GMT) | 8K EXCLUSIVE | US:
+- Live | BOXFEST XX | all | 8K EXCLUSIVE | US: SOCCER PPV 8
+- Live | Gary Parrish Show | all | 8K EXCLUSIVE | US: SOCCER PPV 7
+- Live | India vs. Sri Lanka | all | 8K EXCLUSIVE | US: SOCCER PPV 5
+- Live | Jake Paul vs. Cédric Doumbé: Prelims | all | 8K EXCLUSIVE | US: SOCCER
+- Live | Jake Paul vs. Doumbe: Prelims | all | 8K EXCLUSIVE | US: SOCCER PPV 2
+- Next | America's Day At the Races | all | 24-12-2026 | 19:30 (GMT) | 8K
+- Next | Chris Vernon Show | all | 24-12-2026 | 18:57 (GMT) | 8K EXCLUSIVE | US:
+- Next | India vs Sri Lanka - 2nd T20I, Review | all | 24-12-2026 | 17:40 (GMT) |
+- Next | Jake Paul vs. Cédric Doumbé | all | 24-12-2026 | 20:00 (GMT) | 8K
+- Next | Jake Paul vs. Doumbe | all | 24-12-2026 | 19:42 (GMT) | 8K EXCLUSIVE |
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 100
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 101
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 102
@@ -12467,6 +12677,7 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 137
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 138
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 139
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 14
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 140
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 141
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 142
@@ -12477,6 +12688,7 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 147
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 148
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 149
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 15
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 150
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 151
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 152
@@ -12487,6 +12699,7 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 157
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 158
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 159
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 16
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 160
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 161
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 162
@@ -12497,6 +12710,7 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 167
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 168
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 169
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 17
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 170
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 171
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 172
@@ -12507,6 +12721,7 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 177
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 178
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 179
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 18
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 180
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 181
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 182
@@ -12609,208 +12824,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 97
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 98
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 99
-
-### DE| SOCCER PPV (199)
-
-- ####### SOCCER PPV #######
-- End | Cyclocross: X2O Badkamers Trofee in: Rennen der Frauen | all | 23-12-2026
-- End | Cyclocross: X2O Badkamers Trofee in: Rennen der Männer | all | 23-12-2026
-- End | Jake Paul vs. Doumbe: Weigh-In | all | 23-12-2026 | 00:00 (GMT) | 8K
-- End | Loenhout | Frauen Elite X2O Badkamers Trofee | 5. Station | all |
-- End | Loenhout | Männer Elite X2O Badkamers Trofee | 5. Station | all |
-- End | Mavericks vs. Warriors | all | 23-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
-- End | Pistons vs. Thunder | all | 23-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | DE:
-- End | Raptors vs. Wizards | all | 23-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | DE:
-- Live | Al-Ahli - Al-Nassr | Final | all | 8K EXCLUSIVE | DE: SOCCER PPV 7
-- Live | Madonna di Campiglio | Slalom | 1. Lauf Weltcup | Männer | all | 8K
-- Live | Ski Alpin: Weltcup in Madonna di Campiglio: Slalom Männer 1. Lauf | all
-- Live | World Darts Championship | Day 13 (Session 1) (Original commentary) |
-- Live | World Darts Championship | Day 13 (Session 1) | all | 8K EXCLUSIVE | DE:
-- Next | Madonna di Campiglio | Slalom | 2. Lauf Weltcup | Männer | all |
-- Next | Ski Alpin: Weltcup in Madonna di Campiglio: Slalom Männer 2. Lauf | all
-- Next | World Darts Championship | Day 13 (Session 2) (Original commentary) |
-- Next | World Darts Championship | Day 13 (Session 2) | all | 23-12-2026 | 19:54
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 100
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 101
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 102
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 103
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 104
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 105
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 106
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 107
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 108
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 109
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 110
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 111
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 112
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 113
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 114
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 115
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 116
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 117
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 118
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 119
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 120
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 121
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 122
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 123
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 124
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 125
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 126
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 127
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 128
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 129
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 130
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 131
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 132
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 133
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 134
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 135
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 136
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 137
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 138
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 139
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 140
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 141
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 142
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 143
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 144
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 145
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 146
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 147
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 148
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 149
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 150
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 151
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 152
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 153
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 154
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 155
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 156
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 157
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 158
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 159
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 160
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 161
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 162
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 163
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 164
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 165
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 166
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 167
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 168
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 169
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 170
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 171
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 172
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 173
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 174
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 175
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 176
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 177
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 178
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 179
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 180
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 181
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 182
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 183
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 184
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 185
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 186
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 187
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 188
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 189
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 190
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 191
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 192
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 193
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 194
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 195
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 196
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 197
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 198
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 199
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 20
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 200
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 21
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 22
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 23
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 24
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 25
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 26
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 27
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 28
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 29
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 30
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 31
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 32
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 33
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 34
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 35
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 36
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 37
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 38
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 39
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 40
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 41
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 42
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 43
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 44
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 45
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 46
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 47
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 48
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 49
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 50
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 51
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 52
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 53
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 54
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 55
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 56
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 57
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 58
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 59
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 60
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 61
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 62
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 63
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 64
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 65
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 66
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 67
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 68
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 69
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 70
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 71
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 72
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 73
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 74
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 75
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 76
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 77
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 78
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 79
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 80
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 81
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 82
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 83
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 84
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 85
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 86
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 87
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 88
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 89
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 90
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 91
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 92
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 93
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 94
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 95
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 96
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 97
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 98
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: SOCCER PPV 99
 
 ### 8K| SPORT ON AIR ⁸ᴷ (197)
 
@@ -14365,10 +14378,8 @@ The published file is a supplement. It contains only channels the provider guide
 ### CA| TSN+ PPV (151)
 
 - ##### TSN+ PPV #####
-- 2025 STIHL Timbersports: World Championship vs Men's Individual A @ Dec 23
-- 2026 Canadian Superbike Championship: Pro Supersport Race 4 of 8 A @ Dec 23
-- 2027 IIHF World Junior Pre-Competition: Canada vs. Sweden A @ Dec 23 05:00
-- 2027 IIHF World Junior Pre-Competition: Canada vs. Sweden C @ Dec 23 10:00
+- 2025 STIHL Timbersports: World Championship vs Men's Individual @ Dec 24 12:00
+- 2026 Canadian Superbike Championship: Pro Supersport Race 4 of 8 @ Dec 24 13:30
 - :TSN+ 100
 - :TSN+ 101
 - :TSN+ 102
@@ -14419,11 +14430,6 @@ The published file is a supplement. It contains only channels the provider guide
 - :TSN+ 148
 - :TSN+ 149
 - :TSN+ 150
-- :TSN+ 72
-- :TSN+ 73
-- :TSN+ 74
-- :TSN+ 75
-- :TSN+ 76
 - :TSN+ 77
 - :TSN+ 78
 - :TSN+ 79
@@ -14447,74 +14453,81 @@ The published file is a supplement. It contains only channels the provider guide
 - :TSN+ 97
 - :TSN+ 98
 - :TSN+ 99
-- AEW Dynamite A @ Dec 23 20:00 :TSN+ 46
-- AEW Dynamite B @ Dec 24 01:00 :TSN+ 62
-- Big Day with Peter Schrager A @ Dec 23 14:00 :TSN+ 23
-- Film Never Lies with Luke Willson A @ Dec 23 13:30 :TSN+ 18
-- Film Never Lies with Luke Willson B @ Dec 23 19:00 :TSN+ 41
-- First Take A @ Dec 23 12:00 :TSN+ 11
-- Golf Talk Canada vs Year in Review A @ Dec 23 12:00 :TSN+ 10
-- Golf Talk Canada vs Year in Review B @ Dec 23 17:00 :TSN+ 33
-- Motorcycle Experience A @ Dec 23 14:30 :TSN+ 24
-- NBA on TSN: Trail Blazers vs. Celtics @ Dec 23 19:30 :TSN+ 43
-- NBA Today @ Dec 23 15:00 :TSN+ 26
-- NCAA Football: Armed Forces Bowl vs UTSA vs. Air Force @ Dec 23 17:30 :TSN+ 35
-- NCAA Football: Frisco Bowl vs Liberty vs. New Mexico @ Dec 23 21:00 :TSN+ 47
-- NCAA Football: New Orleans Bowl vs Louisiana vs. Jacksonville State @ Dec 23
-- NFL GameDay: Week 15 A @ Dec 23 19:30 :TSN+ 44
-- NFL Live @ Dec 23 16:00 :TSN+ 31
-- OverDrive A @ Dec 23 16:00 :TSN+ 29
-- PWHL on TSN: Clutch vs. Charge @ Dec 23 19:00 :TSN+ 40
-- Raptors GameDay @ Dec 23 19:30 :TSN+ 42
-- SC: Best and Worst Celebrations @ Dec 23 13:00 :TSN+ 16
-- SC: Best Individual Performances A @ Dec 23 18:30 :TSN+ 39
-- SC: Best Individual Performances B @ Dec 24 00:30 :TSN+ 59
-- SC: November Plays of the Month A @ Dec 23 16:30 :TSN+ 32
-- SC: November Plays of the Month B @ Dec 23 23:30 :TSN+ 55
-- SC: Top 10 Women’s World Hockey Championship Games @ Dec 23 23:30 :TSN+ 54
-- SC: Top 100 Catches of All-Time @ Dec 23 23:00 :TSN+ 53
-- SC: Top 40 Hail Marys @ Dec 24 00:30 :TSN+ 60
-- SC: Top 40 Wild and Wacky Finishes @ Dec 23 15:00 :TSN+ 27
-- SC: Top 50 Curling Shots @ Dec 23 12:30 :TSN+ 13
-- SC: Top 50 Defensive Plays of All-Time A @ Dec 23 15:30 :TSN+ 28
-- SC: Top 50 Defensive Plays of All-Time B @ Dec 24 00:00 :TSN+ 56
-- SC: Top 50 Saves of All-Time @ Dec 23 13:30 :TSN+ 17
-- SC: Top Bloopers of All-Time A @ Dec 23 16:00 :TSN+ 30
-- SC: Top Bloopers of All-Time B @ Dec 24 00:00 :TSN+ 57
-- SC: Top Characters in Sports @ Dec 23 18:00 :TSN+ 38
-- SC: Top Comebacks of All-Time @ Dec 23 13:30 :TSN+ 19
-- SC: Top Controversial Plays @ Dec 23 22:00 :TSN+ 50
-- SC: Top Fan Moments @ Dec 23 13:00 :TSN+ 14
-- SC: Top Mascot Moments @ Dec 23 14:00 :TSN+ 22
-- SC: Top Moments of the FIFA World Cup A @ Dec 23 17:30 :TSN+ 36
-- SC: Top Moments of the FIFA World Cup B @ Dec 23 22:30 :TSN+ 52
-- SC: Top OverDrive Moments @ Dec 24 00:00 :TSN+ 58
-- SC: Top PWHL Moments @ Dec 23 17:00 :TSN+ 34
-- SC: Top World Junior Moments @ Dec 23 14:30 :TSN+ 25
-- SPORTSCENTRE A @ Dec 23 06:00 :TSN+ 02
-- SPORTSCENTRE B @ Dec 23 07:00 :TSN+ 03
-- SPORTSCENTRE C @ Dec 23 08:00 :TSN+ 05
-- SPORTSCENTRE D @ Dec 23 09:00 :TSN+ 06
-- SPORTSCENTRE E @ Dec 23 10:00 :TSN+ 07
-- SPORTSCENTRE F @ Dec 23 11:00 :TSN+ 09
-- SPORTSCENTRE G @ Dec 23 12:00 :TSN+ 12
-- SPORTSCENTRE H @ Dec 23 18:00 :TSN+ 37
-- SPORTSCENTRE I @ Dec 23 21:30 :TSN+ 48
-- SPORTSCENTRE J @ Dec 23 22:30 :TSN+ 51
-- SPORTSCENTRE K @ Dec 24 01:00 :TSN+ 61
-- SPORTSCENTRE L @ Dec 24 02:00 :TSN+ 63
-- SPORTSCENTRE M @ Dec 24 03:00 :TSN+ 64
-- SPORTSCENTRE N @ Dec 24 04:00 :TSN+ 66
-- SPORTSCENTRE O @ Dec 24 05:00 :TSN+ 67
-- SPORTSCENTRE P @ Dec 24 06:00 :TSN+ 69
-- Tangerine Raptors Basketball: Raptors vs. Grizzlies A @ Dec 23 20:00 :TSN+ 45
-- Tangerine Raptors Basketball: Raptors vs. Grizzlies B @ Dec 23 22:00 :TSN+ 49
-- Tangerine Raptors Basketball: Raptors vs. Grizzlies C @ Dec 24 03:00 :TSN+ 65
-- TSN Raptors in 30: Raptors vs. Grizzlies A @ Dec 24 05:30 :TSN+ 68
-- TSN Raptors in 30: Raptors vs. Grizzlies B @ Dec 24 06:00 :TSN+ 70
-- TSN Raptors in 30: Raptors vs. Grizzlies C @ Dec 24 06:30 :TSN+ 71
+- Big Day with Peter Schrager @ Dec 24 14:00 :TSN+ 34
+- CFL Playoffs in 30: Grey Cup A @ Dec 24 14:00 :TSN+ 33
+- Film Never Lies with Luke Willson A @ Dec 24 13:00 :TSN+ 29
+- Film Never Lies with Luke Willson B @ Dec 24 18:00 :TSN+ 41
+- First Take A @ Dec 24 12:00 :TSN+ 23
+- Golf Talk Canada vs Year in Review A @ Dec 24 14:00 :TSN+ 32
+- IIHF World Junior Preview Show A @ Dec 24 15:00 :TSN+ 38
+- IIHF World Junior Preview Show B @ Dec 24 19:00 :TSN+ 44
+- IIHF World Junior Preview Show C @ Dec 24 23:30 :TSN+ 50
+- IIHF World Junior Preview Show D @ Dec 25 01:30 :TSN+ 57
+- IIHF World Junior Preview Show E @ Dec 25 02:30 :TSN+ 63
+- IIHF World Junior Preview Show F @ Dec 25 03:30 :TSN+ 67
+- IIHF World Junior Preview Show G @ Dec 25 04:30 :TSN+ 73
+- Motorcycle Experience @ Dec 24 13:00 :TSN+ 28
+- NBA Today: Christmas Special @ Dec 24 15:00 :TSN+ 37
+- NCAA Football: Hawai'i Bowl vs San Diego State vs. UNLV @ Dec 24 19:00 :TSN+ 45
+- NCAA Football: New Mexico Bowl vs Wyoming vs. Tulane @ Dec 24 14:30 :TSN+ 36
+- NFL GameDay: Week 15 A @ Dec 24 13:30 :TSN+ 31
+- NFL GameDay: Week 15 B @ Dec 24 18:30 :TSN+ 42
+- NFL Thursday Night Football: Texans vs. Eagles @ Dec 24 20:15 :TSN+ 47
+- OverDrive @ Dec 24 16:00 :TSN+ 39
+- SC: April Plays of the Month @ Dec 25 02:00 :TSN+ 61
+- SC: August Plays of the Month @ Dec 25 04:00 :TSN+ 71
+- SC: CFL Games of the Year @ Dec 24 12:30 :TSN+ 27
+- SC: CFL Plays of the Year @ Dec 24 12:00 :TSN+ 24
+- SC: February Plays of the Month @ Dec 25 01:00 :TSN+ 56
+- SC: January Plays of the Month @ Dec 25 00:30 :TSN+ 54
+- SC: July Plays of the Month @ Dec 25 03:30 :TSN+ 69
+- SC: June Plays of the Month @ Dec 25 03:00 :TSN+ 66
+- SC: March Plays of the Month @ Dec 25 01:30 :TSN+ 59
+- SC: May Plays of the Month @ Dec 25 02:30 :TSN+ 64
+- SC: November Plays of the Month A @ Dec 24 12:30 :TSN+ 26
+- SC: October Plays of the Month @ Dec 25 05:00 :TSN+ 76
+- SC: September Plays of the Month @ Dec 25 04:30 :TSN+ 74
+- SC: Top Games of the Year A @ Dec 24 23:00 :TSN+ 49
+- SC: Top Games of the Year B @ Dec 25 01:00 :TSN+ 55
+- SC: Top Games of the Year C @ Dec 25 02:00 :TSN+ 60
+- SC: Top Games of the Year D @ Dec 25 03:00 :TSN+ 65
+- SC: Top Games of the Year E @ Dec 25 04:00 :TSN+ 70
+- SC: Top Games of the Year F @ Dec 25 05:00 :TSN+ 75
+- SC: Top Moments of the FIFA World Cup @ Dec 24 14:30 :TSN+ 35
+- SC: Top Plays of the Year A @ Dec 24 22:30 :TSN+ 48
+- SC: Top Plays of the Year B @ Dec 25 00:30 :TSN+ 52
+- SC: Top Plays of the Year C @ Dec 25 01:30 :TSN+ 58
+- SC: Top Plays of the Year D @ Dec 25 02:30 :TSN+ 62
+- SC: Top Plays of the Year E @ Dec 25 03:30 :TSN+ 68
+- SC: Top Plays of the Year F @ Dec 25 04:30 :TSN+ 72
+- SPORTSCENTRE A @ Dec 24 05:00 :TSN+ 02
+- SPORTSCENTRE C @ Dec 24 07:00 :TSN+ 07
+- SPORTSCENTRE D @ Dec 24 08:00 :TSN+ 10
+- SPORTSCENTRE E @ Dec 24 09:00 :TSN+ 13
+- SPORTSCENTRE F @ Dec 24 10:00 :TSN+ 16
+- SPORTSCENTRE G @ Dec 24 11:00 :TSN+ 19
+- SPORTSCENTRE H @ Dec 24 12:00 :TSN+ 25
+- SPORTSCENTRE I @ Dec 24 18:00 :TSN+ 40
+- Tangerine Raptors Basketball: Raptors vs. Grizzlies A @ Dec 24 03:00 :TSN+ 01
+- Tangerine Raptors Basketball: Raptors vs. Grizzlies B @ Dec 24 11:30 :TSN+ 21
+- TNF Tonight A @ Dec 24 19:00 :TSN+ 43
+- TNF Tonight B @ Dec 24 20:00 :TSN+ 46
+- TSN Raptors in 30: Raptors vs. Grizzlies A @ Dec 24 05:30 :TSN+ 03
+- TSN Raptors in 30: Raptors vs. Grizzlies B @ Dec 24 06:00 :TSN+ 05
+- TSN Raptors in 30: Raptors vs. Grizzlies C @ Dec 24 06:30 :TSN+ 06
+- TSN Raptors in 30: Raptors vs. Grizzlies D @ Dec 24 07:00 :TSN+ 08
+- TSN Raptors in 30: Raptors vs. Grizzlies E @ Dec 24 07:30 :TSN+ 09
+- TSN Raptors in 30: Raptors vs. Grizzlies F @ Dec 24 08:00 :TSN+ 11
+- TSN Raptors in 30: Raptors vs. Grizzlies G @ Dec 24 08:30 :TSN+ 12
+- TSN Raptors in 30: Raptors vs. Grizzlies H @ Dec 24 09:00 :TSN+ 14
+- TSN Raptors in 30: Raptors vs. Grizzlies I @ Dec 24 09:30 :TSN+ 15
+- TSN Raptors in 30: Raptors vs. Grizzlies J @ Dec 24 10:00 :TSN+ 17
+- TSN Raptors in 30: Raptors vs. Grizzlies K @ Dec 24 10:30 :TSN+ 18
+- TSN Raptors in 30: Raptors vs. Grizzlies L @ Dec 24 11:00 :TSN+ 20
 - TSN+ 04 :
 - TSN+ 130 :
+- Why We Love Sports A @ Dec 24 23:30 :TSN+ 51
+- Why We Love Sports B @ Dec 25 00:30 :TSN+ 53
 
 ### SE| SVENSK HOCKEY PPV (151)
 
@@ -14755,74 +14768,74 @@ The published file is a supplement. It contains only channels the provider guide
 - (US) (BTN+ 080) | Wrestling: Soldier Salute _ Session 4 _ 3rd Place Mat
 - (US) (BTN+ 081) | Wrestling: Soldier Salute _ Session 4 _ 5th Place Mat
 - (US) (BTN+ 082) | Wrestling: Soldier Salute _ Session 4 _ 3rd & 5th Place Mat
-- (US) (BTN+ 083) | (2098-12-31 08:00:01)
-- (US) (BTN+ 084) | (2098-12-31 08:00:02)
-- (US) (BTN+ 085) | (2098-12-31 08:00:03)
-- (US) (BTN+ 086) | (2098-12-31 08:00:04)
-- (US) (BTN+ 087) | (2098-12-31 08:00:05)
-- (US) (BTN+ 088) | (2098-12-31 08:00:06)
-- (US) (BTN+ 089) | (2098-12-31 08:00:07)
-- (US) (BTN+ 090) | (2098-12-31 08:00:08)
-- (US) (BTN+ 091) | (2098-12-31 08:00:09)
-- (US) (BTN+ 092) | (2098-12-31 08:00:10)
-- (US) (BTN+ 093) | (2098-12-31 08:00:11)
-- (US) (BTN+ 094) | (2098-12-31 08:00:12)
-- (US) (BTN+ 095) | (2098-12-31 08:00:13)
-- (US) (BTN+ 096) | (2098-12-31 08:00:14)
-- (US) (BTN+ 097) | (2098-12-31 08:00:15)
-- (US) (BTN+ 098) | (2098-12-31 08:00:16)
-- (US) (BTN+ 099) | (2098-12-31 08:00:17)
-- (US) (BTN+ 100) | (2098-12-31 08:00:18)
-- (US) (BTN+ 101) | (2098-12-31 08:00:19)
-- (US) (BTN+ 102) | (2098-12-31 08:00:20)
-- (US) (BTN+ 103) | (2098-12-31 08:00:21)
-- (US) (BTN+ 104) | (2098-12-31 08:00:22)
-- (US) (BTN+ 105) | (2098-12-31 08:00:23)
-- (US) (BTN+ 106) | (2098-12-31 08:00:24)
-- (US) (BTN+ 107) | (2098-12-31 08:00:25)
-- (US) (BTN+ 108) | (2098-12-31 08:00:26)
-- (US) (BTN+ 109) | (2098-12-31 08:00:27)
-- (US) (BTN+ 110) | (2098-12-31 08:00:28)
-- (US) (BTN+ 111) | (2098-12-31 08:00:29)
-- (US) (BTN+ 112) | (2098-12-31 08:00:30)
-- (US) (BTN+ 113) | (2098-12-31 08:00:31)
-- (US) (BTN+ 114) | (2098-12-31 08:00:32)
-- (US) (BTN+ 115) | (2098-12-31 08:00:33)
-- (US) (BTN+ 116) | (2098-12-31 08:00:34)
-- (US) (BTN+ 117) | (2098-12-31 08:00:35)
-- (US) (BTN+ 118) | (2098-12-31 08:00:36)
-- (US) (BTN+ 119) | (2098-12-31 08:00:37)
-- (US) (BTN+ 120) | (2098-12-31 08:00:38)
-- (US) (BTN+ 121) | (2098-12-31 08:00:39)
-- (US) (BTN+ 122) | (2098-12-31 08:00:40)
-- (US) (BTN+ 123) | (2098-12-31 08:00:41)
-- (US) (BTN+ 124) | (2098-12-31 08:00:42)
-- (US) (BTN+ 125) | (2098-12-31 08:00:43)
-- (US) (BTN+ 126) | (2098-12-31 08:00:44)
-- (US) (BTN+ 127) | (2098-12-31 08:00:45)
-- (US) (BTN+ 128) | (2098-12-31 08:00:46)
-- (US) (BTN+ 129) | (2098-12-31 08:00:47)
-- (US) (BTN+ 130) | (2098-12-31 08:00:48)
-- (US) (BTN+ 131) | (2098-12-31 08:00:49)
-- (US) (BTN+ 132) | (2098-12-31 08:00:50)
-- (US) (BTN+ 133) | (2098-12-31 08:00:51)
-- (US) (BTN+ 134) | (2098-12-31 08:00:52)
-- (US) (BTN+ 135) | (2098-12-31 08:00:53)
-- (US) (BTN+ 136) | (2098-12-31 08:00:54)
-- (US) (BTN+ 137) | (2098-12-31 08:00:55)
-- (US) (BTN+ 138) | (2098-12-31 08:00:56)
-- (US) (BTN+ 139) | (2098-12-31 08:00:57)
-- (US) (BTN+ 140) | (2098-12-31 08:00:58)
-- (US) (BTN+ 141) | (2098-12-31 08:00:59)
-- (US) (BTN+ 142) | (2098-12-31 08:01:00)
-- (US) (BTN+ 143) | (2098-12-31 08:01:01)
-- (US) (BTN+ 144) | (2098-12-31 08:01:02)
-- (US) (BTN+ 145) | (2098-12-31 08:01:03)
-- (US) (BTN+ 146) | (2098-12-31 08:01:04)
-- (US) (BTN+ 147) | (2098-12-31 08:01:05)
-- (US) (BTN+ 148) | (2098-12-31 08:01:06)
-- (US) (BTN+ 149) | (2098-12-31 08:01:07)
-- (US) (BTN+ 150) | (2098-12-31 08:01:08)
+- (US) (BTN+ 083) | Basketball (W): Maryland at Indiana (2027-01-05 18:50:00)
+- (US) (BTN+ 084) | Basketball (W): UCLA at Purdue (2027-01-05 18:50:05)
+- (US) (BTN+ 085) | Basketball (W): Rutgers at Iowa (2027-01-05 19:50:00)
+- (US) (BTN+ 086) | Basketball (W): Penn State at Minnesota (2027-01-05 19:50:05)
+- (US) (BTN+ 087) | Basketball (W): Wisconsin at Oregon (2027-01-05 21:50:00)
+- (US) (BTN+ 088) | (2098-12-31 08:00:01)
+- (US) (BTN+ 089) | (2098-12-31 08:00:02)
+- (US) (BTN+ 090) | (2098-12-31 08:00:03)
+- (US) (BTN+ 091) | (2098-12-31 08:00:04)
+- (US) (BTN+ 092) | (2098-12-31 08:00:05)
+- (US) (BTN+ 093) | (2098-12-31 08:00:06)
+- (US) (BTN+ 094) | (2098-12-31 08:00:07)
+- (US) (BTN+ 095) | (2098-12-31 08:00:08)
+- (US) (BTN+ 096) | (2098-12-31 08:00:09)
+- (US) (BTN+ 097) | (2098-12-31 08:00:10)
+- (US) (BTN+ 098) | (2098-12-31 08:00:11)
+- (US) (BTN+ 099) | (2098-12-31 08:00:12)
+- (US) (BTN+ 100) | (2098-12-31 08:00:13)
+- (US) (BTN+ 101) | (2098-12-31 08:00:14)
+- (US) (BTN+ 102) | (2098-12-31 08:00:15)
+- (US) (BTN+ 103) | (2098-12-31 08:00:16)
+- (US) (BTN+ 104) | (2098-12-31 08:00:17)
+- (US) (BTN+ 105) | (2098-12-31 08:00:18)
+- (US) (BTN+ 106) | (2098-12-31 08:00:19)
+- (US) (BTN+ 107) | (2098-12-31 08:00:20)
+- (US) (BTN+ 108) | (2098-12-31 08:00:21)
+- (US) (BTN+ 109) | (2098-12-31 08:00:22)
+- (US) (BTN+ 110) | (2098-12-31 08:00:23)
+- (US) (BTN+ 111) | (2098-12-31 08:00:24)
+- (US) (BTN+ 112) | (2098-12-31 08:00:25)
+- (US) (BTN+ 113) | (2098-12-31 08:00:26)
+- (US) (BTN+ 114) | (2098-12-31 08:00:27)
+- (US) (BTN+ 115) | (2098-12-31 08:00:28)
+- (US) (BTN+ 116) | (2098-12-31 08:00:29)
+- (US) (BTN+ 117) | (2098-12-31 08:00:30)
+- (US) (BTN+ 118) | (2098-12-31 08:00:31)
+- (US) (BTN+ 119) | (2098-12-31 08:00:32)
+- (US) (BTN+ 120) | (2098-12-31 08:00:33)
+- (US) (BTN+ 121) | (2098-12-31 08:00:34)
+- (US) (BTN+ 122) | (2098-12-31 08:00:35)
+- (US) (BTN+ 123) | (2098-12-31 08:00:36)
+- (US) (BTN+ 124) | (2098-12-31 08:00:37)
+- (US) (BTN+ 125) | (2098-12-31 08:00:38)
+- (US) (BTN+ 126) | (2098-12-31 08:00:39)
+- (US) (BTN+ 127) | (2098-12-31 08:00:40)
+- (US) (BTN+ 128) | (2098-12-31 08:00:41)
+- (US) (BTN+ 129) | (2098-12-31 08:00:42)
+- (US) (BTN+ 130) | (2098-12-31 08:00:43)
+- (US) (BTN+ 131) | (2098-12-31 08:00:44)
+- (US) (BTN+ 132) | (2098-12-31 08:00:45)
+- (US) (BTN+ 133) | (2098-12-31 08:00:46)
+- (US) (BTN+ 134) | (2098-12-31 08:00:47)
+- (US) (BTN+ 135) | (2098-12-31 08:00:48)
+- (US) (BTN+ 136) | (2098-12-31 08:00:49)
+- (US) (BTN+ 137) | (2098-12-31 08:00:50)
+- (US) (BTN+ 138) | (2098-12-31 08:00:51)
+- (US) (BTN+ 139) | (2098-12-31 08:00:52)
+- (US) (BTN+ 140) | (2098-12-31 08:00:53)
+- (US) (BTN+ 141) | (2098-12-31 08:00:54)
+- (US) (BTN+ 142) | (2098-12-31 08:00:55)
+- (US) (BTN+ 143) | (2098-12-31 08:00:56)
+- (US) (BTN+ 144) | (2098-12-31 08:00:57)
+- (US) (BTN+ 145) | (2098-12-31 08:00:58)
+- (US) (BTN+ 146) | (2098-12-31 08:00:59)
+- (US) (BTN+ 147) | (2098-12-31 08:01:00)
+- (US) (BTN+ 148) | (2098-12-31 08:01:01)
+- (US) (BTN+ 149) | (2098-12-31 08:01:02)
+- (US) (BTN+ 150) | (2098-12-31 08:01:03)
 
 ### MC| RADIO LIVE (150)
 
@@ -17225,6 +17238,130 @@ The published file is a supplement. It contains only channels the provider guide
 - C+:CHERIFLA
 - C+:GABON 1ERE HD
 
+### SE| PLAY+ PPV ⱽᴵᴾ (121)
+
+- #### PLAY+ PPV ⱽᴵᴾ ####
+- :TeliaPlay SE 03
+- :TeliaPlay SE 04
+- :TeliaPlay SE 05
+- :TeliaPlay SE 06
+- :TeliaPlay SE 07
+- :TeliaPlay SE 08
+- :TeliaPlay SE 09
+- :TeliaPlay SE 10
+- :TeliaPlay SE 100
+- :TeliaPlay SE 101
+- :TeliaPlay SE 102
+- :TeliaPlay SE 103
+- :TeliaPlay SE 104
+- :TeliaPlay SE 105
+- :TeliaPlay SE 106
+- :TeliaPlay SE 107
+- :TeliaPlay SE 108
+- :TeliaPlay SE 109
+- :TeliaPlay SE 11
+- :TeliaPlay SE 110
+- :TeliaPlay SE 111
+- :TeliaPlay SE 112
+- :TeliaPlay SE 113
+- :TeliaPlay SE 114
+- :TeliaPlay SE 115
+- :TeliaPlay SE 116
+- :TeliaPlay SE 117
+- :TeliaPlay SE 118
+- :TeliaPlay SE 119
+- :TeliaPlay SE 12
+- :TeliaPlay SE 120
+- :TeliaPlay SE 13
+- :TeliaPlay SE 14
+- :TeliaPlay SE 15
+- :TeliaPlay SE 16
+- :TeliaPlay SE 17
+- :TeliaPlay SE 18
+- :TeliaPlay SE 19
+- :TeliaPlay SE 20
+- :TeliaPlay SE 21
+- :TeliaPlay SE 22
+- :TeliaPlay SE 23
+- :TeliaPlay SE 24
+- :TeliaPlay SE 25
+- :TeliaPlay SE 26
+- :TeliaPlay SE 27
+- :TeliaPlay SE 28
+- :TeliaPlay SE 29
+- :TeliaPlay SE 30
+- :TeliaPlay SE 31
+- :TeliaPlay SE 32
+- :TeliaPlay SE 33
+- :TeliaPlay SE 34
+- :TeliaPlay SE 35
+- :TeliaPlay SE 36
+- :TeliaPlay SE 37
+- :TeliaPlay SE 38
+- :TeliaPlay SE 39
+- :TeliaPlay SE 40
+- :TeliaPlay SE 41
+- :TeliaPlay SE 42
+- :TeliaPlay SE 43
+- :TeliaPlay SE 44
+- :TeliaPlay SE 45
+- :TeliaPlay SE 46
+- :TeliaPlay SE 47
+- :TeliaPlay SE 48
+- :TeliaPlay SE 49
+- :TeliaPlay SE 50
+- :TeliaPlay SE 51
+- :TeliaPlay SE 52
+- :TeliaPlay SE 53
+- :TeliaPlay SE 54
+- :TeliaPlay SE 55
+- :TeliaPlay SE 56
+- :TeliaPlay SE 57
+- :TeliaPlay SE 58
+- :TeliaPlay SE 59
+- :TeliaPlay SE 60
+- :TeliaPlay SE 61
+- :TeliaPlay SE 62
+- :TeliaPlay SE 63
+- :TeliaPlay SE 64
+- :TeliaPlay SE 65
+- :TeliaPlay SE 66
+- :TeliaPlay SE 67
+- :TeliaPlay SE 68
+- :TeliaPlay SE 69
+- :TeliaPlay SE 70
+- :TeliaPlay SE 71
+- :TeliaPlay SE 72
+- :TeliaPlay SE 73
+- :TeliaPlay SE 74
+- :TeliaPlay SE 75
+- :TeliaPlay SE 76
+- :TeliaPlay SE 77
+- :TeliaPlay SE 78
+- :TeliaPlay SE 79
+- :TeliaPlay SE 80
+- :TeliaPlay SE 81
+- :TeliaPlay SE 82
+- :TeliaPlay SE 83
+- :TeliaPlay SE 84
+- :TeliaPlay SE 85
+- :TeliaPlay SE 86
+- :TeliaPlay SE 88
+- :TeliaPlay SE 89
+- :TeliaPlay SE 90
+- :TeliaPlay SE 91
+- :TeliaPlay SE 92
+- :TeliaPlay SE 93
+- :TeliaPlay SE 94
+- :TeliaPlay SE 95
+- :TeliaPlay SE 96
+- :TeliaPlay SE 97
+- :TeliaPlay SE 98
+- :TeliaPlay SE 99
+- San Diego State vs UNLV @ Dec 25 00:55 :TeliaPlay SE 02
+- TeliaPlay SE Event 87 Nordic:
+- Wyoming vs Tulane @ Dec 24 20:25 :TeliaPlay SE 01
+
 ### BG| BULGARIA ᴴᴰ/ᴿᴬᵂ (120)
 
 - BG: 24 KITCHEN
@@ -17347,129 +17484,6 @@ The published file is a supplement. It contains only channels the provider guide
 - BU: TELENEWS
 - BU: TRAVELXP
 - BU: VIAMEDIA TV
-
-### SE| PLAY+ PPV ⱽᴵᴾ (120)
-
-- #### PLAY+ PPV ⱽᴵᴾ ####
-- :TeliaPlay SE 100
-- :TeliaPlay SE 101
-- :TeliaPlay SE 102
-- :TeliaPlay SE 103
-- :TeliaPlay SE 104
-- :TeliaPlay SE 105
-- :TeliaPlay SE 106
-- :TeliaPlay SE 107
-- :TeliaPlay SE 108
-- :TeliaPlay SE 109
-- :TeliaPlay SE 110
-- :TeliaPlay SE 111
-- :TeliaPlay SE 112
-- :TeliaPlay SE 113
-- :TeliaPlay SE 114
-- :TeliaPlay SE 115
-- :TeliaPlay SE 116
-- :TeliaPlay SE 117
-- :TeliaPlay SE 118
-- :TeliaPlay SE 119
-- :TeliaPlay SE 120
-- :TeliaPlay SE 16
-- :TeliaPlay SE 17
-- :TeliaPlay SE 18
-- :TeliaPlay SE 19
-- :TeliaPlay SE 20
-- :TeliaPlay SE 21
-- :TeliaPlay SE 22
-- :TeliaPlay SE 23
-- :TeliaPlay SE 24
-- :TeliaPlay SE 25
-- :TeliaPlay SE 26
-- :TeliaPlay SE 27
-- :TeliaPlay SE 28
-- :TeliaPlay SE 29
-- :TeliaPlay SE 30
-- :TeliaPlay SE 31
-- :TeliaPlay SE 32
-- :TeliaPlay SE 33
-- :TeliaPlay SE 34
-- :TeliaPlay SE 35
-- :TeliaPlay SE 36
-- :TeliaPlay SE 37
-- :TeliaPlay SE 38
-- :TeliaPlay SE 39
-- :TeliaPlay SE 40
-- :TeliaPlay SE 41
-- :TeliaPlay SE 42
-- :TeliaPlay SE 43
-- :TeliaPlay SE 44
-- :TeliaPlay SE 45
-- :TeliaPlay SE 46
-- :TeliaPlay SE 47
-- :TeliaPlay SE 48
-- :TeliaPlay SE 49
-- :TeliaPlay SE 50
-- :TeliaPlay SE 51
-- :TeliaPlay SE 52
-- :TeliaPlay SE 53
-- :TeliaPlay SE 54
-- :TeliaPlay SE 55
-- :TeliaPlay SE 56
-- :TeliaPlay SE 57
-- :TeliaPlay SE 58
-- :TeliaPlay SE 59
-- :TeliaPlay SE 60
-- :TeliaPlay SE 61
-- :TeliaPlay SE 62
-- :TeliaPlay SE 63
-- :TeliaPlay SE 64
-- :TeliaPlay SE 65
-- :TeliaPlay SE 66
-- :TeliaPlay SE 67
-- :TeliaPlay SE 68
-- :TeliaPlay SE 69
-- :TeliaPlay SE 70
-- :TeliaPlay SE 71
-- :TeliaPlay SE 72
-- :TeliaPlay SE 73
-- :TeliaPlay SE 74
-- :TeliaPlay SE 75
-- :TeliaPlay SE 76
-- :TeliaPlay SE 77
-- :TeliaPlay SE 78
-- :TeliaPlay SE 79
-- :TeliaPlay SE 80
-- :TeliaPlay SE 81
-- :TeliaPlay SE 82
-- :TeliaPlay SE 83
-- :TeliaPlay SE 84
-- :TeliaPlay SE 85
-- :TeliaPlay SE 86
-- :TeliaPlay SE 88
-- :TeliaPlay SE 89
-- :TeliaPlay SE 90
-- :TeliaPlay SE 91
-- :TeliaPlay SE 92
-- :TeliaPlay SE 93
-- :TeliaPlay SE 94
-- :TeliaPlay SE 95
-- :TeliaPlay SE 96
-- :TeliaPlay SE 97
-- :TeliaPlay SE 98
-- :TeliaPlay SE 99
-- Bollnas @ Dec 23 19:00 :TeliaPlay SE 05
-- City of Palms Classic @ Dec 24 01:25 :TeliaPlay SE 12
-- Fan Club @ Dec 23 11:00 :TeliaPlay SE 01
-- FIS Alpine Ski: Slalom, ak 1 (H) @ Dec 23 17:35 :TeliaPlay SE 03
-- FIS Alpine Ski: Slalom, ak 2 (H) @ Dec 23 20:50 :TeliaPlay SE 10
-- Liberty vs New Mexico @ Dec 24 02:55 :TeliaPlay SE 13
-- Louisiana vs Jacksonville State @ Dec 23 19:55 :TeliaPlay SE 08
-- National League: ZSC Zurich vs EHC Biel vs Bienne @ Dec 23 19:40 :TeliaPlay SE
-- Premier League Show @ Dec 23 18:00 :TeliaPlay SE 04
-- TeliaPlay SE Event 87 Nordic:
-- Texas vs San Antonio vs Air Force @ Dec 23 23:25 :TeliaPlay SE 11
-- World Darts Championship vs Dag 13, 1:2 @ Dec 23 13:30 :TeliaPlay SE 02
-- World Darts Championship vs Dag 13, 2:2 @ Dec 23 20:00 :TeliaPlay SE 09
-- Wyoming vs Tulane @ Dec 24 20:25 :TeliaPlay SE 15
-- ZSC Lions vs EHC Biel vs Bienne @ Dec 23 19:40 :TeliaPlay SE 06
 
 ### IT| SPORT HD/4K (117)
 
@@ -19292,6 +19306,111 @@ The published file is a supplement. It contains only channels the provider guide
 - SR: ZELENA TV ZDRAVLJE ⱽᴵᴾ ᴿᴬᵂ
 - SR: ZVEZDA TV ⱽᴵᴾ ᴿᴬᵂ
 
+### SE| VIAPLAY PPV (102)
+
+- ####### VIAPLAY PPV #######
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 10
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 100
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 11
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 12
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 13
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 14
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 15
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 16
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 17
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 18
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 19
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 2
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 20
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 21
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 22
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 23
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 24
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 25
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 26
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 27
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 28
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 29
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 3
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 30
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 31
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 32
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 33
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 34
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 35
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 36
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 37
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 38
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 39
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 4
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 40
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 41
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 42
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 43
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 44
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 45
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 46
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 47
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 48
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 49
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 5
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 50
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 51
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 52
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 53
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 54
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 55
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 56
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 57
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 58
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 59
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 6
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 60
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 61
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 62
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 63
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 64
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 65
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 66
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 67
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 68
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 69
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 7
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 70
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 71
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 72
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 73
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 74
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 75
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 76
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 77
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 78
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 79
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 8
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 80
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 81
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 82
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 83
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 84
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 85
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 86
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 87
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 88
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 89
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 9
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 90
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 91
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 92
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 93
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 94
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 95
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 96
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 97
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 98
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 99
+- ENDED | NHL NHL ON THE FLY | Thu 24 Dec 12:00 CET (SE) | 8K EXCLUSIVE | SE:
+- SE: VIAPLAY FOTBOLLSLÖRDAG ᴴᴰ
+
 ### US| 24/7 CRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ (102)
 
 - ## 24/7 CRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ ##
@@ -19721,7 +19840,7 @@ The published file is a supplement. It contains only channels the provider guide
 - AU (STAN 06) | Tottenham Hotspur v Bournemouth Premier League Matchweek 17
 - AU (STAN 07) | Ipswich Town v Brentford Premier League Matchweek 17 2026/2027
 - AU (STAN 08) | Fulham v Brighton & Hove Albion Premier League Matchweek 17
-- AU (STAN 09) | Goal Rush • 27 Dec Premier League 2026/2027 (2026-12-27 01:50:50)
+- AU (STAN 09) | Goal Rush: Spurs v Bournemouth • 27 Dec Premier League 2026/2027
 - AU (STAN 10) | Bristol v Newcastle PREM Rugby Round 8 2026/27 (2026-12-27
 - AU (STAN 100) | Qualifying GT_ Hypercar & LMP2: Jerez Asian Le Mans Series
 - AU (STAN 11) | Hull City v Liverpool Premier League Matchweek 17 2026/2027
@@ -19817,106 +19936,106 @@ The published file is a supplement. It contains only channels the provider guide
 ### BR| FANATIZ PPV (101)
 
 - ##### FANATIZ PPV #####
-- (Fanatiz 001) | Valdivia vs Los Leones (2026-12-23 18:45:00)
-- (Fanatiz 002) | Los Leones vs Valdivia (2026-12-27 17:45:00)
-- (Fanatiz 003) | Marítimo vs Sporting Braga (2026-12-28 13:00:00)
-- (Fanatiz 004) | Porto vs Nacional (2026-12-28 15:45:00)
-- (Fanatiz 005) | Benfica vs Sporting CP (2026-12-29 15:45:00)
-- (Fanatiz 006) | Brest vs Olympique Marseille (2027-01-02 11:00:00)
-- (Fanatiz 007) | Toulouse vs Angers (2027-01-02 15:00:00)
-- (Fanatiz 008) | Lorient vs Auxerre (2027-01-02 15:00:05)
-- (Fanatiz 009) | Monaco vs Nice (2027-01-02 15:00:10)
-- (Fanatiz 010) | Troyes vs Rennes (2027-01-02 15:00:15)
-- (Fanatiz 011) | Sporting CP vs Santa Clara (2027-01-02 15:30:00)
-- (Fanatiz 012) | Le Mans vs Olympique Lyonnais (2027-01-03 09:00:00)
-- (Fanatiz 013) | Lille vs Strasbourg (2027-01-03 11:15:00)
-- (Fanatiz 014) | Paris FC vs Le Havre (2027-01-03 11:15:05)
-- (Fanatiz 015) | Gil Vicente vs Sporting Braga (2027-01-03 12:55:00)
-- (Fanatiz 016) | Lens vs Paris Saint_Germain (2027-01-03 14:45:00)
-- (Fanatiz 017) | Olympique Marseille vs Lille (2027-01-15 14:45:00)
-- (Fanatiz 018) | Angers vs Paris Saint_Germain (2027-01-16 11:15:00)
-- (Fanatiz 019) | Auxerre vs Troyes (2027-01-16 14:45:00)
-- (Fanatiz 020) | Rennes vs Lens (2027-01-16 14:45:05)
-- (Fanatiz 021) | Strasbourg vs Le Mans (2027-01-16 14:45:10)
-- (Fanatiz 022) | Nice vs Le Havre (2027-01-16 14:45:15)
-- (Fanatiz 023) | Paris FC vs Toulouse (2027-01-17 09:00:00)
-- (Fanatiz 024) | Monaco vs Brest (2027-01-17 11:15:00)
-- (Fanatiz 025) | Olympique Lyonnais vs Lorient (2027-01-17 14:45:00)
-- (Fanatiz 026) | Troyes vs Monaco (2027-01-22 14:45:00)
-- (Fanatiz 027) | Águilas Doradas vs Deportes Tolima (2027-01-22 19:00:00)
-- (Fanatiz 028) | Independiente Santa Fe vs Junior (2027-01-22 19:00:05)
-- (Fanatiz 029) | Deportivo Pasto vs Cúcuta Deportivo (2027-01-22 19:00:10)
-- (Fanatiz 030) | Alianza vs Independiente Medellín (2027-01-22 19:00:15)
-- (Fanatiz 031) | Once Caldas vs Millonarios (2027-01-22 19:00:20)
-- (Fanatiz 032) | Fortaleza vs Deportivo Cali (2027-01-22 19:00:25)
-- (Fanatiz 033) | América de Cali vs Deportivo Pereira (2027-01-22 19:00:30)
-- (Fanatiz 034) | Atlético Nacional vs Inter Bogotá (2027-01-22 19:00:35)
-- (Fanatiz 035) | Deportes Quindío vs Llaneros (2027-01-22 19:00:40)
-- (Fanatiz 036) | Lille vs Paris FC (2027-01-23 11:15:00)
-- (Fanatiz 037) | Toulouse vs Nice (2027-01-23 14:45:00)
-- (Fanatiz 038) | Le Mans vs Angers (2027-01-23 14:45:05)
-- (Fanatiz 039) | Lens vs Brest (2027-01-23 14:45:10)
-- (Fanatiz 040) | Paris Saint_Germain vs Auxerre (2027-01-23 14:45:15)
-- (Fanatiz 041) | Lanús vs San Lorenzo (2027-01-23 19:00:00)
-- (Fanatiz 042) | Huracán vs Banfield (2027-01-23 19:00:05)
-- (Fanatiz 043) | Tigre vs Vélez Sarsfield (2027-01-23 19:00:10)
-- (Fanatiz 044) | Sarmiento vs Atlético Tucumán (2027-01-23 19:00:15)
-- (Fanatiz 045) | Talleres de Córdoba vs Instituto (2027-01-23 19:00:20)
-- (Fanatiz 046) | Deportivo Riestra vs Rosario Central (2027-01-23 19:00:25)
-- (Fanatiz 047) | Unión vs Belgrano (2027-01-23 19:00:30)
-- (Fanatiz 048) | River Plate vs Gimnasia La Plata (2027-01-23 19:00:35)
-- (Fanatiz 049) | Central Córdoba SdE vs Defensa y Justicia (2027-01-23 19:00:40)
-- (Fanatiz 050) | Newell`s Old Boys vs Barracas Central (2027-01-23 19:00:45)
-- (Fanatiz 051) | Racing Club vs Godoy Cruz (2027-01-23 19:00:50)
-- (Fanatiz 052) | Estudiantes vs Boca Juniors (2027-01-23 19:00:55)
-- (Fanatiz 053) | Deportivo Madryn vs Independiente (2027-01-23 19:01:00)
-- (Fanatiz 054) | Argentinos Juniors vs Gimnasia Mendoza (2027-01-23 19:01:05)
-- (Fanatiz 055) | Independiente Rivadavia vs Platense (2027-01-23 19:01:10)
-- (Fanatiz 056) | Le Havre vs Rennes (2027-01-24 09:00:00)
-- (Fanatiz 057) | Lorient vs Olympique Marseille (2027-01-24 11:15:00)
-- (Fanatiz 058) | Strasbourg vs Olympique Lyonnais (2027-01-24 14:45:00)
-- (Fanatiz 059) | Vila Nova vs Flamengo (2027-01-26 19:00:00)
-- (Fanatiz 060) | Vitória vs Cruzeiro (2027-01-26 19:00:05)
-- (Fanatiz 061) | Atlético Mineiro vs Juventude (2027-01-26 19:00:10)
-- (Fanatiz 062) | Athletico Paranaense vs Santos (2027-01-26 19:00:15)
-- (Fanatiz 063) | Vasco da Gama vs Corinthians (2027-01-26 19:00:20)
-- (Fanatiz 064) | Palmeiras vs Fortaleza (2027-01-26 19:00:25)
-- (Fanatiz 065) | São Paulo vs Bahia (2027-01-26 19:00:30)
-- (Fanatiz 066) | Novorizontino vs Coritiba (2027-01-26 19:00:35)
-- (Fanatiz 067) | Fluminense vs Mirassol (2027-01-26 19:00:40)
-- (Fanatiz 068) | Grêmio vs RB Bragantino (2027-01-26 19:00:45)
-- (Fanatiz 069) | Brest vs Strasbourg (2027-01-29 14:45:00)
-- (Fanatiz 070) | Monaco vs Paris Saint_Germain (2027-01-30 11:15:00)
-- (Fanatiz 071) | Angers vs Le Havre (2027-01-30 14:45:00)
-- (Fanatiz 072) | Toulouse vs Lens (2027-01-30 14:45:05)
-- (Fanatiz 073) | Le Mans vs Nice (2027-01-30 14:45:10)
-- (Fanatiz 074) | Paris FC vs Auxerre (2027-01-30 14:45:15)
-- (Fanatiz 075) | Vélez Sarsfield vs Independiente Rivadavia (2027-01-30 19:00:00)
-- (Fanatiz 076) | Platense vs Deportivo Madryn (2027-01-30 19:00:05)
-- (Fanatiz 077) | Rosario Central vs Sarmiento (2027-01-30 19:00:10)
-- (Fanatiz 078) | Independiente vs Estudiantes (2027-01-30 19:00:15)
-- (Fanatiz 079) | Defensa y Justicia vs Newell`s Old Boys (2027-01-30 19:00:20)
-- (Fanatiz 080) | Barracas Central vs Lanús (2027-01-30 19:00:25)
-- (Fanatiz 081) | Instituto vs Huracán (2027-01-30 19:00:30)
-- (Fanatiz 082) | Atlético Tucumán vs Central Córdoba SdE (2027-01-30 19:00:35)
-- (Fanatiz 083) | Gimnasia La Plata vs Racing Club (2027-01-30 19:00:40)
-- (Fanatiz 084) | Boca Juniors vs Talleres de Córdoba (2027-01-30 19:00:45)
-- (Fanatiz 085) | Gimnasia Mendoza vs Tigre (2027-01-30 19:00:50)
-- (Fanatiz 086) | Godoy Cruz vs Argentinos Juniors (2027-01-30 19:00:55)
-- (Fanatiz 087) | Belgrano vs River Plate (2027-01-30 19:01:00)
-- (Fanatiz 088) | Banfield vs Deportivo Riestra (2027-01-30 19:01:05)
-- (Fanatiz 089) | San Lorenzo vs Unión (2027-01-30 19:01:10)
-- (Fanatiz 090) | Rennes vs Lorient (2027-01-31 09:00:00)
-- (Fanatiz 091) | Olympique Marseille vs Troyes (2027-01-31 11:15:00)
-- (Fanatiz 092) | Olympique Lyonnais vs Lille (2027-01-31 14:45:00)
-- (Fanatiz 093) | Flamengo vs Athletico Paranaense (2027-02-02 19:00:00)
-- (Fanatiz 094) | Juventude vs São Paulo (2027-02-02 19:00:05)
-- (Fanatiz 095) | RB Bragantino vs Vitória (2027-02-02 19:00:10)
-- (Fanatiz 096) | Cruzeiro vs Palmeiras (2027-02-02 19:00:15)
-- (Fanatiz 097) | Coritiba vs Vasco da Gama (2027-02-02 19:00:20)
-- (Fanatiz 098) | Mirassol vs Grêmio (2027-02-02 19:00:25)
-- (Fanatiz 099) | Bahia vs Novorizontino (2027-02-02 19:00:30)
-- (Fanatiz 100) | Fortaleza vs Vila Nova (2027-02-02 19:00:35)
+- (Fanatiz 001) | Los Leones vs Valdivia (2026-12-27 17:45:00)
+- (Fanatiz 002) | Marítimo vs Sporting Braga (2026-12-28 13:00:00)
+- (Fanatiz 003) | Porto vs Nacional (2026-12-28 15:45:00)
+- (Fanatiz 004) | Benfica vs Sporting CP (2026-12-29 15:45:00)
+- (Fanatiz 005) | Brest vs Olympique Marseille (2027-01-02 11:00:00)
+- (Fanatiz 006) | Toulouse vs Angers (2027-01-02 15:00:00)
+- (Fanatiz 007) | Monaco vs Nice (2027-01-02 15:00:05)
+- (Fanatiz 008) | Troyes vs Rennes (2027-01-02 15:00:10)
+- (Fanatiz 009) | Lorient vs Auxerre (2027-01-02 15:00:15)
+- (Fanatiz 010) | Sporting CP vs Santa Clara (2027-01-02 15:30:00)
+- (Fanatiz 011) | Le Mans vs Olympique Lyonnais (2027-01-03 09:00:00)
+- (Fanatiz 012) | Paris FC vs Le Havre (2027-01-03 11:15:00)
+- (Fanatiz 013) | Lille vs Strasbourg (2027-01-03 11:15:05)
+- (Fanatiz 014) | Gil Vicente vs Sporting Braga (2027-01-03 12:55:00)
+- (Fanatiz 015) | Lens vs Paris Saint_Germain (2027-01-03 14:45:00)
+- (Fanatiz 016) | Olympique Marseille vs Lille (2027-01-15 14:45:00)
+- (Fanatiz 017) | Angers vs Paris Saint_Germain (2027-01-16 11:15:00)
+- (Fanatiz 018) | Auxerre vs Troyes (2027-01-16 14:45:00)
+- (Fanatiz 019) | Strasbourg vs Le Mans (2027-01-16 14:45:05)
+- (Fanatiz 020) | Rennes vs Lens (2027-01-16 14:45:10)
+- (Fanatiz 021) | Nice vs Le Havre (2027-01-16 14:45:15)
+- (Fanatiz 022) | Paris FC vs Toulouse (2027-01-17 09:00:00)
+- (Fanatiz 023) | Monaco vs Brest (2027-01-17 11:15:00)
+- (Fanatiz 024) | Olympique Lyonnais vs Lorient (2027-01-17 14:45:00)
+- (Fanatiz 025) | Troyes vs Monaco (2027-01-22 14:45:00)
+- (Fanatiz 026) | Once Caldas vs Millonarios (2027-01-22 19:00:00)
+- (Fanatiz 027) | Deportivo Pasto vs Cúcuta Deportivo (2027-01-22 19:00:05)
+- (Fanatiz 028) | Águilas Doradas vs Deportes Tolima (2027-01-22 19:00:10)
+- (Fanatiz 029) | Fortaleza vs Deportivo Cali (2027-01-22 19:00:15)
+- (Fanatiz 030) | Alianza vs Independiente Medellín (2027-01-22 19:00:20)
+- (Fanatiz 031) | Independiente Santa Fe vs Junior (2027-01-22 19:00:25)
+- (Fanatiz 032) | América de Cali vs Deportivo Pereira (2027-01-22 19:00:30)
+- (Fanatiz 033) | Atlético Nacional vs Inter Bogotá (2027-01-22 19:00:35)
+- (Fanatiz 034) | Deportes Quindío vs Llaneros (2027-01-22 19:00:40)
+- (Fanatiz 035) | Lille vs Paris FC (2027-01-23 11:15:00)
+- (Fanatiz 036) | Lens vs Brest (2027-01-23 14:45:00)
+- (Fanatiz 037) | Le Mans vs Angers (2027-01-23 14:45:05)
+- (Fanatiz 038) | Paris Saint_Germain vs Auxerre (2027-01-23 14:45:10)
+- (Fanatiz 039) | Toulouse vs Nice (2027-01-23 14:45:15)
+- (Fanatiz 040) | Huracán vs Banfield (2027-01-23 19:00:00)
+- (Fanatiz 041) | Talleres de Córdoba vs Instituto (2027-01-23 19:00:05)
+- (Fanatiz 042) | Sarmiento vs Atlético Tucumán (2027-01-23 19:00:10)
+- (Fanatiz 043) | Lanús vs San Lorenzo (2027-01-23 19:00:15)
+- (Fanatiz 044) | Deportivo Riestra vs Rosario Central (2027-01-23 19:00:20)
+- (Fanatiz 045) | Argentinos Juniors vs Gimnasia Mendoza (2027-01-23 19:00:25)
+- (Fanatiz 046) | Estudiantes vs Boca Juniors (2027-01-23 19:00:30)
+- (Fanatiz 047) | Unión vs Belgrano (2027-01-23 19:00:35)
+- (Fanatiz 048) | River Plate vs Gimnasia La Plata (2027-01-23 19:00:40)
+- (Fanatiz 049) | Racing Club vs Godoy Cruz (2027-01-23 19:00:45)
+- (Fanatiz 050) | Central Córdoba SdE vs Defensa y Justicia (2027-01-23 19:00:50)
+- (Fanatiz 051) | Deportivo Madryn vs Independiente (2027-01-23 19:00:55)
+- (Fanatiz 052) | Independiente Rivadavia vs Platense (2027-01-23 19:01:00)
+- (Fanatiz 053) | Newell`s Old Boys vs Barracas Central (2027-01-23 19:01:05)
+- (Fanatiz 054) | Tigre vs Vélez Sarsfield (2027-01-23 19:01:10)
+- (Fanatiz 055) | Le Havre vs Rennes (2027-01-24 09:00:00)
+- (Fanatiz 056) | Lorient vs Olympique Marseille (2027-01-24 11:15:00)
+- (Fanatiz 057) | Strasbourg vs Olympique Lyonnais (2027-01-24 14:45:00)
+- (Fanatiz 058) | Vitória vs Cruzeiro (2027-01-26 19:00:00)
+- (Fanatiz 059) | Vila Nova vs Flamengo (2027-01-26 19:00:05)
+- (Fanatiz 060) | Athletico Paranaense vs Santos (2027-01-26 19:00:10)
+- (Fanatiz 061) | Grêmio vs RB Bragantino (2027-01-26 19:00:15)
+- (Fanatiz 062) | Atlético Mineiro vs Juventude (2027-01-26 19:00:20)
+- (Fanatiz 063) | Fluminense vs Mirassol (2027-01-26 19:00:25)
+- (Fanatiz 064) | Vasco da Gama vs Corinthians (2027-01-26 19:00:30)
+- (Fanatiz 065) | Palmeiras vs Fortaleza (2027-01-26 19:00:35)
+- (Fanatiz 066) | Novorizontino vs Coritiba (2027-01-26 19:00:40)
+- (Fanatiz 067) | São Paulo vs Bahia (2027-01-26 19:00:45)
+- (Fanatiz 068) | Brest vs Strasbourg (2027-01-29 14:45:00)
+- (Fanatiz 069) | Monaco vs Paris Saint_Germain (2027-01-30 11:15:00)
+- (Fanatiz 070) | Angers vs Le Havre (2027-01-30 14:45:00)
+- (Fanatiz 071) | Toulouse vs Lens (2027-01-30 14:45:05)
+- (Fanatiz 072) | Paris FC vs Auxerre (2027-01-30 14:45:10)
+- (Fanatiz 073) | Le Mans vs Nice (2027-01-30 14:45:15)
+- (Fanatiz 074) | Independiente vs Estudiantes (2027-01-30 19:00:00)
+- (Fanatiz 075) | Boca Juniors vs Talleres de Córdoba (2027-01-30 19:00:05)
+- (Fanatiz 076) | Godoy Cruz vs Argentinos Juniors (2027-01-30 19:00:10)
+- (Fanatiz 077) | Instituto vs Huracán (2027-01-30 19:00:15)
+- (Fanatiz 078) | San Lorenzo vs Unión (2027-01-30 19:00:20)
+- (Fanatiz 079) | Platense vs Deportivo Madryn (2027-01-30 19:00:25)
+- (Fanatiz 080) | Belgrano vs River Plate (2027-01-30 19:00:30)
+- (Fanatiz 081) | Atlético Tucumán vs Central Córdoba SdE (2027-01-30 19:00:35)
+- (Fanatiz 082) | Vélez Sarsfield vs Independiente Rivadavia (2027-01-30 19:00:40)
+- (Fanatiz 083) | Banfield vs Deportivo Riestra (2027-01-30 19:00:45)
+- (Fanatiz 084) | Gimnasia La Plata vs Racing Club (2027-01-30 19:00:50)
+- (Fanatiz 085) | Barracas Central vs Lanús (2027-01-30 19:00:55)
+- (Fanatiz 086) | Rosario Central vs Sarmiento (2027-01-30 19:01:00)
+- (Fanatiz 087) | Defensa y Justicia vs Newell`s Old Boys (2027-01-30 19:01:05)
+- (Fanatiz 088) | Gimnasia Mendoza vs Tigre (2027-01-30 19:01:10)
+- (Fanatiz 089) | Rennes vs Lorient (2027-01-31 09:00:00)
+- (Fanatiz 090) | Olympique Marseille vs Troyes (2027-01-31 11:15:00)
+- (Fanatiz 091) | Olympique Lyonnais vs Lille (2027-01-31 14:45:00)
+- (Fanatiz 092) | Flamengo vs Athletico Paranaense (2027-02-02 19:00:00)
+- (Fanatiz 093) | RB Bragantino vs Vitória (2027-02-02 19:00:05)
+- (Fanatiz 094) | Juventude vs São Paulo (2027-02-02 19:00:10)
+- (Fanatiz 095) | Mirassol vs Grêmio (2027-02-02 19:00:15)
+- (Fanatiz 096) | Cruzeiro vs Palmeiras (2027-02-02 19:00:20)
+- (Fanatiz 097) | Coritiba vs Vasco da Gama (2027-02-02 19:00:25)
+- (Fanatiz 098) | Bahia vs Novorizontino (2027-02-02 19:00:30)
+- (Fanatiz 099) | Fortaleza vs Vila Nova (2027-02-02 19:00:35)
+- (Fanatiz 100) | Santos vs Atlético Mineiro (2027-02-02 19:00:40)
 
 ### CA| VICTORY+ PPV (101)
 
@@ -20129,6 +20248,7 @@ The published file is a supplement. It contains only channels the provider guide
 ### DE| DISCOVERY+ PPV (101)
 
 - ###### DISCOVERY+ PPV ######
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DPLUS PPV 1
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DPLUS PPV 10
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DPLUS PPV 100
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DPLUS PPV 11
@@ -20140,6 +20260,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DPLUS PPV 17
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DPLUS PPV 18
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DPLUS PPV 19
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DPLUS PPV 2
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DPLUS PPV 20
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DPLUS PPV 21
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DPLUS PPV 22
@@ -20150,6 +20271,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DPLUS PPV 27
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DPLUS PPV 28
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DPLUS PPV 29
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DPLUS PPV 3
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DPLUS PPV 30
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DPLUS PPV 31
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DPLUS PPV 32
@@ -20160,6 +20282,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DPLUS PPV 37
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DPLUS PPV 38
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DPLUS PPV 39
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DPLUS PPV 4
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DPLUS PPV 40
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DPLUS PPV 41
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DPLUS PPV 42
@@ -20225,10 +20348,6 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DPLUS PPV 97
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DPLUS PPV 98
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DPLUS PPV 99
-- ENDED | LOENHOUT | FRAUEN ELITE | Wed 23 Dec 13:42 CET (DE) | 8K EXCLUSIVE |
-- ENDED | LOENHOUT | MÄNNER ELITE | Wed 23 Dec 14:57 CET (DE) | 8K EXCLUSIVE |
-- LIVE | MADONNA DI CAMPIGLIO | SLALOM | 1. LAUF | Wed 23 Dec 17:30 CET (DE) | 8K
-- NEXT | MADONNA DI CAMPIGLIO | SLALOM | 2. LAUF | Wed 23 Dec 20:30 CET (DE) | 8K
 
 ### DE| LEAGUES FOOTBALL PPV (101)
 
@@ -20453,6 +20572,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: MAX PPV 17
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: MAX PPV 18
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: MAX PPV 19
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: MAX PPV 2
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: MAX PPV 20
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: MAX PPV 21
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: MAX PPV 22
@@ -20540,7 +20660,6 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: MAX PPV 97
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: MAX PPV 98
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: MAX PPV 99
-- ENDED | TROFEE VELDRIJDEN | MÆND | Wed 23 Dec 14:57 CET (DK) | 8K EXCLUSIVE |
 
 ### DK| MAX PPV ⱽᴵᴾ (101)
 
@@ -20649,17 +20768,22 @@ The published file is a supplement. It contains only channels the provider guide
 ### DK| SOCCER PPV (101)
 
 - ####### SOCCER PPV #######
-- End | Dec 23 - PTT Loughborough | all | 23-12-2026 | 10:00 (GMT) | 8K EXCLUSIVE
-- End | Mavericks vs. Warriors | all | 23-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
-- End | Pistons vs. Thunder | all | 23-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | DK:
-- End | Raptors vs. Wizards | all | 23-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | DK:
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 10
+- End | Bulls vs. Heat | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | DK:
+- End | Cavaliers vs. Wizards | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
+- End | Hornets vs. Magic | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | DK:
+- End | Jazz vs. Knicks | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | DK:
+- End | Mavericks vs. Kings | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | DK:
+- End | Nuggets vs. Lakers | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | DK:
+- End | Pacers vs. Suns | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | DK:
+- End | Pistons vs. Hawks | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | DK:
+- End | Raptors vs. Grizzlies | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
+- End | Rockets vs. 76ers | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | DK:
+- End | Spurs vs. Nets | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | DK:
+- End | Thunder vs. Pelicans | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
+- End | Timberwolves vs. Bucks | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
+- End | Trail Blazers vs. Celtics | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE
+- End | Warriors vs. Clippers | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 100
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 11
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 12
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 13
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 14
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 15
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 16
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 17
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 18
@@ -20694,7 +20818,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 47
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 48
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 49
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 5
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 50
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 51
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 52
@@ -20705,7 +20828,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 57
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 58
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 59
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 6
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 60
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 61
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 62
@@ -20716,7 +20838,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 67
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 68
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 69
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 7
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 70
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 71
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 72
@@ -20727,7 +20848,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 77
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 78
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 79
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 8
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 80
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 81
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 82
@@ -20738,7 +20858,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 87
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 88
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 89
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 9
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 90
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 91
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 92
@@ -20749,6 +20868,110 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 97
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 98
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DK: SOCCER PPV 99
+
+### DK| VIAPLAY PPV (101)
+
+- ####### VIAPLAY PPV #######
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 10
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 100
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 11
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 12
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 13
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 14
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 15
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 16
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 17
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 18
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 19
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 2
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 20
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 21
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 22
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 23
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 24
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 25
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 26
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 27
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 28
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 29
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 3
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 30
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 31
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 32
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 33
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 34
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 35
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 36
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 37
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 38
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 39
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 4
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 40
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 41
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 42
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 43
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 44
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 45
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 46
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 47
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 48
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 49
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 5
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 50
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 51
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 52
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 53
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 54
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 55
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 56
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 57
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 58
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 59
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 6
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 60
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 61
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 62
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 63
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 64
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 65
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 66
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 67
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 68
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 69
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 7
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 70
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 71
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 72
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 73
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 74
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 75
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 76
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 77
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 78
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 79
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 8
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 80
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 81
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 82
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 83
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 84
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 85
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 86
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 87
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 88
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 89
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 9
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 90
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 91
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 92
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 93
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 94
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 95
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 96
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 97
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 98
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 99
+- ENDED | NHL NHL ON THE FLY | Thu 24 Dec 12:00 CET (DK) | 8K EXCLUSIVE | DK:
 
 ### ES| DAZN PPV (101)
 
@@ -20857,6 +21080,7 @@ The published file is a supplement. It contains only channels the provider guide
 ### ES| MAX PPV (101)
 
 - ####### MAX PPV #######
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: MAX PPV 1
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: MAX PPV 10
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: MAX PPV 100
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: MAX PPV 11
@@ -20868,6 +21092,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: MAX PPV 17
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: MAX PPV 18
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: MAX PPV 19
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: MAX PPV 2
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: MAX PPV 20
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: MAX PPV 21
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: MAX PPV 22
@@ -20878,6 +21103,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: MAX PPV 27
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: MAX PPV 28
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: MAX PPV 29
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: MAX PPV 3
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: MAX PPV 30
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: MAX PPV 31
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: MAX PPV 32
@@ -20888,6 +21114,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: MAX PPV 37
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: MAX PPV 38
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: MAX PPV 39
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: MAX PPV 4
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: MAX PPV 40
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: MAX PPV 41
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: MAX PPV 42
@@ -20898,6 +21125,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: MAX PPV 47
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: MAX PPV 48
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: MAX PPV 49
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: MAX PPV 5
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: MAX PPV 50
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: MAX PPV 51
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: MAX PPV 52
@@ -20952,11 +21180,6 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: MAX PPV 97
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: MAX PPV 98
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: MAX PPV 99
-- ENDED | X2O TROFEE | LOENHOUT | FEMENINO | Wed 23 Dec 13:42 CET (ES) | 8K
-- ENDED | X2O TROFEE | LOENHOUT | MASCULINO | Wed 23 Dec 14:57 CET (ES) | 8K
-- LIVE | COPA DEL MUNDO | MADONNA DI CAMPIGLIO | ESLALON | MASCULINO | 1ª MANGA |
-- NEXT | COPA DEL MUNDO | MADONNA DI CAMPIGLIO | ESLALON | MASCULINO | 2ª MANGA |
-- NEXT | IRUDEK BIDASOA IRÚN - RECOLETAS SALUD ATLÉTICO VALLADOLID | LIGA NEXUS
 
 ### ES| MAX PPV ⱽᴵᴾ (101)
 
@@ -21270,10 +21493,115 @@ The published file is a supplement. It contains only channels the provider guide
 - (MX) (VIX 98) | (2098-12-31 08:04:19)
 - (MX) (VIX 99) | (2098-12-31 08:04:22)
 
+### FI| VIAPLAY PPV (101)
+
+- ####### VIAPLAY PPV #######
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 10
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 100
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 11
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 12
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 13
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 14
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 15
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 16
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 17
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 18
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 19
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 2
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 20
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 21
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 22
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 23
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 24
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 25
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 26
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 27
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 28
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 29
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 3
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 30
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 31
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 32
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 33
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 34
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 35
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 36
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 37
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 38
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 39
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 4
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 40
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 41
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 42
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 43
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 44
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 45
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 46
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 47
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 48
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 49
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 5
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 50
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 51
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 52
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 53
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 54
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 55
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 56
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 57
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 58
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 59
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 6
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 60
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 61
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 62
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 63
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 64
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 65
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 66
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 67
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 68
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 69
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 7
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 70
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 71
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 72
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 73
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 74
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 75
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 76
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 77
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 78
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 79
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 8
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 80
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 81
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 82
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 83
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 84
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 85
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 86
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 87
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 88
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 89
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 9
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 90
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 91
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 92
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 93
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 94
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 95
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 96
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 97
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 98
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 99
+- ENDED | NHL NHL ON THE FLY | Thu 24 Dec 13:00 EET (FI) | 8K EXCLUSIVE | FI:
+
 ### FR| MAX PPV (101)
 
 - ####### MAX PPV #######
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | FR: MAX PPV 100
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FR: MAX PPV 20
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | FR: MAX PPV 21
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | FR: MAX PPV 22
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | FR: MAX PPV 23
@@ -21353,8 +21681,6 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | FR: MAX PPV 97
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | FR: MAX PPV 98
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | FR: MAX PPV 99
-- ENDED | X2O BADKAMERS TROFEE | LOENHOUT | Wed 23 Dec 14:57 CET (FR) | 8K
-- LIVE | MADONNA DI CAMPIGLIO | MEN'S SLALOM | Wed 23 Dec 17:29 CET (FR) | 8K
 - NEXT | BORMIO | MEN'S DOWNHILL | Mon 28 Dec 11:15 CET (FR) | 8K EXCLUSIVE | FR:
 - NEXT | BORMIO | MEN'S SUPER-G | Tue 29 Dec 11:15 CET (FR) | 8K EXCLUSIVE | FR:
 - NEXT | CHALET CLUB | PART 1 | Sat 02 Jan 09:30 CET (FR) | 8K EXCLUSIVE | FR:
@@ -21362,8 +21688,9 @@ The published file is a supplement. It contains only channels the provider guide
 - NEXT | FOUR HILLS | EVENT 1 | Tue 29 Dec 16:00 CET (FR) | 8K EXCLUSIVE | FR:
 - NEXT | FOUR HILLS | EVENT 2 | Fri 01 Jan 16:00 CET (FR) | 8K EXCLUSIVE | FR:
 - NEXT | FOUR HILLS | EVENT 2 | Thu 31 Dec 12:10 CET (FR) | 8K EXCLUSIVE | FR:
-- NEXT | GOSAU | WOMEN'S GIANT SLALOM | Mon 28 Dec 10:00 CET (FR) | 8K EXCLUSIVE
+- NEXT | GOSAU | WOMEN'S GIANT SLALOM | Mon 28 Dec 09:45 CET (FR) | 8K EXCLUSIVE
 - NEXT | GOSAU | WOMEN'S SLALOM | Tue 29 Dec 10:00 CET (FR) | 8K EXCLUSIVE | FR:
+- NEXT | KRANJSKA GORA | MEN'S GIANT SLALOM | Sat 02 Jan 09:45 CET (FR) | 8K
 - NEXT | LES ROUSSES | CLASSIC SPRINT | Fri 01 Jan 11:40 CET (FR) | 8K EXCLUSIVE
 - NEXT | OBERSTDORF | WOMEN'S COMPETITION, HS 137 | Mon 28 Dec 15:00 CET (FR) |
 - NEXT | OBERSTDORF | WOMEN'S QUALIFYING ROUND, HS 137 | Mon 28 Dec 13:25 CET
@@ -21371,7 +21698,7 @@ The published file is a supplement. It contains only channels the provider guide
 - NEXT | SUPERPRESTIGE | HEUSDEN ZOLDER | Fri 25 Dec 13:37 CET (FR) | 8K
 - NEXT | WORLD CUP | BESANÇON | Tue 29 Dec 13:30 CET (FR) | 8K EXCLUSIVE | FR:
 - NEXT | WORLD CUP | GAVERE | Sat 26 Dec 13:30 CET (FR) | 8K EXCLUSIVE | FR: MAX
-- NEXT | WORLD CUP | NAMUR | Sun 27 Dec 13:35 CET (FR) | 8K EXCLUSIVE | FR: MAX
+- NEXT | WORLD CUP | NAMUR | Sun 27 Dec 13:30 CET (FR) | 8K EXCLUSIVE | FR: MAX
 - NEXT | X2O BADKAMERS TROFEE | BAAL | Fri 01 Jan 13:42 CET (FR) | 8K EXCLUSIVE |
 
 ### MX| DAZN PPV (101)
@@ -21597,6 +21924,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | NL: MAX PPV 17
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | NL: MAX PPV 18
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | NL: MAX PPV 19
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NL: MAX PPV 2
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | NL: MAX PPV 20
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | NL: MAX PPV 21
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | NL: MAX PPV 22
@@ -21683,7 +22011,6 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | NL: MAX PPV 97
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | NL: MAX PPV 98
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | NL: MAX PPV 99
-- LIVE | MADONNA DI CAMPIGLIO | MEN'S SLALOM | Wed 23 Dec 17:30 CET (NL) | 8K
 - NL: MAX PPV 76 - NO EVENT STREAMING -
 
 ### NL| MAX PPV ⱽᴵᴾ (101)
@@ -21793,22 +22120,22 @@ The published file is a supplement. It contains only channels the provider guide
 ### NL| SOCCER PPV (101)
 
 - ####### SOCCER PPV #######
-- End | Mavericks vs. Warriors | all | 23-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
-- End | Pistons vs. Thunder | all | 23-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | NL:
-- End | Raptors vs. Wizards | all | 23-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | NL:
-- End | Trofee Veldrijden | Loenhout Mannen | all | 23-12-2026 | 00:00 (GMT) | 8K
-- End | Trofee Veldrijden | Loenhout Vrouwen | all | 23-12-2026 | 00:00 (GMT) |
-- End | Veldrijden: Trofee Veldrijden: Loenhout | all | 23-12-2026 | 00:00 (GMT)
-- Live | Dag 13: Tweede Ronde | all | 8K EXCLUSIVE | NL: SOCCER PPV 10
-- Next | Alpineskiën: Madonna di Campiglio: Slalom | Run 1 | all | 23-12-2026 |
-- Next | Alpineskiën: Madonna di Campiglio: Slalom | Run 2 | all | 23-12-2026 |
-- Next | Dag 13: Tweede Ronde | all | 23-12-2026 | 20:00 (GMT) | 8K EXCLUSIVE |
-- Next | Madonna di Campiglio | Slalom | Run 1 World Cup | Mannen | all |
-- Next | Madonna di Campiglio | Slalom | Run 2 World Cup | Mannen | all |
+- End | Bulls vs. Heat | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | NL:
+- End | Cavaliers vs. Wizards | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
+- End | Hornets vs. Magic | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | NL:
+- End | Jazz vs. Knicks | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | NL:
+- End | Mavericks vs. Kings | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | NL:
+- End | Nuggets vs. Lakers | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | NL:
+- End | Pacers vs. Suns | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | NL:
+- End | Pistons vs. Hawks | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | NL:
+- End | Raptors vs. Grizzlies | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
+- End | Rockets vs. 76ers | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | NL:
+- End | Spurs vs. Nets | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | NL:
+- End | Thunder vs. Pelicans | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
+- End | Timberwolves vs. Bucks | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
+- End | Trail Blazers vs. Celtics | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE
+- End | Warriors vs. Clippers | all | 24-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE |
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: SOCCER PPV 100
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: SOCCER PPV 13
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: SOCCER PPV 14
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: SOCCER PPV 15
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: SOCCER PPV 16
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: SOCCER PPV 17
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: SOCCER PPV 18
@@ -21920,6 +22247,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 27
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 28
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 29
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 3
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 30
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 31
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 32
@@ -21930,6 +22258,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 37
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 38
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 39
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 4
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 40
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 41
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 42
@@ -21995,12 +22324,11 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 97
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 98
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | PL: MAX PPV 99
-- LIVE | MADONNA DI CAMPIGLIO | SLALOM MĘŻCZYZN, 1. PRZEJAZD | Wed 23 Dec 17:29
-- NEXT | MADONNA DI CAMPIGLIO | SLALOM MĘŻCZYZN, 2. PRZEJAZD | Wed 23 Dec 20:30
 
 ### SE| INNEBANDY PLAY PPV (101)
 
 - #### INNEBANDY PLAY PPV ####
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: INNEBANDY PLAY PPV 1
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: INNEBANDY PLAY PPV 10
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: INNEBANDY PLAY PPV 100
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: INNEBANDY PLAY PPV 11
@@ -22100,11 +22428,11 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: INNEBANDY PLAY PPV 97
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: INNEBANDY PLAY PPV 98
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: INNEBANDY PLAY PPV 99
-- ENDED | MALMHAUG IBF DAMER DIV 3 - HÄLJARPS SK DAM | Tue 22 Dec 19:25 CET (SE)
 
 ### SE| MAX PPV (101)
 
 - ####### MAX PPV #######
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: MAX PPV 1
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: MAX PPV 10
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: MAX PPV 100
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: MAX PPV 11
@@ -22204,7 +22532,6 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: MAX PPV 97
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: MAX PPV 98
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: MAX PPV 99
-- ENDED | X2O BADKAMERS TROFEE | LOENHOUT | Wed 23 Dec 14:57 CET (SE) | 8K
 
 ### SE| MAX PPV ⱽᴵᴾ (101)
 
@@ -22313,6 +22640,7 @@ The published file is a supplement. It contains only channels the provider guide
 ### SE| PLAY+ PPV (101)
 
 - ####### PLAY+ PPV #######
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 1
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 10
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 100
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 11
@@ -22324,6 +22652,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 17
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 18
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 19
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 2
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 20
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 21
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 22
@@ -22334,6 +22663,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 27
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 28
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 29
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 3
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 30
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 31
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 32
@@ -22344,6 +22674,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 37
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 38
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 39
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 4
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 40
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 41
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 42
@@ -22354,6 +22685,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 47
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 48
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 49
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 5
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 50
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 51
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 52
@@ -22364,6 +22696,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 57
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 58
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 59
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 6
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 60
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 61
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 62
@@ -22374,6 +22707,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 67
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 68
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 69
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 7
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 70
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 71
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 72
@@ -22384,6 +22718,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 77
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 78
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 79
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 8
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 80
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 81
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 82
@@ -22394,6 +22729,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 87
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 88
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 89
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 9
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 90
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 91
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 92
@@ -22404,119 +22740,6 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 97
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 98
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: PLAY+ PPV 99
-- ENDED | FAN CLUB | Wed 23 Dec 11:00 CET (SE) | 8K EXCLUSIVE | SE: PLAY+ PPV 1
-- ENDED | WORLD DARTS CHAMPIONSHIP - DAG 13, 1:2 | Wed 23 Dec 13:30 CET (SE) | 8K
-- NEXT | BOLLNÄS | Wed 23 Dec 19:00 CET (SE) | 8K EXCLUSIVE | SE: PLAY+ PPV 5
-- NEXT | FIS ALPINE SKI: SLALOM, ÅK 1 (H) | Wed 23 Dec 17:35 CET (SE) | 8K
-- NEXT | FIS ALPINE SKI: SLALOM, ÅK 2 (H) | Wed 23 Dec 20:50 CET (SE) | 8K
-- NEXT | NATIONAL LEAGUE: ZSC ZURICH - EHC BIEL-BIENNE | Wed 23 Dec 19:40 CET
-- NEXT | PREMIER LEAGUE SHOW | Wed 23 Dec 18:00 CET (SE) | 8K EXCLUSIVE | SE:
-- NEXT | WORLD DARTS CHAMPIONSHIP - DAG 13, 2:2 | Wed 23 Dec 20:00 CET (SE) | 8K
-- NEXT | ZSC LIONS - EHC BIEL-BIENNE | Wed 23 Dec 19:40 CET (SE) | 8K EXCLUSIVE |
-
-### SE| VIAPLAY PPV (101)
-
-- ####### VIAPLAY PPV #######
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 10
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 100
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 11
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 12
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 13
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 14
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 15
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 16
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 17
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 18
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 19
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 20
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 21
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 22
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 23
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 24
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 25
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 26
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 27
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 28
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 29
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 30
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 31
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 32
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 33
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 34
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 35
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 36
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 37
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 38
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 39
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 40
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 41
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 42
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 43
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 44
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 45
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 46
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 47
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 48
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 49
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 50
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 51
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 52
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 53
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 54
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 55
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 56
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 57
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 58
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 59
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 60
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 61
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 62
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 63
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 64
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 65
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 66
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 67
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 68
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 69
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 70
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 71
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 72
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 73
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 74
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 75
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 76
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 77
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 78
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 79
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 8
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 80
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 81
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 82
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 83
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 84
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 85
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 86
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 87
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 88
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 89
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 9
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 90
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 91
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 92
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 93
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 94
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 95
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 96
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 97
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 98
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: VIAPLAY PPV 99
-- ENDED | NHL NHL ON THE FLY | Wed 23 Dec 12:00 CET (SE) | 8K EXCLUSIVE | SE:
-- LIVE | PDC DART WORLD DARTS CHAMPIONSHIP | Wed 23 Dec 13:30 CET (SE) | 8K
-- NEXT | BUNDESLIGA MELSUNGEN - RHEIN-NECKAR LÖWEN | Wed 23 Dec 19:55 CET (SE) |
-- NEXT | PDC DART WORLD DARTS CHAMPIONSHIP (ENG) | Wed 23 Dec 20:00 CET (SE) | 8K
-- NEXT | PDC DART WORLD DARTS CHAMPIONSHIP (SVE) | Wed 23 Dec 20:00 CET (SE) | 8K
-- NEXT | VIAPLAY VINTER ALPINT (H) SLALOM | Wed 23 Dec 17:35 CET (SE) | 8K
-- SE: VIAPLAY FOTBOLLSLÖRDAG ᴴᴰ
 
 ### UK| MAX PPV (101)
 
@@ -22532,6 +22755,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 17
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 18
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 19
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 2
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 20
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 21
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 22
@@ -22619,8 +22843,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 97
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 98
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 99
-- ENDED | X2O BADKAMERS TROFEE | LOENHOUT | Wed 23 Dec 13:56 UTC (UK) | 8K
-- LIVE | MADONNA DI CAMPIGLIO | MEN'S SLALOM | Wed 23 Dec 16:30 UTC (UK) | 8K
+- LIVE | INDIA - SRI LANKA | Thu 24 Dec 13:20 UTC (UK) | 8K EXCLUSIVE | UK: MAX
 
 ### US| FLO COLLEGE PPV (101)
 
@@ -23041,7 +23264,31 @@ The published file is a supplement. It contains only channels the provider guide
 ### US| NFHS PPV (101)
 
 - ####### NFHS PPV #######
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 10
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 100
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 11
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 12
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 13
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 14
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 15
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 16
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 17
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 18
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 19
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 20
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 21
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 22
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 23
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 24
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 25
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 26
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 27
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 28
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 29
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 30
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 31
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 32
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 33
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 34
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 35
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 36
@@ -23078,6 +23325,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 67
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 68
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 69
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 7
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 70
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 71
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 72
@@ -23088,6 +23336,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 77
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 78
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 79
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 8
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 80
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 81
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 82
@@ -23098,6 +23347,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 87
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 88
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 89
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 9
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 90
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 91
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 92
@@ -23108,39 +23358,12 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 97
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 98
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 99
-- ENDED | AWAY VS. CHRISTIAN CO. | Wed 23 Dec 09:00 EST (US) | 8K EXCLUSIVE | US:
-- ENDED | AWAY VS. COMSTOCK | Wed 23 Dec 09:00 EST (US) | 8K EXCLUSIVE | US: NFHS
-- ENDED | AWAY VS. E. GUILFORD | Wed 23 Dec 09:00 EST (US) | 8K EXCLUSIVE | US:
-- ENDED | AWAY VS. GRANDVILLE | Wed 23 Dec 09:00 EST (US) | 8K EXCLUSIVE | US:
-- ENDED | AWAY VS. MASON COUNTY | Wed 23 Dec 08:00 EST (US) | 8K EXCLUSIVE | US:
-- ENDED | AYCOCK, C. B. | Wed 23 Dec 07:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV
-- ENDED | DUNDEE-CROWN VS. WTHS | Wed 23 Dec 09:30 EST (US) | 8K EXCLUSIVE | US:
-- ENDED | EASTSIDE | Wed 23 Dec 08:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 3
-- ENDED | PATRICK HENRY VS. ATLEE | Wed 23 Dec 08:00 EST (US) | 8K EXCLUSIVE |
-- ENDED | TEST EVENT | Wed 23 Dec 09:11 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 22
-- ENDED | TJHS VS. DEEP RUN | Wed 23 Dec 09:05 EST (US) | 8K EXCLUSIVE | US: NFHS
-- ENDED | TJHS VS. HENRICO | Wed 23 Dec 09:00 EST (US) | 8K EXCLUSIVE | US: NFHS
-- LIVE | AWAY VS. ATLEE | Wed 23 Dec 10:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV
-- LIVE | AWAY VS. GLENBARD SOUTH | Wed 23 Dec 11:00 EST (US) | 8K EXCLUSIVE | US:
-- LIVE | AWAY VS. NORTH MASON | Wed 23 Dec 11:00 EST (US) | 8K EXCLUSIVE | US:
-- LIVE | BATTLE ON THE HILL CHRISTMAS CLASSIC 2026 - DAY 3 PART 1 | Wed 23 Dec
-- LIVE | BROOKLYN COLL. VS. WEST NASSAU | Wed 23 Dec 10:00 EST (US) | 8K
-- LIVE | CAMPBELL COUNTY VS. BISHOP BROSSART | Wed 23 Dec 10:30 EST (US) | 8K
-- LIVE | COFFMAN | Wed 23 Dec 10:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 14
-- LIVE | EAST ISLIP VS. HAUPPAUGE | Wed 23 Dec 11:00 EST (US) | 8K EXCLUSIVE |
-- LIVE | FORT PAYNE | Wed 23 Dec 10:30 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 25
-- LIVE | FUQUAY-VARINA VS. NORTHWOOD | Wed 23 Dec 10:30 EST (US) | 8K EXCLUSIVE |
-- LIVE | HERMON-DEKALB VS. SACKETS HARBOR | Wed 23 Dec 11:00 EST (US) | 8K
-- LIVE | KENNEBUNK VS. WINDHAM | Wed 23 Dec 10:00 EST (US) | 8K EXCLUSIVE | US:
-- LIVE | LEWIS COUNTY VS. PHELPS | Wed 23 Dec 10:30 EST (US) | 8K EXCLUSIVE | US:
-- LIVE | MARINA VS. SICKLES | Wed 23 Dec 10:45 EST (US) | 8K EXCLUSIVE | US: NFHS
-- LIVE | PARKVIEW CHR. VS. ST. BEDE | Wed 23 Dec 10:00 EST (US) | 8K EXCLUSIVE |
-- LIVE | PHELPS VS. LEWIS COUNTY | Wed 23 Dec 10:30 EST (US) | 8K EXCLUSIVE | US:
-- LIVE | SCHAUMBURG VS. WAUBONSIE VLY. | Wed 23 Dec 09:55 EST (US) | 8K EXCLUSIVE
-- LIVE | STUARTS DRAFT VS. LURAY | Wed 23 Dec 11:00 EST (US) | 8K EXCLUSIVE | US:
-- LIVE | TEAMS TBD | Wed 23 Dec 10:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 18
-- LIVE | UHS VS. REETHS-PUFFER | Wed 23 Dec 10:00 EST (US) | 8K EXCLUSIVE | US:
-- LIVE | VARSITY GIRLS BASKETBALL CENTRAL INDIANA HOLIDAY CLASSIC | Wed 23 Dec
+- NEXT | AWAY VS. RAMAPO | Thu 24 Dec 16:15 EST (US) | 8K EXCLUSIVE | US: NFHS
+- NEXT | AWAY VS. SRVHS | Thu 24 Dec 15:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV
+- NEXT | LOUISVILLE MALE VS. EASTERN | Thu 24 Dec 18:00 EST (US) | 8K EXCLUSIVE |
+- NEXT | SACRED HEART | Thu 24 Dec 15:29 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 3
+- NEXT | VARSITY BOYS WRESTLING | Thu 24 Dec 17:50 EST (US) | 8K EXCLUSIVE | US:
+- NEXT | WEYMOUTH VS. HINGHAM | Thu 24 Dec 12:00 EST (US) | 8K EXCLUSIVE | US:
 
 ### US| PARAMOUNT+ PPV (101)
 
@@ -23246,110 +23469,6 @@ The published file is a supplement. It contains only channels the provider guide
 - Paramount+ 86 :
 - Serie A: Inter vs Lazio @ Dec 22 2:00 PM :Paramount+ 01
 
-### US| PEACOCK PPV ⱽᴵᴾ (101)
-
-- ####### PEACOCK PPV ⱽᴵᴾ #######
-- US (Peacock 001) | M Slalom: Trentino Run 1 (2026-12-23 11:45:00)
-- US (Peacock 002) | UConn vs. Villanova (2026-12-23 13:00:00)
-- US (Peacock 003) | M Slalom: Trentino Run 2 (2026-12-23 15:00:00)
-- US (Peacock 004) | Georgetown vs. UConn (2026-12-23 15:00:05)
-- US (Peacock 005) | Spurs v. Bournemouth (2026-12-26 09:50:00)
-- US (Peacock 006) | Fulham v. Brighton (2026-12-26 09:50:05)
-- US (Peacock 007) | Ipswich Town v. Brentford (2026-12-26 09:50:10)
-- US (Peacock 008) | Goal Rush: Matchweek 17 (2026-12-26 09:50:15)
-- US (Peacock 009) | Hull City v. Liverpool (2026-12-26 12:30:00)
-- US (Peacock 010) | Performance View: HUL v. LIV (2026-12-26 12:30:05)
-- US (Peacock 011) | Newcastle v. Man City (2026-12-26 15:00:00)
-- US (Peacock 012) | Crystal Palace v. Arsenal (2026-12-27 14:00:00)
-- US (Peacock 013) | SuperMotocross Preview Show (2026-12-27 17:00:00)
-- US (Peacock 014) | Jaguars vs. Cowboys (2026-12-27 19:00:00)
-- US (Peacock 015) | Sunday Night Football Final (2026-12-27 23:30:00)
-- US (Peacock 016) | W GS: Gosau Run 1 (2026-12-28 04:00:00)
-- US (Peacock 017) | M Downhill: Bormio (2026-12-28 05:30:00)
-- US (Peacock 018) | W GS: Gosau Run 2 (2026-12-28 07:00:00)
-- US (Peacock 019) | Performance View: CLE vs. BOS (2026-12-28 19:00:00)
-- US (Peacock 020) | Cavaliers vs. Celtics (2026-12-28 19:00:05)
-- US (Peacock 021) | Cornell vs. Washington (2026-12-28 22:00:00)
-- US (Peacock 022) | Performance View: MIN vs. DEN (2026-12-28 22:30:00)
-- US (Peacock 023) | Timberwolves vs. Nuggets (2026-12-28 22:30:05)
-- US (Peacock 024) | W Slalom: Gosau Run 1 (2026-12-29 04:00:00)
-- US (Peacock 025) | M Super_G: Bormio (2026-12-29 05:30:00)
-- US (Peacock 026) | W Slalom: Gosau Run 2 (2026-12-29 07:00:00)
-- US (Peacock 027) | Iowa vs. Illinois (2026-12-29 13:00:00)
-- US (Peacock 028) | USC vs. Wisconsin (2026-12-29 15:00:00)
-- US (Peacock 029) | Delaware State vs. Rutgers (2026-12-29 18:00:00)
-- US (Peacock 030) | Heat vs. Mavericks (2026-12-29 19:00:00)
-- US (Peacock 031) | Performance View: MIA vs. DAL (2026-12-29 19:30:00)
-- US (Peacock 032) | Chicago State vs. Northwestern (2026-12-29 20:00:00)
-- US (Peacock 033) | Performance View: HOU vs. LAL (2026-12-29 22:30:00)
-- US (Peacock 034) | Rockets vs. Lakers (2026-12-29 22:30:05)
-- US (Peacock 035) | Stonehill vs. Notre Dame (2027-01-01 18:00:00)
-- US (Peacock 036) | Men`s GS: Kranjska Gora Run 1 (2027-01-02 04:00:00)
-- US (Peacock 037) | Men`s GS: Kranjska Gora Run 2 (2027-01-02 07:00:00)
-- US (Peacock 038) | Commanders vs. Jaguars (2027-01-02 15:30:00)
-- US (Peacock 039) | Stonehill vs. Notre Dame (2027-01-02 16:00:00)
-- US (Peacock 040) | Chiefs vs. Chargers (2027-01-02 20:00:00)
-- US (Peacock 041) | M Slalom: Kranjska Gora Run 1 (2027-01-03 04:00:00)
-- US (Peacock 042) | M Slalom: Kranjska Gora Run 2 (2027-01-03 07:00:00)
-- US (Peacock 043) | Broncos vs. Patriots (2027-01-03 19:00:00)
-- US (Peacock 044) | Women`s GS: Flachau Run 1 (2027-01-04 11:45:00)
-- US (Peacock 045) | Women`s GS: Flachau Run 2 (2027-01-04 14:45:00)
-- US (Peacock 046) | Performance View: CHI vs. IND (2027-01-04 18:30:00)
-- US (Peacock 047) | Bulls vs. Pacers (2027-01-04 18:30:05)
-- US (Peacock 048) | Women`s Slalom: Flachau Run 1 (2027-01-05 12:00:00)
-- US (Peacock 049) | Women`s Slalom: Flachau Run 2 (2027-01-05 15:00:00)
-- US (Peacock 050) | Performance View: MIN vs. HOU (2027-01-05 19:00:00)
-- US (Peacock 051) | Timberwolves vs. Rockets (2027-01-05 19:00:05)
-- US (Peacock 052) | Performance View: PHX vs. DEN (2027-01-05 22:00:00)
-- US (Peacock 053) | Suns vs. Nuggets (2027-01-05 22:00:05)
-- US (Peacock 054) | Race Day Live: Anaheim I (2027-01-09 13:00:00)
-- US (Peacock 055) | 2027 Navy All_American Bowl (2027-01-09 13:00:05)
-- US (Peacock 056) | Supercross Rd. 1: Anaheim I (2027-01-09 18:30:00)
-- US (Peacock 057) | Performance View: DEN vs. NYK (2027-01-11 18:30:00)
-- US (Peacock 058) | Nuggets vs. Knicks (2027-01-11 18:30:05)
-- US (Peacock 059) | Performance View: CLE vs. MIN (2027-01-11 21:30:00)
-- US (Peacock 060) | Cavaliers vs. Timberwolves (2027-01-11 21:30:05)
-- US (Peacock 061) | Performance View: WAS vs. PHI (2027-01-12 19:00:00)
-- US (Peacock 062) | Wizards vs. 76ers (2027-01-12 19:00:05)
-- US (Peacock 063) | Performance View: ORL vs. POR (2027-01-12 23:00:00)
-- US (Peacock 064) | Magic vs. Trail Blazers (2027-01-12 23:00:05)
-- US (Peacock 065) | Race Day Live: San Diego (2027-01-16 13:00:00)
-- US (Peacock 066) | Supercross Rd. 2: San Diego (2027-01-16 19:00:00)
-- US (Peacock 067) | Performance View: DET vs. CLE (2027-01-18 11:00:00)
-- US (Peacock 068) | Pistons vs. Cavaliers (2027-01-18 11:00:05)
-- US (Peacock 069) | Performance View: PHI vs. ATL (2027-01-18 14:30:00)
-- US (Peacock 070) | 76ers vs. Hawks (2027-01-18 14:30:05)
-- US (Peacock 071) | Performance View: MIN vs. NYK (2027-01-18 17:00:00)
-- US (Peacock 072) | Timberwolves vs. Knicks (2027-01-18 17:00:05)
-- US (Peacock 073) | Performance View: HOU vs. MEM (2027-01-18 19:30:00)
-- US (Peacock 074) | Rockets vs. Grizzlies (2027-01-18 19:30:05)
-- US (Peacock 075) | Performance View: CHA vs. DAL (2027-01-19 19:00:00)
-- US (Peacock 076) | Hornets vs. Mavericks (2027-01-19 19:00:05)
-- US (Peacock 077) | Performance View: UTA vs. DEN (2027-01-19 22:00:00)
-- US (Peacock 078) | Jazz vs. Nuggets (2027-01-19 22:00:05)
-- US (Peacock 079) | Race Day Live: Anaheim II (2027-01-23 13:00:00)
-- US (Peacock 080) | Supercross Rd. 3: Anaheim II (2027-01-23 19:00:00)
-- US (Peacock 081) | Performance View: OKC vs. GSW (2027-01-24 19:00:00)
-- US (Peacock 082) | Thunder vs. Warriors (2027-01-24 19:00:05)
-- US (Peacock 083) | Performance View: TOR vs. BOS (2027-01-25 18:30:00)
-- US (Peacock 084) | Raptors vs. Celtics (2027-01-25 18:30:05)
-- US (Peacock 085) | Performance View: SAC vs. DEN (2027-01-25 21:30:00)
-- US (Peacock 086) | Kings vs. Nuggets (2027-01-25 21:30:05)
-- US (Peacock 087) | Performance View: HOU vs. SAS (2027-01-26 19:00:00)
-- US (Peacock 088) | Rockets vs. Spurs (2027-01-26 19:00:05)
-- US (Peacock 089) | Performance View: OKC vs. LAL (2027-01-26 23:00:00)
-- US (Peacock 090) | Thunder vs. Lakers (2027-01-26 23:00:05)
-- US (Peacock 091) | Race Day Live: Houston (2027-01-30 13:00:00)
-- US (Peacock 092) | Supercross Rd. 4: Houston (2027-01-30 19:00:00)
-- US (Peacock 093) | Performance View: HOU vs. DAL (2027-01-31 19:00:00)
-- US (Peacock 094) | Rockets vs. Mavericks (2027-01-31 19:00:05)
-- US (Peacock 095) | Performance View: MIA vs. IND (2027-02-01 19:00:00)
-- US (Peacock 096) | Heat vs. Pacers (2027-02-01 19:00:05)
-- US (Peacock 097) | Performance View: SAS vs. GSW (2027-02-01 22:00:00)
-- US (Peacock 098) | Spurs vs. Warriors (2027-02-01 22:00:05)
-- US (Peacock 099) | Performance View: LAL vs. BOS (2027-02-02 19:00:00)
-- US (Peacock 100) | Lakers vs. Celtics (2027-02-02 19:00:05)
-
 ### US| STAN PPV (101)
 
 - ##### STAN PPV #####
@@ -23361,7 +23480,7 @@ The published file is a supplement. It contains only channels the provider guide
 - AU (STAN 06) | Tottenham Hotspur v Bournemouth Premier League Matchweek 17
 - AU (STAN 07) | Ipswich Town v Brentford Premier League Matchweek 17 2026/2027
 - AU (STAN 08) | Fulham v Brighton & Hove Albion Premier League Matchweek 17
-- AU (STAN 09) | Goal Rush • 27 Dec Premier League 2026/2027 (2026-12-27 01:50:50)
+- AU (STAN 09) | Goal Rush: Spurs v Bournemouth • 27 Dec Premier League 2026/2027
 - AU (STAN 10) | Bristol v Newcastle PREM Rugby Round 8 2026/27 (2026-12-27
 - AU (STAN 100) | Qualifying GT_ Hypercar & LMP2: Jerez Asian Le Mans Series
 - AU (STAN 11) | Hull City v Liverpool Premier League Matchweek 17 2026/2027
@@ -23457,8 +23576,15 @@ The published file is a supplement. It contains only channels the provider guide
 ### AT| DAZN PPV (100)
 
 - ####### DAZN PPV AT #######
-- Next | KF Vllaznia vs. Vora FK | Kategoria Superiore | 2026-12-23 | 17:30 (GMT)
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 1
+- Live | AS Bakaridjan vs. CS Bamako | Première Division - Mali | 8K EXCLUSIVE |
+- Live | AS Sonabel vs. AS Douanes | Ligue 1 - Burkina Faso | 8K EXCLUSIVE | AT:
+- Live | CFFEB vs. FocuSport FC | Ligue 1 - Burkina Faso | 8K EXCLUSIVE | AT:
+- Live | Djoliba AC vs. AS Kayes | Première Division - Mali | 8K EXCLUSIVE | AT:
+- Live | US Comoé vs. RC Kadiogo | Ligue 1 - Burkina Faso | 8K EXCLUSIVE | AT:
+- Live | Vitesse FC vs. Salitas FC | Ligue 1 - Burkina Faso | 8K EXCLUSIVE | AT:
+- Next | FC Dinamo vs. KF Tirana | Kategoria Superiore | 2026-12-24 | 17:30 (GMT)
+- Next | KF Teuta vs. KF Egnatia | Kategoria Superiore | 2026-12-24 | 17:30 (GMT)
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 10
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 11
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 12
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 13
@@ -23468,7 +23594,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 17
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 18
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 19
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 2
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 20
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 21
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 22
@@ -23479,7 +23604,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 27
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 28
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 29
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 3
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 30
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 31
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 32
@@ -23490,7 +23614,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 37
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 38
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 39
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 4
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 40
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 41
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 42
@@ -23501,7 +23624,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 47
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 48
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 49
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 5
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 50
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 51
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 52
@@ -23512,7 +23634,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 57
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 58
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 59
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 6
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 60
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 61
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 62
@@ -23523,7 +23644,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 67
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 68
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 69
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 7
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 70
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 71
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 72
@@ -23534,7 +23654,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 77
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 78
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 79
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 8
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 80
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 81
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | AT: DAZN PPV 82
@@ -23560,18 +23679,24 @@ The published file is a supplement. It contains only channels the provider guide
 ### BE| DAZN PPV (100)
 
 - ####### DAZN PPV BE #######
-- Next | Dijon - Chorale Roanne | Betclic ÉLITE | 2026-12-23 | 19:30 (GMT) | 8K
-- Next | KF Vllaznia vs. Vora FK | Kategoria Superiore | 2026-12-23 | 17:30 (GMT)
-- Next | Limoges - Gravelines-Dunkerque | Betclic ÉLITE | 2026-12-23 | 19:00
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 1
+- Live | AS Bakaridjan vs. CS Bamako | Première Division - Mali | 8K EXCLUSIVE |
+- Live | AS Sonabel vs. AS Douanes | Ligue 1 - Burkina Faso | 8K EXCLUSIVE | BE:
+- Live | CFFEB vs. FocuSport FC | Ligue 1 - Burkina Faso | 8K EXCLUSIVE | BE:
+- Live | Djoliba AC vs. AS Kayes | Première Division - Mali | 8K EXCLUSIVE | BE:
+- Live | Jake Paul vs. Doumbe: Prelims | Paul vs. Doumbe | 8K EXCLUSIVE | BE:
+- Live | US Comoé vs. RC Kadiogo | Ligue 1 - Burkina Faso | 8K EXCLUSIVE | BE:
+- Live | Vitesse FC vs. Salitas FC | Ligue 1 - Burkina Faso | 8K EXCLUSIVE | BE:
+- Next | FC Dinamo vs. KF Tirana | Kategoria Superiore | 2026-12-24 | 17:30 (GMT)
+- Next | KF Teuta vs. KF Egnatia | Kategoria Superiore | 2026-12-24 | 17:30 (GMT)
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 10
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 11
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 12
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 13
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 14
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 15
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 16
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 17
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 18
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 19
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 2
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 20
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 21
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 22
@@ -23582,7 +23707,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 27
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 28
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 29
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 3
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 30
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 31
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 32
@@ -23593,7 +23717,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 37
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 38
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 39
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 4
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 40
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 41
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 42
@@ -23604,7 +23727,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 47
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 48
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 49
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 5
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 50
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 51
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 52
@@ -23615,7 +23737,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 57
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 58
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 59
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 6
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 60
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 61
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 62
@@ -23626,7 +23747,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 67
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 68
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 69
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 7
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 70
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 71
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 72
@@ -23637,7 +23757,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 77
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 78
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 79
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 8
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 80
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 81
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | BE: DAZN PPV 82
@@ -23663,13 +23782,15 @@ The published file is a supplement. It contains only channels the provider guide
 ### CA| DAZN PPV ⱽᴵᴾ (100)
 
 - ####### DAZN PPV CA #######
-- Next | KF Vllaznia vs. Vora FK | Superliga - Albania | 2026-12-23 | 17:30 (GMT)
-- Next | Marquette @ Butler | NCAA Men's Basketball | 2026-12-23 | 23:00 (GMT) |
+- Next | FC Dinamo vs. KF Tirana | Superliga - Albania | 2026-12-24 | 17:30 (GMT)
+- Next | KF Teuta vs. KF Egnatia | Superliga - Albania | 2026-12-24 | 17:30 (GMT)
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: DAZN PPV 1
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: DAZN PPV 10
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: DAZN PPV 11
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: DAZN PPV 12
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: DAZN PPV 13
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: DAZN PPV 14
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: DAZN PPV 15
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: DAZN PPV 16
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: DAZN PPV 17
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: DAZN PPV 18
@@ -23729,7 +23850,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: DAZN PPV 67
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: DAZN PPV 68
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: DAZN PPV 69
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: DAZN PPV 7
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: DAZN PPV 70
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: DAZN PPV 71
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: DAZN PPV 72
@@ -23740,7 +23860,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: DAZN PPV 77
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: DAZN PPV 78
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: DAZN PPV 79
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: DAZN PPV 8
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: DAZN PPV 80
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: DAZN PPV 81
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: DAZN PPV 82
@@ -23766,9 +23885,8 @@ The published file is a supplement. It contains only channels the provider guide
 ### CH| DAZN PPV (100)
 
 - ####### DAZN PPV CH #######
-- Next | KF Vllaznia vs. Vora FK | Superliga - Albania | 2026-12-23 | 17:30 (GMT)
-- Next | World Darts Championship | Jour 13 (Session 2) (Commentaire original) |
-- Next | World Darts Championship | Jour 13 (Session 2) | Cazoo World
+- Next | FC Dinamo vs. KF Tirana | Superliga - Albania | 2026-12-24 | 17:30 (GMT)
+- Next | KF Teuta vs. KF Egnatia | Superliga - Albania | 2026-12-24 | 17:30 (GMT)
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CH: DAZN PPV 1
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CH: DAZN PPV 10
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CH: DAZN PPV 11
@@ -23777,6 +23895,9 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CH: DAZN PPV 14
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CH: DAZN PPV 15
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CH: DAZN PPV 16
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CH: DAZN PPV 17
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CH: DAZN PPV 18
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CH: DAZN PPV 19
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CH: DAZN PPV 2
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CH: DAZN PPV 20
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CH: DAZN PPV 21
@@ -23843,7 +23964,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CH: DAZN PPV 77
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CH: DAZN PPV 78
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CH: DAZN PPV 79
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CH: DAZN PPV 8
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CH: DAZN PPV 80
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CH: DAZN PPV 81
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CH: DAZN PPV 82
@@ -23854,7 +23974,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CH: DAZN PPV 87
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CH: DAZN PPV 88
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CH: DAZN PPV 89
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CH: DAZN PPV 9
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CH: DAZN PPV 90
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CH: DAZN PPV 91
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CH: DAZN PPV 92
@@ -23969,109 +24088,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: DAZN PPV 98
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | DE: DAZN PPV 99
 
-### DK| VIAPLAY PPV (100)
-
-- ####### VIAPLAY PPV #######
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 10
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 100
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 11
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 12
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 13
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 14
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 15
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 16
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 17
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 18
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 19
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 20
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 21
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 22
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 23
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 24
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 25
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 26
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 27
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 28
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 29
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 30
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 31
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 32
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 33
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 34
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 35
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 36
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 37
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 38
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 39
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 40
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 41
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 42
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 43
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 44
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 45
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 46
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 47
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 48
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 49
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 50
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 51
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 52
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 53
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 54
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 55
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 56
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 57
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 58
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 59
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 60
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 61
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 62
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 63
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 64
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 65
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 66
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 67
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 68
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 69
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 70
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 71
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 72
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 73
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 74
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 75
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 76
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 77
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 78
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 79
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 8
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 80
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 81
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 82
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 83
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 84
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 85
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 86
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 87
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 88
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 89
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 9
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 90
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 91
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 92
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 93
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 94
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 95
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 96
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 97
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 98
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: VIAPLAY PPV 99
-- ENDED | NHL NHL ON THE FLY | Wed 23 Dec 12:00 CET (DK) | 8K EXCLUSIVE | DK:
-- ENDED | VIAPLAY SPORT NEWS FRANK LAMPARD ELSKER THOMAS FRANK | Wed 23 Dec 13:00
-- ENDED | VIAPLAY SPORT NEWS SPORT NEWS | Wed 23 Dec 13:00 CET (DK) | 8K
-- LIVE | PDC DARTS WORLD DARTS CHAMPIONSHIP | Wed 23 Dec 13:30 CET (DK) | 8K
-- NEXT | BUNDESLIGA MELSUNGEN - RHEIN-NECKAR LÖWEN | Wed 23 Dec 19:55 CET (DK) |
-- NEXT | VIAPLAY VINTER ALPINT (H) SLALOM | Wed 23 Dec 17:35 CET (DK) | 8K
-
 ### FI| PLAY+ PPV ⱽᴵᴾ (100)
 
 - #### PLAY+ PPV ⱽᴵᴾ ####
@@ -24175,124 +24191,28 @@ The published file is a supplement. It contains only channels the provider guide
 - Pudotuspelivaihe @ Dec 23 21:00 :Telia FI 05
 - Sveitsin liiga: ZSC Lions vs Biel @ Dec 23 20:40 :Telia FI 04
 
-### FI| VIAPLAY PPV (100)
-
-- ####### VIAPLAY PPV #######
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 10
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 100
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 11
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 12
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 13
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 14
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 15
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 16
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 17
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 18
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 19
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 20
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 21
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 22
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 23
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 24
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 25
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 26
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 27
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 28
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 29
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 30
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 31
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 32
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 33
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 34
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 35
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 36
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 37
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 38
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 39
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 40
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 41
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 42
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 43
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 44
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 45
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 46
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 47
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 48
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 49
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 50
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 51
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 52
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 53
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 54
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 55
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 56
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 57
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 58
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 59
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 6
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 60
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 61
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 62
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 63
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 64
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 65
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 66
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 67
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 68
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 69
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 7
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 70
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 71
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 72
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 73
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 74
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 75
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 76
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 77
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 78
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 79
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 8
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 80
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 81
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 82
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 83
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 84
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 85
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 86
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 87
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 88
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 89
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 9
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 90
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 91
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 92
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 93
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 94
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 95
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 96
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 97
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 98
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: VIAPLAY PPV 99
-- ENDED | NHL NHL ON THE FLY | Wed 23 Dec 13:00 EET (FI) | 8K EXCLUSIVE | FI:
-- LIVE | PDC DARTS DARTSIN MM-KISAT | Wed 23 Dec 14:25 EET (FI) | 8K EXCLUSIVE |
-- NEXT | KÄSIPALLON BUNDESLIIGA MELSUNGEN - RHEIN-NECKAR LÖWEN | Wed 23 Dec 20:55
-- NEXT | VIAPLAY TALVI ALPPIHIIHTO (M) PUJOTTELU | Wed 23 Dec 18:35 EET (FI) | 8K
-
 ### FR| DAZN PPV (100)
 
 - ####### DAZN PPV FR #######
-- Next | Dijon vs. Roanne | Betclic ÉLITE | 2026-12-23 | 19:30 (GMT) | 8K
-- Next | KF Vllaznia vs. Vora FK | Kategoria Superiore | 2026-12-23 | 17:30 (GMT)
-- Next | Limoges vs. Gravelines-Dunkerque | Betclic ÉLITE | 2026-12-23 | 19:00
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 1
+- Live | AS Bakaridjan vs. CS Bamako | Première Division - Mali | 8K EXCLUSIVE |
+- Live | AS Sonabel vs. AS Douanes | Ligue 1 - Burkina Faso | 8K EXCLUSIVE | FR:
+- Live | Cedric Doumbè vs. Jake Paul : combats préliminaires | Paul vs. Doumbe |
+- Live | CFFEB vs. FocuSport FC | Ligue 1 - Burkina Faso | 8K EXCLUSIVE | FR:
+- Live | Djoliba AC vs. AS Kayes | Première Division - Mali | 8K EXCLUSIVE | FR:
+- Live | US Comoé vs. RC Kadiogo | Ligue 1 - Burkina Faso | 8K EXCLUSIVE | FR:
+- Live | Vitesse FC vs. Salitas FC | Ligue 1 - Burkina Faso | 8K EXCLUSIVE | FR:
+- Next | FC Dinamo vs. KF Tirana | Kategoria Superiore | 2026-12-24 | 17:30 (GMT)
+- Next | KF Teuta vs. KF Egnatia | Kategoria Superiore | 2026-12-24 | 17:30 (GMT)
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 10
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 11
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 12
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 13
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 14
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 15
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 16
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 17
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 18
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 19
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 2
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 20
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 21
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 22
@@ -24303,7 +24223,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 27
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 28
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 29
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 3
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 30
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 31
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 32
@@ -24314,7 +24233,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 37
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 38
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 39
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 4
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 40
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 41
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 42
@@ -24325,7 +24243,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 47
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 48
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 49
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 5
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 50
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 51
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 52
@@ -24336,7 +24253,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 57
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 58
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 59
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 6
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 60
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 61
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 62
@@ -24347,7 +24263,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 67
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 68
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 69
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 7
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 70
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 71
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 72
@@ -24358,7 +24273,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 77
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 78
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 79
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 8
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 80
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 81
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 82
@@ -24369,7 +24283,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 87
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 88
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 89
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 9
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 90
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 91
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | FR: DAZN PPV 92
@@ -24384,23 +24297,16 @@ The published file is a supplement. It contains only channels the provider guide
 ### IT| DAZN PPV (100)
 
 - ####### DAZN PPV IT #######
-- Live | ASF Bobo vs. AS Maaya | Ligue 1 - Burkina Faso | 8K EXCLUSIVE | IT: DAZN
-- Live | Majestic FC vs. ASFA Yennenga | Ligue 1 - Burkina Faso | 8K EXCLUSIVE |
-- Live | Réal du Faso vs. Sporting Cascades | Ligue 1 - Burkina Faso | 8K
-- Live | Serie A News | Radio TV Serie A | 8K EXCLUSIVE | IT: DAZN PPV 9
-- Live | US Forces Armées vs. Rahimo FC | Ligue 1 - Burkina Faso | 8K EXCLUSIVE |
-- Live | USFAS vs. Réal Bamako | Première Division - Mali | 8K EXCLUSIVE | IT:
-- Live | World Darts Championship - Giorno 13, Sessione 1 | Paddy Power World
-- Next | Coppa Italia, Quarti | Megabox Ond. Savio Vallefoglia - Savino Del Bene
-- Next | Coppa Italia, Quarti | Numia Vero Volley Milano - ChorusLife Volley
-- Next | Coppa Italia, Quarti | Prosecco Doc A.Carraro Imoco Conegliano - Omag
-- Next | Coppa Italia, Quarti | Reale Mutua Fenera Chieri '76 - Igor Gorgonzola
-- Next | KF Vllaznia vs. Vora FK | Kategoria Superiore | 2026-12-23 | 17:30 (GMT)
-- Next | Madonna di Campiglio | Slalom maschile, Manche 2 | Coppa del Mondo di
-- Next | News Dai Campi Della Serie A | Radio TV Serie A | 2026-12-23 | 17:00
-- Next | World Darts Championship - Giorno 13, Sessione 2 | Paddy Power World
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 11
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 12
+- Live | AS Bakaridjan vs. CS Bamako | Première Division - Mali | 8K EXCLUSIVE |
+- Live | AS Sonabel vs. AS Douanes | Ligue 1 - Burkina Faso | 8K EXCLUSIVE | IT:
+- Live | CFFEB vs. FocuSport FC | Ligue 1 - Burkina Faso | 8K EXCLUSIVE | IT:
+- Live | Djoliba AC vs. AS Kayes | Première Division - Mali | 8K EXCLUSIVE | IT:
+- Live | Serie A News | Radio TV Serie A | 8K EXCLUSIVE | IT: DAZN PPV 1
+- Live | US Comoé vs. RC Kadiogo | Ligue 1 - Burkina Faso | 8K EXCLUSIVE | IT:
+- Live | Vitesse FC vs. Salitas FC | Ligue 1 - Burkina Faso | 8K EXCLUSIVE | IT:
+- Next | FC Dinamo vs. KF Tirana | Kategoria Superiore | 2026-12-24 | 17:30 (GMT)
+- Next | KF Teuta vs. KF Egnatia | Kategoria Superiore | 2026-12-24 | 17:30 (GMT)
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 10
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 13
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 14
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 15
@@ -24408,10 +24314,16 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 17
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 18
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 19
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 2
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 20
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 21
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 22
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 23
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 24
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 25
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 26
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 27
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 28
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 29
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 3
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 30
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 31
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 32
@@ -24422,7 +24334,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 37
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 38
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 39
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 4
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 40
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 41
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 42
@@ -24463,6 +24374,7 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 77
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 78
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 79
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 8
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 80
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 81
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 82
@@ -24473,6 +24385,7 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 87
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 88
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 89
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 9
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 90
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 91
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | IT: DAZN PPV 92
@@ -24487,18 +24400,24 @@ The published file is a supplement. It contains only channels the provider guide
 ### NL| DAZN PPV (100)
 
 - ####### DAZN PPV NL #######
-- Live | DFC8 vs. Pius Njawe | Ligue de Bangui - Central African Republic | 8K
-- Live | Raja Ait Iazza vs. Fath US | Championnat Féminine D1 - Morocco | 8K
-- Live | USS Berkane vs. AS FAR | Championnat Féminine D1 - Morocco | 8K
-- Next | KF Vllaznia vs. Vora FK | Superliga - Albania | 2026-12-23 | 17:30 (GMT)
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 1
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 11
+- Live | AS Bakaridjan vs. CS Bamako | Première Division - Mali | 8K EXCLUSIVE |
+- Live | AS Sonabel vs. AS Douanes | Ligue 1 - Burkina Faso | 8K EXCLUSIVE | NL:
+- Live | CFFEB vs. FocuSport FC | Ligue 1 - Burkina Faso | 8K EXCLUSIVE | NL:
+- Live | Djoliba AC vs. AS Kayes | Première Division - Mali | 8K EXCLUSIVE | NL:
+- Live | Jake Paul vs. Doumbe: Prelims | Paul vs. Doumbe | 8K EXCLUSIVE | NL:
+- Live | US Comoé vs. RC Kadiogo | Ligue 1 - Burkina Faso | 8K EXCLUSIVE | NL:
+- Live | Vitesse FC vs. Salitas FC | Ligue 1 - Burkina Faso | 8K EXCLUSIVE | NL:
+- Next | FC Dinamo vs. KF Tirana | Superliga - Albania | 2026-12-24 | 17:30 (GMT)
+- Next | KF Teuta vs. KF Egnatia | Superliga - Albania | 2026-12-24 | 17:30 (GMT)
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 10
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 12
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 13
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 14
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 15
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 16
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 17
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 18
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 19
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 2
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 20
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 21
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 22
@@ -24509,7 +24428,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 27
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 28
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 29
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 3
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 30
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 31
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 32
@@ -24520,7 +24438,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 37
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 38
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 39
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 4
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 40
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 41
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 42
@@ -24531,7 +24448,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 47
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 48
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 49
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 5
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 50
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 51
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 52
@@ -24542,7 +24458,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 57
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 58
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 59
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 6
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 60
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 61
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 62
@@ -24553,7 +24468,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 67
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 68
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 69
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 7
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 70
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 71
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 72
@@ -24564,7 +24478,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 77
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 78
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 79
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 8
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 80
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 81
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | NL: DAZN PPV 82
@@ -24796,22 +24709,26 @@ The published file is a supplement. It contains only channels the provider guide
 ### PT| DAZN PPV (100)
 
 - ####### DAZN PPV PT #######
-- Live | ASF Bobo vs. AS Maaya | Ligue 1 - Burkina Faso | 8K EXCLUSIVE | PT: DAZN
-- Live | Majestic FC vs. ASFA Yennenga | Ligue 1 - Burkina Faso | 8K EXCLUSIVE |
-- Live | Réal du Faso vs. Sporting Cascades | Ligue 1 - Burkina Faso | 8K
-- Live | US Forces Armées vs. Rahimo FC | Ligue 1 - Burkina Faso | 8K EXCLUSIVE |
-- Live | USFAS vs. Réal Bamako | Première Division - Mali | 8K EXCLUSIVE | PT:
-- Next | Armed Forces Bowl: UTSA vs. Air Force | NCAA Football | 2026-12-23 |
-- Next | Dijon x Chorale Roanne | Betclic ÉLITE | 2026-12-23 | 19:30 (GMT) | 8K
-- Next | KF Vllaznia vs. Vora FK | Kategoria Superiore | 2026-12-23 | 17:30 (GMT)
-- Next | Limoges x Gravelines-Dunkerque | Betclic ÉLITE | 2026-12-23 | 19:00
-- Next | Marquette @ Butler | NCAA Men's Basketball | 2026-12-23 | 23:00 (GMT) |
-- Next | New Orleans Bowl: Louisville vs. Jacksonville State | NCAA Football |
-- Next | SC Coimbrões x Esgueira Aveiro Ecovalor | Liga Betclic Feminina |
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 10
+- Live | AS Bakaridjan vs. CS Bamako | Première Division - Mali | 8K EXCLUSIVE |
+- Live | AS Sonabel vs. AS Douanes | Ligue 1 - Burkina Faso | 8K EXCLUSIVE | PT:
+- Live | CFFEB vs. FocuSport FC | Ligue 1 - Burkina Faso | 8K EXCLUSIVE | PT:
+- Live | Djoliba AC vs. AS Kayes | Première Division - Mali | 8K EXCLUSIVE | PT:
+- Live | Jake Paul vs. Doumbe: Preliminares | Most Valuable Promotions | 8K
+- Live | US Comoé vs. RC Kadiogo | Ligue 1 - Burkina Faso | 8K EXCLUSIVE | PT:
+- Live | Vitesse FC vs. Salitas FC | Ligue 1 - Burkina Faso | 8K EXCLUSIVE | PT:
+- Next | Especial de Natal | DAZN F1 | Formula 1 | 2026-12-24 | 21:00 (GMT) | 8K
+- Next | FC Dinamo vs. KF Tirana | Kategoria Superiore | 2026-12-24 | 17:30 (GMT)
+- Next | KF Teuta vs. KF Egnatia | Kategoria Superiore | 2026-12-24 | 17:30 (GMT)
+- Next | New Mexico Bowl: Wyoming vs. Tulane | NCAA Football | 2026-12-24 | 19:30
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 11
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 12
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 13
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 14
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 15
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 16
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 17
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 18
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 19
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 20
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 21
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 22
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 23
@@ -24851,7 +24768,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 57
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 58
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 59
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 6
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 60
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 61
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 62
@@ -24862,7 +24778,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 67
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 68
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 69
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 7
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 70
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 71
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 72
@@ -24873,7 +24788,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 77
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 78
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 79
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 8
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 80
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 81
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 82
@@ -24884,7 +24798,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 87
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 88
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 89
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 9
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 90
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 91
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | PT: DAZN PPV 92
@@ -24899,8 +24812,10 @@ The published file is a supplement. It contains only channels the provider guide
 ### SE| DAZN PPV (100)
 
 - ####### DAZN PPV SE #######
-- Next | KF Vllaznia vs. Vora FK | Superliga - Albania | 2026-12-23 | 17:30 (GMT)
+- Next | FC Dinamo vs. KF Tirana | Superliga - Albania | 2026-12-24 | 17:30 (GMT)
+- Next | KF Teuta vs. KF Egnatia | Superliga - Albania | 2026-12-24 | 17:30 (GMT)
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 1
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 10
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 11
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 12
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 13
@@ -24965,7 +24880,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 67
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 68
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 69
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 7
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 70
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 71
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 72
@@ -24976,7 +24890,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 77
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 78
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 79
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 8
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 80
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 81
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | SE: DAZN PPV 82
@@ -25002,13 +24915,15 @@ The published file is a supplement. It contains only channels the provider guide
 ### UK| DAZN PPV VIP (100)
 
 - ####### DAZN PPV GB #######
-- Next | KF Vllaznia vs. Vora FK | Superliga - Albania | 2026-12-23 | 17:30 (GMT)
-- Next | Manchester Basketball vs. Valmiera Glass VIA | FIBA Europe Cup |
+- Next | FC Dinamo vs. KF Tirana | Superliga - Albania | 2026-12-24 | 17:30 (GMT)
+- Next | KF Teuta vs. KF Egnatia | Superliga - Albania | 2026-12-24 | 17:30 (GMT)
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 1
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 10
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 11
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 12
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 13
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 14
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 15
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 16
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 17
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 18
@@ -25068,7 +24983,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 67
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 68
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 69
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 7
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 70
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 71
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 72
@@ -25079,7 +24993,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 77
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 78
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 79
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 8
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 80
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 81
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 82
@@ -25208,8 +25121,8 @@ The published file is a supplement. It contains only channels the provider guide
 ### US| DAZN PPV (100)
 
 - ####### DAZN PPV US #######
-- Next | Chris Vernon Show | NBA | 2026-12-23 | 18:00 (GMT) | 8K EXCLUSIVE | US:
-- Next | KF Vllaznia vs. Vora FK | Superliga - Albania | 2026-12-23 | 17:30 (GMT)
+- Next | FC Dinamo vs. KF Tirana | Superliga - Albania | 2026-12-24 | 17:30 (GMT)
+- Next | KF Teuta vs. KF Egnatia | Superliga - Albania | 2026-12-24 | 17:30 (GMT)
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 1
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 10
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 11
@@ -25217,6 +25130,8 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 13
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 14
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 15
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 16
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 17
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 18
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 19
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 2
@@ -25274,7 +25189,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 67
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 68
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 69
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 7
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 70
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 71
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 72
@@ -25285,7 +25199,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 77
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 78
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 79
-- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 8
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 80
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 81
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 82
@@ -25307,6 +25220,109 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 97
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 98
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 99
+
+### US| PEACOCK PPV ⱽᴵᴾ (100)
+
+- ####### PEACOCK PPV ⱽᴵᴾ #######
+- US (Peacock 001) | Spurs v. Bournemouth (2026-12-26 09:50:00)
+- US (Peacock 002) | Fulham v. Brighton (2026-12-26 09:50:05)
+- US (Peacock 003) | Ipswich Town v. Brentford (2026-12-26 09:50:10)
+- US (Peacock 004) | Goal Rush: Matchweek 17 (2026-12-26 09:50:15)
+- US (Peacock 005) | Hull City v. Liverpool (2026-12-26 12:30:00)
+- US (Peacock 006) | Performance View: HUL v. LIV (2026-12-26 12:30:05)
+- US (Peacock 007) | Newcastle v. Man City (2026-12-26 15:00:00)
+- US (Peacock 008) | The Snow League: New Zealand (2026-12-27 13:00:00)
+- US (Peacock 009) | Crystal Palace v. Arsenal (2026-12-27 14:00:00)
+- US (Peacock 010) | SuperMotocross Preview Show (2026-12-27 17:00:00)
+- US (Peacock 011) | Jaguars vs. Cowboys (2026-12-27 19:00:00)
+- US (Peacock 012) | Sunday Night Football Final (2026-12-27 23:30:00)
+- US (Peacock 013) | W GS: Gosau Run 1 (2026-12-28 04:00:00)
+- US (Peacock 014) | M Downhill: Bormio (2026-12-28 05:30:00)
+- US (Peacock 015) | W GS: Gosau Run 2 (2026-12-28 07:00:00)
+- US (Peacock 016) | Performance View: CLE vs. BOS (2026-12-28 19:30:00)
+- US (Peacock 017) | Cavaliers vs. Celtics (2026-12-28 19:30:05)
+- US (Peacock 018) | Cornell vs. Washington (2026-12-28 22:00:00)
+- US (Peacock 019) | Performance View: MIN vs. DEN (2026-12-28 22:30:00)
+- US (Peacock 020) | Timberwolves vs. Nuggets (2026-12-28 22:30:05)
+- US (Peacock 021) | W Slalom: Gosau Run 1 (2026-12-29 04:00:00)
+- US (Peacock 022) | M Super_G: Bormio (2026-12-29 05:30:00)
+- US (Peacock 023) | W Slalom: Gosau Run 2 (2026-12-29 07:00:00)
+- US (Peacock 024) | Iowa vs. Illinois (2026-12-29 13:00:00)
+- US (Peacock 025) | Spurs v. Brighton (2026-12-29 14:20:00)
+- US (Peacock 026) | Hull City v. Leeds United (2026-12-29 14:20:05)
+- US (Peacock 027) | USC vs. Wisconsin (2026-12-29 15:00:00)
+- US (Peacock 028) | Delaware State vs. Rutgers (2026-12-29 18:00:00)
+- US (Peacock 029) | Heat vs. Mavericks (2026-12-29 19:00:00)
+- US (Peacock 030) | Performance View: MIA vs. DAL (2026-12-29 19:30:00)
+- US (Peacock 031) | Chicago State vs. Northwestern (2026-12-29 20:00:00)
+- US (Peacock 032) | Performance View: HOU vs. LAL (2026-12-29 22:30:00)
+- US (Peacock 033) | Rockets vs. Lakers (2026-12-29 22:30:05)
+- US (Peacock 034) | Fulham v. Arsenal (2026-12-30 14:20:00)
+- US (Peacock 035) | Man United v. Sunderland (2026-12-30 14:20:05)
+- US (Peacock 036) | Crystal Palace v. Bournemouth (2026-12-30 14:20:10)
+- US (Peacock 037) | Coventry City v. Brentford (2026-12-30 14:20:15)
+- US (Peacock 038) | Newcastle v. Nott`m Forest (2026-12-30 14:20:20)
+- US (Peacock 039) | Goal Rush: Matchweek 18 (2026-12-30 14:20:25)
+- US (Peacock 040) | Performance View: MU v. SUN (2026-12-30 14:20:30)
+- US (Peacock 041) | Ipswich Town v. Chelsea (2026-12-30 15:05:00)
+- US (Peacock 042) | Stonehill vs. Notre Dame (2027-01-01 18:00:00)
+- US (Peacock 043) | Men`s GS: Kranjska Gora Run 1 (2027-01-02 04:00:00)
+- US (Peacock 044) | Men`s GS: Kranjska Gora Run 2 (2027-01-02 07:00:00)
+- US (Peacock 045) | Commanders vs. Jaguars (2027-01-02 15:30:00)
+- US (Peacock 046) | Stonehill vs. Notre Dame (2027-01-02 16:00:00)
+- US (Peacock 047) | Chiefs vs. Chargers (2027-01-02 20:00:00)
+- US (Peacock 048) | M Slalom: Kranjska Gora Run 1 (2027-01-03 04:00:00)
+- US (Peacock 049) | M Slalom: Kranjska Gora Run 2 (2027-01-03 07:00:00)
+- US (Peacock 050) | Broncos vs. Patriots (2027-01-03 19:00:00)
+- US (Peacock 051) | Women`s GS: Flachau Run 1 (2027-01-04 11:45:00)
+- US (Peacock 052) | Women`s GS: Flachau Run 2 (2027-01-04 14:45:00)
+- US (Peacock 053) | Performance View: CHI vs. IND (2027-01-04 18:30:00)
+- US (Peacock 054) | Bulls vs. Pacers (2027-01-04 18:30:05)
+- US (Peacock 055) | Women`s Slalom: Flachau Run 1 (2027-01-05 12:00:00)
+- US (Peacock 056) | Women`s Slalom: Flachau Run 2 (2027-01-05 15:00:00)
+- US (Peacock 057) | Performance View: MIN vs. HOU (2027-01-05 19:00:00)
+- US (Peacock 058) | Timberwolves vs. Rockets (2027-01-05 19:00:05)
+- US (Peacock 059) | Performance View: PHX vs. DEN (2027-01-05 22:00:00)
+- US (Peacock 060) | Suns vs. Nuggets (2027-01-05 22:00:05)
+- US (Peacock 061) | Baylor vs. Texas Tech (2027-01-06 20:00:00)
+- US (Peacock 062) | UCF vs. Arizona (2027-01-06 21:00:00)
+- US (Peacock 063) | European SS Champs: Day 1 (2027-01-08 12:55:00)
+- US (Peacock 064) | European SS Champs: Day 2 All_Around (2027-01-09 03:45:00)
+- US (Peacock 065) | Men`s GS: Adelboden Run 1 (2027-01-09 04:30:00)
+- US (Peacock 066) | W Downhill: Val di Fassa (2027-01-09 05:30:00)
+- US (Peacock 067) | Men`s GS: Adelboden Run 2 (2027-01-09 07:30:00)
+- US (Peacock 068) | European SS Champs: Day 2 Sprint (2027-01-09 09:00:00)
+- US (Peacock 069) | Race Day Live: Anaheim I (2027-01-09 13:00:00)
+- US (Peacock 070) | 2027 Navy All_American Bowl (2027-01-09 13:00:05)
+- US (Peacock 071) | Supercross Rd. 1: Anaheim I (2027-01-09 18:30:00)
+- US (Peacock 072) | Men`s Slalom: Adelboden Run 1 (2027-01-10 04:30:00)
+- US (Peacock 073) | W Super_G: Val di Fassa (2027-01-10 05:30:00)
+- US (Peacock 074) | Men`s Slalom: Adelboden Run 2 (2027-01-10 07:30:00)
+- US (Peacock 075) | Performance View: DEN vs. NYK (2027-01-11 18:30:00)
+- US (Peacock 076) | Nuggets vs. Knicks (2027-01-11 18:30:05)
+- US (Peacock 077) | Performance View: CLE vs. MIN (2027-01-11 21:30:00)
+- US (Peacock 078) | Cavaliers vs. Timberwolves (2027-01-11 21:30:05)
+- US (Peacock 080) | Wizards vs. 76ers (2027-01-12 19:00:05)
+- US (Peacock 081) | Performance View: ORL vs. POR (2027-01-12 23:00:00)
+- US (Peacock 082) | Magic vs. Trail Blazers (2027-01-12 23:00:05)
+- US (Peacock 083) | W Downhill: Cortina d`Ampezzo Run 1 (2027-01-15 05:00:00)
+- US (Peacock 084) | Men`s Super_G: Wengen (2027-01-15 06:30:00)
+- US (Peacock 085) | W Downhill: Cortina d`Ampezzo Run 2 (2027-01-16 05:00:00)
+- US (Peacock 086) | Men`s Downhill: Wengen (2027-01-16 06:30:00)
+- US (Peacock 087) | Race Day Live: San Diego (2027-01-16 13:00:00)
+- US (Peacock 088) | Supercross Rd. 2: San Diego (2027-01-16 19:00:00)
+- US (Peacock 089) | Men`s Slalom: Wengen Run 1 (2027-01-17 04:00:00)
+- US (Peacock 090) | W Super_G: Cortina d`Ampezzo (2027-01-17 05:15:00)
+- US (Peacock 091) | Men`s Slalom: Wengen Run 2 (2027-01-17 07:00:00)
+- US (Peacock 092) | Performance View: DET vs. CLE (2027-01-18 11:00:00)
+- US (Peacock 093) | Pistons vs. Cavaliers (2027-01-18 11:00:05)
+- US (Peacock 094) | Performance View: PHI vs. ATL (2027-01-18 14:30:00)
+- US (Peacock 095) | 76ers vs. Hawks (2027-01-18 14:30:05)
+- US (Peacock 096) | Performance View: MIN vs. NYK (2027-01-18 17:00:00)
+- US (Peacock 097) | Timberwolves vs. Knicks (2027-01-18 17:00:05)
+- US (Peacock 098) | Performance View: HOU vs. MEM (2027-01-18 19:30:00)
+- US (Peacock 099) | Rockets vs. Grizzlies (2027-01-18 19:30:05)
+- US (Peacock 100) | Women`s GS: Kroplatz Run 1 (2027-01-19 04:30:00)
 
 ### FR| MAX PPV ⱽᴵᴾ (99)
 
@@ -27660,92 +27676,6 @@ The published file is a supplement. It contains only channels the provider guide
 - NL: VIDEOLAND SCI-FI ᴿᴬᵂ
 - NL: XENA
 
-### US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ (83)
-
-- TV: 20/20 ᴿᴬᵂ
-- TV: ABC LOCALISH ᴿᴬᵂ
-- TV: AMERICA'S FUNNIEST HOME VIDEOS ᴿᴬᵂ
-- TV: AMERICA'S GOT TALENT ᴿᴬᵂ
-- TV: BEACH DAY ᴿᴬᵂ
-- TV: BIG 12 ᴿᴬᵂ
-- TV: BIG TEN NETWORK OVERFLOW 2 ᴿᴬᵂ
-- TV: BIG TEN NETWORK OVERFLOW 3 ᴿᴬᵂ
-- TV: BIG TEN NETWORK OVERFLOW 4 ᴿᴬᵂ
-- TV: BOB ROSS CHANNEL ᴿᴬᵂ
-- TV: CAR CHASE CHANNEL ᴿᴬᵂ
-- TV: CHICAGO SPORTS NETWORK PLUS ᴿᴬᵂ
-- TV: CHICAGO SPORTS NETWORK ᴿᴬᵂ
-- TV: CINEMÁX ᴿᴬᵂ
-- TV: CNNI ᴿᴬᵂ
-- TV: COLD CASE FILES ᴿᴬᵂ
-- TV: COMEDY CENTRAL WEST ᴿᴬᵂ
-- TV: CONFESS BY NOSEY ᴿᴬᵂ
-- TV: DATELINE 24/7 ᴿᴬᵂ
-- TV: DAYSTAR ESPANOL ᴿᴬᵂ
-- TV: DEAL ZONE ᴿᴬᵂ
-- TV: DUCK DYNASTY ᴿᴬᵂ
-- TV: EBONY TV ᴿᴬᵂ
-- TV: ESPN+ 1 ᴿᴬᵂ
-- TV: ESPN+ 2 ᴿᴬᵂ
-- TV: ESPN+ 3 ᴿᴬᵂ
-- TV: ESPN+ 4 ᴿᴬᵂ
-- TV: ESPN+ 5 ᴿᴬᵂ
-- TV: ESPN+ 6 ᴿᴬᵂ
-- TV: ESPN+ 7 ᴿᴬᵂ
-- TV: F1 ᴿᴬᵂ
-- TV: GALAVISION ᴿᴬᵂ
-- TV: GEM SHOPPING NETWORK ᴿᴬᵂ
-- TV: GUSTO TV ᴿᴬᵂ
-- TV: HERSPHERE ᴿᴬᵂ
-- TV: I (ALMOST) GOT AWAY WITH IT ᴿᴬᵂ
-- TV: IN TOUCH + ᴿᴬᵂ
-- TV: INFAST ᴿᴬᵂ
-- TV: INSP WESTERN BOUND ᴿᴬᵂ
-- TV: JAMIE OLIVER ᴿᴬᵂ
-- TV: JOEL OSTEEN ᴿᴬᵂ
-- TV: LET'S MAKE A DEAL ᴿᴬᵂ
-- TV: LIONSGATE COLLECTION ᴿᴬᵂ
-- TV: LOVE AFTER LOCKUP ᴿᴬᵂ
-- TV: MADISON SQUARE GARDEN ᴿᴬᵂ
-- TV: MASN ᴿᴬᵂ
-- TV: MASN2 ᴿᴬᵂ
-- TV: MEATEATER ᴿᴬᵂ
-- TV: MILITARY HEROES ᴿᴬᵂ
-- TV: MLB NETWORK ALT. 213-1 ᴿᴬᵂ
-- TV: MLB STRIKE ZONE ᴿᴬᵂ
-- TV: MODERN MARVELS ᴿᴬᵂ
-- TV: MOVIE FAVORITES BY LIFETIME ᴿᴬᵂ
-- TV: MSG ALT-1 ᴿᴬᵂ
-- TV: MSG ALT-3 ᴿᴬᵂ
-- TV: MSG SPORTSNET ᴿᴬᵂ
-- TV: NBA FAST CHANNEL ᴿᴬᵂ
-- TV: NBC SPORTS CALIFORNIA PLUS 2 ᴿᴬᵂ
-- TV: NESN PLUS ᴿᴬᵂ
-- TV: NET MOVIES ᴿᴬᵂ
-- TV: NOSEY ᴿᴬᵂ
-- TV: PLAYERS TV ᴿᴬᵂ
-- TV: RVTV ᴿᴬᵂ
-- TV: SCIENTOLOGY NETWORK ᴿᴬᵂ
-- TV: SPECTRUM SPORTSNET ᴿᴬᵂ
-- TV: SPORTS ILLUSTRATED ᴿᴬᵂ
-- TV: STADIUM STREAM ᴿᴬᵂ
-- TV: SURF CINEMA ᴿᴬᵂ
-- TV: SYFYHD ᴿᴬᵂ
-- TV: THE FIRST 48 ᴿᴬᵂ
-- TV: THE MASKED SINGER ᴿᴬᵂ
-- TV: THE MLB CHANNEL ᴿᴬᵂ
-- TV: THE MOVIE CHANNEL XTRA ᴿᴬᵂ
-- TV: THE PRICE IS RIGHT: DREW CAREY ᴿᴬᵂ
-- TV: THE PRICE IS RIGHT: THE BARKER ERA ᴿᴬᵂ
-- TV: THREE STOOGES ᴿᴬᵂ
-- TV: TNA ᴿᴬᵂ
-- TV: TODAY ALL DAY ᴿᴬᵂ
-- TV: TORQUE BY HISTORY ᴿᴬᵂ
-- TV: TRUE CRMZ ᴿᴬᵂ
-- TV: WILLOW 2 ᴿᴬᵂ
-- TV: WILLOW ᴿᴬᵂ
-- TV: ZONA TUDN ᴿᴬᵂ
-
 ### AR| BEIN SPORTS ᴺᴹ ⚽ (82)
 
 - ##### beIN SP⚽RTS LQ #####
@@ -28426,6 +28356,12 @@ The published file is a supplement. It contains only channels the provider guide
 ### SE| VIAPLAY PPV ⱽᴵᴾ (81)
 
 - ##### VIAPLAY PPV ⱽᴵᴾ #####
+- :Viaplay SE 02
+- :Viaplay SE 03
+- :Viaplay SE 04
+- :Viaplay SE 05
+- :Viaplay SE 06
+- :Viaplay SE 07
 - :Viaplay SE 08
 - :Viaplay SE 09
 - :Viaplay SE 10
@@ -28499,13 +28435,7 @@ The published file is a supplement. It contains only channels the provider guide
 - :Viaplay SE 78
 - :Viaplay SE 79
 - :Viaplay SE 80
-- Alpint (H) Slalom @ Dec 23 8:50 PM :Viaplay SE 06
-- Melsungen vs Rhein-Neckar Löwen @ Dec 23 7:55 PM :Viaplay SE 03
-- New York Golf Club vs Motor City Golf Club @ Dec 24 3:00 AM :Viaplay SE 07
-- NHL On The Fly @ Dec 23 12:00 PM :Viaplay SE 01
-- World Darts Championship (ENG) @ Dec 23 8:00 PM :Viaplay SE 05
-- World Darts Championship (SVE) @ Dec 23 8:00 PM :Viaplay SE 04
-- World Darts Championship @ Dec 23 1:30 PM :Viaplay SE 02
+- NHL On The Fly @ Dec 24 12:00 PM :Viaplay SE 01
 
 ### AR| SHOOF DRAMA 4K ▶ شوف دراما (80)
 
@@ -28837,6 +28767,87 @@ The published file is a supplement. It contains only channels the provider guide
 - Melsungen vs Rhein-Neckar Löwen @ Dec 23 7:55 PM :Viaplay NL 02
 - WK Darts @ Dec 23 7:55 PM :Viaplay NL 01
 
+### US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ (78)
+
+- TV: 20/20 ᴿᴬᵂ
+- TV: ABC LOCALISH ᴿᴬᵂ
+- TV: AMERICA'S FUNNIEST HOME VIDEOS ᴿᴬᵂ
+- TV: AMERICA'S GOT TALENT ᴿᴬᵂ
+- TV: BEACH DAY ᴿᴬᵂ
+- TV: BIG 12 ᴿᴬᵂ
+- TV: BIG TEN NETWORK OVERFLOW 2 ᴿᴬᵂ
+- TV: BIG TEN NETWORK OVERFLOW 3 ᴿᴬᵂ
+- TV: BIG TEN NETWORK OVERFLOW 4 ᴿᴬᵂ
+- TV: BOB ROSS CHANNEL ᴿᴬᵂ
+- TV: CAR CHASE CHANNEL ᴿᴬᵂ
+- TV: CHICAGO SPORTS NETWORK PLUS ᴿᴬᵂ
+- TV: CHICAGO SPORTS NETWORK ᴿᴬᵂ
+- TV: CINEMÁX ᴿᴬᵂ
+- TV: CNNI ᴿᴬᵂ
+- TV: COLD CASE FILES ᴿᴬᵂ
+- TV: COMEDY CENTRAL WEST ᴿᴬᵂ
+- TV: DATELINE 24/7 ᴿᴬᵂ
+- TV: DAYSTAR ESPANOL ᴿᴬᵂ
+- TV: DEAL ZONE ᴿᴬᵂ
+- TV: DUCK DYNASTY ᴿᴬᵂ
+- TV: EBONY TV ᴿᴬᵂ
+- TV: ESPN+ 1 ᴿᴬᵂ
+- TV: ESPN+ 2 ᴿᴬᵂ
+- TV: ESPN+ 3 ᴿᴬᵂ
+- TV: ESPN+ 4 ᴿᴬᵂ
+- TV: ESPN+ 5 ᴿᴬᵂ
+- TV: ESPN+ 6 ᴿᴬᵂ
+- TV: ESPN+ 7 ᴿᴬᵂ
+- TV: F1 ᴿᴬᵂ
+- TV: GALAVISION ᴿᴬᵂ
+- TV: GEM SHOPPING NETWORK ᴿᴬᵂ
+- TV: HERSPHERE ᴿᴬᵂ
+- TV: I (ALMOST) GOT AWAY WITH IT ᴿᴬᵂ
+- TV: INFAST ᴿᴬᵂ
+- TV: INSP WESTERN BOUND ᴿᴬᵂ
+- TV: JAMIE OLIVER ᴿᴬᵂ
+- TV: JOEL OSTEEN ᴿᴬᵂ
+- TV: LET'S MAKE A DEAL ᴿᴬᵂ
+- TV: LIONSGATE COLLECTION ᴿᴬᵂ
+- TV: LOVE AFTER LOCKUP ᴿᴬᵂ
+- TV: MADISON SQUARE GARDEN ᴿᴬᵂ
+- TV: MASN ᴿᴬᵂ
+- TV: MASN2 ᴿᴬᵂ
+- TV: MEATEATER ᴿᴬᵂ
+- TV: MILITARY HEROES ᴿᴬᵂ
+- TV: MLB NETWORK ALT. 213-1 ᴿᴬᵂ
+- TV: MLB STRIKE ZONE ᴿᴬᵂ
+- TV: MODERN MARVELS ᴿᴬᵂ
+- TV: MOVIE FAVORITES BY LIFETIME ᴿᴬᵂ
+- TV: MSG ALT-1 ᴿᴬᵂ
+- TV: MSG ALT-3 ᴿᴬᵂ
+- TV: MSG SPORTSNET ᴿᴬᵂ
+- TV: NBA FAST CHANNEL ᴿᴬᵂ
+- TV: NBC SPORTS CALIFORNIA PLUS 2 ᴿᴬᵂ
+- TV: NESN PLUS ᴿᴬᵂ
+- TV: NET MOVIES ᴿᴬᵂ
+- TV: PLAYERS TV ᴿᴬᵂ
+- TV: RVTV ᴿᴬᵂ
+- TV: SCIENTOLOGY NETWORK ᴿᴬᵂ
+- TV: SPECTRUM SPORTSNET ᴿᴬᵂ
+- TV: STADIUM STREAM ᴿᴬᵂ
+- TV: SURF CINEMA ᴿᴬᵂ
+- TV: SYFYHD ᴿᴬᵂ
+- TV: THE FIRST 48 ᴿᴬᵂ
+- TV: THE MASKED SINGER ᴿᴬᵂ
+- TV: THE MLB CHANNEL ᴿᴬᵂ
+- TV: THE MOVIE CHANNEL XTRA ᴿᴬᵂ
+- TV: THE PRICE IS RIGHT: DREW CAREY ᴿᴬᵂ
+- TV: THE PRICE IS RIGHT: THE BARKER ERA ᴿᴬᵂ
+- TV: THREE STOOGES ᴿᴬᵂ
+- TV: TNA ᴿᴬᵂ
+- TV: TODAY ALL DAY ᴿᴬᵂ
+- TV: TORQUE BY HISTORY ᴿᴬᵂ
+- TV: TRUE CRMZ ᴿᴬᵂ
+- TV: WILLOW 2 ᴿᴬᵂ
+- TV: WILLOW ᴿᴬᵂ
+- TV: ZONA TUDN ᴿᴬᵂ
+
 ### AR| GOBX PLATINUM 4K (77)
 
 - ####### GOBX #######
@@ -29154,6 +29165,11 @@ The published file is a supplement. It contains only channels the provider guide
 ### DK| VIAPLAY PPV ⱽᴵᴾ (72)
 
 - ##### VIAPLAY PPV ⱽᴵᴾ #####
+- :Viaplay DK 02
+- :Viaplay DK 03
+- :Viaplay DK 04
+- :Viaplay DK 05
+- :Viaplay DK 06
 - :Viaplay DK 07
 - :Viaplay DK 08
 - :Viaplay DK 09
@@ -29219,12 +29235,82 @@ The published file is a supplement. It contains only channels the provider guide
 - :Viaplay DK 69
 - :Viaplay DK 70
 - :Viaplay DK 71
-- Alpint (H) Slalom @ Dec 23 8:50 PM :Viaplay DK 05
-- Melsungen vs Rhein-Neckar Löwen @ Dec 23 7:55 PM :Viaplay DK 03
-- New York Golf Club vs Motor City Golf Club @ Dec 24 3:00 AM :Viaplay DK 06
-- NHL On The Fly @ Dec 23 12:00 PM :Viaplay DK 01
-- Sport News @ Dec 23 1:00 PM :Viaplay DK 02
-- World Darts Championship @ Dec 23 8:00 PM :Viaplay DK 04
+- NHL On The Fly @ Dec 24 12:00 PM :Viaplay DK 01
+
+### HR| CROATIA ⱽᴵᴾ ᴿᴬᵂ (72)
+
+- ##### CROATIA ⱽᴵᴾ ᴿᴬᵂ #####
+- HR: 24KITCHEN ⱽᴵᴾ ᴿᴬᵂ
+- HR: AL JAZEERA BALKANS ⱽᴵᴾ ᴿᴬᵂ
+- HR: AMC BALKAN ⱽᴵᴾ ᴿᴬᵂ
+- HR: ARENA ESPORT ⱽᴵᴾ ᴿᴬᵂ
+- HR: ARENA FIGHT ⱽᴵᴾ ᴿᴬᵂ
+- HR: AURORA TV ⱽᴵᴾ ᴿᴬᵂ
+- HR: BABYTV ⱽᴵᴾ ᴿᴬᵂ
+- HR: BBC EARTH ⱽᴵᴾ ᴿᴬᵂ
+- HR: BBC FIRST ⱽᴵᴾ ᴿᴬᵂ
+- HR: BLOOMBERG ADRIA ⱽᴵᴾ ᴿᴬᵂ
+- HR: CGTN ⱽᴵᴾ ᴿᴬᵂ
+- HR: CINEMAX 2 ⱽᴵᴾ ᴿᴬᵂ
+- HR: CINESTAR PREMIERE 1 ⱽᴵᴾ ᴿᴬᵂ
+- HR: CINESTAR PREMIERE 2 ⱽᴵᴾ ᴿᴬᵂ
+- HR: CINESTAR TV 1 ⱽᴵᴾ ᴿᴬᵂ
+- HR: CINESTAR TV 2 ⱽᴵᴾ ᴿᴬᵂ
+- HR: CINESTAR TV ACTION & THRILLER ⱽᴵᴾ ᴿᴬᵂ
+- HR: CINESTAR TV FANTASY ⱽᴵᴾ ᴿᴬᵂ
+- HR: CMC ⱽᴵᴾ ᴿᴬᵂ
+- HR: CRIME AND INVESTIGATION ⱽᴵᴾ ᴿᴬᵂ
+- HR: DIADORA TV ⱽᴵᴾ ᴿᴬᵂ
+- HR: DISCOVERY ⱽᴵᴾ ᴿᴬᵂ
+- HR: DISNEY CHANNEL ⱽᴵᴾ ᴿᴬᵂ
+- HR: E! ENTERTAINMENT ⱽᴵᴾ ᴿᴬᵂ
+- HR: EXTRA TV ⱽᴵᴾ ᴿᴬᵂ
+- HR: FAST&FUN BOX ⱽᴵᴾ ᴿᴬᵂ
+- HR: FIGHTBOX ⱽᴵᴾ ᴿᴬᵂ
+- HR: HISTORY 2 ⱽᴵᴾ ᴿᴬᵂ
+- HR: HISTORY ⱽᴵᴾ ᴿᴬᵂ
+- HR: HIT TV ⱽᴵᴾ ᴿᴬᵂ
+- HR: HRT 1 ⱽᴵᴾ ᴿᴬᵂ
+- HR: HRT 2 ⱽᴵᴾ ᴿᴬᵂ
+- HR: HRT 3 ⱽᴵᴾ ᴿᴬᵂ
+- HR: HRT 4 ⱽᴵᴾ ᴿᴬᵂ
+- HR: HRT INTERNATIONAL ⱽᴵᴾ ᴿᴬᵂ
+- HR: ICTBUSINESS TV ⱽᴵᴾ ᴿᴬᵂ
+- HR: JIM JAM ⱽᴵᴾ ᴿᴬᵂ
+- HR: KANAL RI ⱽᴵᴾ ᴿᴬᵂ
+- HR: KLAPE I TAMBURE ⱽᴵᴾ ᴿᴬᵂ
+- HR: LAUDATO TV ⱽᴵᴾ ᴿᴬᵂ
+- HR: LIBERTAS TV ⱽᴵᴾ ᴿᴬᵂ
+- HR: M1 FILM ⱽᴵᴾ ᴿᴬᵂ
+- HR: M1 GOLD ⱽᴵᴾ ᴿᴬᵂ
+- HR: MARIA VISION MEĐUGORJE ⱽᴵᴾ ᴿᴬᵂ
+- HR: MREŽA TV ⱽᴵᴾ ᴿᴬᵂ
+- HR: MTV 00S ⱽᴵᴾ ᴿᴬᵂ
+- HR: MTV 80S ⱽᴵᴾ ᴿᴬᵂ
+- HR: NICK JR. HRVATSKI ⱽᴵᴾ ᴿᴬᵂ
+- HR: NICKTOONS ⱽᴵᴾ ᴿᴬᵂ
+- HR: NOVA FAMILY ⱽᴵᴾ ᴿᴬᵂ
+- HR: NOVA WORLD ⱽᴵᴾ ᴿᴬᵂ
+- HR: OSJEČKA ⱽᴵᴾ ᴿᴬᵂ
+- HR: OTV ⱽᴵᴾ ᴿᴬᵂ
+- HR: PICKBOX TV ⱽᴵᴾ ᴿᴬᵂ
+- HR: PLAVA VINKOVAČKA ⱽᴵᴾ ᴿᴬᵂ
+- HR: RTL 1 ⱽᴵᴾ ᴿᴬᵂ
+- HR: RTL ADRIA ⱽᴵᴾ ᴿᴬᵂ
+- HR: RTL CROATIA WORLD ⱽᴵᴾ ᴿᴬᵂ
+- HR: SABORSKA TV ⱽᴵᴾ ᴿᴬᵂ
+- HR: SBTV ⱽᴵᴾ ᴿᴬᵂ
+- HR: SCI-FI ⱽᴵᴾ ᴿᴬᵂ
+- HR: SPORT 1 ⱽᴵᴾ ᴿᴬᵂ
+- HR: STAR ⱽᴵᴾ ᴿᴬᵂ
+- HR: TELEVIZIJA ZAPAD ⱽᴵᴾ ᴿᴬᵂ
+- HR: TREND TV ⱽᴵᴾ ᴿᴬᵂ
+- HR: TV BANOVINA ⱽᴵᴾ ᴿᴬᵂ
+- HR: TV DALMACIJA ⱽᴵᴾ ᴿᴬᵂ
+- HR: TV NOVA PULA ⱽᴵᴾ ᴿᴬᵂ
+- HR: VIASAT TRUE CRIME ⱽᴵᴾ ᴿᴬᵂ
+- HR: VTV ⱽᴵᴾ ᴿᴬᵂ
+- HR: ZDRAVA TV ⱽᴵᴾ ᴿᴬᵂ
 
 ### UK| SKY SPORT+ PPV ᴿᴬᵂ (71)
 
@@ -29302,9 +29388,9 @@ The published file is a supplement. It contains only channels the provider guide
 
 ### UK| PPV EVENT ⁽ᴮᴷ⁾ (70)
 
-- PPV EVENT 01
-- PPV EVENT 02
-- PPV EVENT 03
+- PPV EVENT 01: PRELIMS Paul vs. Doumbe (12.24 8:00 AM ET)
+- PPV EVENT 02: Paul vs. Doumbe (12.24 2:00 PM ET)
+- PPV EVENT 03: LBW Paul vs. Doumbe (12.24 2:00 PM ET)
 - PPV EVENT 04
 - PPV EVENT 05
 - PPV EVENT 06
@@ -29375,9 +29461,9 @@ The published file is a supplement. It contains only channels the provider guide
 
 ### US| PPV EVENT ⁽ᴮᴷ⁾ (70)
 
-- PPV EVENT 01
-- PPV EVENT 02
-- PPV EVENT 03
+- PPV EVENT 01: PRELIMS Paul vs. Doumbe (12.24 8:00 AM ET)
+- PPV EVENT 02: Paul vs. Doumbe (12.24 2:00 PM ET)
+- PPV EVENT 03: LBW Paul vs. Doumbe (12.24 2:00 PM ET)
 - PPV EVENT 04
 - PPV EVENT 05
 - PPV EVENT 06
@@ -29518,78 +29604,6 @@ The published file is a supplement. It contains only channels the provider guide
 - EXYU: VIKINGS VALHALLA ᴿᴬᵂ
 - EXYU: VIKINGS ᴿᴬᵂ
 
-### HR| CROATIA ⱽᴵᴾ ᴿᴬᵂ (69)
-
-- ##### CROATIA ⱽᴵᴾ ᴿᴬᵂ #####
-- HR: 24KITCHEN ⱽᴵᴾ ᴿᴬᵂ
-- HR: AL JAZEERA BALKANS ⱽᴵᴾ ᴿᴬᵂ
-- HR: AMC BALKAN ⱽᴵᴾ ᴿᴬᵂ
-- HR: ARENA ESPORT ⱽᴵᴾ ᴿᴬᵂ
-- HR: ARENA FIGHT ⱽᴵᴾ ᴿᴬᵂ
-- HR: AURORA TV ⱽᴵᴾ ᴿᴬᵂ
-- HR: BABYTV ⱽᴵᴾ ᴿᴬᵂ
-- HR: BBC EARTH ⱽᴵᴾ ᴿᴬᵂ
-- HR: BBC FIRST ⱽᴵᴾ ᴿᴬᵂ
-- HR: BLOOMBERG ADRIA ⱽᴵᴾ ᴿᴬᵂ
-- HR: CGTN ⱽᴵᴾ ᴿᴬᵂ
-- HR: CINEMAX 2 ⱽᴵᴾ ᴿᴬᵂ
-- HR: CINESTAR PREMIERE 1 ⱽᴵᴾ ᴿᴬᵂ
-- HR: CINESTAR PREMIERE 2 ⱽᴵᴾ ᴿᴬᵂ
-- HR: CINESTAR TV 1 ⱽᴵᴾ ᴿᴬᵂ
-- HR: CINESTAR TV 2 ⱽᴵᴾ ᴿᴬᵂ
-- HR: CINESTAR TV ACTION & THRILLER ⱽᴵᴾ ᴿᴬᵂ
-- HR: CINESTAR TV FANTASY ⱽᴵᴾ ᴿᴬᵂ
-- HR: CMC ⱽᴵᴾ ᴿᴬᵂ
-- HR: CRIME AND INVESTIGATION ⱽᴵᴾ ᴿᴬᵂ
-- HR: DIADORA TV ⱽᴵᴾ ᴿᴬᵂ
-- HR: DISCOVERY ⱽᴵᴾ ᴿᴬᵂ
-- HR: DISNEY CHANNEL ⱽᴵᴾ ᴿᴬᵂ
-- HR: E! ENTERTAINMENT ⱽᴵᴾ ᴿᴬᵂ
-- HR: EXTRA TV ⱽᴵᴾ ᴿᴬᵂ
-- HR: FAST&FUN BOX ⱽᴵᴾ ᴿᴬᵂ
-- HR: FIGHTBOX ⱽᴵᴾ ᴿᴬᵂ
-- HR: HISTORY 2 ⱽᴵᴾ ᴿᴬᵂ
-- HR: HISTORY ⱽᴵᴾ ᴿᴬᵂ
-- HR: HIT TV ⱽᴵᴾ ᴿᴬᵂ
-- HR: HRT 1 ⱽᴵᴾ ᴿᴬᵂ
-- HR: HRT 2 ⱽᴵᴾ ᴿᴬᵂ
-- HR: HRT 3 ⱽᴵᴾ ᴿᴬᵂ
-- HR: HRT 4 ⱽᴵᴾ ᴿᴬᵂ
-- HR: HRT INTERNATIONAL ⱽᴵᴾ ᴿᴬᵂ
-- HR: ICTBUSINESS TV ⱽᴵᴾ ᴿᴬᵂ
-- HR: JIM JAM ⱽᴵᴾ ᴿᴬᵂ
-- HR: KLAPE I TAMBURE ⱽᴵᴾ ᴿᴬᵂ
-- HR: LAUDATO TV ⱽᴵᴾ ᴿᴬᵂ
-- HR: LIBERTAS TV ⱽᴵᴾ ᴿᴬᵂ
-- HR: M1 FILM ⱽᴵᴾ ᴿᴬᵂ
-- HR: M1 GOLD ⱽᴵᴾ ᴿᴬᵂ
-- HR: MARIA VISION MEĐUGORJE ⱽᴵᴾ ᴿᴬᵂ
-- HR: MREŽA TV ⱽᴵᴾ ᴿᴬᵂ
-- HR: MTV 00S ⱽᴵᴾ ᴿᴬᵂ
-- HR: MTV 80S ⱽᴵᴾ ᴿᴬᵂ
-- HR: NICK JR. HRVATSKI ⱽᴵᴾ ᴿᴬᵂ
-- HR: NICKTOONS ⱽᴵᴾ ᴿᴬᵂ
-- HR: NOVA FAMILY ⱽᴵᴾ ᴿᴬᵂ
-- HR: NOVA WORLD ⱽᴵᴾ ᴿᴬᵂ
-- HR: OSJEČKA ⱽᴵᴾ ᴿᴬᵂ
-- HR: OTV ⱽᴵᴾ ᴿᴬᵂ
-- HR: PICKBOX TV ⱽᴵᴾ ᴿᴬᵂ
-- HR: PLAVA VINKOVAČKA ⱽᴵᴾ ᴿᴬᵂ
-- HR: RTL 1 ⱽᴵᴾ ᴿᴬᵂ
-- HR: RTL ADRIA ⱽᴵᴾ ᴿᴬᵂ
-- HR: RTL CROATIA WORLD ⱽᴵᴾ ᴿᴬᵂ
-- HR: SABORSKA TV ⱽᴵᴾ ᴿᴬᵂ
-- HR: SCI-FI ⱽᴵᴾ ᴿᴬᵂ
-- HR: SPORT 1 ⱽᴵᴾ ᴿᴬᵂ
-- HR: STAR ⱽᴵᴾ ᴿᴬᵂ
-- HR: TELEVIZIJA ZAPAD ⱽᴵᴾ ᴿᴬᵂ
-- HR: TREND TV ⱽᴵᴾ ᴿᴬᵂ
-- HR: TV BANOVINA ⱽᴵᴾ ᴿᴬᵂ
-- HR: TV DALMACIJA ⱽᴵᴾ ᴿᴬᵂ
-- HR: TV NOVA PULA ⱽᴵᴾ ᴿᴬᵂ
-- HR: VIASAT TRUE CRIME ⱽᴵᴾ ᴿᴬᵂ
-- HR: VTV ⱽᴵᴾ ᴿᴬᵂ
-
 ### AR| GOBX ᴮᴱ (68)
 
 - ####### GOBX ᴴᴰ #######
@@ -29680,6 +29694,7 @@ The published file is a supplement. It contains only channels the provider guide
 - MX: CLAN FHD
 - MX: COCINA TV
 - MX: DE PELICULA CLASSICO
+- MX: DISTRITO COMEDIA
 - MX: GALAVISION HD
 - MX: GOLDEN PLUS
 - MX: HOLA
@@ -29724,7 +29739,6 @@ The published file is a supplement. It contains only channels the provider guide
 - MX: TELEVISA MTY
 - MX: TLNOVELAS
 - MX: TVC DEPORTES
-- MX: TVE HD
 - MX: TYC SPORTS INT
 - MX: UNICABLE HD
 - MX: VIX DEPORTES 1
@@ -30548,9 +30562,9 @@ The published file is a supplement. It contains only channels the provider guide
 
 ### UK| PPV EVENT (62)
 
-- BOXING 01 : Bivol vs. Smith & Soro vs. Liddard
-- BOXING 02 : Bivol vs. Smith & Soro vs. Liddard
-- BOXING 03 | Bivol vs. Smith & Soro vs. Liddard
+- BOXING 01 : Paul v Doumbe
+- BOXING 02 : Paul v Doumbe
+- BOXING 03 | Paul v Doumbe
 - BOXING 04 | Lara v Tszyu
 - Boxing 05 | Lara v Tszyu
 - Boxing 6 | Lara v Tszyu
@@ -30560,7 +30574,7 @@ The published file is a supplement. It contains only channels the provider guide
 - Glastonbury 2025 event 1
 - Glastonbury 3 19.00-12.30am
 - Glastonbury 4
-- LIVE EVENT 01 - NO EVENT
+- LIVE EVENT 01 - 7:30am Paul v Doumbe
 - LIVE EVENT 02 - NO EVENT
 - LIVE EVENT 03 - NO EVENT
 - LIVE EVENT 04 - NO EVENT
@@ -30742,6 +30756,10 @@ The published file is a supplement. It contains only channels the provider guide
 ### FI| VIAPLAY PPV ⱽᴵᴾ (61)
 
 - ##### VIAPLAY PPV ⱽᴵᴾ #####
+- :Viaplay FI 02
+- :Viaplay FI 03
+- :Viaplay FI 04
+- :Viaplay FI 05
 - :Viaplay FI 06
 - :Viaplay FI 07
 - :Viaplay FI 08
@@ -30797,11 +30815,7 @@ The published file is a supplement. It contains only channels the provider guide
 - :Viaplay FI 58
 - :Viaplay FI 59
 - :Viaplay FI 60
-- Alppihiihto (M) Pujottelu @ Dec 23 9:50 PM :Viaplay FI 04
-- Dartsin MM-kisat @ Dec 23 8:55 PM :Viaplay FI 02
-- Melsungen vs Rhein-Neckar Löwen @ Dec 23 8:55 PM :Viaplay FI 03
-- New York Golf Club vs Motor City Golf Club @ Dec 24 4:00 AM :Viaplay FI 05
-- NHL On The Fly @ Dec 23 1:00 PM :Viaplay FI 01
+- NHL On The Fly @ Dec 24 1:00 PM :Viaplay FI 01
 
 ### UK| DAZN PPV (61)
 
@@ -31588,6 +31602,7 @@ The published file is a supplement. It contains only channels the provider guide
 ### NL| VIAPLAY PPV (53)
 
 - ##### VIAPLAY PPV #####
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NL: VIAPLAY PPV 1
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | NL: VIAPLAY PPV 10
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | NL: VIAPLAY PPV 11
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | NL: VIAPLAY PPV 12
@@ -31598,6 +31613,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | NL: VIAPLAY PPV 17
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | NL: VIAPLAY PPV 18
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | NL: VIAPLAY PPV 19
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NL: VIAPLAY PPV 2
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | NL: VIAPLAY PPV 20
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | NL: VIAPLAY PPV 21
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | NL: VIAPLAY PPV 22
@@ -31636,8 +31652,6 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | NL: VIAPLAY PPV 7
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | NL: VIAPLAY PPV 8
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | NL: VIAPLAY PPV 9
-- LIVE | PDC DARTS WK DARTS | Wed 23 Dec 13:25 CET (NL) | 8K EXCLUSIVE | NL:
-- NEXT | BUNDESLIGA MELSUNGEN - RHEIN-NECKAR LÖWEN | Wed 23 Dec 19:55 CET (NL) |
 - NL: VIAPLAY TV 24/7 ᴿᴬᵂ
 - NL: VIAPLAY TV+ 24/7 ᴿᴬᵂ
 
@@ -32078,6 +32092,10 @@ The published file is a supplement. It contains only channels the provider guide
 ### DE| DYN PPV EXCLUSIVE (51)
 
 - ####### DYN PPV EXCLUSIVE #######
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DYN PPV 1
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DYN PPV 10
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DYN PPV 11
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DYN PPV 12
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DYN PPV 13
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DYN PPV 14
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DYN PPV 15
@@ -32085,6 +32103,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DYN PPV 17
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DYN PPV 18
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DYN PPV 19
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DYN PPV 2
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DYN PPV 20
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DYN PPV 21
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DYN PPV 22
@@ -32095,6 +32114,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DYN PPV 27
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DYN PPV 28
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DYN PPV 29
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DYN PPV 3
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DYN PPV 30
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DYN PPV 31
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DYN PPV 32
@@ -32105,6 +32125,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DYN PPV 37
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DYN PPV 38
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DYN PPV 39
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DYN PPV 4
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DYN PPV 40
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DYN PPV 41
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DYN PPV 42
@@ -32115,19 +32136,12 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DYN PPV 47
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DYN PPV 48
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DYN PPV 49
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DYN PPV 5
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DYN PPV 50
-- NEXT | BAROCK VOLLEYS MTV LUDWIGSBURG - VFB FRIEDRICHSHAFEN | Wed 23 Dec 19:10
-- NEXT | DESSAU-ROSSLAUER HV 06 - TV 05/07 HÜTTENBERG | Wed 23 Dec 18:40 CET (DE)
-- NEXT | GWD MINDEN - TSV BAYER DORMAGEN | Wed 23 Dec 19:40 CET (DE) | 8K
-- NEXT | HSG NORDHORN-LINGEN - SC DHFK LEIPZIG | Wed 23 Dec 19:10 CET (DE) | 8K
-- NEXT | MT MELSUNGEN - RHEIN-NECKAR LÖWEN | Wed 23 Dec 19:45 CET (DE) | 8K
-- NEXT | SG FLENSBURG-HANDEWITT - BERGISCHER HC | Wed 23 Dec 18:45 CET (DE) | 8K
-- NEXT | SVG LÜNEBURG - BERLIN RECYCLING VOLLEYS | DYN TOPSPIEL | Wed 23 Dec
-- NEXT | TBV LEMGO LIPPE - SG BBM BIETIGHEIM | Wed 23 Dec 18:45 CET (DE) | 8K
-- NEXT | TV EMSDETTEN - HSC 2000 COBURG | Wed 23 Dec 18:40 CET (DE) | 8K
-- NEXT | TV GROSSWALLSTADT - TUS N-LÜBBECKE | Wed 23 Dec 19:10 CET (DE) | 8K
-- NEXT | TVB STUTTGART - HBW BALINGEN-WEILSTETTEN | Wed 23 Dec 19:45 CET (DE) |
-- NEXT | VFL LÜBECK-SCHWARTAU - HC ELBFLORENZ 2006 | Wed 23 Dec 19:40 CET (DE) |
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DYN PPV 6
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DYN PPV 7
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DYN PPV 8
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: DYN PPV 9
 
 ### DE| RTL+ PPV (51)
 
@@ -32186,6 +32200,7 @@ The published file is a supplement. It contains only channels the provider guide
 ### DE| STAIGE PPV (51)
 
 - ###### STAIGE PPV ######
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: STAIGE PPV 1
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: STAIGE PPV 10
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: STAIGE PPV 11
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: STAIGE PPV 12
@@ -32235,7 +32250,6 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: STAIGE PPV 8
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DE: STAIGE PPV 9
 - NEXT | EHC TROISDORF "DYNAMITE" VS GREFRATHER EG | Sun 20 Dec 17:55 CET (DE) |
-- NEXT | FC WOLFENWEILER VS FC WOLFENWEILER | Wed 23 Dec 18:30 CET (DE) | 8K
 
 ### DK| DIREKTE SPORT PPV (51)
 
@@ -32456,6 +32470,7 @@ The published file is a supplement. It contains only channels the provider guide
 ### ES| VIX PPV ⁸ᴷ (51)
 
 - ####### VIX PPV ⁸ᴷ #######
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: VIX PPV 1
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: VIX PPV 10
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: VIX PPV 11
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: VIX PPV 12
@@ -32466,6 +32481,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: VIX PPV 17
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: VIX PPV 18
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: VIX PPV 19
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: VIX PPV 2
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: VIX PPV 20
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: VIX PPV 21
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: VIX PPV 22
@@ -32476,6 +32492,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: VIX PPV 27
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: VIX PPV 28
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: VIX PPV 29
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: VIX PPV 3
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: VIX PPV 30
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: VIX PPV 31
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: VIX PPV 32
@@ -32503,13 +32520,11 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: VIX PPV 7
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: VIX PPV 8
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ES: VIX PPV 9
-- NEXT | CRIOLLOS DE CAGUAS VS. CANGREJEROS DE SANTURCE | Thu 24 Dec 00:00 CET
-- NEXT | LEONES DE PONCE VS. GIGANTES DE CAROLINA | Thu 24 Dec 00:00 CET (ES) |
-- NEXT | SENADORES DE SAN JUAN VS. INDIOS DE MAYAGÜEZ | Thu 24 Dec 00:00 CET (ES)
 
 ### FI| MTV PPV (51)
 
 - ####### MTV PPV #######
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: MTV PPV 1
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: MTV PPV 10
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: MTV PPV 11
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: MTV PPV 12
@@ -32559,7 +32574,6 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: MTV PPV 7
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: MTV PPV 8
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | FI: MTV PPV 9
-- NEXT | ZSC LIONS - BIEL | Wed 23 Dec 20:40 EET (FI) | 8K EXCLUSIVE | FI: MTV
 
 ### FI| MTV PPV ⱽᴵᴾ (51)
 
@@ -32667,7 +32681,7 @@ The published file is a supplement. It contains only channels the provider guide
 - :Ruutu 48
 - :Ruutu 49
 - :Ruutu 50
-- Studiolähetys: Teivo ja Bollnäs @ Dec 23 6:00 PM :Ruutu 01
+- Philadelphia Eagles vs Houston Texans @ Dec 25 3:15 AM :Ruutu 01
 
 ### FR| DISNEY+ PPV ⱽᴵᴾ (51)
 
@@ -32726,6 +32740,7 @@ The published file is a supplement. It contains only channels the provider guide
 ### IS| VIAPLAY PPV (51)
 
 - ####### VIAPLAY PPV PPV #######
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | IS: VIAPLAY PPV 1
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | IS: VIAPLAY PPV 10
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | IS: VIAPLAY PPV 11
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | IS: VIAPLAY PPV 12
@@ -32736,6 +32751,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | IS: VIAPLAY PPV 17
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | IS: VIAPLAY PPV 18
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | IS: VIAPLAY PPV 19
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | IS: VIAPLAY PPV 2
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | IS: VIAPLAY PPV 20
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | IS: VIAPLAY PPV 21
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | IS: VIAPLAY PPV 22
@@ -32774,8 +32790,6 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | IS: VIAPLAY PPV 7
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | IS: VIAPLAY PPV 8
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | IS: VIAPLAY PPV 9
-- LIVE | PDC DARTS WORLD DARTS CHAMPIONSHIP | Wed 23 Dec 12:30 GMT (IS) | 8K
-- NEXT | BUNDESLIGA MELSUNGEN - RHEIN-NECKAR LÖWEN | Wed 23 Dec 18:55 GMT (IS) |
 
 ### IS| VIAPLAY PPV ⱽᴵᴾ (51)
 
@@ -33169,6 +33183,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: MAX PPV 17
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: MAX PPV 18
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: MAX PPV 19
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: MAX PPV 2
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: MAX PPV 20
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: MAX PPV 21
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: MAX PPV 22
@@ -33207,7 +33222,6 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: MAX PPV 7
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: MAX PPV 8
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: MAX PPV 9
-- ENDED | TROFEE VELDRIJDEN | Wed 23 Dec 14:57 CET (NO) | 8K EXCLUSIVE | NO: MAX
 
 ### NO| TV2 PLAY PPV (51)
 
@@ -33317,6 +33331,60 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VGTV PPV 8
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VGTV PPV 9
 
+### NO| VIAPLAY PPV (51)
+
+- ####### VIAPLAY PPV #######
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 1
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 10
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 11
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 12
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 13
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 14
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 15
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 16
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 17
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 18
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 19
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 2
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 20
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 21
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 22
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 23
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 24
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 25
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 26
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 27
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 28
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 29
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 3
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 30
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 31
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 32
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 33
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 34
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 35
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 36
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 37
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 38
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 39
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 4
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 40
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 41
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 42
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 43
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 44
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 45
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 46
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 47
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 48
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 49
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 5
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 50
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 6
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 7
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 8
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 9
+
 ### SE| DISNEY+ PPV (51)
 
 - ####### DISNEY+ PPV #######
@@ -33330,6 +33398,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: DISNEY+ PPV 17
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: DISNEY+ PPV 18
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: DISNEY+ PPV 19
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: DISNEY+ PPV 2
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: DISNEY+ PPV 20
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: DISNEY+ PPV 21
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: DISNEY+ PPV 22
@@ -33340,6 +33409,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: DISNEY+ PPV 27
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: DISNEY+ PPV 28
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: DISNEY+ PPV 29
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: DISNEY+ PPV 3
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: DISNEY+ PPV 30
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: DISNEY+ PPV 31
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: DISNEY+ PPV 32
@@ -33367,9 +33437,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: DISNEY+ PPV 7
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: DISNEY+ PPV 8
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: DISNEY+ PPV 9
-- NEXT | LOUISIANA VS. JACKSONVILLE STATE | Wed 23 Dec 20:00 CET (SE) | 8K
-- NEXT | SOUTHEASTERN PREP (FL) VS. DYNAMIC PREP (TX) | Wed 23 Dec 23:30 CET (SE)
-- NEXT | UTSA VS. AIR FORCE | Wed 23 Dec 23:30 CET (SE) | 8K EXCLUSIVE | SE:
+- NEXT | WYOMING VS. TULANE | Thu 24 Dec 20:30 CET (SE) | 8K EXCLUSIVE | SE:
 
 ### SE| DISNEY+ PPV ⱽᴵᴾ (51)
 
@@ -33644,6 +33712,7 @@ The published file is a supplement. It contains only channels the provider guide
 ### SE| TV4 PLAY PPV (51)
 
 - ####### TV4 PLAY PPV #######
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: TV4 PLAY PPV 1
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: TV4 PLAY PPV 10
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: TV4 PLAY PPV 11
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: TV4 PLAY PPV 12
@@ -33693,7 +33762,6 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: TV4 PLAY PPV 7
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: TV4 PLAY PPV 8
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: TV4 PLAY PPV 9
-- NEXT | ZSC LIONS - BIEL-BIENNE | Wed 23 Dec 19:40 CET (SE) | 8K EXCLUSIVE | SE:
 
 ### US| FIFA+ PPV (51)
 
@@ -34177,59 +34245,6 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | MX: VIX PPV 8
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | MX: VIX PPV 9
 - MX: VIX PPV 4 - NO EVENT STREAMING - | 8K EXCLUSIVE
-
-### NO| VIAPLAY PPV (50)
-
-- ####### VIAPLAY PPV #######
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 10
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 11
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 12
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 13
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 14
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 15
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 16
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 17
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 18
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 19
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 20
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 21
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 22
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 23
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 24
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 25
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 26
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 27
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 28
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 29
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 30
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 31
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 32
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 33
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 34
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 35
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 36
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 37
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 38
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 39
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 40
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 41
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 42
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 43
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 44
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 45
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 46
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 47
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 48
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 49
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 50
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 6
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 7
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 8
-- - NO EVENT STREAMING - | 8K EXCLUSIVE | NO: VIAPLAY PPV 9
-- ENDED | NHL NHL ON THE FLY | Wed 23 Dec 14:00 CET (NO) | 8K EXCLUSIVE | NO:
-- LIVE | PDC DARTS WORLD DARTS CHAMPIONSHIP | Wed 23 Dec 13:30 CET (NO) | 8K
-- NEXT | BUNDESLIGA MELSUNGEN - RHEIN-NECKAR LÖWEN | Wed 23 Dec 19:55 CET (NO) |
-- NEXT | VIAPLAY VINTER ALPINT (M) SLALÅM | Wed 23 Dec 17:40 CET (NO) | 8K
 
 ### US| SPECTRUM NETWORK ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ (50)
 
@@ -34785,15 +34800,15 @@ The published file is a supplement. It contains only channels the provider guide
 
 ### US| PPV EVENT (46)
 
-- BOXING 01 : Bivol vs. Smith & Soro vs. Liddard
-- BOXING 02 : Bivol vs. Smith & Soro vs. Liddard
-- BOXING 03 | Bivol vs. Smith & Soro vs. Liddard
+- BOXING 01 : Paul v Doumbe
+- BOXING 02 : Paul v Doumbe
+- BOXING 03 | Paul v Doumbe
 - BOXING 04 | Lara v Tszyu
 - Boxing 05 | Lara v Tszyu
 - Boxing 6 | Lara v Tszyu
 - Boxing 7: Jake Paul vs Anthony Joshua
 - Boxing 8: Jake Paul vs Anthony Joshua
-- LIVE EVENT 01 - NO EVENT
+- LIVE EVENT 01 - 7:30am Paul v Doumbe
 - LIVE EVENT 02 - NO EVENT
 - LIVE EVENT 03 - NO EVENT
 - LIVE EVENT 04 - NO EVENT
@@ -34831,6 +34846,54 @@ The published file is a supplement. It contains only channels the provider guide
 - US: BOX OFFICE HD
 - US: BOX OFFICE HEVC
 - US: BOX OFFICE SD
+
+### FR| CARIBBEAN HD/4K (45)
+
+- ### FRANCE CARRIBEAN ###
+- FR: ALIZES GUADELOUPE HD
+- FR: BLACK CARIBBEAN HD
+- FR: CANAL 10
+- FR: CANAL+ CARAIBES HD
+- FR: CANAL+BOX OFFICE HD
+- FR: CINE+FAMILY
+- FR: CINE+FESTIVAL
+- FR: CNEWS PRIME
+- FR: EUROPE 2 POP TV
+- FR: EVANGILE TV
+- FR: FUSION TV
+- FR: GRAPHE TV
+- FR: GUADELOUPE 1ERE
+- FR: GUADELOUPE 1ERE HD
+- FR: GUADLOUPE PREMIERE HD
+- FR: GUYANE 1ERE
+- FR: IOTV
+- FR: KMT
+- FR: KOUROU TV
+- FR: L'EQUIPE
+- FR: LCP
+- FR: LUDIKIDS
+- FR: MA TV HD
+- FR: MARTINIQUE 1ERE
+- FR: MBC SAT HD
+- FR: MIEUX
+- FR: MY TV CARAÏBES
+- FR: OLYMPIA TV
+- FR: PLANETE+AVENTURE
+- FR: PLANETE+CRIME
+- FR: PUNCH TV
+- FR: RMC DECOUVERTE
+- FR: RMC LIFE
+- FR: RTA
+- FR: TELE 20
+- FR: TELE PEYI GUYANE
+- FR: TNH HAITI
+- FR: TRACE AYITI
+- FR: TRACE VANILLA HD
+- FR: TROTTERS TV
+- FR: TV METROPOLE
+- FR: vià ATV
+- FR: VOIR OCEAN INDIEN
+- FR: ZITATA TV
 
 ### IL| HEBREW PARTNER TV VIP (45)
 
@@ -35211,53 +35274,6 @@ The published file is a supplement. It contains only channels the provider guide
 - GO: VEO 7 ᴿᴬᵂ
 - GO: WARNER TV ᴿᴬᵂ
 - GO: À PUNT ᴿᴬᵂ
-
-### FR| CARIBBEAN HD/4K (44)
-
-- ### FRANCE CARRIBEAN ###
-- FR: ALIZES GUADELOUPE HD
-- FR: BLACK CARIBBEAN HD
-- FR: CANAL+ CARAIBES HD
-- FR: CANAL+BOX OFFICE HD
-- FR: CINE+FAMILY
-- FR: CINE+FESTIVAL
-- FR: CNEWS PRIME
-- FR: EUROPE 2 POP TV
-- FR: EVANGILE TV
-- FR: FUSION TV
-- FR: GRAPHE TV
-- FR: GUADELOUPE 1ERE
-- FR: GUADELOUPE 1ERE HD
-- FR: GUADLOUPE PREMIERE HD
-- FR: GUYANE 1ERE
-- FR: IOTV
-- FR: KMT
-- FR: KOUROU TV
-- FR: L'EQUIPE
-- FR: LCP
-- FR: LUDIKIDS
-- FR: MA TV HD
-- FR: MARTINIQUE 1ERE
-- FR: MBC SAT HD
-- FR: MIEUX
-- FR: MY TV CARAÏBES
-- FR: OLYMPIA TV
-- FR: PLANETE+AVENTURE
-- FR: PLANETE+CRIME
-- FR: PUNCH TV
-- FR: RMC DECOUVERTE
-- FR: RMC LIFE
-- FR: RTA
-- FR: TELE 20
-- FR: TELE PEYI GUYANE
-- FR: TNH HAITI
-- FR: TRACE AYITI
-- FR: TRACE VANILLA HD
-- FR: TROTTERS TV
-- FR: TV METROPOLE
-- FR: vià ATV
-- FR: VOIR OCEAN INDIEN
-- FR: ZITATA TV
 
 ### IT| REGIONALI HD/4K (44)
 
@@ -35904,6 +35920,12 @@ The published file is a supplement. It contains only channels the provider guide
 ### CA| SPORTSNET+ PPV (41)
 
 - #### SPORTSNET+ PPV ####
+- :Sportsnet+ 05
+- :Sportsnet+ 06
+- :Sportsnet+ 07
+- :Sportsnet+ 08
+- :Sportsnet+ 09
+- :Sportsnet+ 10
 - :Sportsnet+ 11
 - :Sportsnet+ 12
 - :Sportsnet+ 13
@@ -35934,16 +35956,10 @@ The published file is a supplement. It contains only channels the provider guide
 - :Sportsnet+ 38
 - :Sportsnet+ 39
 - :Sportsnet+ 40
-- Frankly Hockey Dec 23 @ Dec 23 2:00 PM :Sportsnet+ 03
-- NBA: Chicago vs Miami @ Dec 23 7:30 PM :Sportsnet+ 08
-- NBA: Golden State vs Los Angeles Clippers @ Dec 23 10:30 PM :Sportsnet+ 10
-- NBA: Portland vs Boston @ Dec 23 7:30 PM :Sportsnet+ 07
-- NBA: San Antonio vs Brooklyn @ Dec 23 7:30 PM :Sportsnet+ 06
-- NBA: Utah vs New York @ Dec 23 7:30 PM :Sportsnet+ 09
-- Real Kyper & Bourne Dec 23 @ Dec 23 4:00 PM :Sportsnet+ 04
-- The FAN Hockey Show Dec 23 @ Dec 23 12:00 PM :Sportsnet+ 02
-- The FAN Pregame Dec 23 @ Dec 23 6:00 PM :Sportsnet+ 05
-- The Raptors Show Dec 23 @ Dec 23 11:00 AM :Sportsnet+ 01
+- Misplays of the Year Countdown @ Dec 24 7:30 PM :Sportsnet+ 02
+- NHLs Best of 2026 @ Dec 24 8:00 PM :Sportsnet+ 03
+- Plays of the Year Countdown @ Dec 24 7:00 PM :Sportsnet+ 01
+- TNA iMPACT! @ Dec 24 8:00 PM :Sportsnet+ 04
 
 ### DK| DISNEY+ PPV (41)
 
@@ -35958,6 +35974,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: DISNEY+ PPV 17
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: DISNEY+ PPV 18
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: DISNEY+ PPV 19
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: DISNEY+ PPV 2
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: DISNEY+ PPV 20
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: DISNEY+ PPV 21
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: DISNEY+ PPV 22
@@ -35968,6 +35985,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: DISNEY+ PPV 27
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: DISNEY+ PPV 28
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: DISNEY+ PPV 29
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: DISNEY+ PPV 3
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: DISNEY+ PPV 30
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: DISNEY+ PPV 31
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: DISNEY+ PPV 32
@@ -35985,9 +36003,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: DISNEY+ PPV 7
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: DISNEY+ PPV 8
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | DK: DISNEY+ PPV 9
-- NEXT | LOUISIANA VS. JACKSONVILLE STATE | Wed 23 Dec 20:00 CET (DK) | 8K
-- NEXT | SOUTHEASTERN PREP (FL) VS. DYNAMIC PREP (TX) | Wed 23 Dec 23:30 CET (DK)
-- NEXT | UTSA VS. AIR FORCE | Wed 23 Dec 23:30 CET (DK) | 8K EXCLUSIVE | DK:
+- NEXT | WYOMING VS. TULANE | Thu 24 Dec 20:30 CET (DK) | 8K EXCLUSIVE | DK:
 
 ### ES| VODAFONE ᴿᴬᵂ (41)
 
@@ -36252,6 +36268,49 @@ The published file is a supplement. It contains only channels the provider guide
 - March Madness 38 :
 - March Madness 39 :
 - March Madness 40 :
+
+### AR| MBC SHAHID ᴿᴬᵂ (40)
+
+- ##### MBC SHAHID ᴿᴬᵂ #####
+- AR: ABDUL MAJEED ABDULLAH ᴿᴬᵂ
+- AR: AFLAM ᴿᴬᵂ
+- AR: AL ARABIYA ENGLISH ᴿᴬᵂ
+- AR: AL ARABIYA PROGRAM ᴿᴬᵂ
+- AR: AL ASOUF CHANNEL ᴿᴬᵂ
+- AR: AL QURAAN AL KAREEM ᴿᴬᵂ
+- AR: AL SOURIYA TV ᴿᴬᵂ
+- AR: ALIKHBARIYA ᴿᴬᵂ
+- AR: ALKHUZAMA RADIO ᴿᴬᵂ
+- AR: ALSAUDIA ᴿᴬᵂ
+- AR: ALTHAQAFEYA ᴿᴬᵂ
+- AR: ASHARQ ᴿᴬᵂ
+- AR: AWSN ᴿᴬᵂ
+- AR: BAB AL HARA CHANNEL ᴿᴬᵂ
+- AR: BIG TIME PLUS ᴿᴬᵂ
+- AR: BIG TIME ᴿᴬᵂ
+- AR: EL KEBEER AWI CHANNEL ᴿᴬᵂ
+- AR: EL LE'BA CHANNEL ᴿᴬᵂ
+- AR: FAIRUZ ᴿᴬᵂ
+- AR: JAK AL ELM CHANNEL ᴿᴬᵂ
+- AR: KAMEL EL ADAD CHANNEL ᴿᴬᵂ
+- AR: MAJID ALMOHANDIS ᴿᴬᵂ
+- AR: MARAYA CHANNEL ᴿᴬᵂ
+- AR: MASRAH MASR CHANNEL ᴿᴬᵂ
+- AR: MBC PERSIA ᴿᴬᵂ
+- AR: MBC PLUS DRAMA ᴿᴬᵂ
+- AR: MBC5 ᴿᴬᵂ
+- AR: MOHAMMED ABDU ᴿᴬᵂ
+- AR: MOVIES ACTION ᴿᴬᵂ
+- AR: MOVIES THRILLER ᴿᴬᵂ
+- AR: NASSER AL QASSABI ᴿᴬᵂ
+- AR: PANORAMA FM ᴿᴬᵂ
+- AR: RABEH SAQER ᴿᴬᵂ
+- AR: RASHED AL-MAJED ᴿᴬᵂ
+- AR: TARAB ᴿᴬᵂ
+- AR: TASH CHANNEL ᴿᴬᵂ
+- AR: THE HOLY QURAN RECITED BY AL SUDAIS ᴿᴬᵂ
+- AR: THIKRAYAT ᴿᴬᵂ
+- AR: WANASA ᴿᴬᵂ
 
 ### AR| ON DEMAND 4K ▶ حسب الطلب (40)
 
@@ -36553,48 +36612,6 @@ The published file is a supplement. It contains only channels the provider guide
 - AL: TV USKANA
 - AL: TV2 GOSTIVAR
 
-### AR| MBC SHAHID ᴿᴬᵂ (39)
-
-- ##### MBC SHAHID ᴿᴬᵂ #####
-- AR: ABDUL MAJEED ABDULLAH ᴿᴬᵂ
-- AR: AFLAM ᴿᴬᵂ
-- AR: AL ARABIYA ENGLISH ᴿᴬᵂ
-- AR: AL ARABIYA PROGRAM ᴿᴬᵂ
-- AR: AL ASOUF CHANNEL ᴿᴬᵂ
-- AR: AL QURAAN AL KAREEM ᴿᴬᵂ
-- AR: AL SOURIYA TV ᴿᴬᵂ
-- AR: ALIKHBARIYA ᴿᴬᵂ
-- AR: ALKHUZAMA RADIO ᴿᴬᵂ
-- AR: ALSAUDIA ᴿᴬᵂ
-- AR: ALTHAQAFEYA ᴿᴬᵂ
-- AR: ASHARQ ᴿᴬᵂ
-- AR: AWSN ᴿᴬᵂ
-- AR: BAB AL HARA CHANNEL ᴿᴬᵂ
-- AR: BIG TIME PLUS ᴿᴬᵂ
-- AR: BIG TIME ᴿᴬᵂ
-- AR: EL KEBEER AWI CHANNEL ᴿᴬᵂ
-- AR: EL LE'BA CHANNEL ᴿᴬᵂ
-- AR: FAIRUZ ᴿᴬᵂ
-- AR: JAK AL ELM CHANNEL ᴿᴬᵂ
-- AR: KAMEL EL ADAD CHANNEL ᴿᴬᵂ
-- AR: MAJID ALMOHANDIS ᴿᴬᵂ
-- AR: MARAYA CHANNEL ᴿᴬᵂ
-- AR: MASRAH MASR CHANNEL ᴿᴬᵂ
-- AR: MBC PERSIA ᴿᴬᵂ
-- AR: MBC PLUS DRAMA ᴿᴬᵂ
-- AR: MOHAMMED ABDU ᴿᴬᵂ
-- AR: MOVIES ACTION ᴿᴬᵂ
-- AR: MOVIES THRILLER ᴿᴬᵂ
-- AR: NASSER AL QASSABI ᴿᴬᵂ
-- AR: PANORAMA FM ᴿᴬᵂ
-- AR: RABEH SAQER ᴿᴬᵂ
-- AR: RASHED AL-MAJED ᴿᴬᵂ
-- AR: TARAB ᴿᴬᵂ
-- AR: TASH CHANNEL ᴿᴬᵂ
-- AR: THE HOLY QURAN RECITED BY AL SUDAIS ᴿᴬᵂ
-- AR: THIKRAYAT ᴿᴬᵂ
-- AR: WANASA ᴿᴬᵂ
-
 ### AR| WEYYAK 4K ▶ وياك (39)
 
 - ###### Weyyak #####
@@ -36636,48 +36653,6 @@ The published file is a supplement. It contains only channels the provider guide
 - AR: مرايا 2011
 - AR: وثيقة شرف
 - AR: وطن حاف
-
-### BG| BULGARIA ⱽᴵᴾ ᴿᴬᵂ (39)
-
-- ###### BULGARIA ⱽᴵᴾ ᴿᴬᵂ ######
-- BG: 24 KITCHEN ⱽᴵᴾ ᴿᴬᵂ
-- BG: ACTION BOX ⱽᴵᴾ ᴿᴬᵂ
-- BG: AGRO TV ⱽᴵᴾ ᴿᴬᵂ
-- BG: BALKANIKA TV ⱽᴵᴾ ᴿᴬᵂ
-- BG: BG + ⱽᴵᴾ ᴿᴬᵂ
-- BG: BLOOMBERG TV BULGARIA ⱽᴵᴾ ᴿᴬᵂ
-- BG: BNT 1 ⱽᴵᴾ ᴿᴬᵂ
-- BG: BNT 2 ⱽᴵᴾ ᴿᴬᵂ
-- BG: BNT 3 ⱽᴵᴾ ᴿᴬᵂ
-- BG: BNT 4 ⱽᴵᴾ ᴿᴬᵂ
-- BG: BTK TV ⱽᴵᴾ ᴿᴬᵂ
-- BG: BTV STORY ⱽᴵᴾ ᴿᴬᵂ
-- BG: CINEBOX ⱽᴵᴾ ᴿᴬᵂ
-- BG: CITY TV ⱽᴵᴾ ᴿᴬᵂ
-- BG: CODE FASHION ⱽᴵᴾ ᴿᴬᵂ
-- BG: CODE HEALTH ⱽᴵᴾ ᴿᴬᵂ
-- BG: COMEDYBOX ⱽᴵᴾ ᴿᴬᵂ
-- BG: DOCUBOX ⱽᴵᴾ ᴿᴬᵂ
-- BG: DSTV ⱽᴵᴾ ᴿᴬᵂ
-- BG: EURONEWS ⱽᴵᴾ ᴿᴬᵂ
-- BG: EVROKOM ⱽᴵᴾ ᴿᴬᵂ
-- BG: FEN FOLK ⱽᴵᴾ ᴿᴬᵂ
-- BG: FEN ⱽᴵᴾ ᴿᴬᵂ
-- BG: FILMBOX ARTHOUSE ⱽᴵᴾ ᴿᴬᵂ
-- BG: FILMBOX STARS ⱽᴵᴾ ᴿᴬᵂ
-- BG: KANAL 3 ⱽᴵᴾ ᴿᴬᵂ
-- BG: MAGIC TV ⱽᴵᴾ ᴿᴬᵂ
-- BG: NOVA NEWS ⱽᴵᴾ ᴿᴬᵂ
-- BG: PLANETA FOLK ⱽᴵᴾ ᴿᴬᵂ
-- BG: PLANETA ⱽᴵᴾ ᴿᴬᵂ
-- BG: RODINA TV ⱽᴵᴾ ᴿᴬᵂ
-- BG: THE VOICE ⱽᴵᴾ ᴿᴬᵂ
-- BG: TIANKOV FOLK ⱽᴵᴾ ᴿᴬᵂ
-- BG: TIANKOV ORIENT FOLK ⱽᴵᴾ ᴿᴬᵂ
-- BG: TRAVEL TV ⱽᴵᴾ ᴿᴬᵂ
-- BG: TV 1 ⱽᴵᴾ ᴿᴬᵂ
-- BG: TV 7/8 ⱽᴵᴾ ᴿᴬᵂ
-- BG: VTK ⱽᴵᴾ ᴿᴬᵂ
 
 ### DE| 24/7 SKE SLECT INF & ³⁸⁴⁰ᴾ (39)
 
@@ -36847,6 +36822,88 @@ The published file is a supplement. It contains only channels the provider guide
 - National League | Event 37
 - National League | Event 38
 
+### AL| GJENERALE (38)
+
+- ###### GJENERALE ######
+- AL: ATV 4K
+- AL: ATV HD
+- AL: BBVAL 1 ᴿᴬᵂ
+- AL: BBVAL 2 ᴿᴬᵂ
+- AL: BBVK 1 ᴴᴰ
+- AL: BBVK 1 ᴿᴬᵂ
+- AL: BBVK 2 ᴴᴰ
+- AL: BBVK 2 ᴿᴬᵂ
+- AL: BIG BROTHER ALBANIA 1
+- AL: BIG BROTHER ALBANIA 1 ⁽ᴮᴷ⁾
+- AL: BIG BROTHER ALBANIA 2
+- AL: BIG BROTHER ALBANIA 2 ⁽ᴮᴷ⁾
+- AL: BIG BROTHER VIP KOSOVA 1
+- AL: BIG BROTHER VIP KOSOVA 1 ⁽ᴮᴷ⁾
+- AL: BIG BROTHER VIP KOSOVA 2
+- AL: BIG BROTHER VIP KOSOVA 2 ⁽ᴮᴷ⁾
+- AL: DTV TV
+- AL: EURO NEWS
+- AL: FIRST CHANNEL
+- AL: KANAL 10 4K
+- AL: KANALI 10 HD
+- AL: NTV 4K
+- AL: PRO 1 TV 4K
+- AL: RTK 1
+- AL: RTK 1 4K
+- AL: RTK 2 HD
+- AL: RTK 3 HD
+- AL: RTK 4 HD
+- AL: RTSH 2
+- AL: RTSH 3
+- AL: RTSH GJIROKASTRA
+- AL: RTV LLIRID
+- AL: TRING ORIGINAL
+- AL: TV NEWS 4K
+- AL: Tëvë 1 4K
+- AL: VIZION PLUS 4K
+- AL: VIZION PLUS HD
+
+### BG| BULGARIA ⱽᴵᴾ ᴿᴬᵂ (38)
+
+- ###### BULGARIA ⱽᴵᴾ ᴿᴬᵂ ######
+- BG: 24 KITCHEN ⱽᴵᴾ ᴿᴬᵂ
+- BG: ACTION BOX ⱽᴵᴾ ᴿᴬᵂ
+- BG: AGRO TV ⱽᴵᴾ ᴿᴬᵂ
+- BG: BALKANIKA TV ⱽᴵᴾ ᴿᴬᵂ
+- BG: BG + ⱽᴵᴾ ᴿᴬᵂ
+- BG: BLOOMBERG TV BULGARIA ⱽᴵᴾ ᴿᴬᵂ
+- BG: BNT 1 ⱽᴵᴾ ᴿᴬᵂ
+- BG: BNT 2 ⱽᴵᴾ ᴿᴬᵂ
+- BG: BNT 3 ⱽᴵᴾ ᴿᴬᵂ
+- BG: BNT 4 ⱽᴵᴾ ᴿᴬᵂ
+- BG: BTK TV ⱽᴵᴾ ᴿᴬᵂ
+- BG: BTV STORY ⱽᴵᴾ ᴿᴬᵂ
+- BG: CINEBOX ⱽᴵᴾ ᴿᴬᵂ
+- BG: CITY TV ⱽᴵᴾ ᴿᴬᵂ
+- BG: CODE FASHION ⱽᴵᴾ ᴿᴬᵂ
+- BG: CODE HEALTH ⱽᴵᴾ ᴿᴬᵂ
+- BG: COMEDYBOX ⱽᴵᴾ ᴿᴬᵂ
+- BG: DOCUBOX ⱽᴵᴾ ᴿᴬᵂ
+- BG: DSTV ⱽᴵᴾ ᴿᴬᵂ
+- BG: EURONEWS ⱽᴵᴾ ᴿᴬᵂ
+- BG: EVROKOM ⱽᴵᴾ ᴿᴬᵂ
+- BG: FEN FOLK ⱽᴵᴾ ᴿᴬᵂ
+- BG: FEN ⱽᴵᴾ ᴿᴬᵂ
+- BG: FILMBOX ARTHOUSE ⱽᴵᴾ ᴿᴬᵂ
+- BG: FILMBOX STARS ⱽᴵᴾ ᴿᴬᵂ
+- BG: KANAL 3 ⱽᴵᴾ ᴿᴬᵂ
+- BG: MAGIC TV ⱽᴵᴾ ᴿᴬᵂ
+- BG: NOVA NEWS ⱽᴵᴾ ᴿᴬᵂ
+- BG: PLANETA FOLK ⱽᴵᴾ ᴿᴬᵂ
+- BG: PLANETA ⱽᴵᴾ ᴿᴬᵂ
+- BG: RODINA TV ⱽᴵᴾ ᴿᴬᵂ
+- BG: THE VOICE ⱽᴵᴾ ᴿᴬᵂ
+- BG: TIANKOV FOLK ⱽᴵᴾ ᴿᴬᵂ
+- BG: TIANKOV ORIENT FOLK ⱽᴵᴾ ᴿᴬᵂ
+- BG: TRAVEL TV ⱽᴵᴾ ᴿᴬᵂ
+- BG: TV 7/8 ⱽᴵᴾ ᴿᴬᵂ
+- BG: VTK ⱽᴵᴾ ᴿᴬᵂ
+
 ### CS| CHRISTMAS ᴿᴬᵂ (38)
 
 - CS: CHRISTMAS 1 ᴿᴬᵂ
@@ -37010,46 +37067,6 @@ The published file is a supplement. It contains only channels the provider guide
 - UEFA | 17 - Twente vs Kairat 8:00 PM
 - UEFA | 18 - Universitatea Craiova vs Copenhagen 8:00 PM
 - UEFA | 37 -
-
-### AL| GJENERALE (37)
-
-- ###### GJENERALE ######
-- AL: ATV 4K
-- AL: ATV HD
-- AL: BBVAL 1 ᴿᴬᵂ
-- AL: BBVAL 2 ᴿᴬᵂ
-- AL: BBVK 1 ᴴᴰ
-- AL: BBVK 1 ᴿᴬᵂ
-- AL: BBVK 2 ᴴᴰ
-- AL: BBVK 2 ᴿᴬᵂ
-- AL: BIG BROTHER ALBANIA 1
-- AL: BIG BROTHER ALBANIA 1 ⁽ᴮᴷ⁾
-- AL: BIG BROTHER ALBANIA 2
-- AL: BIG BROTHER ALBANIA 2 ⁽ᴮᴷ⁾
-- AL: BIG BROTHER VIP KOSOVA 1
-- AL: BIG BROTHER VIP KOSOVA 1 ⁽ᴮᴷ⁾
-- AL: BIG BROTHER VIP KOSOVA 2
-- AL: BIG BROTHER VIP KOSOVA 2 ⁽ᴮᴷ⁾
-- AL: DTV TV
-- AL: EURO NEWS
-- AL: FIRST CHANNEL
-- AL: KANAL 10 4K
-- AL: KANALI 10 HD
-- AL: NTV 4K
-- AL: PRO 1 TV 4K
-- AL: RTK 1
-- AL: RTK 1 4K
-- AL: RTK 2 HD
-- AL: RTK 3 HD
-- AL: RTK 4 HD
-- AL: RTSH 2
-- AL: RTSH GJIROKASTRA
-- AL: RTV LLIRID
-- AL: TRING ORIGINAL
-- AL: TV NEWS 4K
-- AL: Tëvë 1 4K
-- AL: VIZION PLUS 4K
-- AL: VIZION PLUS HD
 
 ### AR| BEIN SPORTS SA ⚽ (37)
 
@@ -37331,46 +37348,6 @@ The published file is a supplement. It contains only channels the provider guide
 - PL: ŚWIĘTA NA KLUBOWO ᴿᴬᵂ
 - PL: ŚWIĘTA Z BONEY M PRZY KOMINKU ᴿᴬᵂ
 
-### US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ (37)
-
-- ## ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ ##
-- US: AFV FAMILY
-- US: AMERICA HEROES HD
-- US: AXS TV NOW
-- US: BIG BROTHER 1 4K
-- US: BIG BROTHER 2 4K
-- US: BIG BROTHER 3 4K
-- US: BIG BROTHER 4 4K
-- US: BIG BROTHER QUAD VIEW 4K
-- US: CHEDDAR BUSINESS HD
-- US: CHICAGO SPORTS NETWORK 4K
-- US: CIRCLE TV HD
-- US: CNC 3 TRINIDAD HD
-- US: DIY HD
-- US: DUS (S)
-- US: FASHION ONE ᵁᴴᴰ 3840P
-- US: FXM HD
-- US: GREAT AMERICAN COUNTRY 4K
-- US: HALLMARK DRAMA HD
-- US: HD NET MOVIES HD
-- US: IT| 20THCENTURYFOX 4K
-- US: IT| PIRATI DEI CARAIBI CHANNEL 4K
-- US: LATIN PASIONES
-- US: MGM HD
-- US: MSG HD
-- US: MUSIC CHOICE CLASSIC COUNTRY HD
-- US: MUSIC CHOICE HIP-HOP AND R&B
-- US: MUSIC CHOICE MAX
-- US: MUSIC CHOICE POP HITS
-- US: MUSIC CHOICE TROPICALES HD
-- US: MUSIC CHOICE: HIP-HOP CLASSICS
-- US: PBS HD
-- US: SHOWTIME BET HD
-- US: SPECTRUM BAY NEWS 9 HD
-- US: THE VICTORY CHANNEL HD
-- US: TVG NETWORK 2
-- US: VICELAND HD
-
 ### AR| BEIN SPORTS ᵁᴴᴰ ⚽ (36)
 
 - ##### beIN SP⚽RTS ʰᵉᵛᶜ #####
@@ -37643,6 +37620,45 @@ The published file is a supplement. It contains only channels the provider guide
 - UK: VIDIO EVENT 7
 - UK: VIDIO EVENT 8
 - UK: VIDIO EVENT 9
+
+### US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ (36)
+
+- US: AFV FAMILY
+- US: AMERICA HEROES HD
+- US: AXS TV NOW
+- US: BIG BROTHER 1 4K
+- US: BIG BROTHER 2 4K
+- US: BIG BROTHER 3 4K
+- US: BIG BROTHER 4 4K
+- US: BIG BROTHER QUAD VIEW 4K
+- US: CHEDDAR BUSINESS HD
+- US: CHICAGO SPORTS NETWORK 4K
+- US: CIRCLE TV HD
+- US: CNC 3 TRINIDAD HD
+- US: DIY HD
+- US: DUS (S)
+- US: FASHION ONE ᵁᴴᴰ 3840P
+- US: FXM HD
+- US: GREAT AMERICAN COUNTRY 4K
+- US: HALLMARK DRAMA HD
+- US: HD NET MOVIES HD
+- US: IT| 20THCENTURYFOX 4K
+- US: IT| PIRATI DEI CARAIBI CHANNEL 4K
+- US: LATIN PASIONES
+- US: MGM HD
+- US: MSG HD
+- US: MUSIC CHOICE CLASSIC COUNTRY HD
+- US: MUSIC CHOICE HIP-HOP AND R&B
+- US: MUSIC CHOICE MAX
+- US: MUSIC CHOICE POP HITS
+- US: MUSIC CHOICE TROPICALES HD
+- US: MUSIC CHOICE: HIP-HOP CLASSICS
+- US: PBS HD
+- US: SHOWTIME BET HD
+- US: SPECTRUM BAY NEWS 9 HD
+- US: THE VICTORY CHANNEL HD
+- US: TVG NETWORK 2
+- US: VICELAND HD
 
 ### ASIA| TAMIL (35)
 
@@ -38518,7 +38534,6 @@ The published file is a supplement. It contains only channels the provider guide
 ### AR| FOOTBALL ⁸ᴷ ᴾᴾⱽ⚽ (31)
 
 - #### FOOTBALL PPV ####
-- Next | Paris Saint Germain Handball Vs USAM Nîmes Gard || Arabic Audio | Star
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | MENA: AR PPV 1
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | MENA: AR PPV 10
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | MENA: AR PPV 11
@@ -38541,6 +38556,7 @@ The published file is a supplement. It contains only channels the provider guide
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | MENA: AR PPV 27
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | MENA: AR PPV 28
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | MENA: AR PPV 29
+- NO EVENT STREAMING NOW - | 8K EXCLUSIVE | MENA: AR PPV 3
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | MENA: AR PPV 30
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | MENA: AR PPV 4
 - NO EVENT STREAMING NOW - | 8K EXCLUSIVE | MENA: AR PPV 5
@@ -38718,40 +38734,6 @@ The published file is a supplement. It contains only channels the provider guide
 - IT: TELEFRIULI HD
 - IT: TOP PLANET
 - IT: WINE TV
-
-### RO| ROMANIA HD/4K (31)
-
-- RO: Angelus TV
-- RO: ARDEAL TV
-- RO: BBC EARTH
-- RO: Bollywood HD
-- RO: Bollywood TV
-- RO: CBS Reality
-- RO: Crime&Investigation Network
-- RO: Digia Nimal World HD
-- RO: Disney Junior
-- RO: Diva Universal
-- RO: DocuBox
-- RO: E! Entertainment HD
-- RO: Euronews HD
-- RO: EXPLORE HD
-- RO: Fashion TV HD
-- RO: Film Cafe
-- RO: Film Cafe HD
-- RO: FILM NOW
-- RO: FILM NOW HD
-- RO: ID
-- RO: MAGIC TV
-- RO: Maria TV
-- RO: NASUL TV HD
-- RO: NATIONAL WILD
-- RO: Prima Comedy
-- RO: Taraf TV HD
-- RO: TDC
-- RO: TV 1000
-- RO: TV Paprika HD
-- RO: TVR Info HD
-- RO: ZU TV HD
 
 ### SE| AFTONBLADET PPV (31)
 
@@ -38989,7 +38971,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: VIAPLAY PPV 7
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: VIAPLAY PPV 8
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: VIAPLAY PPV 9
-- ENDED | NHL NHL ON THE FLY | Wed 23 Dec 06:00 EST (US) | 8K EXCLUSIVE | US:
+- ENDED | NHL NHL ON THE FLY | Thu 24 Dec 06:00 EST (US) | 8K EXCLUSIVE | US:
 
 ### AR| TUNISIA 4K ▶ تونس (30)
 
@@ -39476,6 +39458,38 @@ The published file is a supplement. It contains only channels the provider guide
 - FI: Yle TV1 ᴴᴰ
 - FI: Yle TV1 ᴿᴬᵂ
 
+### RO| ROMANIA HD/4K (29)
+
+- RO: Angelus TV
+- RO: ARDEAL TV
+- RO: BBC EARTH
+- RO: CBS Reality
+- RO: Crime&Investigation Network
+- RO: Digia Nimal World HD
+- RO: Disney Junior
+- RO: Diva Universal
+- RO: DocuBox
+- RO: E! Entertainment HD
+- RO: Euronews HD
+- RO: EXPLORE HD
+- RO: Fashion TV HD
+- RO: Film Cafe
+- RO: Film Cafe HD
+- RO: FILM NOW
+- RO: FILM NOW HD
+- RO: ID
+- RO: MAGIC TV
+- RO: Maria TV
+- RO: NASUL TV HD
+- RO: NATIONAL WILD
+- RO: Prima Comedy
+- RO: Taraf TV HD
+- RO: TDC
+- RO: TV 1000
+- RO: TV Paprika HD
+- RO: TVR Info HD
+- RO: ZU TV HD
+
 ### AR| AL FAJER ᴿᴬᵂ ▶ الفجر ⚽️ (28)
 
 - ##### AL FAJER ᴿᴬᵂ ▶ الفجر ⚽️ #####
@@ -39870,6 +39884,35 @@ The published file is a supplement. It contains only channels the provider guide
 - AL: TRING WORLD
 - ِAL: RTV ILIRIDA DOKUMENTAR
 
+### AR| MBC 4K (26)
+
+- AR: MBC 5
+- AR: MBC 5 4K ◉
+- AR: MBC 5 HD
+- AR: MBC ANAKEED 4K
+- AR: MBC DOCUMENTARY 4K
+- AR: MBC DRAMA USA 4K
+- AR: MBC Drama+ 4K ◉
+- AR: MBC Drama+ HD
+- AR: MBC ELIFE 4K
+- AR: MBC GEOGRAPHIC 4K
+- AR: MBC MASR COMEDY ᴴᴰ
+- AR: MBC MASR COMEDY ᴿᴬᵂ
+- AR: MBC PERSIA 4K ◉
+- AR: MBC PERSIA HD
+- AR: MBC POWER+ 4K
+- AR: MBC SYRIA DRAMA 4K
+- AR: MBC TOON 4K
+- AR: MBC TOONS 1 4K
+- AR: MBC TOONS 2 4K
+- AR: MBC VIRATY HD
+- AR: Nature 4K
+- AR: STC / موسم الرياض
+- AR: STC-TV 1 Cinema HD
+- AR: TOD TV 4K
+- AR: Wanasah 4K
+- AR: Wanasah HD
+
 ### ASIA| YUPP TV PREMIUM ᴿᴬᵂ (26)
 
 - ##### YUPP TV PREMIUM ᴿᴬᵂ #####
@@ -40126,7 +40169,7 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ARG: FANATIZ PPV 6
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ARG: FANATIZ PPV 7
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | ARG: FANATIZ PPV 9
-- NEXT | VALDIVIA VS LOS LEONES | Wed 23 Dec 23:45 UTC (ARG) | 8K EXCLUSIVE |
+- ENDED | VALDIVIA VS LOS LEONES | Wed 23 Dec 23:45 UTC (ARG) | 8K EXCLUSIVE |
 
 ### AR| NETFLIX MOVIES 4K ▶ أفلام نتفليكس (25)
 
@@ -40540,32 +40583,6 @@ The published file is a supplement. It contains only channels the provider guide
 - AR: ITUNES UMM KULTHUM 4K
 - AR: ITUNES WAEL JASSAR 4K
 - ♬♬♬♬♬♬ ITUNES 4K ♬♬♬♬♬♬
-
-### AR| MBC 4K (23)
-
-- AR: MBC ANAKEED 4K
-- AR: MBC DOCUMENTARY 4K
-- AR: MBC DRAMA USA 4K
-- AR: MBC Drama+ 4K ◉
-- AR: MBC Drama+ HD
-- AR: MBC ELIFE 4K
-- AR: MBC GEOGRAPHIC 4K
-- AR: MBC MASR COMEDY ᴴᴰ
-- AR: MBC MASR COMEDY ᴿᴬᵂ
-- AR: MBC PERSIA 4K ◉
-- AR: MBC PERSIA HD
-- AR: MBC POWER+ 4K
-- AR: MBC SYRIA DRAMA 4K
-- AR: MBC TOON 4K
-- AR: MBC TOONS 1 4K
-- AR: MBC TOONS 2 4K
-- AR: MBC VIRATY HD
-- AR: Nature 4K
-- AR: STC / موسم الرياض
-- AR: STC-TV 1 Cinema HD
-- AR: TOD TV 4K
-- AR: Wanasah 4K
-- AR: Wanasah HD
 
 ### AR| MUSLIM TV ☾ مسلم (23)
 
@@ -41121,26 +41138,26 @@ The published file is a supplement. It contains only channels the provider guide
 ### BR| NBA PASS PPV (21)
 
 - ####### NBA PASS PPV #######
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | BR: NBA PASS PPV 1
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | BR: NBA PASS PPV 10
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | BR: NBA PASS PPV 11
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | BR: NBA PASS PPV 12
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | BR: NBA PASS PPV 13
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | BR: NBA PASS PPV 14
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | BR: NBA PASS PPV 15
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | BR: NBA PASS PPV 16
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | BR: NBA PASS PPV 17
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | BR: NBA PASS PPV 18
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | BR: NBA PASS PPV 19
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | BR: NBA PASS PPV 2
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | BR: NBA PASS PPV 20
-- NEXT | ATL - HAWKS VS DET - PISTONS | Wed 23 Dec 21:00 -02 (BR) | 8K EXCLUSIVE
-- NEXT | BKN - NETS VS SAS - SPURS | Wed 23 Dec 21:30 -02 (BR) | 8K EXCLUSIVE |
-- NEXT | BOS - CELTICS VS POR - TRAIL BLAZERS | Wed 23 Dec 21:30 -02 (BR) | 8K
-- NEXT | LAC - CLIPPERS VS GSW - WARRIORS | Thu 24 Dec 00:30 -02 (BR) | 8K
-- NEXT | LAL - LAKERS VS DEN - NUGGETS | Thu 24 Dec 00:00 -02 (BR) | 8K EXCLUSIVE
-- NEXT | MEM - GRIZZLIES VS TOR - RAPTORS | Wed 23 Dec 22:00 -02 (BR) | 8K
-- NEXT | MIA - HEAT VS CHI - BULLS | Wed 23 Dec 21:30 -02 (BR) | 8K EXCLUSIVE |
-- NEXT | MIL - BUCKS VS MIN - TIMBERWOLVES | Wed 23 Dec 22:00 -02 (BR) | 8K
-- NEXT | NOP - PELICANS VS OKC - THUNDER | Wed 23 Dec 22:00 -02 (BR) | 8K
-- NEXT | NYK - KNICKS VS UTA - JAZZ | Wed 23 Dec 21:30 -02 (BR) | 8K EXCLUSIVE |
-- NEXT | ORL - MAGIC VS CHA - HORNETS | Wed 23 Dec 21:00 -02 (BR) | 8K EXCLUSIVE
-- NEXT | PHI - 76ERS VS HOU - ROCKETS | Wed 23 Dec 21:30 -02 (BR) | 8K EXCLUSIVE
-- NEXT | PHX - SUNS VS IND - PACERS | Wed 23 Dec 23:00 -02 (BR) | 8K EXCLUSIVE |
-- NEXT | SAC - KINGS VS DAL - MAVERICKS | Thu 24 Dec 00:00 -02 (BR) | 8K
-- NEXT | WAS - WIZARDS VS CLE - CAVALIERS | Wed 23 Dec 21:00 -02 (BR) | 8K
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | BR: NBA PASS PPV 3
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | BR: NBA PASS PPV 4
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | BR: NBA PASS PPV 5
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | BR: NBA PASS PPV 6
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | BR: NBA PASS PPV 7
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | BR: NBA PASS PPV 8
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | BR: NBA PASS PPV 9
 
 ### CA| NEWS EN (21)
 
@@ -41697,26 +41714,26 @@ The published file is a supplement. It contains only channels the provider guide
 ### US| NBA PASS PPV ⁸ᴷ (21)
 
 - ##### NBA PASS PPV ⁸ᴷ #####
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 1
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 10
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 11
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 12
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 13
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 14
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 15
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 16
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 17
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 18
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 19
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 2
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 20
-- NEXT | ATL - HAWKS VS DET - PISTONS | Wed 23 Dec 18:00 EST (US) | 8K EXCLUSIVE
-- NEXT | BKN - NETS VS SAS - SPURS | Wed 23 Dec 18:30 EST (US) | 8K EXCLUSIVE |
-- NEXT | BOS - CELTICS VS POR - TRAIL BLAZERS | Wed 23 Dec 18:30 EST (US) | 8K
-- NEXT | LAC - CLIPPERS VS GSW - WARRIORS | Wed 23 Dec 21:30 EST (US) | 8K
-- NEXT | LAL - LAKERS VS DEN - NUGGETS | Wed 23 Dec 21:00 EST (US) | 8K EXCLUSIVE
-- NEXT | MEM - GRIZZLIES VS TOR - RAPTORS | Wed 23 Dec 19:00 EST (US) | 8K
-- NEXT | MIA - HEAT VS CHI - BULLS | Wed 23 Dec 18:30 EST (US) | 8K EXCLUSIVE |
-- NEXT | MIL - BUCKS VS MIN - TIMBERWOLVES | Wed 23 Dec 19:00 EST (US) | 8K
-- NEXT | NOP - PELICANS VS OKC - THUNDER | Wed 23 Dec 19:00 EST (US) | 8K
-- NEXT | NYK - KNICKS VS UTA - JAZZ | Wed 23 Dec 18:30 EST (US) | 8K EXCLUSIVE |
-- NEXT | ORL - MAGIC VS CHA - HORNETS | Wed 23 Dec 18:00 EST (US) | 8K EXCLUSIVE
-- NEXT | PHI - 76ERS VS HOU - ROCKETS | Wed 23 Dec 18:30 EST (US) | 8K EXCLUSIVE
-- NEXT | PHX - SUNS VS IND - PACERS | Wed 23 Dec 20:00 EST (US) | 8K EXCLUSIVE |
-- NEXT | SAC - KINGS VS DAL - MAVERICKS | Wed 23 Dec 21:00 EST (US) | 8K
-- NEXT | WAS - WIZARDS VS CLE - CAVALIERS | Wed 23 Dec 18:00 EST (US) | 8K
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 3
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 4
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 5
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 6
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 7
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 8
+- - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 9
 
 ### US| PEACOCK PPV ⁽ᴮᴷ⁾ (21)
 
@@ -42268,6 +42285,28 @@ The published file is a supplement. It contains only channels the provider guide
 - AR: Panorama FM 4K
 - AR: Radio ON Sport FM
 - AR: Tebe 8
+
+### AR| MOROCCO ᴿᴬᵂ ▶ المغرب (19)
+
+- ###### MOROCCO TV ######
+- AR: AFLAM 7 ᴴᴰ *LOCAL*
+- AR: AFLAM 7 ᴿᴬᵂ *LOCAL*
+- AR: Al Aoula Laayoune ◉
+- AR: Al Ons TV
+- AR: Arryadia 1 ᴴᴰ
+- AR: Arryadia 1 ᴿᴬᵂ
+- AR: Arryadia 2 ᴴᴰ
+- AR: Arryadia 2 ᴿᴬᵂ
+- AR: Arryadia 3 ᴴᴰ
+- AR: Arryadia 3 ᴿᴬᵂ
+- AR: ARRYADIA TNT ᴴᴰ *LOCAL*
+- AR: ARRYADIA TNT ᴿᴬᵂ *LOCAL*
+- AR: M24 MAROC
+- AR: MBC 5 SD
+- AR: MBC 5 ᴴᴰ
+- AR: MBC 5 ᴿᴬᵂ
+- AR: OMAR PECHE 24/7 4K
+- AR: Tamazight ᴿᴬᵂ ◉
 
 ### AR| SHAHID. CINEMA 4K ▶ شاهد سينما (19)
 
@@ -43189,25 +43228,6 @@ The published file is a supplement. It contains only channels the provider guide
 - AR: beIN OD 7 MOVIES 4K
 - AR: beIN OD 8 MOVIES 4K
 
-### AR| MOROCCO ᴿᴬᵂ ▶ المغرب (16)
-
-- ###### MOROCCO TV ######
-- AR: AFLAM 7 ᴴᴰ *LOCAL*
-- AR: AFLAM 7 ᴿᴬᵂ *LOCAL*
-- AR: Al Aoula Laayoune ◉
-- AR: Al Ons TV
-- AR: Arryadia 1 ᴴᴰ
-- AR: Arryadia 1 ᴿᴬᵂ
-- AR: Arryadia 2 ᴴᴰ
-- AR: Arryadia 2 ᴿᴬᵂ
-- AR: Arryadia 3 ᴴᴰ
-- AR: Arryadia 3 ᴿᴬᵂ
-- AR: ARRYADIA TNT ᴴᴰ *LOCAL*
-- AR: ARRYADIA TNT ᴿᴬᵂ *LOCAL*
-- AR: M24 MAROC
-- AR: OMAR PECHE 24/7 4K
-- AR: Tamazight ᴿᴬᵂ ◉
-
 ### AR| NETFLIX GERMANY 4K ▶ نتفليكس ألماني (16)
 
 - ###### NETFLIX GERMANY ######
@@ -43473,25 +43493,6 @@ The published file is a supplement. It contains only channels the provider guide
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: MFFPLAY PPV 7
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: MFFPLAY PPV 8
 - - NO EVENT STREAMING - | 8K EXCLUSIVE | SE: MFFPLAY PPV 9
-
-### US| PEACOCK ᴿᴬᵂ ⁶⁰ᶠᵖˢ (16)
-
-- US: CONFESS BY NOSEY ᴿᴬᵂ
-- US: DATELINE 24/7 ᴿᴬᵂ
-- US: FAMILY FEUD STEVE HARVEY ᴿᴬᵂ
-- US: MOVIESPHERE BY LIONSGATE ᴿᴬᵂ
-- US: NBC BOSTON NEWS ᴿᴬᵂ
-- US: NBC CHICAGO NEWS ᴿᴬᵂ
-- US: NBC LOS ANGELES NEWS ᴿᴬᵂ
-- US: NBC LX HOME ᴿᴬᵂ
-- US: NBC NEW YORK NEWS ᴿᴬᵂ
-- US: NBC PHILADELPHIA NEWS ᴿᴬᵂ
-- US: NBC SOUTH FLORIDA NEWS ᴿᴬᵂ
-- US: NOSEY ᴿᴬᵂ
-- US: REELZ ᴿᴬᵂ
-- US: TELEMUNDO DEPORTES AHORA ᴿᴬᵂ
-- US: THAT 70S SHOW ᴿᴬᵂ
-- US: TODAY ALL DAY ᴿᴬᵂ
 
 ### US| RUGBY PPV (16)
 
@@ -44012,8 +44013,8 @@ The published file is a supplement. It contains only channels the provider guide
 - UY: Canal 10 HD
 - UY: CANAL 12 HD
 - UY: Canal 12 HD
-- UY: CANAL 4 HD
 - UY: Canal 4 HD
+- UY: CANAL 4 HD
 - UY: CANAL 4 PAYSANDU
 - UY: CANAL M HD
 - UY: RT
@@ -44140,6 +44141,23 @@ The published file is a supplement. It contains only channels the provider guide
 - US: DISNEY+ SERIES 8 ᴿᴬᵂ
 - US: DISNEY+ SERIES 9 ᴿᴬᵂ
 - US: DISNEY+ SERIES INFO ᴿᴬᵂ
+
+### US| PEACOCK ᴿᴬᵂ ⁶⁰ᶠᵖˢ (14)
+
+- US: DATELINE 24/7 ᴿᴬᵂ
+- US: FAMILY FEUD STEVE HARVEY ᴿᴬᵂ
+- US: MOVIESPHERE BY LIONSGATE ᴿᴬᵂ
+- US: NBC BOSTON NEWS ᴿᴬᵂ
+- US: NBC CHICAGO NEWS ᴿᴬᵂ
+- US: NBC LOS ANGELES NEWS ᴿᴬᵂ
+- US: NBC LX HOME ᴿᴬᵂ
+- US: NBC NEW YORK NEWS ᴿᴬᵂ
+- US: NBC PHILADELPHIA NEWS ᴿᴬᵂ
+- US: NBC SOUTH FLORIDA NEWS ᴿᴬᵂ
+- US: REELZ ᴿᴬᵂ
+- US: TELEMUNDO DEPORTES AHORA ᴿᴬᵂ
+- US: THAT 70S SHOW ᴿᴬᵂ
+- US: TODAY ALL DAY ᴿᴬᵂ
 
 ### AL| FETARE (13)
 
@@ -45056,6 +45074,20 @@ The published file is a supplement. It contains only channels the provider guide
 - TR: beIN OD 8 ÇOCUKLAR 4K
 - TR: beIN OD 9 ÇOCUKLAR 4K
 
+### UK| ESPN+ PPV (11)
+
+- ##### UK ESPN+ PPV #####
+- UK: ESPN PLUS 01 PPV
+- UK: ESPN PLUS 02 PPV
+- UK: ESPN PLUS 03 PPV
+- UK: ESPN PLUS 04 PPV
+- UK: ESPN PLUS 05 PPV
+- UK: ESPN PLUS 06 PPV
+- UK: ESPN PLUS 07 PPV
+- UK: ESPN PLUS 08 PPV
+- UK: ESPN PLUS 09 PPV
+- UK: ESPN PLUS 110 PPV
+
 ### UK| FA PLAYER PPV (11)
 
 - ##### UK FA PLAYER PPV #####
@@ -45204,19 +45236,6 @@ The published file is a supplement. It contains only channels the provider guide
 - KANNADA: PUBLIC MOVIES
 - KANNADA: STAR SUVARNA
 - KANNADA: STAR SUVARNA HD
-
-### DE| RTL+ ᴿᴬᵂ ᴳᴼᴸᴰ (10)
-
-- DE: Alarm für Cobra 11 / Balko ᴿᴬᵂ
-- DE: Alles was zählt Classics ᴿᴬᵂ
-- DE: Bauer Sucht Frau ᴿᴬᵂ
-- DE: Hundkatzemaus ᴿᴬᵂ
-- DE: NTRO ᴿᴬᵂ
-- DE: RTL Comedy ᴿᴬᵂ
-- DE: RTL Haus & Garten ᴿᴬᵂ
-- DE: RTL Shine ᴿᴬᵂ
-- DE: Shopping Queen ᴿᴬᵂ
-- DE: TOGGO RTL SUPER ᴿᴬᵂ
 
 ### DE| SKY MOVIES HD/4K (10)
 
@@ -45532,6 +45551,18 @@ The published file is a supplement. It contains only channels the provider guide
 - CY: RIK SAT SD
 - CY: RIK ᴴᴰ
 - CY: VERGINA CY SD
+
+### DE| RTL+ ᴿᴬᵂ ᴳᴼᴸᴰ (9)
+
+- DE: Alarm für Cobra 11 / Balko ᴿᴬᵂ
+- DE: Bauer Sucht Frau ᴿᴬᵂ
+- DE: Hundkatzemaus ᴿᴬᵂ
+- DE: NTRO ᴿᴬᵂ
+- DE: RTL Comedy ᴿᴬᵂ
+- DE: RTL Haus & Garten ᴿᴬᵂ
+- DE: RTL Shine ᴿᴬᵂ
+- DE: Shopping Queen ᴿᴬᵂ
+- DE: TOGGO RTL SUPER ᴿᴬᵂ
 
 ### DE| SKY GO CINEMA VIP (9)
 
@@ -46550,6 +46581,13 @@ The published file is a supplement. It contains only channels the provider guide
 - AR: Athraa TV 4K
 - AR: Kuwait TV Plus 4K
 
+### AR| MBC LQ ▼ ام بي سي (4)
+
+- ### MBC LOW INTERNET ###
+- AR: MBC 5 LQ
+- AR: MBC DRAMA+ LQ
+- AR: PANORAMA FM LQ
+
 ### AR| MUSIC LQ ▼ أغاني (4)
 
 - ### MUSIC LOW INTERNET ###
@@ -46697,13 +46735,6 @@ The published file is a supplement. It contains only channels the provider guide
 - TR: Medya Haber
 - TR: TV 52
 
-### UK| ESPN+ PPV (4)
-
-- ##### UK ESPN+ PPV #####
-- UK: ESPN PLUS 08 PPV
-- UK: ESPN PLUS 09 PPV
-- UK: ESPN PLUS 110 PPV
-
 ### UK| NOW TV SPORT ᵁᴴᴰ ³⁸⁴⁰ᴾ (4)
 
 - ## NOW TV SPORT ᵁᴴᴰ ³⁸⁴⁰ᴾ ##
@@ -46729,18 +46760,6 @@ The published file is a supplement. It contains only channels the provider guide
 - ### DUBAI LOW INTERNET ###
 - AR: AL EMARAT TV LQ
 - AR: B4U PLUS LQ
-
-### AR| JORDAN 4K ▶ الاردن (3)
-
-- ###### JORDAN TV ######
-- AR: Jordan TV 4K
-- AR: Yarmouk
-
-### AR| MBC LQ ▼ ام بي سي (3)
-
-- ### MBC LOW INTERNET ###
-- AR: MBC DRAMA+ LQ
-- AR: PANORAMA FM LQ
 
 ### BE| MOVIES ᴴᴰ/ᴿᴬᵂ (3)
 
@@ -46975,6 +46994,10 @@ The published file is a supplement. It contains only channels the provider guide
 ### AR| DOCUMENTER LQ ▼ وثائقية (1)
 
 - ### DOCUMENTER LOW INTERNET ###
+
+### AR| JORDAN 4K ▶ الاردن (1)
+
+- AR: Yarmouk
 
 ### AR| JORDAN LQ ▼ الأردن (1)
 
